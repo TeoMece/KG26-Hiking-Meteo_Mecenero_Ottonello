@@ -1,0 +1,50 @@
+# Context Questions
+
+- **Chiara, Marco**: Give me the trails on Monte Bondone that pass within 500 m of a restaurant or a mountain hut where I can have lunch
+- **Chiara, David**: Give me the trails whose starting point is less than a 10-minute walk from a Trentino Trasporti bus stop
+- **Chiara, Jacopo**: Which trails in Val di Sole have had no rain in the last 3 days, so I can find them dry?
+- **Chiara, David**: Give me the trails near Trento that take less than 3 hours, round trip
+- **Chiara**: Give me the trails on the Altopiano di Piné that do not go above 1500 m
+- **Chiara, David**: Give me family-friendly trails with less than 500 m of elevation gain
+- **Filippo, Jacopo**: Give me the via ferratas in the Brenta Dolomites
+- **Filippo**: Give me the via ferratas that go above 2500 m
+- **Filippo**: Give me the via ferratas in the Pale di San Martino where the snow depth is below 10 cm
+- **Filippo, Jacopo**: Which via ferratas can I reach in less than 30 minutes by car from Trento?
+- **Filippo**: What is the longest via ferrata in Trentino?
+- **Filippo, Jacopo**: What is the maximum altitude reached by the Via delle Bocchette Centrali?
+- **Filippo**: Give me the via ferratas whose starting point can be reached by a SAT-marked trail
+- **Filippo, Jacopo**: Give me the via ferratas around Arco and Garda Trentino, sorted from easiest (A/B) to hardest (E)
+- **Filippo, Arianna**: Are there any bivouacs or mountain huts on the summit of the Paganella?
+- **Jacopo**: Give me the routes starting within 40 km of Trento
+- **Jacopo, Filippo**: Give me the routes that can be completed in a single day, between 4 and 6 hours
+- **Jacopo, Filippo**: Give me the routes in the Lagorai with an elevation gain between 800 and 1200 m
+- **Jacopo, Chiara, David**: Give me the routes in Val di Fassa that pass near an alpine lake or a scenic viewpoint
+- **Jacopo, Chiara**: What is the maximum altitude of the route up to Cima Palon?
+- **Arianna, Filippo, Jacopo**: Give me the peaks in Trentino above 3000 m that are snow-covered today
+- **Jacopo, Arianna**: Give me the routes where it has snowed in the last 5 days
+- **Filippo, Jacopo**: Are there any bivouacs within 2 km of Cima d'Asta?
+- **Jacopo, Chiara, Arianna**: Are there any parking areas near the start of the trail to Rifugio Tosa-Pedrotti?
+- **Arianna, Filippo**: Give me the locations above 1800 m that have received at least 20 cm of snow in the last 7 days
+- **Arianna**: Give me the trails between 1500 and 2000 m of altitude
+- **Arianna, David**: Give me the trails that lead to the summit of Monte Bondone
+- **Arianna**: Give me the routes in Val di Fiemme that are snow-covered along their entire length
+- **Arianna, Jacopo**: Give me the snow-covered routes with a parking area within 1 km of the start
+- **Arianna, Filippo**: Are there any open bivouacs or mountain huts along the snow-covered routes at Passo Rolle?
+- **Arianna**: Is the trail to Rifugio Peller snow-covered today?
+- **Arianna, Chiara**: Give me the routes on the Altopiano di Folgaria where it has rained in the last 2 days
+- **David, Marco**: Give me the trails whose starting point can be reached by bus from Trento in less than one hour
+- **David**: Give me the trails starting within 3 km of the centre of Pergine Valsugana
+- **David**: Give me the trails ending within 3 km of Levico Terme, so I can get back by train
+- **David**: Are there any trails starting from Borgo Valsugana train station?
+- **David**: Give me the routes reachable only by train, bus or cable car
+- **Jacopo, Filippo**: Give me the EE-graded (expert hikers) trails in the Presanella group
+- **Filippo, Jacopo**: Give me the trails with a bivouac along the way that connect to at least one other trail
+- **Filippo, Jacopo**: Are there any multi-day routes linking mountain huts, such as the Sentiero della Pace or the Lagorai traverse?
+- **Marco**: Give me the trails in Val di Sole that pass by a malga (mountain dairy farm) where I can buy Casolét cheese made on site
+- **Marco, Chiara**: Give me the agriturismi within 1 km of a trail on the Altopiano di Vezzena
+- **Marco, Chiara**: Which malghe in Val di Fassa are open and serving lunch this week?
+- **Marco**: Give me the routes that start or end near a winery in the Piana Rotaliana, so I can finish with a glass of Teroldego
+- **Marco**: Give me the trails under 3 hours that link at least two places selling local Slow Food Presidium products
+- **Marco**: Give me the trails passing through apple orchards in Val di Non that have had no rain in the last 2 days
+- **Marco**: Are there any mountain huts on the trails around Moena serving Puzzone di Moena?
+- **Marco, David**: Give me the trails reachable by bus from Trento that end at a restaurant serving traditional Trentino dishes
