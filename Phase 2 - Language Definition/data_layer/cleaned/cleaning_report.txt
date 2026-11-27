@@ -1,0 +1,65 @@
+
+== Municipalities and valleys (OSM boundaries, osm_places.json)
+  centre taken from: {'admin_centre': 165, 'bounding box': 1}
+  -> municipalities.csv: 166 rows
+  -> valleys.csv: 16 rows
+
+== Trails (SAT catalogue + OSM route=hiking matched on reg_ref)
+  duplicate E396: different tracks (3110 m, 4230 m); kept the one closest to the OSM distance 3250 m
+  duplicate E731: identical copies
+  unit check, SAT lun_planim (m) vs length of the track: 1080 of 1080 agree (within 15% or 200 m)
+  unit check, OSM distance (km→m) / SAT length (m): median 1.032, 99% of 1059 pairs within 0.7–1.4
+  unit check, OSM ascent (m) >= 0.8 × (maxAltitude − minAltitude): 89% of 1034 trails
+  trails with an OSM relation: 1078 of 1080; with osmAscent: 1034; ascent conflicts left empty: []
+  durationReturn missing ('00:00' in SAT): ['E490', 'O505', 'O505A', 'O675', 'O685']
+  empty name: 689
+  municipality names not found in OSM (kept as written): none
+  old names of merged municipalities replaced: {'FAEDO': 8} -> {'FAEDO': "San Michele all'Adige"}
+  -> trails.csv: 1080 rows
+  trail points: 1927 (start/end of 1080 trails); points with different names in different trails: 3 (most frequent name kept)
+  -> trail_points.csv: 1927 rows
+  -> mountain_groups.csv: 95 rows
+
+== Routes (OSM route=hiking, network rwn/nwn/iwn)
+  relations not kept as Route: {'trail-level relation matched to SAT': 1076, 'network=lwn, not matched to a SAT trail': 404, 'network=local, not matched to a SAT trail': 2, 'network=None, not matched to a SAT trail': 30}
+  routes with length > 300 km (OSM 'distance' of the whole long-distance path, kept): [('Traumpfad München-Venedig', 550000), ('Sentiero della Pace', 520000)]
+  with length: 21, totalDuration: 1, elevationGain: 14, with member relations: 2
+  -> routes.csv: 146 rows
+
+== Via ferratas (SAT EEA segments as main source + OSM via ferratas not in SAT; team decision 27/11)
+  OSM: 11 relations + 129 free ways grouped into 103 pieces = 114 OSM via ferratas
+  SAT: 72 EEA segments, 50 with an OSM via ferrata within 100 m
+  OSM via ferratas already in SAT (filtered out, id kept in osmId of the SAT row): 69; only in OSM (added): 45, of which named 34, with a scale converted to the SAT grade 30
+  via ferratas: 117; length min/median/max: 7/1640/50930 m
+  -> via_ferratas.csv: 117 rows
+
+== Points of interest (OSM)
+  kept: {'Restaurant': 1378, 'Malga': 159, 'MountainHut': 185, 'Bivouac': 157, 'Agriturismo': 41}
+  filtered out: {"named 'Malga', tagged as place (not a food place)": 253, "named 'Malga', tagged as other tags (not a food place)": 64, "named 'Malga', tagged as tourism (not a food place)": 92, "named 'Malga', tagged as amenity (not a food place)": 14, "shop=farm not named 'Malga' (farm shop, not a malga)": 45, "named 'Malga', tagged as building (not a food place)": 520, "named 'Malga', tagged as landuse (not a food place)": 4}
+  -> mountain_huts.csv: 185 rows
+  -> bivouacs.csv: 157 rows
+  -> restaurants.csv: 1378 rows
+  -> malghe.csv: 159 rows
+  -> agriturismi.csv: 41 rows
+  -> peaks.csv: 1981 rows
+  -> mountain_passes.csv: 732 rows
+  -> lakes.csv: 254 rows
+  -> viewpoints.csv: 939 rows
+  parking access: {'(not set)': 4167, 'yes': 2768, 'private': 1927, 'customers': 1757, 'permissive': 84, 'no': 83, 'permit': 55, 'destination': 6, 'designated': 5, 'unknown': 3, 'limited': 1, 'residents': 1}
+  -> parkings.csv: 10857 rows
+
+== Public transport stops (GTFS + OSM) and cable car journeys
+  GTFS extraurbano: 2719 bus stops; skipped {'outside the Provincia di Trento': 102, 'only rail / cable car (taken from OSM)': 36}
+  GTFS urbano: 1114 bus stops; skipped {'only rail / cable car (taken from OSM)': 2}
+  OSM: 71 train stations; 123 cable car stations (nearest station within 50 m of each of the 142 line ends; 13 ends without a station); 459 other aerialway stations (ski lifts) filtered out
+  -> public_transport_stops.csv: 4027 rows
+  cable car journeys: 71, with travelTime: 50; unparsed durations: []
+  -> cable_car_journeys.csv: 71 rows
+
+== Weather points (snow fields) and snow observations (Meteotrentino)
+  UTM check on 208 stations: median error 0.0 m; 4 stations where UTM and lat/lon disagree by more than 100 m in the source itself
+  -> weather_points.csv: 55 rows
+  observations from fields not in the field list (no coordinates), filtered out: {'10AG': 95}
+  field-days with more than one observation: 19 (latest of the day kept)
+  newSnow missing ('///' or empty in HN): 1003 of 3594
+  -> weather_observations_snow.csv: 3594 rows

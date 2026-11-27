@@ -26,14 +26,16 @@ OVERPASS_MIRRORS = ["https://overpass-api.de/api/interpreter",
                     "https://overpass.private.coffee/api/interpreter"]
 T = '[out:json][timeout:300];area["ref:ISTAT"="022"]["admin_level"="6"]->.t;'  # Provincia di Trento
 OVERPASS = {
-    "osm_hiking_routes.json": T + 'rel(area.t)["route"="hiking"];out tags center;',
+    # "out center" keeps the relation members, needed to know which trails a route is made of
+    "osm_hiking_routes.json": T + 'rel(area.t)["route"="hiking"];out center;',
     "osm_restaurants_huts.json": T + '(nwr(area.t)["amenity"="restaurant"];'
-                                     'nwr(area.t)["tourism"~"^(alpine_hut|wilderness_hut)$"];);out tags center;',
-    "osm_malghe_agriturismi.json": T + '(nwr(area.t)["name"~"^Malga ",i];'
+                                     'nwr(area.t)["tourism"~"^(alpine_hut|wilderness_hut)$"];'
+                                     'nwr(area.t)["amenity"="shelter"]["shelter_type"="basic_hut"];);out tags center;',
+    "osm_malghe_agriturismi.json": T + '(nwr(area.t)["name"~"^Malga ",i];nwr(area.t)["shop"="farm"];'
                                        'nwr(area.t)["tourism"="guest_house"]["guest_house"="agritourism"];'
                                        'nwr(area.t)["agritourism"];);out tags center;',
     "osm_peaks_passes.json": T + '(node(area.t)["natural"~"^(peak|saddle)$"];'
-                                 'node(area.t)["mountain_pass"="yes"];);out tags;',
+                                 'node(area.t)["mountain_pass"="yes"];);out;',
     "osm_via_ferrata.json": T + '(way(area.t)["highway"="via_ferrata"];'
                                 'rel(area.t)["route"~"^(ferrata|via_ferrata)$"];);out geom;',
     "osm_lakes_viewpoints.json": T + '(nwr(area.t)["natural"="water"]["water"="lake"];'
@@ -42,9 +44,10 @@ OVERPASS = {
     "osm_transport.json": T + '(nwr(area.t)["railway"~"^(station|halt)$"];'
                               'nwr(area.t)["aerialway"="station"];);out tags center;'
                               'way(area.t)["aerialway"~"^(cable_car|gondola|mixed_lift|chair_lift)$"];out geom;',
-    "osm_admin_areas.json": T + '(rel(area.t)["boundary"="administrative"]["admin_level"~"^(7|8)$"];'
-                                'nwr(area.t)["natural"="valley"];);out tags center;',
-    "osm_places.json": T + 'node(area.t)["place"~"^(city|town|village)$"];out tags;',  # town centres
+    # boundaries with geometry: municipalities (admin_level 8) and Comunità di Valle (admin_level 7)
+    "osm_municipality_boundaries.json": T + 'rel(area.t)["boundary"="administrative"]["admin_level"="8"];out geom;',
+    "osm_valley_boundaries.json": T + 'rel(area.t)["boundary"="administrative"]["admin_level"="7"];out geom;',
+    "osm_places.json": T + 'node(area.t)["place"~"^(city|town|village)$"];out;',  # town centres
 }
 FILES = {
     "sat_sentieri.kml.zip": "https://sentieri.sat.tn.it/download/sentierisat.kml.zip",
@@ -54,12 +57,12 @@ FILES = {
     "gtfs_urbano.zip": "https://www.trentinotrasporti.it/opendata/google_transit_urbano_tte.zip",
 }
 SNOW_DAY = "https://dati.meteotrentino.it/service.asmx/rilieviNeveDiUnGiornoCsv?anno={y}&mese={m}&giorno={d}"
-OPEN_METEO = {  # one file per API, daily values at every active Meteotrentino station
+# Daily observed weather at every active Meteotrentino station. PROVISIONAL: the team decided (22/11)
+# to attach the weather to Weather Points instead of stations; this file is replaced once the
+# Weather Points are defined. The forecasts were dropped on 22/11 (Weather Forecast removed).
+OPEN_METEO = {
     "openmeteo_observations.json": ("https://archive-api.open-meteo.com/v1/archive",
         "precipitation_sum,rain_sum,snowfall_sum,snow_depth_max,weather_code,cloud_cover_mean,"
-        "wind_speed_10m_max,wind_gusts_10m_max,temperature_2m_max,temperature_2m_min"),
-    "openmeteo_forecasts.json": ("https://historical-forecast-api.open-meteo.com/v1/forecast",
-        "weather_code,precipitation_sum,precipitation_probability_max,snowfall_sum,cloud_cover_mean,"
         "wind_speed_10m_max,wind_gusts_10m_max,temperature_2m_max,temperature_2m_min"),
 }
 
@@ -143,7 +146,9 @@ def summary():
     for p in sorted(RAW.iterdir()):
         n = ""
         if p.name.startswith("osm_"):
-            n = f"{len(json.loads(p.read_bytes())['elements'])} elements"
+            els = json.loads(p.read_bytes())["elements"]
+            no_pos = sum(1 for e in els if not ({"lat", "center", "geometry", "bounds"} & e.keys()))
+            n = f"{len(els)} elements" + (f", {no_pos} WITHOUT COORDINATES" if no_pos else "")
         elif p.name.startswith("openmeteo_"):
             d = json.loads(p.read_bytes())
             n = f"{len(d)} stations x {len(d[0]['daily']['time'])} days"

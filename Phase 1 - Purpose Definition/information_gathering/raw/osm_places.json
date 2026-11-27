@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-06-01T08:52:28Z",
-    "timestamp_areas_base": "2026-06-01T08:52:28Z",
+    "timestamp_osm_base": "2026-11-27T10:53:12Z",
+    "timestamp_areas_base": "2026-11-27T06:44:59Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -11,6 +11,8 @@
 {
   "type": "node",
   "id": 64776484,
+  "lat": 46.0664228,
+  "lon": 11.1257601,
   "tags": {
     "admin_centre:postal_code": "38122",
     "capital": "4",
@@ -44,7 +46,7 @@
     "name:kn": "ಟ್ರೆಂಟೋ",
     "name:ko": "트렌토",
     "name:la": "tridentum",
-    "name:lld": "Trent",
+    "name:lld": "Trënt",
     "name:lt": "Trentas",
     "name:mhn": "Trea't",
     "name:mk": "Тренто",
@@ -62,7 +64,8 @@
     "name:ur": "ترینتو",
     "name:zh": "特伦托",
     "place": "city",
-    "population": "117317",
+    "population": "119359",
+    "population:date": "2025-12-31",
     "source": "geodati.gfoss.it",
     "wikidata": "Q3376",
     "wikipedia": "it:Trento"
@@ -71,6 +74,8 @@
 {
   "type": "node",
   "id": 64776488,
+  "lat": 46.0366992,
+  "lon": 10.8713344,
   "tags": {
     "gfoss_id": "2881",
     "name": "Ponte Arche",
@@ -83,6 +88,8 @@
 {
   "type": "node",
   "id": 64776492,
+  "lat": 46.0533463,
+  "lon": 11.4566004,
   "tags": {
     "alt_name:mhn": "Burng",
     "gfoss_id": "2887",
@@ -102,6 +109,8 @@
 {
   "type": "node",
   "id": 64776494,
+  "lat": 46.0018030,
+  "lon": 11.2231830,
   "tags": {
     "gfoss_id": "2888",
     "loc_name": "Bosentìn",
@@ -115,6 +124,8 @@
 {
   "type": "node",
   "id": 64776512,
+  "lat": 46.1563433,
+  "lon": 11.1525627,
   "tags": {
     "admin_centre:postal_code": "38030",
     "gfoss_id": "2956",
@@ -127,6 +138,8 @@
 {
   "type": "node",
   "id": 64776518,
+  "lat": 46.1442060,
+  "lon": 11.2195800,
   "tags": {
     "admin_centre:postal_code": "38040",
     "gfoss_id": "2972",
@@ -140,6 +153,8 @@
 {
   "type": "node",
   "id": 64776529,
+  "lat": 46.4148130,
+  "lon": 11.1777740,
   "tags": {
     "name": "Ruffré",
     "name:it": "Ruffré",
@@ -154,6 +169,8 @@
 {
   "type": "node",
   "id": 64776536,
+  "lat": 46.4426498,
+  "lon": 11.0165571,
   "tags": {
     "name": "Marcena",
     "name:it": "Marcena",
@@ -166,6 +183,8 @@
 {
   "type": "node",
   "id": 64776541,
+  "lat": 46.1081377,
+  "lon": 11.3027058,
   "tags": {
     "alt_name:de": "St. Urschl",
     "gfoss_id": "3032",
@@ -182,6 +201,8 @@
 {
   "type": "node",
   "id": 64776544,
+  "lat": 46.2654118,
+  "lon": 11.0868217,
   "tags": {
     "name": "Vigo di Ton",
     "name:it": "Vigo di Ton",
@@ -194,6 +215,8 @@
 {
   "type": "node",
   "id": 64776551,
+  "lat": 46.0444545,
+  "lon": 11.2776917,
   "tags": {
     "gfoss_id": "3080",
     "loc_name": "Vignola",
@@ -207,6 +230,8 @@
 {
   "type": "node",
   "id": 64776554,
+  "lat": 46.2969050,
+  "lon": 10.6913650,
   "tags": {
     "gfoss_id": "3077",
     "name": "Vermiglio",
@@ -220,6 +245,8 @@
 {
   "type": "node",
   "id": 64776555,
+  "lat": 46.1449060,
+  "lon": 11.1934790,
   "tags": {
     "gfoss_id": "2869",
     "name": "Albiano",
@@ -232,6 +259,8 @@
 {
   "type": "node",
   "id": 64776561,
+  "lat": 46.0529769,
+  "lon": 11.5288071,
   "tags": {
     "gfoss_id": "3084",
     "loc_name": "Gné",
@@ -243,6 +272,8 @@
 {
   "type": "node",
   "id": 64776563,
+  "lat": 46.1676984,
+  "lon": 11.3015887,
   "tags": {
     "gfoss_id": "2876",
     "loc_name": "Bedól",
@@ -256,6 +287,8 @@
 {
   "type": "node",
   "id": 64776567,
+  "lat": 46.1302020,
+  "lon": 10.7574700,
   "tags": {
     "gfoss_id": "2894",
     "name": "Caderzone Terme",
@@ -268,6 +301,8 @@
 {
   "type": "node",
   "id": 64776574,
+  "lat": 46.3653890,
+  "lon": 10.9425799,
   "tags": {
     "gfoss_id": "2898",
     "loc_name": "Caudés",
@@ -283,6 +318,8 @@
 {
   "type": "node",
   "id": 64776576,
+  "lat": 45.9915227,
+  "lon": 11.2621326,
   "tags": {
     "gfoss_id": "2899",
     "loc_name": "Caldonazo",
@@ -299,6 +336,8 @@
 {
   "type": "node",
   "id": 64776579,
+  "lat": 46.3943110,
+  "lon": 11.0411710,
   "tags": {
     "alt_name:lld": "Cjagnòu",
     "gfoss_id": "2895",
@@ -317,6 +356,8 @@
 {
   "type": "node",
   "id": 64776581,
+  "lat": 46.0467402,
+  "lon": 10.9850740,
   "tags": {
     "loc_name": "Calavìn",
     "name": "Calavino",
@@ -329,6 +370,8 @@
 {
   "type": "node",
   "id": 64776584,
+  "lat": 46.1548460,
+  "lon": 11.7329554,
   "tags": {
     "admin_centre:postal_code": "38050",
     "gfoss_id": "2903",
@@ -342,6 +385,8 @@
 {
   "type": "node",
   "id": 64776586,
+  "lat": 46.4768809,
+  "lon": 11.7710748,
   "tags": {
     "gfoss_id": "2904",
     "name": "Canazei - Cianacei",
@@ -358,6 +403,8 @@
 {
   "type": "node",
   "id": 64776588,
+  "lat": 46.4761678,
+  "lon": 11.7415253,
   "tags": {
     "gfoss_id": "2901",
     "name": "Campitello di Fassa - Ciampedel",
@@ -372,6 +419,8 @@
 {
   "type": "node",
   "id": 64776591,
+  "lat": 46.2578266,
+  "lon": 11.0331998,
   "tags": {
     "alt_name:lld": "Ciampdadén",
     "gfoss_id": "2902",
@@ -387,6 +436,8 @@
 {
   "type": "node",
   "id": 64776593,
+  "lat": 46.0641754,
+  "lon": 11.6321708,
   "tags": {
     "gfoss_id": "2912",
     "loc_name": "Castèl Tasìn",
@@ -400,6 +451,8 @@
 {
   "type": "node",
   "id": 64776596,
+  "lat": 45.9143950,
+  "lon": 10.6027700,
   "tags": {
     "gfoss_id": "2909",
     "name": "Castel Condino",
@@ -412,6 +465,8 @@
 {
   "type": "node",
   "id": 64776599,
+  "lat": 46.1687756,
+  "lon": 10.7591591,
   "tags": {
     "gfoss_id": "2907",
     "name": "Carisolo",
@@ -424,6 +479,8 @@
 {
   "type": "node",
   "id": 64776600,
+  "lat": 46.2624689,
+  "lon": 11.3379292,
   "tags": {
     "gfoss_id": "2905",
     "name": "Capriana",
@@ -436,6 +493,8 @@
 {
   "type": "node",
   "id": 64776603,
+  "lat": 46.3508100,
+  "lon": 11.0887730,
   "tags": {
     "alt_name:lld": "Cuòret",
     "gfoss_id": "2931",
@@ -452,6 +511,8 @@
 {
   "type": "node",
   "id": 64776605,
+  "lat": 45.9118950,
+  "lon": 10.6128545,
   "tags": {
     "gfoss_id": "2921",
     "name": "Cimego",
@@ -464,6 +525,8 @@
 {
   "type": "node",
   "id": 64776608,
+  "lat": 46.4084120,
+  "lon": 11.1380730,
   "tags": {
     "gfoss_id": "2915",
     "name": "Cavareno",
@@ -478,12 +541,15 @@
 {
   "type": "node",
   "id": 64776611,
+  "lat": 46.2911870,
+  "lon": 11.4604681,
   "tags": {
     "ele": "1000",
     "gfoss_id": "2914",
     "name": "Cavalese",
     "name:de": "Gablöss",
     "name:it": "Cavalese",
+    "name:lld": "Ciavaleis",
     "name:ru": "Кавалезе",
     "place": "village",
     "population": "4100",
@@ -495,6 +561,8 @@
 {
   "type": "node",
   "id": 64776612,
+  "lat": 46.3516068,
+  "lon": 10.9128757,
   "tags": {
     "gfoss_id": "2974",
     "name": "Malé",
@@ -509,6 +577,8 @@
 {
   "type": "node",
   "id": 64776615,
+  "lat": 46.1605669,
+  "lon": 11.1870325,
   "tags": {
     "gfoss_id": "2969",
     "name": "Lisignago",
@@ -521,6 +591,8 @@
 {
   "type": "node",
   "id": 64776617,
+  "lat": 46.3628864,
+  "lon": 10.6732435,
   "tags": {
     "alt_name": "Peio Paese",
     "gfoss_id": "3000",
@@ -539,6 +611,8 @@
 {
   "type": "node",
   "id": 64776619,
+  "lat": 46.3447786,
+  "lon": 10.9034227,
   "tags": {
     "gfoss_id": "2932",
     "name": "Croviana",
@@ -553,6 +627,8 @@
 {
   "type": "node",
   "id": 64776620,
+  "lat": 46.1547120,
+  "lon": 11.8079930,
   "tags": {
     "admin_centre:postal_code": "38050",
     "gfoss_id": "2979",
@@ -567,6 +643,8 @@
 {
   "type": "node",
   "id": 64776621,
+  "lat": 46.3173162,
+  "lon": 10.8010074,
   "tags": {
     "gfoss_id": "2978",
     "name": "Mezzana",
@@ -581,6 +659,8 @@
 {
   "type": "node",
   "id": 64776622,
+  "lat": 46.1417556,
+  "lon": 10.7731340,
   "tags": {
     "gfoss_id": "2976",
     "name": "Massimeno",
@@ -594,6 +674,8 @@
 {
   "type": "node",
   "id": 64776623,
+  "lat": 46.4368189,
+  "lon": 11.1433969,
   "tags": {
     "gfoss_id": "2975",
     "name": "Malosco",
@@ -610,6 +692,8 @@
 {
   "type": "node",
   "id": 64776627,
+  "lat": 46.0435692,
+  "lon": 11.5529585,
   "tags": {
     "gfoss_id": "2994",
     "loc_name": "Ospedaleto",
@@ -623,6 +707,8 @@
 {
   "type": "node",
   "id": 64776629,
+  "lat": 46.3064533,
+  "lon": 10.7377007,
   "tags": {
     "gfoss_id": "2995",
     "name": "Ossana",
@@ -637,6 +723,8 @@
 {
   "type": "node",
   "id": 64776630,
+  "lat": 46.0620878,
+  "lon": 10.9888887,
   "tags": {
     "loc_name": "Padrignón",
     "name": "Padergnone",
@@ -650,6 +738,8 @@
 {
   "type": "node",
   "id": 64776634,
+  "lat": 46.2856525,
+  "lon": 11.5425874,
   "tags": {
     "gfoss_id": "2998",
     "name": "Panchià",
@@ -664,6 +754,8 @@
 {
   "type": "node",
   "id": 64776635,
+  "lat": 46.2120936,
+  "lon": 11.0935086,
   "tags": {
     "gfoss_id": "2981",
     "loc_name": "Mezombàrt",
@@ -682,6 +774,8 @@
 {
   "type": "node",
   "id": 64776637,
+  "lat": 46.3769434,
+  "lon": 11.6592663,
   "tags": {
     "name": "Moena",
     "name:de": "Moyen",
@@ -698,6 +792,8 @@
 {
   "type": "node",
   "id": 64776641,
+  "lat": 46.3144754,
+  "lon": 11.0480288,
   "tags": {
     "name": "Nanno",
     "name:it": "Nanno",
@@ -711,6 +807,8 @@
 {
   "type": "node",
   "id": 64776644,
+  "lat": 46.3918110,
+  "lon": 11.0596720,
   "tags": {
     "alt_name:lld": "Ruòu",
     "gfoss_id": "3016",
@@ -729,6 +827,8 @@
 {
   "type": "node",
   "id": 64776647,
+  "lat": 46.3939973,
+  "lon": 11.1202732,
   "tags": {
     "gfoss_id": "3019",
     "name": "Romeno",
@@ -744,6 +844,8 @@
 {
   "type": "node",
   "id": 64776649,
+  "lat": 46.1929070,
+  "lon": 11.1335770,
   "tags": {
     "alt_name:de": "Welschmichel",
     "gfoss_id": "3031",
@@ -762,6 +864,8 @@
 {
   "type": "node",
   "id": 64776653,
+  "lat": 46.4187281,
+  "lon": 11.1407924,
   "tags": {
     "gfoss_id": "3034",
     "name": "Sarnonico",
@@ -777,6 +881,8 @@
 {
   "type": "node",
   "id": 64776654,
+  "lat": 45.8897478,
+  "lon": 10.9502051,
   "tags": {
     "gfoss_id": "2999",
     "loc_name": "Ronž-Cianìs",
@@ -784,12 +890,15 @@
     "place": "village",
     "population": "1010",
     "source": "geodati.gfoss.it",
-    "wikidata": "Q30029583"
+    "wikidata": "Q301043",
+    "wikipedia": "it:Ronzo-Chienis"
   }
 },
 {
   "type": "node",
   "id": 64776656,
+  "lat": 46.0885000,
+  "lon": 10.7238700,
   "tags": {
     "gfoss_id": "3002",
     "name": "Pelugo",
@@ -802,6 +911,8 @@
 {
   "type": "node",
   "id": 64776659,
+  "lat": 46.0605291,
+  "lon": 11.2406747,
   "tags": {
     "alt_name:de": "Persen",
     "elevation": "482",
@@ -825,6 +936,8 @@
 {
   "type": "node",
   "id": 64776660,
+  "lat": 46.0462049,
+  "lon": 10.7572114,
   "tags": {
     "name": "Preore",
     "place": "village",
@@ -836,6 +949,8 @@
 {
   "type": "node",
   "id": 64776663,
+  "lat": 46.2368070,
+  "lon": 11.0302740,
   "tags": {
     "alt_name:lld": "Sporpìciol",
     "gfoss_id": "3045",
@@ -851,6 +966,8 @@
 {
   "type": "node",
   "id": 64776666,
+  "lat": 46.2217090,
+  "lon": 11.3156810,
   "tags": {
     "gfoss_id": "3041",
     "name": "Sover",
@@ -863,6 +980,8 @@
 {
   "type": "node",
   "id": 64776667,
+  "lat": 46.0663040,
+  "lon": 11.5230655,
   "tags": {
     "gfoss_id": "3049",
     "name": "Strigno",
@@ -876,6 +995,8 @@
 {
   "type": "node",
   "id": 64776672,
+  "lat": 46.3371552,
+  "lon": 11.1157568,
   "tags": {
     "gfoss_id": "3037",
     "name": "Sfruz",
@@ -891,6 +1012,8 @@
 {
   "type": "node",
   "id": 64776677,
+  "lat": 46.3946069,
+  "lon": 11.6661676,
   "tags": {
     "alt_name:lld": "Soréga",
     "gfoss_id": "3040",
@@ -907,6 +1030,8 @@
 {
   "type": "node",
   "id": 64776679,
+  "lat": 46.3431100,
+  "lon": 11.1097740,
   "tags": {
     "gfoss_id": "3039",
     "name": "Smarano",
@@ -922,6 +1047,8 @@
 {
   "type": "node",
   "id": 64776680,
+  "lat": 46.1816875,
+  "lon": 11.8404899,
   "tags": {
     "admin_centre:postal_code": "38054",
     "gfoss_id": "3065",
@@ -935,6 +1062,8 @@
 {
   "type": "node",
   "id": 64776683,
+  "lat": 45.8883950,
+  "lon": 10.6694720,
   "tags": {
     "name": "Tiarno di Sopra",
     "place": "village",
@@ -946,6 +1075,8 @@
 {
   "type": "node",
   "id": 64776685,
+  "lat": 46.3289090,
+  "lon": 11.0229720,
   "tags": {
     "name": "Tuenno",
     "name:it": "Tuenno",
@@ -959,6 +1090,8 @@
 {
   "type": "node",
   "id": 64776687,
+  "lat": 46.0743070,
+  "lon": 11.4497870,
   "tags": {
     "gfoss_id": "3066",
     "loc_name": "Traozén",
@@ -973,6 +1106,8 @@
 {
   "type": "node",
   "id": 64776690,
+  "lat": 46.0157030,
+  "lon": 11.2642830,
   "tags": {
     "gfoss_id": "3054",
     "loc_name": "Tena",
@@ -988,6 +1123,8 @@
 {
   "type": "node",
   "id": 64776692,
+  "lat": 46.3205899,
+  "lon": 11.0668144,
   "tags": {
     "gfoss_id": "3050",
     "name": "Taio",
@@ -1003,6 +1140,8 @@
 {
   "type": "node",
   "id": 64776693,
+  "lat": 46.3616048,
+  "lon": 10.9260882,
   "tags": {
     "gfoss_id": "3059",
     "name": "Terzolas",
@@ -1017,6 +1156,8 @@
 {
   "type": "node",
   "id": 64776696,
+  "lat": 45.9187970,
+  "lon": 10.8327750,
   "tags": {
     "gfoss_id": "3055",
     "loc_name": "Ten",
@@ -1031,11 +1172,14 @@
 {
   "type": "node",
   "id": 64776698,
+  "lat": 46.2865173,
+  "lon": 11.5659762,
   "tags": {
     "gfoss_id": "3089",
     "name": "Ziano di Fiemme",
     "name:de": "Zanonberg",
     "name:it": "Ziano di Fiemme",
+    "name:lld": "Juan de Fiem",
     "place": "village",
     "population": "1550",
     "source": "geodati.gfoss.it",
@@ -1045,6 +1189,8 @@
 {
   "type": "node",
   "id": 64776705,
+  "lat": 45.9171787,
+  "lon": 11.0608033,
   "tags": {
     "gfoss_id": "3087",
     "loc_name": "'Olam",
@@ -1061,6 +1207,8 @@
 {
   "type": "node",
   "id": 64776707,
+  "lat": 46.3083925,
+  "lon": 11.1196013,
   "tags": {
     "alt_name:lld": "Vervòu",
     "gfoss_id": "3078",
@@ -1077,6 +1225,8 @@
 {
   "type": "node",
   "id": 64776710,
+  "lat": 46.0787914,
+  "lon": 10.9994069,
   "tags": {
     "loc_name": "Vezàn",
     "name": "Vezzano",
@@ -1089,6 +1239,8 @@
 {
   "type": "node",
   "id": 64776712,
+  "lat": 46.3035575,
+  "lon": 11.4559989,
   "tags": {
     "gfoss_id": "3075",
     "name": "Varena",
@@ -1102,6 +1254,8 @@
 {
   "type": "node",
   "id": 64776715,
+  "lat": 45.9933668,
+  "lon": 11.2193060,
   "tags": {
     "gfoss_id": "3076",
     "loc_name": "Vatàr",
@@ -1116,6 +1270,8 @@
 {
   "type": "node",
   "id": 64776723,
+  "lat": 46.3263191,
+  "lon": 10.8746528,
   "tags": {
     "name": "Dimaro",
     "name:it": "Dimaro",
@@ -1129,6 +1285,8 @@
 {
   "type": "node",
   "id": 64776725,
+  "lat": 46.3009636,
+  "lon": 11.4474653,
   "tags": {
     "gfoss_id": "2934",
     "name": "Daiano",
@@ -1142,6 +1300,8 @@
 {
   "type": "node",
   "id": 64776728,
+  "lat": 46.4047120,
+  "lon": 11.0930720,
   "tags": {
     "gfoss_id": "2935",
     "name": "Dambel",
@@ -1158,6 +1318,8 @@
 {
   "type": "node",
   "id": 64776731,
+  "lat": 46.2864080,
+  "lon": 11.0345730,
   "tags": {
     "name": "Cunevo",
     "name:it": "Cunevo",
@@ -1171,6 +1333,8 @@
 {
   "type": "node",
   "id": 64776733,
+  "lat": 46.4230730,
+  "lon": 11.1488994,
   "tags": {
     "gfoss_id": "3023",
     "name": "Ronzone",
@@ -1186,6 +1350,8 @@
 {
   "type": "node",
   "id": 64776737,
+  "lat": 45.9836589,
+  "lon": 10.6708823,
   "tags": {
     "name": "Roncone",
     "place": "village",
@@ -1197,6 +1363,8 @@
 {
   "type": "node",
   "id": 64776739,
+  "lat": 46.0684060,
+  "lon": 11.4351860,
   "tags": {
     "gfoss_id": "3021",
     "loc_name": "Ronchi",
@@ -1209,6 +1377,8 @@
 {
   "type": "node",
   "id": 64776742,
+  "lat": 46.0251010,
+  "lon": 10.9830770,
   "tags": {
     "loc_name": "Lasìn",
     "name": "Lasino",
@@ -1221,6 +1391,8 @@
 {
   "type": "node",
   "id": 64776749,
+  "lat": 46.2208416,
+  "lon": 11.2940800,
   "tags": {
     "gfoss_id": "2960",
     "name": "Grumes",
@@ -1233,6 +1405,8 @@
 {
   "type": "node",
   "id": 64776752,
+  "lat": 45.7337930,
+  "lon": 10.9371810,
   "tags": {
     "gfoss_id": "2874",
     "loc_name": "Avi",
@@ -1246,6 +1420,8 @@
 {
   "type": "node",
   "id": 64776755,
+  "lat": 45.9181327,
+  "lon": 10.8860953,
   "tags": {
     "gfoss_id": "2873",
     "loc_name": "Arch",
@@ -1259,6 +1435,8 @@
 {
   "type": "node",
   "id": 64776757,
+  "lat": 46.1661363,
+  "lon": 11.0034020,
   "tags": {
     "gfoss_id": "2872",
     "name": "Andalo",
@@ -1273,6 +1451,8 @@
 {
   "type": "node",
   "id": 64776761,
+  "lat": 46.3954120,
+  "lon": 11.1467740,
   "tags": {
     "name": "Amblar",
     "name:it": "Amblar",
@@ -1287,6 +1467,8 @@
 {
   "type": "node",
   "id": 64776762,
+  "lat": 45.9767795,
+  "lon": 11.0908573,
   "tags": {
     "gfoss_id": "2870",
     "loc_name": "Naldém",
@@ -1301,6 +1483,8 @@
 {
   "type": "node",
   "id": 64776767,
+  "lat": 46.0536000,
+  "lon": 10.7772720,
   "tags": {
     "name": "Ragoli",
     "place": "village",
@@ -1312,6 +1496,8 @@
 {
   "type": "node",
   "id": 64776768,
+  "lat": 46.2499881,
+  "lon": 11.1693479,
   "tags": {
     "alt_name:de": "Eichholz",
     "gfoss_id": "3024",
@@ -1330,6 +1516,8 @@
 {
   "type": "node",
   "id": 64776770,
+  "lat": 46.0042231,
+  "lon": 11.2429562,
   "tags": {
     "gfoss_id": "2897",
     "loc_name": "Calzeranega",
@@ -1346,6 +1534,8 @@
 {
   "type": "node",
   "id": 64776774,
+  "lat": 46.4309755,
+  "lon": 11.1082429,
   "tags": {
     "gfoss_id": "2892",
     "name": "Brez",
@@ -1361,6 +1551,8 @@
 {
   "type": "node",
   "id": 64776776,
+  "lat": 46.2917611,
+  "lon": 11.4396907,
   "tags": {
     "gfoss_id": "2906",
     "name": "Carano",
@@ -1374,6 +1566,8 @@
 {
   "type": "node",
   "id": 64776780,
+  "lat": 46.4557130,
+  "lon": 11.1167720,
   "tags": {
     "gfoss_id": "2910",
     "name": "Castelfondo",
@@ -1391,6 +1585,8 @@
 {
   "type": "node",
   "id": 64776781,
+  "lat": 46.0703249,
+  "lon": 11.4933434,
   "tags": {
     "gfoss_id": "2908",
     "loc_name": "Carzàn",
@@ -1404,6 +1600,8 @@
 {
   "type": "node",
   "id": 64776783,
+  "lat": 46.1846982,
+  "lon": 11.0314163,
   "tags": {
     "gfoss_id": "2916",
     "loc_name": "Ciavedài",
@@ -1420,6 +1618,8 @@
 {
   "type": "node",
   "id": 64776787,
+  "lat": 46.0528587,
+  "lon": 11.4932817,
   "tags": {
     "gfoss_id": "2913",
     "loc_name": "Castarnóvo",
@@ -1434,6 +1634,8 @@
 {
   "type": "node",
   "id": 64776793,
+  "lat": 46.0806791,
+  "lon": 11.5540415,
   "tags": {
     "gfoss_id": "2880",
     "loc_name": "Bién",
@@ -1447,6 +1649,8 @@
 {
   "type": "node",
   "id": 64776795,
+  "lat": 45.8969363,
+  "lon": 10.7177233,
   "tags": {
     "ele": "697",
     "name": "Bezzecca",
@@ -1459,6 +1663,8 @@
 {
   "type": "node",
   "id": 64776797,
+  "lat": 46.0002980,
+  "lon": 10.6919710,
   "tags": {
     "name": "Bondo",
     "place": "village",
@@ -1470,6 +1676,8 @@
 {
   "type": "node",
   "id": 64776800,
+  "lat": 46.1191034,
+  "lon": 10.7588619,
   "tags": {
     "gfoss_id": "2883",
     "name": "Bocenago",
@@ -1482,11 +1690,14 @@
 {
   "type": "node",
   "id": 64776803,
+  "lat": 45.8062305,
+  "lon": 10.5515367,
   "tags": {
     "gfoss_id": "2886",
     "name": "Bondone",
     "place": "village",
-    "population": "667",
+    "population": "641",
+    "population:date": "2023-01-01",
     "source": "geodati.gfoss.it",
     "wikidata": "Q30022934"
   }
@@ -1494,6 +1705,8 @@
 {
   "type": "node",
   "id": 64776805,
+  "lat": 46.4189120,
+  "lon": 11.0868720,
   "tags": {
     "gfoss_id": "2927",
     "name": "Cloz",
@@ -1510,6 +1723,8 @@
 {
   "type": "node",
   "id": 64776807,
+  "lat": 45.8892835,
+  "lon": 10.6008367,
   "tags": {
     "name": "Condino",
     "place": "village",
@@ -1521,6 +1736,8 @@
 {
   "type": "node",
   "id": 64776810,
+  "lat": 46.0752000,
+  "lon": 10.7180700,
   "tags": {
     "name": "Darè",
     "place": "village",
@@ -1532,6 +1749,8 @@
 {
   "type": "node",
   "id": 64776812,
+  "lat": 46.2750080,
+  "lon": 11.0490740,
   "tags": {
     "gfoss_id": "2938",
     "name": "Denno",
@@ -1546,6 +1765,8 @@
 {
   "type": "node",
   "id": 64776814,
+  "lat": 46.3896623,
+  "lon": 11.1366070,
   "tags": {
     "name": "Don",
     "name:it": "Don",
@@ -1559,6 +1780,8 @@
 {
   "type": "node",
   "id": 64776816,
+  "lat": 45.9692990,
+  "lon": 10.9444770,
   "tags": {
     "ele": "398",
     "gfoss_id": "2942",
@@ -1574,6 +1797,8 @@
 {
   "type": "node",
   "id": 64776818,
+  "lat": 45.9614710,
+  "lon": 10.9111105,
   "tags": {
     "gfoss_id": "2943",
     "name": "Dro",
@@ -1586,6 +1811,8 @@
 {
   "type": "node",
   "id": 64776820,
+  "lat": 46.1922976,
+  "lon": 11.1618628,
   "tags": {
     "gfoss_id": "2944",
     "loc_name": "Faé",
@@ -1600,6 +1827,8 @@
 {
   "type": "node",
   "id": 64776824,
+  "lat": 45.9952000,
+  "lon": 10.9735770,
   "tags": {
     "gfoss_id": "2917",
     "loc_name": "Cavedem",
@@ -1614,6 +1843,8 @@
 {
   "type": "node",
   "id": 64776826,
+  "lat": 46.3675013,
+  "lon": 10.9579230,
   "tags": {
     "alt_name:lld": "Cjaviciana",
     "gfoss_id": "2918",
@@ -1629,6 +1860,8 @@
 {
   "type": "node",
   "id": 64776828,
+  "lat": 46.1744240,
+  "lon": 11.2205744,
   "tags": {
     "gfoss_id": "2919",
     "name": "Cembra",
@@ -1654,6 +1887,8 @@
 {
   "type": "node",
   "id": 64776832,
+  "lat": 46.0567680,
+  "lon": 11.6148685,
   "tags": {
     "gfoss_id": "2923",
     "loc_name": "Sinte",
@@ -1667,6 +1902,8 @@
 {
   "type": "node",
   "id": 64776834,
+  "lat": 46.3991870,
+  "lon": 11.0029605,
   "tags": {
     "gfoss_id": "2924",
     "name": "Cis",
@@ -1674,7 +1911,8 @@
     "name:lld": "Cis",
     "old_name:de": "Tscheiss",
     "place": "village",
-    "population": "300",
+    "population": "302",
+    "population:date": "2023-01-01",
     "source": "geodati.gfoss.it",
     "wikidata": "Q30024789"
   }
@@ -1682,6 +1920,8 @@
 {
   "type": "node",
   "id": 64776836,
+  "lat": 46.0893670,
+  "lon": 11.1800260,
   "tags": {
     "gfoss_id": "2925",
     "loc_name": "Zivezàn",
@@ -1695,6 +1935,8 @@
 {
   "type": "node",
   "id": 64776838,
+  "lat": 46.3652616,
+  "lon": 11.0332447,
   "tags": {
     "alt_name:lld": "Cliès",
     "gfoss_id": "2926",
@@ -1711,6 +1953,8 @@
 {
   "type": "node",
   "id": 64776843,
+  "lat": 46.3972110,
+  "lon": 11.0661720,
   "tags": {
     "gfoss_id": "3018",
     "name": "Romallo",
@@ -1727,6 +1971,8 @@
 {
   "type": "node",
   "id": 64776844,
+  "lat": 45.8847708,
+  "lon": 10.8396942,
   "tags": {
     "gfoss_id": "3017",
     "loc_name": "Riva",
@@ -1741,6 +1987,8 @@
 {
   "type": "node",
   "id": 64776848,
+  "lat": 46.1484401,
+  "lon": 10.7694794,
   "tags": {
     "gfoss_id": "2957",
     "name": "Giustino",
@@ -1753,6 +2001,8 @@
 {
   "type": "node",
   "id": 64776850,
+  "lat": 46.0644655,
+  "lon": 11.5059309,
   "tags": {
     "gfoss_id": "3035",
     "loc_name": "Scurele",
@@ -1766,6 +2016,8 @@
 {
   "type": "node",
   "id": 64776852,
+  "lat": 46.3659309,
+  "lon": 11.0744593,
   "tags": {
     "gfoss_id": "3033",
     "name": "Sanzeno",
@@ -1780,6 +2032,8 @@
 {
   "type": "node",
   "id": 64776853,
+  "lat": 46.0766020,
+  "lon": 10.9084740,
   "tags": {
     "name": "San Lorenzo in Banale",
     "place": "village",
@@ -1792,6 +2046,8 @@
 {
   "type": "node",
   "id": 64776856,
+  "lat": 46.0816070,
+  "lon": 11.5225880,
   "tags": {
     "gfoss_id": "3029",
     "loc_name": "Samón",
@@ -1805,6 +2061,8 @@
 {
   "type": "node",
   "id": 64776858,
+  "lat": 46.2994447,
+  "lon": 11.0304878,
   "tags": {
     "name": "Flavon",
     "name:it": "Flavon",
@@ -1818,6 +2076,8 @@
 {
   "type": "node",
   "id": 64776860,
+  "lat": 46.1770769,
+  "lon": 11.8296060,
   "tags": {
     "admin_centre:postal_code": "38054",
     "gfoss_id": "2948",
@@ -1841,6 +2101,8 @@
 {
   "type": "node",
   "id": 64776863,
+  "lat": 46.1813070,
+  "lon": 11.2372800,
   "tags": {
     "gfoss_id": "2946",
     "name": "Faver",
@@ -1854,6 +2116,8 @@
 {
   "type": "node",
   "id": 64776865,
+  "lat": 46.1793313,
+  "lon": 11.0689304,
   "tags": {
     "gfoss_id": "2945",
     "loc_name": "Fai",
@@ -1871,6 +2135,8 @@
 {
   "type": "node",
   "id": 64776869,
+  "lat": 46.1181956,
+  "lon": 11.2065014,
   "tags": {
     "admin_centre:postal_code": "38040",
     "gfoss_id": "2953",
@@ -1885,6 +2151,8 @@
 {
   "type": "node",
   "id": 64776871,
+  "lat": 46.4400592,
+  "lon": 11.1364982,
   "tags": {
     "admin_centre:postal_code": "38013",
     "gfoss_id": "2952",
@@ -1902,6 +2170,8 @@
 {
   "type": "node",
   "id": 64776873,
+  "lat": 45.9149727,
+  "lon": 11.1730150,
   "tags": {
     "gfoss_id": "2951",
     "name": "Folgaria",
@@ -1917,6 +2187,8 @@
 {
   "type": "node",
   "id": 64776875,
+  "lat": 46.3093118,
+  "lon": 11.0223784,
   "tags": {
     "name": "Terres",
     "name:it": "Terres",
@@ -1930,6 +2202,8 @@
 {
   "type": "node",
   "id": 64776877,
+  "lat": 46.2904160,
+  "lon": 11.5119770,
   "tags": {
     "gfoss_id": "3060",
     "name": "Tesero",
@@ -1945,12 +2219,15 @@
 {
   "type": "node",
   "id": 64776879,
+  "lat": 46.0713520,
+  "lon": 11.4716722,
   "tags": {
     "gfoss_id": "3053",
     "loc_name": "Telve de Sora",
     "name": "Telve di Sopra",
     "place": "village",
     "population": "612",
+    "population:date": "2023-01-01",
     "source": "geodati.gfoss.it",
     "wikidata": "Q30031043"
   }
@@ -1958,6 +2235,8 @@
 {
   "type": "node",
   "id": 64776883,
+  "lat": 46.0980752,
+  "lon": 11.0461616,
   "tags": {
     "loc_name": "Terlàch",
     "name": "Terlago",
@@ -1970,6 +2249,8 @@
 {
   "type": "node",
   "id": 64776887,
+  "lat": 46.1736285,
+  "lon": 11.8337247,
   "tags": {
     "admin_centre:postal_code": "38054",
     "gfoss_id": "3068",
@@ -1984,6 +2265,8 @@
 {
   "type": "node",
   "id": 64776888,
+  "lat": 46.3231100,
+  "lon": 11.0968740,
   "tags": {
     "gfoss_id": "3070",
     "name": "Tres",
@@ -1998,6 +2281,8 @@
 {
   "type": "node",
   "id": 64776892,
+  "lat": 45.8936683,
+  "lon": 10.6864899,
   "tags": {
     "name": "Tiarno di Sotto",
     "place": "village",
@@ -2009,6 +2294,8 @@
 {
   "type": "node",
   "id": 64776898,
+  "lat": 46.0363045,
+  "lon": 10.7269092,
   "tags": {
     "name": "Tione di Trento",
     "place": "village",
@@ -2020,6 +2307,8 @@
 {
   "type": "node",
   "id": 64776900,
+  "lat": 46.1036010,
+  "lon": 10.7393700,
   "tags": {
     "gfoss_id": "3043",
     "name": "Spiazzo",
@@ -2032,6 +2321,8 @@
 {
   "type": "node",
   "id": 64776903,
+  "lat": 46.2177519,
+  "lon": 11.0482682,
   "tags": {
     "admin_centre:postal_code": "38010",
     "alt_name:lld": "Spór",
@@ -2048,6 +2339,8 @@
 {
   "type": "node",
   "id": 64776905,
+  "lat": 46.1886647,
+  "lon": 11.8307666,
   "tags": {
     "gfoss_id": "3038",
     "name": "Siror",
@@ -2060,6 +2353,8 @@
 {
   "type": "node",
   "id": 64776913,
+  "lat": 46.0701645,
+  "lon": 11.5093252,
   "tags": {
     "gfoss_id": "3042",
     "name": "Spera",
@@ -2073,6 +2368,8 @@
 {
   "type": "node",
   "id": 64776917,
+  "lat": 46.3359316,
+  "lon": 11.0508480,
   "tags": {
     "alt_name:lld": "Taśùl",
     "name": "Tassullo",
@@ -2087,6 +2384,8 @@
 {
   "type": "node",
   "id": 64776918,
+  "lat": 46.0713276,
+  "lon": 11.4795917,
   "tags": {
     "gfoss_id": "3052",
     "name": "Telve",
@@ -2099,6 +2398,8 @@
 {
   "type": "node",
   "id": 64776921,
+  "lat": 46.0521680,
+  "lon": 10.8540886,
   "tags": {
     "gfoss_id": "3046",
     "name": "Stenico",
@@ -2111,6 +2412,8 @@
 {
   "type": "node",
   "id": 64776927,
+  "lat": 46.4047110,
+  "lon": 11.0192710,
   "tags": {
     "alt_name:lld": "Lio",
     "gfoss_id": "2970",
@@ -2127,6 +2430,8 @@
 {
   "type": "node",
   "id": 64776930,
+  "lat": 45.8713221,
+  "lon": 10.7755719,
   "tags": {
     "ele": "657",
     "name": "Molina di Ledro",
@@ -2139,6 +2444,8 @@
 {
   "type": "node",
   "id": 64776932,
+  "lat": 46.2154357,
+  "lon": 11.1207858,
   "tags": {
     "gfoss_id": "2980",
     "loc_name": "Mezacoróna",
@@ -2158,6 +2465,8 @@
 {
   "type": "node",
   "id": 64776937,
+  "lat": 46.1510601,
+  "lon": 11.7963031,
   "tags": {
     "admin_centre:postal_code": "38050",
     "gfoss_id": "2961",
@@ -2172,6 +2481,8 @@
 {
   "type": "node",
   "id": 64776939,
+  "lat": 46.0091259,
+  "lon": 11.3017774,
   "tags": {
     "gfoss_id": "2968",
     "loc_name": "Levego",
@@ -2190,6 +2501,8 @@
 {
   "type": "node",
   "id": 64776941,
+  "lat": 46.1397416,
+  "lon": 11.1102267,
   "tags": {
     "gfoss_id": "2967",
     "loc_name": "Lavìs",
@@ -2203,6 +2516,8 @@
 {
   "type": "node",
   "id": 64776943,
+  "lat": 46.1514234,
+  "lon": 11.0969815,
   "tags": {
     "gfoss_id": "3088",
     "name": "Zambana",
@@ -2216,6 +2531,8 @@
 {
   "type": "node",
   "id": 64776948,
+  "lat": 46.0617000,
+  "lon": 10.7110700,
   "tags": {
     "name": "Villa Rendena",
     "place": "village",
@@ -2227,6 +2544,8 @@
 {
   "type": "node",
   "id": 64776950,
+  "lat": 46.0170354,
+  "lon": 11.6359415,
   "tags": {
     "gfoss_id": "2959",
     "name": "Grigno",
@@ -2239,6 +2558,8 @@
 {
   "type": "node",
   "id": 64776952,
+  "lat": 46.4576678,
+  "lon": 11.7001823,
   "tags": {
     "name": "Mazzin - Mazin",
     "name:it": "Mazzin",
@@ -2251,6 +2572,8 @@
 {
   "type": "node",
   "id": 64776954,
+  "lat": 46.4204045,
+  "lon": 11.6726135,
   "tags": {
     "gfoss_id": "3081",
     "name": "Vigo di Fassa - Vich",
@@ -2265,6 +2588,8 @@
 {
   "type": "node",
   "id": 64776957,
+  "lat": 46.2071570,
+  "lon": 11.2665573,
   "tags": {
     "gfoss_id": "3072",
     "name": "Valda",
@@ -2277,6 +2602,8 @@
 {
   "type": "node",
   "id": 64776961,
+  "lat": 46.0803183,
+  "lon": 10.7210228,
   "tags": {
     "name": "Vigo Rendena",
     "place": "village",
@@ -2288,6 +2615,8 @@
 {
   "type": "node",
   "id": 64776962,
+  "lat": 46.4302623,
+  "lon": 11.6867947,
   "tags": {
     "gfoss_id": "3009",
     "name": "Pozza di Fassa - Poza",
@@ -2303,6 +2632,8 @@
 {
   "type": "node",
   "id": 64776969,
+  "lat": 45.9350167,
+  "lon": 10.6319595,
   "tags": {
     "name": "Prezzo",
     "place": "village",
@@ -2314,6 +2645,8 @@
 {
   "type": "node",
   "id": 64776971,
+  "lat": 45.8901489,
+  "lon": 10.7319906,
   "tags": {
     "ele": "660",
     "name": "Pieve di Ledro",
@@ -2326,6 +2659,8 @@
 {
   "type": "node",
   "id": 64776973,
+  "lat": 46.0693085,
+  "lon": 11.6080910,
   "tags": {
     "ele": "843",
     "gfoss_id": "3006",
@@ -2341,6 +2676,8 @@
 {
   "type": "node",
   "id": 64776977,
+  "lat": 45.9280990,
+  "lon": 11.0430800,
   "tags": {
     "gfoss_id": "3008",
     "loc_name": "Pomaròl",
@@ -2354,6 +2691,8 @@
 {
   "type": "node",
   "id": 64776979,
+  "lat": 46.1669252,
+  "lon": 11.1073856,
   "tags": {
     "gfoss_id": "2990",
     "loc_name": "Nao;Naf",
@@ -2369,6 +2708,8 @@
 {
   "type": "node",
   "id": 64776981,
+  "lat": 45.9285990,
+  "lon": 11.0718810,
   "tags": {
     "gfoss_id": "2992",
     "name": "Nomi",
@@ -2382,6 +2723,8 @@
 {
   "type": "node",
   "id": 64776984,
+  "lat": 46.0228177,
+  "lon": 11.3664341,
   "tags": {
     "gfoss_id": "2993",
     "name": "Novaledo",
@@ -2394,6 +2737,8 @@
 {
   "type": "node",
   "id": 64776986,
+  "lat": 46.3098240,
+  "lon": 10.7604512,
   "tags": {
     "gfoss_id": "3001",
     "name": "Pellizzano",
@@ -2409,6 +2754,8 @@
 {
   "type": "node",
   "id": 64776988,
+  "lat": 46.1423294,
+  "lon": 10.9637861,
   "tags": {
     "gfoss_id": "2984",
     "name": "Molveno",
@@ -2425,6 +2772,8 @@
 {
   "type": "node",
   "id": 64776990,
+  "lat": 46.3348080,
+  "lon": 10.8887690,
   "tags": {
     "name": "Monclassico",
     "name:it": "Monclassico",
@@ -2437,20 +2786,9 @@
 },
 {
   "type": "node",
-  "id": 64776992,
-  "tags": {
-    "gfoss_id": "2987",
-    "name": "Mori",
-    "place": "town",
-    "population": "10211",
-    "population:date": "2023-12-31",
-    "wikidata": "Q296217",
-    "wikipedia": "it:Mori (Italia)"
-  }
-},
-{
-  "type": "node",
   "id": 107373240,
+  "lat": 46.0183144,
+  "lon": 10.9474300,
   "tags": {
     "name": "Pietramurata",
     "place": "village",
@@ -2462,6 +2800,8 @@
 {
   "type": "node",
   "id": 107373839,
+  "lat": 46.0458775,
+  "lon": 10.9515034,
   "tags": {
     "name": "Sarche",
     "place": "village",
@@ -2472,6 +2812,8 @@
 {
   "type": "node",
   "id": 107432938,
+  "lat": 45.8460689,
+  "lon": 10.9519659,
   "tags": {
     "name": "Sano",
     "place": "village",
@@ -2481,6 +2823,8 @@
 {
   "type": "node",
   "id": 107452346,
+  "lat": 45.8775760,
+  "lon": 10.8900398,
   "tags": {
     "loc_name": "Nach",
     "name": "Nago",
@@ -2491,6 +2835,8 @@
 {
   "type": "node",
   "id": 248888756,
+  "lat": 46.0655017,
+  "lon": 11.1549620,
   "tags": {
     "name": "Povo",
     "place": "village",
@@ -2503,6 +2849,8 @@
 {
   "type": "node",
   "id": 248889227,
+  "lat": 46.2732582,
+  "lon": 11.4164828,
   "tags": {
     "name": "Molina di Fiemme",
     "old_name:de": "Mühlen im Fleimstal",
@@ -2514,6 +2862,8 @@
 {
   "type": "node",
   "id": 253776788,
+  "lat": 46.2623377,
+  "lon": 11.8028280,
   "tags": {
     "admin_centre:postal_code": "38054",
     "ele": "1447",
@@ -2527,6 +2877,8 @@
 {
   "type": "node",
   "id": 259973563,
+  "lat": 46.1083875,
+  "lon": 11.1455826,
   "tags": {
     "name": "Montevaccino",
     "place": "village",
@@ -2537,6 +2889,8 @@
 {
   "type": "node",
   "id": 260007551,
+  "lat": 46.2164315,
+  "lon": 11.3271151,
   "tags": {
     "name": "Montesover",
     "place": "village",
@@ -2546,6 +2900,8 @@
 {
   "type": "node",
   "id": 261087055,
+  "lat": 46.2811245,
+  "lon": 11.4351252,
   "tags": {
     "name": "Castello di Fiemme",
     "name:it": "Castello di Fiemme",
@@ -2559,6 +2915,8 @@
 {
   "type": "node",
   "id": 264799276,
+  "lat": 46.0327785,
+  "lon": 11.2472099,
   "tags": {
     "loc_name": "Is'cia",
     "name": "Ischia",
@@ -2570,6 +2928,8 @@
 {
   "type": "node",
   "id": 267666996,
+  "lat": 46.0631331,
+  "lon": 11.0966540,
   "tags": {
     "name": "Sardagna",
     "place": "village",
@@ -2582,6 +2942,8 @@
 {
   "type": "node",
   "id": 268802353,
+  "lat": 46.1331080,
+  "lon": 11.2460028,
   "tags": {
     "alt_name:de": "Wasilig-Pineid",
     "loc_name": "Baselga",
@@ -2594,6 +2956,8 @@
 {
   "type": "node",
   "id": 269004350,
+  "lat": 45.8516514,
+  "lon": 10.8247463,
   "tags": {
     "name": "Pregasina",
     "place": "village",
@@ -2604,6 +2968,8 @@
 {
   "type": "node",
   "id": 269005217,
+  "lat": 45.8655249,
+  "lon": 10.8055902,
   "tags": {
     "name": "Biacesa di Ledro",
     "place": "village",
@@ -2614,6 +2980,8 @@
 {
   "type": "node",
   "id": 269125461,
+  "lat": 46.1269470,
+  "lon": 11.2475895,
   "tags": {
     "loc_name": "Miöla",
     "name": "Miola",
@@ -2627,6 +2995,8 @@
 {
   "type": "node",
   "id": 269127244,
+  "lat": 46.1301031,
+  "lon": 11.2342645,
   "tags": {
     "name": "Tressilla",
     "place": "village",
@@ -2636,6 +3006,8 @@
 {
   "type": "node",
   "id": 269139565,
+  "lat": 46.1496242,
+  "lon": 11.2725030,
   "tags": {
     "loc_name": "Campjònch",
     "name": "Campolongo",
@@ -2646,6 +3018,8 @@
 {
   "type": "node",
   "id": 269139663,
+  "lat": 46.1484758,
+  "lon": 11.2632881,
   "tags": {
     "loc_name": "Ciorlaga",
     "name": "Rizzolaga",
@@ -2656,6 +3030,8 @@
 {
   "type": "node",
   "id": 269195894,
+  "lat": 46.1097232,
+  "lon": 11.2522951,
   "tags": {
     "name": "Faida",
     "old_alt_name": "Fögelhof",
@@ -2667,6 +3043,8 @@
 {
   "type": "node",
   "id": 269197444,
+  "lat": 46.0972873,
+  "lon": 11.2357866,
   "tags": {
     "ele": "882",
     "name": "Montagnaga",
@@ -2678,6 +3056,8 @@
 {
   "type": "node",
   "id": 269358768,
+  "lat": 46.2393453,
+  "lon": 11.3250918,
   "tags": {
     "name": "Piscine",
     "place": "village",
@@ -2687,6 +3067,8 @@
 {
   "type": "node",
   "id": 269555337,
+  "lat": 46.1259582,
+  "lon": 11.2409352,
   "tags": {
     "loc_name": "Vich",
     "name": "Vigo",
@@ -2697,6 +3079,8 @@
 {
   "type": "node",
   "id": 270664155,
+  "lat": 45.8865480,
+  "lon": 11.0452369,
   "tags": {
     "ele": "204",
     "loc_name": "Roveredo",
@@ -2705,7 +3089,8 @@
     "name:it": "Rovereto",
     "old_name:de": "Rofreit",
     "place": "town",
-    "population": "39289",
+    "population": "39809",
+    "population:date": "2023-01-01",
     "source:name:de": "http://it.wikipedia.org/wiki/Esonimi_tedeschi_di_località_italiane",
     "wikidata": "Q279373",
     "wikipedia": "it:Rovereto"
@@ -2714,6 +3099,8 @@
 {
   "type": "node",
   "id": 270912891,
+  "lat": 46.0390092,
+  "lon": 11.2351165,
   "tags": {
     "name": "San Cristoforo al Lago",
     "place": "village",
@@ -2725,6 +3112,8 @@
 {
   "type": "node",
   "id": 272333332,
+  "lat": 46.4408515,
+  "lon": 11.6929143,
   "tags": {
     "name": "Pera",
     "name:it": "Pera di Fassa",
@@ -2736,6 +3125,8 @@
 {
   "type": "node",
   "id": 274110559,
+  "lat": 46.0834168,
+  "lon": 11.2217848,
   "tags": {
     "name": "Canzolino",
     "place": "village",
@@ -2745,6 +3136,8 @@
 {
   "type": "node",
   "id": 277390418,
+  "lat": 46.0853643,
+  "lon": 11.2140055,
   "tags": {
     "loc_name": "Madràn",
     "name": "Madrano",
@@ -2758,6 +3151,8 @@
 {
   "type": "node",
   "id": 277765028,
+  "lat": 46.0727819,
+  "lon": 11.0600067,
   "tags": {
     "loc_name": "Soramónt",
     "name": "Sopramonte",
@@ -2770,6 +3165,8 @@
 {
   "type": "node",
   "id": 278536307,
+  "lat": 46.1032748,
+  "lon": 11.2120050,
   "tags": {
     "name": "Nogaré",
     "place": "village",
@@ -2780,6 +3177,8 @@
 {
   "type": "node",
   "id": 278546542,
+  "lat": 46.1235181,
+  "lon": 11.1164769,
   "tags": {
     "loc_name": "Meàn",
     "name": "Meano",
@@ -2793,6 +3192,8 @@
 {
   "type": "node",
   "id": 282673529,
+  "lat": 46.1199120,
+  "lon": 10.7514518,
   "tags": {
     "gfoss_id": "3048",
     "name": "Strembo",
@@ -2805,6 +3206,8 @@
 {
   "type": "node",
   "id": 287339352,
+  "lat": 46.1583951,
+  "lon": 11.2899956,
   "tags": {
     "name": "Piazze",
     "place": "village",
@@ -2814,6 +3217,8 @@
 {
   "type": "node",
   "id": 287896814,
+  "lat": 45.9214170,
+  "lon": 11.3245207,
   "tags": {
     "name": "Lusérn - Luserna",
     "name:cim": "Lusérn",
@@ -2827,6 +3232,8 @@
 {
   "type": "node",
   "id": 289241792,
+  "lat": 46.0489169,
+  "lon": 11.1459666,
   "tags": {
     "loc_name": "Vilazàn",
     "name": "Villazzano",
@@ -2836,7 +3243,20 @@
 },
 {
   "type": "node",
+  "id": 289304487,
+  "lat": 45.9167768,
+  "lon": 11.1373624,
+  "tags": {
+    "name": "Mezzomonte",
+    "name:cim": "Mittenpergher",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
   "id": 292028996,
+  "lat": 46.0880987,
+  "lon": 11.1308469,
   "tags": {
     "loc_name": "Martignàn",
     "name": "Martignano",
@@ -2848,6 +3268,8 @@
 {
   "type": "node",
   "id": 292032968,
+  "lat": 46.0819401,
+  "lon": 11.1568361,
   "tags": {
     "name": "Tavernaro",
     "place": "village",
@@ -2859,6 +3281,8 @@
 {
   "type": "node",
   "id": 292033159,
+  "lat": 46.0857809,
+  "lon": 11.1589457,
   "tags": {
     "loc_name": "Vilamontàgna",
     "name": "Villamontagna",
@@ -2872,6 +3296,8 @@
 {
   "type": "node",
   "id": 293121096,
+  "lat": 46.0792008,
+  "lon": 10.9902814,
   "tags": {
     "loc_name": "Fravéz",
     "name": "Fraveggio",
@@ -2882,6 +3308,8 @@
 {
   "type": "node",
   "id": 293351035,
+  "lat": 45.9799425,
+  "lon": 11.2378643,
   "tags": {
     "created_by": "JOSM",
     "name": "Pian dei Pradi",
@@ -2892,6 +3320,8 @@
 {
   "type": "node",
   "id": 293884641,
+  "lat": 46.0510584,
+  "lon": 11.2232575,
   "tags": {
     "ele": "536",
     "name": "Susà",
@@ -2904,6 +3334,8 @@
 {
   "type": "node",
   "id": 296376449,
+  "lat": 45.8559614,
+  "lon": 10.9310406,
   "tags": {
     "loc_name": "Lopi",
     "name": "Loppio",
@@ -2914,6 +3346,8 @@
 {
   "type": "node",
   "id": 297879805,
+  "lat": 45.9224326,
+  "lon": 10.8193944,
   "tags": {
     "loc_name": "Pranz",
     "name": "Pranzo",
@@ -2924,6 +3358,8 @@
 {
   "type": "node",
   "id": 298116463,
+  "lat": 45.9076550,
+  "lon": 10.8412523,
   "tags": {
     "name": "Varone",
     "place": "village",
@@ -2933,6 +3369,8 @@
 {
   "type": "node",
   "id": 299651013,
+  "lat": 45.9132145,
+  "lon": 10.9039354,
   "tags": {
     "name": "Bolognano",
     "place": "village",
@@ -2944,15 +3382,20 @@
 {
   "type": "node",
   "id": 299943877,
+  "lat": 45.9299831,
+  "lon": 10.8233788,
   "tags": {
     "name": "Ville Del Monte",
     "place": "village",
-    "wikidata": "Q1496515"
+    "wikidata": "Q1496515",
+    "wikipedia": "it:Ville del Monte"
   }
 },
 {
   "type": "node",
   "id": 301244739,
+  "lat": 45.8812240,
+  "lon": 10.7508258,
   "tags": {
     "ele": "665",
     "name": "Mezzolago",
@@ -2964,6 +3407,8 @@
 {
   "type": "node",
   "id": 301453870,
+  "lat": 45.9113851,
+  "lon": 10.8113356,
   "tags": {
     "name": "Campi",
     "place": "village",
@@ -2973,6 +3418,8 @@
 {
   "type": "node",
   "id": 301850417,
+  "lat": 45.9262795,
+  "lon": 10.8968626,
   "tags": {
     "name": "San Martino",
     "place": "village",
@@ -2982,6 +3429,8 @@
 {
   "type": "node",
   "id": 301850483,
+  "lat": 45.9230152,
+  "lon": 10.9024605,
   "tags": {
     "loc_name": "Masón",
     "name": "Massone",
@@ -2993,6 +3442,8 @@
 {
   "type": "node",
   "id": 305880648,
+  "lat": 46.0818309,
+  "lon": 11.0450830,
   "tags": {
     "loc_name": "Vigol",
     "name": "Vigolo Baselga",
@@ -3004,6 +3455,8 @@
 {
   "type": "node",
   "id": 306396668,
+  "lat": 45.8639784,
+  "lon": 11.0842548,
   "tags": {
     "name": "Pozza",
     "place": "village",
@@ -3014,6 +3467,8 @@
 {
   "type": "node",
   "id": 307700089,
+  "lat": 45.9031013,
+  "lon": 11.0005203,
   "tags": {
     "name": "Patone",
     "place": "village",
@@ -3024,6 +3479,8 @@
 {
   "type": "node",
   "id": 307705098,
+  "lat": 45.9105205,
+  "lon": 11.0116212,
   "tags": {
     "name": "Noarna",
     "place": "village",
@@ -3034,6 +3491,8 @@
 {
   "type": "node",
   "id": 307705105,
+  "lat": 45.9038694,
+  "lon": 11.0133008,
   "tags": {
     "name": "Sasso",
     "place": "village",
@@ -3044,6 +3503,8 @@
 {
   "type": "node",
   "id": 307705546,
+  "lat": 45.9023193,
+  "lon": 11.0210424,
   "tags": {
     "name": "Brancolino",
     "place": "village",
@@ -3053,6 +3514,8 @@
 {
   "type": "node",
   "id": 317523335,
+  "lat": 46.0147988,
+  "lon": 11.3190035,
   "tags": {
     "name": "Selva di Levico",
     "name:cim": "Zilf",
@@ -3064,6 +3527,8 @@
 {
   "type": "node",
   "id": 317642494,
+  "lat": 46.0044078,
+  "lon": 11.3355912,
   "tags": {
     "name": "Barco",
     "place": "village",
@@ -3073,6 +3538,8 @@
 {
   "type": "node",
   "id": 319913153,
+  "lat": 46.0985179,
+  "lon": 11.0186457,
   "tags": {
     "loc_name": "Covel",
     "name": "Covelo",
@@ -3084,6 +3551,8 @@
 {
   "type": "node",
   "id": 319916993,
+  "lat": 46.1085267,
+  "lon": 11.0445425,
   "tags": {
     "name": "Vallene",
     "place": "village",
@@ -3094,6 +3563,8 @@
 {
   "type": "node",
   "id": 322897653,
+  "lat": 45.9513485,
+  "lon": 10.9013353,
   "tags": {
     "name": "Ceniga",
     "place": "village",
@@ -3103,6 +3574,8 @@
 {
   "type": "node",
   "id": 327493484,
+  "lat": 46.3135809,
+  "lon": 11.6623676,
   "tags": {
     "name": "Bellamonte",
     "place": "village",
@@ -3114,6 +3587,8 @@
 {
   "type": "node",
   "id": 327493488,
+  "lat": 46.1600499,
+  "lon": 11.1717892,
   "tags": {
     "name": "Ceola",
     "place": "village",
@@ -3125,6 +3600,8 @@
 {
   "type": "node",
   "id": 327580361,
+  "lat": 46.3030712,
+  "lon": 10.8656079,
   "tags": {
     "loc_name": "Folgàridå",
     "loc_name:pronunciation": "fol'garida",
@@ -3140,6 +3617,8 @@
 {
   "type": "node",
   "id": 329365185,
+  "lat": 45.9146497,
+  "lon": 10.8418241,
   "tags": {
     "name": "Cologna",
     "place": "village",
@@ -3149,6 +3628,8 @@
 {
   "type": "node",
   "id": 329365193,
+  "lat": 45.9129226,
+  "lon": 10.8408141,
   "tags": {
     "loc_name": "Gavàz",
     "name": "Gavazzo",
@@ -3159,6 +3640,8 @@
 {
   "type": "node",
   "id": 330308343,
+  "lat": 46.0866941,
+  "lon": 11.0635640,
   "tags": {
     "loc_name": "Caden",
     "name": "Cadine",
@@ -3172,6 +3655,8 @@
 {
   "type": "node",
   "id": 331812744,
+  "lat": 45.8992737,
+  "lon": 10.8672807,
   "tags": {
     "name": "San Giorgio",
     "place": "village",
@@ -3181,6 +3666,8 @@
 {
   "type": "node",
   "id": 333696240,
+  "lat": 46.3998778,
+  "lon": 10.8469750,
   "tags": {
     "name": "San Bernardo",
     "name:it": "San Bernardo",
@@ -3192,6 +3679,8 @@
 {
   "type": "node",
   "id": 339809395,
+  "lat": 45.9917247,
+  "lon": 11.3152089,
   "tags": {
     "name": "Santa Giuliana",
     "place": "village",
@@ -3201,6 +3690,8 @@
 {
   "type": "node",
   "id": 359920985,
+  "lat": 46.0822099,
+  "lon": 11.1020056,
   "tags": {
     "name": "Vela",
     "place": "village",
@@ -3212,6 +3703,8 @@
 {
   "type": "node",
   "id": 363580243,
+  "lat": 46.3632208,
+  "lon": 11.0956765,
   "tags": {
     "name": "Tavon",
     "name:it": "Tavon",
@@ -3223,6 +3716,8 @@
 {
   "type": "node",
   "id": 366869323,
+  "lat": 46.1106089,
+  "lon": 11.0383030,
   "tags": {
     "name": "Monte Terlago",
     "place": "village",
@@ -3234,6 +3729,8 @@
 {
   "type": "node",
   "id": 370116747,
+  "lat": 45.9383157,
+  "lon": 11.0551461,
   "tags": {
     "name": "Savignano",
     "place": "village",
@@ -3243,6 +3740,8 @@
 {
   "type": "node",
   "id": 387487311,
+  "lat": 45.9202389,
+  "lon": 10.8582749,
   "tags": {
     "name": "Varignano",
     "place": "village",
@@ -3252,6 +3751,8 @@
 {
   "type": "node",
   "id": 389016464,
+  "lat": 46.3794753,
+  "lon": 11.1068417,
   "tags": {
     "name": "Salter",
     "name:it": "Salter",
@@ -3264,6 +3765,8 @@
 {
   "type": "node",
   "id": 410422024,
+  "lat": 46.1013736,
+  "lon": 11.1016996,
   "tags": {
     "loc_name": "Roncafòrt",
     "name": "Roncafort",
@@ -3274,6 +3777,8 @@
 {
   "type": "node",
   "id": 417065969,
+  "lat": 46.0746454,
+  "lon": 11.2522841,
   "tags": {
     "ele": "605",
     "loc_name": "Sers",
@@ -3288,6 +3793,8 @@
 {
   "type": "node",
   "id": 417284287,
+  "lat": 46.0788068,
+  "lon": 11.2780094,
   "tags": {
     "ele": "603",
     "loc_name": "Caneza",
@@ -3303,6 +3810,8 @@
 {
   "type": "node",
   "id": 432437933,
+  "lat": 45.9304441,
+  "lon": 10.6382145,
   "tags": {
     "name": "Cologna",
     "place": "village",
@@ -3313,6 +3822,8 @@
 {
   "type": "node",
   "id": 441929512,
+  "lat": 46.1528591,
+  "lon": 11.1067406,
   "tags": {
     "ele": "285",
     "loc_name": "Presàn",
@@ -3327,6 +3838,8 @@
 {
   "type": "node",
   "id": 457943320,
+  "lat": 46.0405786,
+  "lon": 11.4652713,
   "tags": {
     "loc_name": "Ole",
     "name": "Olle",
@@ -3338,6 +3851,8 @@
 {
   "type": "node",
   "id": 462128321,
+  "lat": 46.0993342,
+  "lon": 10.7338570,
   "tags": {
     "name": "Borzago",
     "place": "village",
@@ -3348,6 +3863,8 @@
 {
   "type": "node",
   "id": 469856779,
+  "lat": 45.8490749,
+  "lon": 10.5799139,
   "tags": {
     "name": "Storo",
     "place": "village",
@@ -3359,6 +3876,8 @@
 {
   "type": "node",
   "id": 469869135,
+  "lat": 45.8420173,
+  "lon": 10.5494599,
   "tags": {
     "name": "Darzo",
     "place": "village",
@@ -3369,6 +3888,8 @@
 {
   "type": "node",
   "id": 469869136,
+  "lat": 45.8296594,
+  "lon": 10.5355562,
   "tags": {
     "name": "Lodrone",
     "place": "village",
@@ -3379,6 +3900,8 @@
 {
   "type": "node",
   "id": 469870102,
+  "lat": 45.8281446,
+  "lon": 10.5087896,
   "tags": {
     "name": "Riccomassimo",
     "place": "village",
@@ -3389,6 +3912,8 @@
 {
   "type": "node",
   "id": 470000985,
+  "lat": 46.1007586,
+  "lon": 11.3104331,
   "tags": {
     "alt_name:it": "Fierozzo di Fuori",
     "alt_name:mhn": "Ausservlarötz",
@@ -3403,6 +3928,8 @@
 {
   "type": "node",
   "id": 474782106,
+  "lat": 46.0668574,
+  "lon": 11.2553966,
   "tags": {
     "name": "Zivignago",
     "place": "village",
@@ -3413,6 +3940,8 @@
 {
   "type": "node",
   "id": 474986874,
+  "lat": 46.0803612,
+  "lon": 11.2639848,
   "tags": {
     "ele": "678",
     "name": "Viarago",
@@ -3428,6 +3957,8 @@
 {
   "type": "node",
   "id": 477321770,
+  "lat": 46.1617093,
+  "lon": 11.3027998,
   "tags": {
     "name": "Centrale",
     "place": "village",
@@ -3437,6 +3968,8 @@
 {
   "type": "node",
   "id": 480677876,
+  "lat": 45.8547140,
+  "lon": 10.5666710,
   "tags": {
     "name": "Ca' Rossa",
     "place": "village",
@@ -3447,6 +3980,8 @@
 {
   "type": "node",
   "id": 485360490,
+  "lat": 46.0386048,
+  "lon": 11.1108136,
   "tags": {
     "name": "Ravina",
     "place": "village",
@@ -3457,6 +3992,8 @@
 {
   "type": "node",
   "id": 495210889,
+  "lat": 45.8991681,
+  "lon": 10.7251828,
   "tags": {
     "ele": "761",
     "name": "Locca",
@@ -3468,17 +4005,22 @@
 {
   "type": "node",
   "id": 498427674,
+  "lat": 45.9129054,
+  "lon": 10.7269593,
   "tags": {
     "ele": "787",
     "name": "Lenzumo",
     "place": "village",
     "population": "317",
-    "wikidata": "Q18480277"
+    "wikidata": "Q18480277",
+    "wikipedia": "it:Lenzumo"
   }
 },
 {
   "type": "node",
   "id": 510190803,
+  "lat": 45.8898152,
+  "lon": 10.8622027,
   "tags": {
     "name": "Sant'Alessandro",
     "place": "village",
@@ -3488,6 +4030,8 @@
 {
   "type": "node",
   "id": 546156265,
+  "lat": 46.1677270,
+  "lon": 11.1567896,
   "tags": {
     "name": "Ville",
     "place": "village",
@@ -3499,6 +4043,8 @@
 {
   "type": "node",
   "id": 546157459,
+  "lat": 46.1581532,
+  "lon": 11.1412999,
   "tags": {
     "name": "Palù",
     "place": "village",
@@ -3510,6 +4056,8 @@
 {
   "type": "node",
   "id": 552913512,
+  "lat": 46.1717013,
+  "lon": 11.2479998,
   "tags": {
     "name": "Sevignano",
     "place": "village",
@@ -3521,6 +4069,8 @@
 {
   "type": "node",
   "id": 559252023,
+  "lat": 45.8074000,
+  "lon": 10.5412451,
   "tags": {
     "name": "Baitoni",
     "place": "village",
@@ -3530,6 +4080,8 @@
 {
   "type": "node",
   "id": 656413972,
+  "lat": 45.9861559,
+  "lon": 10.9749955,
   "tags": {
     "loc_name": "Brosìn",
     "name": "Brusino",
@@ -3541,6 +4093,8 @@
 {
   "type": "node",
   "id": 674037294,
+  "lat": 46.0078161,
+  "lon": 10.6992511,
   "tags": {
     "name": "Breguzzo",
     "place": "village",
@@ -3552,6 +4106,8 @@
 {
   "type": "node",
   "id": 676868542,
+  "lat": 45.9649036,
+  "lon": 10.9640895,
   "tags": {
     "name": "Luch",
     "place": "village"
@@ -3560,6 +4116,8 @@
 {
   "type": "node",
   "id": 676868707,
+  "lat": 46.0035588,
+  "lon": 10.9844795,
   "tags": {
     "loc_name": "Stravìn",
     "name": "Stravino",
@@ -3570,6 +4128,8 @@
 {
   "type": "node",
   "id": 676897673,
+  "lat": 45.9658169,
+  "lon": 10.9742881,
   "tags": {
     "loc_name": "Masi",
     "name": "Masi di Vigo",
@@ -3579,6 +4139,8 @@
 {
   "type": "node",
   "id": 685822808,
+  "lat": 45.9789583,
+  "lon": 10.9810773,
   "tags": {
     "loc_name": "Vich",
     "name": "Vigo Cavedine",
@@ -3589,6 +4151,8 @@
 {
   "type": "node",
   "id": 748751976,
+  "lat": 46.1953887,
+  "lon": 11.6809489,
   "tags": {
     "ele": "817",
     "name": "Caoria",
@@ -3600,6 +4164,8 @@
 {
   "type": "node",
   "id": 848813091,
+  "lat": 46.2765304,
+  "lon": 11.0790423,
   "tags": {
     "name": "Toss",
     "name:it": "Toss",
@@ -3612,6 +4178,8 @@
 {
   "type": "node",
   "id": 848813094,
+  "lat": 46.2465828,
+  "lon": 11.0679596,
   "tags": {
     "alt_name:lld": "Masi da Vic",
     "name": "Masi di Vigo",
@@ -3626,6 +4194,8 @@
 {
   "type": "node",
   "id": 863738650,
+  "lat": 46.0048443,
+  "lon": 11.1983809,
   "tags": {
     "loc_name": "Vigol",
     "name": "Vigolo Vattaro",
@@ -3638,6 +4208,8 @@
 {
   "type": "node",
   "id": 864550532,
+  "lat": 46.1634193,
+  "lon": 11.1116746,
   "tags": {
     "ele": "208",
     "loc_name": "Nave",
@@ -3652,6 +4224,8 @@
 {
   "type": "node",
   "id": 869557715,
+  "lat": 46.2599818,
+  "lon": 11.0486110,
   "tags": {
     "name": "Quetta",
     "name:it": "Quetta",
@@ -3663,6 +4237,8 @@
 {
   "type": "node",
   "id": 869558024,
+  "lat": 46.2485755,
+  "lon": 11.0473654,
   "tags": {
     "name": "Dercolo",
     "name:it": "Dercolo",
@@ -3674,6 +4250,8 @@
 {
   "type": "node",
   "id": 869558053,
+  "lat": 46.2480305,
+  "lon": 11.0242008,
   "tags": {
     "name": "Lover",
     "name:it": "Lover",
@@ -3685,6 +4263,8 @@
 {
   "type": "node",
   "id": 874391049,
+  "lat": 46.4107636,
+  "lon": 10.8191595,
   "tags": {
     "name": "Piazzola",
     "name:it": "Piazzola",
@@ -3696,6 +4276,8 @@
 {
   "type": "node",
   "id": 889275998,
+  "lat": 46.1955926,
+  "lon": 11.1291671,
   "tags": {
     "name": "Grumo",
     "place": "village",
@@ -3705,6 +4287,8 @@
 {
   "type": "node",
   "id": 889464668,
+  "lat": 46.1074737,
+  "lon": 11.1100404,
   "tags": {
     "loc_name": "Gardol",
     "name": "Gardolo",
@@ -3716,6 +4300,8 @@
 {
   "type": "node",
   "id": 890901789,
+  "lat": 46.1756007,
+  "lon": 11.1232540,
   "tags": {
     "name": "Sorni",
     "place": "village",
@@ -3726,6 +4312,8 @@
 {
   "type": "node",
   "id": 894388401,
+  "lat": 45.8930810,
+  "lon": 11.1541742,
   "tags": {
     "ele": "1250",
     "gfoss_id": "22799",
@@ -3741,6 +4329,8 @@
 {
   "type": "node",
   "id": 903096866,
+  "lat": 46.1334161,
+  "lon": 11.1340363,
   "tags": {
     "loc_name": "Vigo Meàn",
     "name": "Vigo Meano",
@@ -3754,6 +4344,8 @@
 {
   "type": "node",
   "id": 917109643,
+  "lat": 45.9397228,
+  "lon": 11.2691526,
   "tags": {
     "name": "Gionghi",
     "place": "village",
@@ -3764,6 +4356,8 @@
 {
   "type": "node",
   "id": 937802075,
+  "lat": 46.1826169,
+  "lon": 11.3258268,
   "tags": {
     "loc_name": "Brüsàch",
     "name": "Brusago",
@@ -3775,6 +4369,8 @@
 {
   "type": "node",
   "id": 959515220,
+  "lat": 46.0576383,
+  "lon": 11.5218054,
   "tags": {
     "loc_name": "Vila",
     "name": "Villa",
@@ -3785,6 +4381,8 @@
 {
   "type": "node",
   "id": 982051012,
+  "lat": 46.3546886,
+  "lon": 10.6628811,
   "tags": {
     "alt_name": "Peio Terme",
     "name": "Peio Fonti",
@@ -3795,6 +4393,8 @@
 {
   "type": "node",
   "id": 1105236644,
+  "lat": 45.8693034,
+  "lon": 10.8763980,
   "tags": {
     "alt_name": "Torbole sul Garda",
     "loc_name": "Torbol",
@@ -3809,6 +4409,8 @@
 {
   "type": "node",
   "id": 1141378762,
+  "lat": 46.1067902,
+  "lon": 11.1842845,
   "tags": {
     "name": "Sant'Agnese",
     "place": "village",
@@ -3818,6 +4420,8 @@
 {
   "type": "node",
   "id": 1153236252,
+  "lat": 46.0516232,
+  "lon": 11.4103025,
   "tags": {
     "loc_name": "Ronzegno",
     "name": "Roncegno Terme",
@@ -3833,6 +4437,8 @@
 {
   "type": "node",
   "id": 1169656330,
+  "lat": 46.0587789,
+  "lon": 10.7514010,
   "tags": {
     "ele": "1004",
     "name": "Larzana",
@@ -3844,12 +4450,15 @@
 {
   "type": "node",
   "id": 1181156655,
+  "lat": 46.0026491,
+  "lon": 11.0870545,
   "tags": {
     "gfoss_id": "2955",
     "loc_name": "Garniga",
     "name": "Garniga Terme",
     "place": "village",
     "population": "384",
+    "population:date": "2023-01-01",
     "source": "geodati.gfoss.it",
     "wikidata": "Q18479921"
   }
@@ -3857,6 +4466,8 @@
 {
   "type": "node",
   "id": 1187757106,
+  "lat": 46.2498461,
+  "lon": 11.3431769,
   "tags": {
     "name": "Casatta",
     "place": "village",
@@ -3866,6 +4477,8 @@
 {
   "type": "node",
   "id": 1203631879,
+  "lat": 46.0688626,
+  "lon": 11.5274732,
   "tags": {
     "name": "Tomaselli",
     "place": "village",
@@ -3876,6 +4489,8 @@
 {
   "type": "node",
   "id": 1204785898,
+  "lat": 46.0079317,
+  "lon": 11.1284914,
   "tags": {
     "loc_name": "Matarèl",
     "name": "Mattarello",
@@ -3889,6 +4504,8 @@
 {
   "type": "node",
   "id": 1215858565,
+  "lat": 46.4095018,
+  "lon": 11.0130645,
   "tags": {
     "alt_name:lld": "Preghéna",
     "ele": "807",
@@ -3904,6 +4521,8 @@
 {
   "type": "node",
   "id": 1215914091,
+  "lat": 46.0032076,
+  "lon": 11.2275827,
   "tags": {
     "name": "Migazzone",
     "place": "village",
@@ -3913,6 +4532,8 @@
 {
   "type": "node",
   "id": 1215920354,
+  "lat": 46.4507108,
+  "lon": 11.0089854,
   "tags": {
     "name": "Mocenigo",
     "name:it": "Mocenigo",
@@ -3925,6 +4546,8 @@
 {
   "type": "node",
   "id": 1270823109,
+  "lat": 46.3798214,
+  "lon": 11.0910792,
   "tags": {
     "name": "Malgolo",
     "name:it": "Malgolo",
@@ -3937,6 +4560,8 @@
 {
   "type": "node",
   "id": 1277582805,
+  "lat": 46.3757947,
+  "lon": 11.0757707,
   "tags": {
     "name": "Casez",
     "name:it": "Casez",
@@ -3950,6 +4575,8 @@
 {
   "type": "node",
   "id": 1277582831,
+  "lat": 46.3743057,
+  "lon": 11.0686564,
   "tags": {
     "name": "Banco",
     "name:it": "Banco",
@@ -3962,6 +4589,8 @@
 {
   "type": "node",
   "id": 1283835804,
+  "lat": 46.0045798,
+  "lon": 10.8420518,
   "tags": {
     "name": "Fiavé",
     "place": "village",
@@ -3972,6 +4601,8 @@
 {
   "type": "node",
   "id": 1290188543,
+  "lat": 46.1946455,
+  "lon": 11.9430584,
   "tags": {
     "ele": "1061",
     "name": "Sagron",
@@ -3983,6 +4614,8 @@
 {
   "type": "node",
   "id": 1293135875,
+  "lat": 46.3381739,
+  "lon": 11.0625188,
   "tags": {
     "name": "Dermulo",
     "name:it": "Dermulo",
@@ -3996,6 +4629,8 @@
 {
   "type": "node",
   "id": 1293493167,
+  "lat": 46.3532179,
+  "lon": 10.6920678,
   "tags": {
     "ele": "1173",
     "gfoss_id": "23092",
@@ -4013,6 +4648,8 @@
 {
   "type": "node",
   "id": 1295051314,
+  "lat": 46.3311407,
+  "lon": 11.0410677,
   "tags": {
     "name": "Pavillo",
     "name:it": "Pavillo",
@@ -4026,6 +4663,8 @@
 {
   "type": "node",
   "id": 1295051382,
+  "lat": 46.3419217,
+  "lon": 11.0453959,
   "tags": {
     "name": "Rallo",
     "name:it": "Rallo",
@@ -4037,6 +4676,8 @@
 {
   "type": "node",
   "id": 1304204880,
+  "lat": 46.3191362,
+  "lon": 10.8479506,
   "tags": {
     "ele": "875",
     "gfoss_id": "22697",
@@ -4052,6 +4693,8 @@
 {
   "type": "node",
   "id": 1348395134,
+  "lat": 46.0299415,
+  "lon": 11.2282289,
   "tags": {
     "name": "Valcanover",
     "place": "village",
@@ -4061,6 +4704,8 @@
 {
   "type": "node",
   "id": 1359000278,
+  "lat": 46.0338978,
+  "lon": 11.3912221,
   "tags": {
     "ele": "423",
     "gfoss_id": "23237",
@@ -4076,6 +4721,8 @@
 {
   "type": "node",
   "id": 1390205098,
+  "lat": 45.9342109,
+  "lon": 11.0943149,
   "tags": {
     "loc_name": "Caliàm",
     "name": "Calliano",
@@ -4090,6 +4737,8 @@
 {
   "type": "node",
   "id": 1393673270,
+  "lat": 46.3218149,
+  "lon": 10.7726164,
   "tags": {
     "name": "Castello",
     "name:it": "Castello",
@@ -4101,6 +4750,8 @@
 {
   "type": "node",
   "id": 1395839912,
+  "lat": 45.8780476,
+  "lon": 10.9917820,
   "tags": {
     "name": "Lenzima",
     "place": "village",
@@ -4111,6 +4762,8 @@
 {
   "type": "node",
   "id": 1431638691,
+  "lat": 46.1896057,
+  "lon": 10.7854208,
   "tags": {
     "name": "Sant'Antonio di Mavignola",
     "place": "village",
@@ -4121,6 +4774,8 @@
 {
   "type": "node",
   "id": 1481197751,
+  "lat": 46.3326082,
+  "lon": 10.8809904,
   "tags": {
     "name": "Presson",
     "place": "village",
@@ -4133,6 +4788,8 @@
 {
   "type": "node",
   "id": 1520987108,
+  "lat": 45.9149896,
+  "lon": 11.0330024,
   "tags": {
     "loc_name": "Vila",
     "name": "Villa Lagarina",
@@ -4144,6 +4801,8 @@
 {
   "type": "node",
   "id": 1533884128,
+  "lat": 46.0363724,
+  "lon": 11.1467671,
   "tags": {
     "loc_name": "San Roch",
     "name": "San Rocco",
@@ -4154,6 +4813,8 @@
 {
   "type": "node",
   "id": 1583824514,
+  "lat": 46.0682669,
+  "lon": 10.7114345,
   "tags": {
     "alt_name": "Iavrè",
     "name": "Javrè",
@@ -4166,6 +4827,8 @@
 {
   "type": "node",
   "id": 1754696711,
+  "lat": 45.7402403,
+  "lon": 10.9536078,
   "tags": {
     "ele": "152",
     "gfoss_id": "22358",
@@ -4182,6 +4845,8 @@
 {
   "type": "node",
   "id": 1761478383,
+  "lat": 46.0638909,
+  "lon": 10.9426790,
   "tags": {
     "ele": "746",
     "loc_name": "Ranz",
@@ -4194,6 +4859,8 @@
 {
   "type": "node",
   "id": 1778353054,
+  "lat": 45.9237871,
+  "lon": 11.0069234,
   "tags": {
     "name": "Castellano",
     "place": "village",
@@ -4205,6 +4872,8 @@
 {
   "type": "node",
   "id": 1778353055,
+  "lat": 45.8852695,
+  "lon": 11.0093106,
   "tags": {
     "gfoss_id": "2962",
     "name": "Isera",
@@ -4218,15 +4887,20 @@
 {
   "type": "node",
   "id": 1778353056,
+  "lat": 45.8656484,
+  "lon": 10.9534844,
   "tags": {
     "name": "Manzano",
     "place": "village",
-    "wikidata": "Q18480511"
+    "wikidata": "Q18480511",
+    "wikipedia": "it:Manzano (Mori)"
   }
 },
 {
   "type": "node",
   "id": 1778353057,
+  "lat": 45.8962879,
+  "lon": 11.0158450,
   "tags": {
     "name": "Marano",
     "place": "village",
@@ -4237,6 +4911,8 @@
 {
   "type": "node",
   "id": 1778353060,
+  "lat": 45.9144273,
+  "lon": 11.0214101,
   "tags": {
     "name": "Molini",
     "place": "village",
@@ -4246,6 +4922,8 @@
 {
   "type": "node",
   "id": 1778353076,
+  "lat": 45.9120887,
+  "lon": 11.0230464,
   "tags": {
     "name": "Nogaredo",
     "place": "village",
@@ -4257,15 +4935,20 @@
 {
   "type": "node",
   "id": 1778353080,
+  "lat": 45.8655003,
+  "lon": 10.9626728,
   "tags": {
     "name": "Nomesino",
     "place": "village",
-    "wikidata": "Q18481415"
+    "wikidata": "Q18481415",
+    "wikipedia": "it:Nomesino"
   }
 },
 {
   "type": "node",
   "id": 1778353081,
+  "lat": 45.9192759,
+  "lon": 11.0202552,
   "tags": {
     "loc_name": "Presàm",
     "name": "Pedersano",
@@ -4278,6 +4961,8 @@
 {
   "type": "node",
   "id": 1778353082,
+  "lat": 45.9234276,
+  "lon": 11.0344144,
   "tags": {
     "name": "Piazzo",
     "place": "village",
@@ -4288,6 +4973,8 @@
 {
   "type": "node",
   "id": 1796357580,
+  "lat": 46.1004450,
+  "lon": 10.7407245,
   "tags": {
     "name": "Fisto",
     "place": "village",
@@ -4297,6 +4984,8 @@
 {
   "type": "node",
   "id": 1796357582,
+  "lat": 46.2269942,
+  "lon": 10.8270157,
   "tags": {
     "name": "Madonna di Campiglio",
     "name:de": "Sankt Maria im Pein",
@@ -4309,6 +4998,8 @@
 {
   "type": "node",
   "id": 1803712418,
+  "lat": 46.4467117,
+  "lon": 11.6901233,
   "tags": {
     "alt_name:it": "Monzon",
     "name": "Muncion",
@@ -4321,6 +5012,8 @@
 {
   "type": "node",
   "id": 1831140724,
+  "lat": 45.8659664,
+  "lon": 11.0745106,
   "tags": {
     "name": "Lesi",
     "place": "village"
@@ -4329,6 +5022,8 @@
 {
   "type": "node",
   "id": 1831140725,
+  "lat": 45.8699250,
+  "lon": 11.0735338,
   "tags": {
     "name": "Moscheri",
     "place": "village",
@@ -4339,6 +5034,8 @@
 {
   "type": "node",
   "id": 1836292156,
+  "lat": 45.9910549,
+  "lon": 11.6679025,
   "tags": {
     "ele": "236",
     "loc_name": "Teze",
@@ -4353,6 +5050,8 @@
 {
   "type": "node",
   "id": 1841546752,
+  "lat": 45.8696655,
+  "lon": 10.9375165,
   "tags": {
     "name": "Valle San Felice",
     "place": "village",
@@ -4363,6 +5062,8 @@
 {
   "type": "node",
   "id": 1858237074,
+  "lat": 45.9471215,
+  "lon": 10.6210857,
   "tags": {
     "name": "Daone",
     "place": "village",
@@ -4374,6 +5075,8 @@
 {
   "type": "node",
   "id": 1919210128,
+  "lat": 46.0183118,
+  "lon": 11.1061303,
   "tags": {
     "ele": "235",
     "gfoss_id": "23571",
@@ -4389,6 +5092,8 @@
 {
   "type": "node",
   "id": 1920147578,
+  "lat": 45.9419216,
+  "lon": 11.1095435,
   "tags": {
     "loc_name": "Besenèl",
     "name": "Besenello",
@@ -4400,6 +5105,8 @@
 {
   "type": "node",
   "id": 1922084004,
+  "lat": 46.0132824,
+  "lon": 10.8693488,
   "tags": {
     "name": "Vigo Lomaso",
     "place": "village",
@@ -4411,6 +5118,8 @@
 {
   "type": "node",
   "id": 1992960542,
+  "lat": 45.9254077,
+  "lon": 11.2133243,
   "tags": {
     "ele": "1279",
     "gfoss_id": "22798",
@@ -4425,6 +5134,8 @@
 {
   "type": "node",
   "id": 2000025397,
+  "lat": 46.2946842,
+  "lon": 11.0713894,
   "tags": {
     "name": "Mollaro",
     "name:it": "Mollaro",
@@ -4438,6 +5149,8 @@
 {
   "type": "node",
   "id": 2000025401,
+  "lat": 46.2900040,
+  "lon": 11.0925781,
   "tags": {
     "name": "Priò",
     "name:it": "Priò",
@@ -4451,6 +5164,8 @@
 {
   "type": "node",
   "id": 2000025404,
+  "lat": 46.3057402,
+  "lon": 11.0747219,
   "tags": {
     "alt_name:lld": "Séign",
     "name": "Segno",
@@ -4464,6 +5179,8 @@
 {
   "type": "node",
   "id": 2094692336,
+  "lat": 45.7959826,
+  "lon": 10.9723708,
   "tags": {
     "name": "Saccone",
     "place": "village",
@@ -4473,6 +5190,8 @@
 {
   "type": "node",
   "id": 2194523293,
+  "lat": 46.0264541,
+  "lon": 10.9592319,
   "tags": {
     "name": "Pergolese",
     "place": "village",
@@ -4483,16 +5202,21 @@
 {
   "type": "node",
   "id": 2269891807,
+  "lat": 45.9208947,
+  "lon": 10.8704985,
   "tags": {
     "alt_name": "Chirano di Arco",
     "name": "Chiarano",
     "place": "village",
-    "wikidata": "Q101146630"
+    "wikidata": "Q101146630",
+    "wikipedia": "it:Chiarano (Arco)"
   }
 },
 {
   "type": "node",
   "id": 2269891808,
+  "lat": 45.9222912,
+  "lon": 10.8654114,
   "tags": {
     "name": "Vigne",
     "place": "village",
@@ -4502,6 +5226,8 @@
 {
   "type": "node",
   "id": 2332445306,
+  "lat": 45.7707722,
+  "lon": 11.0000037,
   "tags": {
     "loc_name": "Pilcànt",
     "name": "Pilcante",
@@ -4513,6 +5239,8 @@
 {
   "type": "node",
   "id": 2370292385,
+  "lat": 45.9430440,
+  "lon": 10.6334064,
   "tags": {
     "name": "Bersone",
     "place": "village",
@@ -4524,6 +5252,8 @@
 {
   "type": "node",
   "id": 2370292386,
+  "lat": 45.9493976,
+  "lon": 10.6368941,
   "tags": {
     "name": "Praso",
     "place": "village",
@@ -4535,6 +5265,8 @@
 {
   "type": "node",
   "id": 2399187097,
+  "lat": 46.0173172,
+  "lon": 10.8203734,
   "tags": {
     "name": "Cavrasto",
     "place": "village",
@@ -4544,6 +5276,8 @@
 {
   "type": "node",
   "id": 2428430234,
+  "lat": 46.3239791,
+  "lon": 10.8833314,
   "tags": {
     "name": "Carciato",
     "name:it": "Carciato",
@@ -4556,6 +5290,8 @@
 {
   "type": "node",
   "id": 2621354975,
+  "lat": 45.8381604,
+  "lon": 10.9698936,
   "tags": {
     "name": "Besagno",
     "place": "village",
@@ -4565,6 +5301,8 @@
 {
   "type": "node",
   "id": 2621354978,
+  "lat": 45.8187739,
+  "lon": 10.9560131,
   "tags": {
     "gfoss_id": "2890",
     "loc_name": "Brentonech",
@@ -4578,6 +5316,8 @@
 {
   "type": "node",
   "id": 2621354984,
+  "lat": 45.8372886,
+  "lon": 10.9530171,
   "tags": {
     "name": "Castione",
     "place": "village",
@@ -4587,6 +5327,8 @@
 {
   "type": "node",
   "id": 2621354987,
+  "lat": 45.8169415,
+  "lon": 10.9691473,
   "tags": {
     "name": "Cazzano",
     "place": "village",
@@ -4596,6 +5338,8 @@
 {
   "type": "node",
   "id": 2621354992,
+  "lat": 45.8111347,
+  "lon": 11.0087414,
   "tags": {
     "loc_name": "Chizola",
     "name": "Chizzola",
@@ -4606,6 +5350,8 @@
 {
   "type": "node",
   "id": 2621355008,
+  "lat": 45.8082564,
+  "lon": 10.9712061,
   "tags": {
     "name": "Corné",
     "place": "village",
@@ -4615,16 +5361,9 @@
 },
 {
   "type": "node",
-  "id": 2621355017,
-  "tags": {
-    "name": "Crosano",
-    "place": "village",
-    "wikidata": "Q18479271"
-  }
-},
-{
-  "type": "node",
   "id": 2621355040,
+  "lat": 45.8168791,
+  "lon": 10.9482533,
   "tags": {
     "name": "Fontechel",
     "place": "village",
@@ -4634,6 +5373,8 @@
 {
   "type": "node",
   "id": 2621355055,
+  "lat": 45.8011808,
+  "lon": 10.9582868,
   "tags": {
     "name": "Prada",
     "place": "village",
@@ -4643,6 +5384,8 @@
 {
   "type": "node",
   "id": 2621355078,
+  "lat": 45.7978814,
+  "lon": 11.0256445,
   "tags": {
     "loc_name": "Santa Margarita",
     "name": "Santa Margherita",
@@ -4655,6 +5398,8 @@
 {
   "type": "node",
   "id": 2621355085,
+  "lat": 45.8124564,
+  "lon": 11.0135241,
   "tags": {
     "loc_name": "Seravàl",
     "name": "Serravalle all'Adige",
@@ -4666,6 +5411,8 @@
 {
   "type": "node",
   "id": 2621355090,
+  "lat": 45.8076461,
+  "lon": 10.9528612,
   "tags": {
     "name": "Sorne",
     "place": "village",
@@ -4675,6 +5422,8 @@
 {
   "type": "node",
   "id": 2626943157,
+  "lat": 45.8434211,
+  "lon": 11.0098776,
   "tags": {
     "loc_name": "March",
     "name": "Marco",
@@ -4687,6 +5436,8 @@
 {
   "type": "node",
   "id": 2628195252,
+  "lat": 45.8903435,
+  "lon": 11.0065570,
   "tags": {
     "name": "Reviano",
     "place": "village",
@@ -4697,6 +5448,8 @@
 {
   "type": "node",
   "id": 2659785803,
+  "lat": 45.8790891,
+  "lon": 11.1520583,
   "tags": {
     "ele": "785",
     "istat_id": "2147483647",
@@ -4710,6 +5463,8 @@
 {
   "type": "node",
   "id": 2742429199,
+  "lat": 45.8838773,
+  "lon": 11.0686843,
   "tags": {
     "loc_name": "Noréi",
     "name": "Noriglio",
@@ -4722,6 +5477,8 @@
 {
   "type": "node",
   "id": 3132160843,
+  "lat": 46.0417116,
+  "lon": 11.2297290,
   "tags": {
     "name": "Canale",
     "place": "village",
@@ -4731,6 +5488,8 @@
 {
   "type": "node",
   "id": 3403700975,
+  "lat": 46.3220056,
+  "lon": 10.8395473,
   "tags": {
     "ele": "850",
     "name": "Mestriago",
@@ -4744,6 +5503,8 @@
 {
   "type": "node",
   "id": 3420327670,
+  "lat": 46.1296038,
+  "lon": 11.3524912,
   "tags": {
     "name": "Palai en Bersntol - Palù del Fersina",
     "name:de": "Palai im Fersental",
@@ -4757,6 +5518,8 @@
 {
   "type": "node",
   "id": 3420413061,
+  "lat": 46.1122415,
+  "lon": 11.3189022,
   "tags": {
     "alt_name:it": "Fierozzo di Dentro",
     "alt_name:mhn": "Innervlarötz",
@@ -4771,6 +5534,8 @@
 {
   "type": "node",
   "id": 3896647666,
+  "lat": 45.9397779,
+  "lon": 10.6391894,
   "tags": {
     "name": "Creto",
     "place": "village",
@@ -4782,6 +5547,8 @@
 {
   "type": "node",
   "id": 4192043507,
+  "lat": 46.3096876,
+  "lon": 11.7482419,
   "tags": {
     "name": "Paneveggio",
     "place": "village",
@@ -4793,6 +5560,8 @@
 {
   "type": "node",
   "id": 4311362989,
+  "lat": 46.1617322,
+  "lon": 10.7650043,
   "tags": {
     "name": "Pinzolo",
     "place": "village",
@@ -4803,10 +5572,13 @@
 {
   "type": "node",
   "id": 4392004005,
+  "lat": 46.3123614,
+  "lon": 11.6026938,
   "tags": {
     "name": "Predazzo",
     "name:de": "Predazzo",
     "name:it": "Predazzo",
+    "name:lld": "Pardac",
     "name:ru": "Предаццо",
     "place": "village",
     "population": "4530",
@@ -4819,6 +5591,8 @@
 {
   "type": "node",
   "id": 4464079806,
+  "lat": 45.7579008,
+  "lon": 11.0018179,
   "tags": {
     "ele": "180",
     "gfoss_id": "22310",
@@ -4833,6 +5607,8 @@
 {
   "type": "node",
   "id": 4464079813,
+  "lat": 46.4118147,
+  "lon": 10.9708987,
   "tags": {
     "name": "Bresimo",
     "name:it": "Bresimo",
@@ -4845,6 +5621,8 @@
 {
   "type": "node",
   "id": 4464079823,
+  "lat": 46.0578140,
+  "lon": 11.5318787,
   "tags": {
     "loc_name": "Ivàn-Frazena",
     "name": "Ivano-Fracena",
@@ -4857,6 +5635,8 @@
 {
   "type": "node",
   "id": 4464079832,
+  "lat": 45.8829583,
+  "lon": 11.0532312,
   "tags": {
     "ele": "363",
     "gfoss_id": "23546",
@@ -4870,6 +5650,8 @@
 {
   "type": "node",
   "id": 6190363865,
+  "lat": 46.1074269,
+  "lon": 10.7404326,
   "tags": {
     "name": "Mortaso",
     "place": "village",
@@ -4880,6 +5662,8 @@
 {
   "type": "node",
   "id": 6195338013,
+  "lat": 46.1892378,
+  "lon": 11.2598782,
   "tags": {
     "name": "Segonzano",
     "place": "village",
@@ -4891,6 +5675,8 @@
 {
   "type": "node",
   "id": 6655347153,
+  "lat": 45.9206726,
+  "lon": 11.1874124,
   "tags": {
     "addr:postcode": "38064",
     "name": "Costa di Folgaria",
@@ -4901,6 +5687,8 @@
 {
   "type": "node",
   "id": 6746269840,
+  "lat": 46.4788173,
+  "lon": 11.1375618,
   "tags": {
     "name": "Tret",
     "name:ce": "Трет",
@@ -4917,6 +5705,8 @@
 {
   "type": "node",
   "id": 6835458891,
+  "lat": 45.9785328,
+  "lon": 11.0698033,
   "tags": {
     "name": "Covelo",
     "place": "village",
@@ -4926,6 +5716,8 @@
 {
   "type": "node",
   "id": 7156374264,
+  "lat": 46.1212774,
+  "lon": 11.3380412,
   "tags": {
     "name": "Inderpèrg - San Felice",
     "name:it": "San Felice",
@@ -4936,6 +5728,8 @@
 {
   "type": "node",
   "id": 7157185900,
+  "lat": 46.0840576,
+  "lon": 11.2913950,
   "tags": {
     "name": "Auserpèrg - Frassilongo",
     "name:it": "Frassilongo",
@@ -4946,6 +5740,8 @@
 {
   "type": "node",
   "id": 7157185901,
+  "lat": 46.0911047,
+  "lon": 11.2994082,
   "tags": {
     "name": "Inderpèrg - Frassilongo",
     "name:it": "Frassilongo",
@@ -4956,6 +5752,8 @@
 {
   "type": "node",
   "id": 8570266977,
+  "lat": 46.0779731,
+  "lon": 11.0467100,
   "tags": {
     "name": "Baselga del Bondone",
     "place": "village",
@@ -4965,6 +5763,8 @@
 {
   "type": "node",
   "id": 8872038905,
+  "lat": 45.7654736,
+  "lon": 11.1165396,
   "tags": {
     "ele": "935",
     "name": "Obra",
@@ -4975,6 +5775,8 @@
 {
   "type": "node",
   "id": 9249921605,
+  "lat": 45.7806806,
+  "lon": 11.0178850,
   "tags": {
     "name": "Marani",
     "place": "village"
@@ -4983,6 +5785,8 @@
 {
   "type": "node",
   "id": 9933588514,
+  "lat": 46.4239951,
+  "lon": 11.6806938,
   "tags": {
     "name": "San Giovanni di Fassa - Sèn Jan",
     "name:it": "San Giovanni di Fassa",
@@ -4995,6 +5799,8 @@
 {
   "type": "node",
   "id": 10069074639,
+  "lat": 45.9949019,
+  "lon": 10.6915967,
   "tags": {
     "name": "Pradibondo",
     "place": "village",
@@ -5004,17 +5810,21 @@
 {
   "type": "node",
   "id": 12471621172,
+  "lat": 46.4045541,
+  "lon": 11.6081568,
   "tags": {
     "name": "Karerpass - Jouf de Ciareja - passo Carezza",
     "name:de": "Karerpass",
     "name:it": "passo Carezza",
-    "name:lad": "Jouf de Ciareja",
+    "name:lld": "Jouf de Ciareja",
     "place": "village"
   }
 },
 {
   "type": "node",
   "id": 13419052772,
+  "lat": 45.7826904,
+  "lon": 11.1176156,
   "tags": {
     "name": "Vallarsa",
     "place": "village",

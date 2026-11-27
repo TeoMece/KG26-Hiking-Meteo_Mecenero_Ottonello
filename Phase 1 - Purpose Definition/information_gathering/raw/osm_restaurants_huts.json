@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-20T17:20:50Z",
-    "timestamp_areas_base": "2026-11-20T13:01:02Z",
+    "timestamp_osm_base": "2026-05-31T22:37:44Z",
+    "timestamp_areas_base": "2026-05-31T22:37:44Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -54,7 +54,7 @@
     "diet:vegetarian": "yes",
     "email": "info@allepalme.it",
     "name": "Ristorante Pizzeria Alle Palme",
-    "opening_hours": "Mo-Fr 12:00-14:30, 18:30-22:30; Sa 18:00-22:30; Su 12:00-14:30, 18:00-22:30; Sa 12:00-14:30 off",
+    "opening_hours": "Tu-Fr 12:00-14:30,18:30-22:30; Sa 18:00-22:30; Su 12:00-14:30,18:00-22:30; Mo,Sa 12:00-14:30 off",
     "phone": "+39 0464 411201",
     "stroller": "yes",
     "takeaway": "yes",
@@ -117,6 +117,16 @@
 },
 {
   "type": "node",
+  "id": 268421250,
+  "lat": 46.0856765,
+  "lon": 11.2153436,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ristorante Argentino ¨Sapori di Patagonia¨"
+  }
+},
+{
+  "type": "node",
   "id": 268430904,
   "lat": 46.0674055,
   "lon": 11.1243864,
@@ -151,11 +161,9 @@
     "addr:postcode": "38122",
     "addr:street": "Via Santissima Trinitá",
     "amenity": "restaurant",
-    "check_date": "2026-07-10",
-    "check_date:opening_hours": "2026-07-10",
+    "check_date": "2024-06-30",
     "indoor_seating": "yes",
     "name": "Trattoria Al Tino",
-    "opening_hours": "Tu-Sa 12:00-14:30,18:00-23:00; Su 12:00-14:30",
     "outdoor_seating": "yes"
   }
 },
@@ -172,7 +180,6 @@
     "addr:street": "Piazza Giovanni Battista Garzetti",
     "amenity": "restaurant",
     "name": "Trattoria Al Mercato",
-    "opening_hours": "Tu-Su 12:00-14:30,19:00-22:00; Mo off",
     "outdoor_seating": "yes"
   }
 },
@@ -194,7 +201,6 @@
     "contact:website": "http://3portoni.it/",
     "cuisine": "fish;pizza",
     "name": "Borgo Nuovo Trento",
-    "opening_hours": "Mo-Sa 12:00-14:30,19:00-23:00; Su off",
     "operator": "Altin Plaku S.N.C.",
     "outdoor_seating": "yes",
     "ref:vatin": "IT01917760223",
@@ -224,14 +230,10 @@
     "addr:postcode": "38062",
     "addr:street": "Via Monte Brione",
     "amenity": "restaurant",
-    "changing_table": "yes",
     "contact:website": "www.allagrotta.com",
     "cuisine": "swiss",
-    "diet:vegan": "no",
-    "diet:vegetarian": "yes",
     "indoor_seating": "yes",
     "name": "Alla Grotta",
-    "opening_hours": "Mo-Su 18:00-23:00",
     "outdoor_seating": "yes",
     "phone": "+39 0464 553244",
     "ref:vatin": "00658960224",
@@ -295,7 +297,7 @@
     "addr:postcode": "38122",
     "addr:street": "Via Santa Croce",
     "amenity": "restaurant",
-    "check_date": "2026-08-25",
+    "check_date": "2023-11-05",
     "contact:email": "trattoria_al_volt@yahoo.it",
     "contact:phone": "+39 0461 983776",
     "contact:website": "http://tienne.it/alvolt/",
@@ -377,7 +379,7 @@
   "lon": 11.2571178,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-06-09",
+    "check_date": "2024-04-22",
     "name": "New Lido - Ristorante Pinseria"
   }
 },
@@ -415,12 +417,10 @@
   "lon": 11.3065372,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-06-02",
-    "check_date:opening_hours": "2026-06-02",
+    "check_date": "2026-05-24",
     "cuisine": "regional",
     "ele": "1705",
     "name": "Malga Cambroncoi",
-    "opening_hours": "Mo-Su 08:30-21:00",
     "website": "https://www.malgacambroncoi.com/"
   }
 },
@@ -449,7 +449,7 @@
     "addr:postcode": "38123",
     "addr:street": "Via Sommarive",
     "amenity": "restaurant",
-    "check_date": "2026-11-11",
+    "check_date": "2024-10-12",
     "check_date:currency:XBT": "2024-10-12",
     "contact:facebook": "https://www.facebook.com/orostube/",
     "cuisine": "pizza",
@@ -459,10 +459,9 @@
     "name": "Pizzeria OroStube",
     "opening_hours": "Mo-Fr 11:45-14:00, 18:30-22:00; Sa 18:30-22:00",
     "payment:lightning": "yes",
-    "payment:lightning:operator": "bitcoinpos.it;inbitcoin.it",
+    "payment:lightning:operator": "bitcoinpos.it; inbitcoin.it",
     "payment:onchain": "yes",
     "phone": "+39 0461 816073",
-    "takeaway": "yes",
     "website": "https://orostube.it/",
     "wheelchair": "yes"
   }
@@ -470,8 +469,8 @@
 {
   "type": "node",
   "id": 289225782,
-  "lat": 46.0661346,
-  "lon": 11.1548152,
+  "lat": 46.0661234,
+  "lon": 11.1548195,
   "tags": {
     "addr:city": "Povo",
     "addr:country": "IT",
@@ -480,8 +479,7 @@
     "addr:street": "Piazza Giannatonio Manci",
     "amenity": "restaurant",
     "name": "La Botte",
-    "opening_hours": "Su-Fr 12:00-14:30,19:00-22:00; Sa 19:00-22:00",
-    "takeaway": "yes"
+    "opening_hours": "Su-Fr 12:00-14:30,19:00-22:00; Sa 19:00-22:00"
   }
 },
 {
@@ -510,14 +508,12 @@
     "addr:postcode": "38121",
     "addr:street": "Via San Vito",
     "amenity": "restaurant",
-    "check_date": "2026-07-03",
+    "check_date": "2023-11-19",
     "contact:fax": "+39 0461 987031",
     "contact:phone": "+39 0461 987031",
-    "contact:website": "https://www.quattrostagionisrl.it/",
-    "cuisine": "pizza;regional;fish",
-    "description": "Un ambiente familiare sulle pendici della collina di Cognola",
-    "name": "Ristorante Pizzeria 4 Stagioni",
-    "opening_hours": "Tu-Su 12:00-14:00, 18:30-23:00",
+    "cuisine": "pizza",
+    "name": "Pizzeria Quattro Stagioni",
+    "opening_hours": "Tu-Su 12:00-14:00,18:30-23:00",
     "operator": "Ristoranti Trentini Associati srl",
     "ref:vatin": "IT00582810222",
     "wheelchair": "yes"
@@ -542,16 +538,6 @@
   "tags": {
     "amenity": "restaurant",
     "name": "Turismo"
-  }
-},
-{
-  "type": "node",
-  "id": 293869757,
-  "lat": 46.0601877,
-  "lon": 11.2404122,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Osteria 17"
   }
 },
 {
@@ -593,7 +579,8 @@
     "amenity": "restaurant",
     "name": "Rifugio Ghedina",
     "phone": "+39 0465 321808",
-    "tourism": "alpine_hut"
+    "tourism": "alpine_hut",
+    "website": "https://www.trentinorifugi.com/index.php?bsclef=schede_rifugi&ex=html&viewnews=ok&ln=it&id=76&catid=6"
   }
 },
 {
@@ -611,24 +598,6 @@
     "name": "Cadino",
     "operator": "Malpaga E. & C. S.N.C.",
     "ref:vatin": "IT01509200224"
-  }
-},
-{
-  "type": "node",
-  "id": 303825064,
-  "lat": 46.3139768,
-  "lon": 11.5988416,
-  "tags": {
-    "addr:housenumber": "1",
-    "addr:street": "Via Gino Minghetti",
-    "amenity": "restaurant",
-    "cuisine": "burger",
-    "entrance:primary": "yes",
-    "entrance:type": "gate",
-    "name": "HERO La Casa del Burger",
-    "numberplaque": "missing",
-    "phone": "+39 333 416 0031",
-    "website": "https://herolacasadelburger.it"
   }
 },
 {
@@ -903,7 +872,6 @@
   "tags": {
     "amenity": "restaurant",
     "cuisine": "pizza;regional",
-    "indoor_seating": "yes",
     "name": "Dolomiti",
     "outdoor_seating": "yes",
     "website": "http://www.ristorantedolomiti.it",
@@ -917,7 +885,7 @@
   "lon": 11.2595873,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-06-09",
+    "check_date": "2023-06-23",
     "contact:facebook": "https://www.facebook.com/almasristorante/",
     "contact:phone": "+39 0461 557540",
     "cuisine": "regional;italian;steak_house",
@@ -993,7 +961,6 @@
     "payment:lightning": "yes",
     "phone": "+39 0464 432521",
     "website": "https://www.pizzeriabotti.it/",
-    "website:menu": "https://www.pizzeriabotti.it/home/menu",
     "wheelchair": "yes"
   }
 },
@@ -1013,7 +980,7 @@
     "contact:phone": "+39 0461 390828",
     "contact:website": "https://www.nikys.it/",
     "name": "Niky's",
-    "opening_hours": "Mo-Sa 12:00-14:00,18:30-22:30, Su 18:30-22:30 || Mo-Fr 07:00-23:00 \"solo bar\" || Sa 08:00-23:00 \"solo bar\" || Su 17:00-23:00 \"solo bar\""
+    "opening_hours": "Mo-Sa 12:00-14:00,18:30-22:30, Su 18:30-22:30 || Mo-Fr 07:00-23:00 \"solo bar\", Sa 08:00-23:00 \"solo bar\", Su 17:00-23:00 \"solo bar\""
   }
 },
 {
@@ -1257,9 +1224,9 @@
     "cuisine": "pizza",
     "name": "Pizzeria Tetley's",
     "opening_hours": "Mo-Su 18:00-24:00; Th 07:00-14:00,18:00-24:00",
-    "operator": "Famiglia S.R.L.S.",
+    "operator": "Irma S.A.S. & C.",
     "outdoor_seating": "yes",
-    "ref:vatin": "IT02775410224",
+    "ref:vatin": "IT01709290223",
     "takeaway": "yes"
   }
 },
@@ -1852,24 +1819,22 @@
     "addr:city": "Pergine Valsugana",
     "addr:country": "IT",
     "addr:hamlet": "Valcanover",
-    "addr:housenumber": "1",
+    "addr:housenumber": "3",
     "addr:postcode": "38057",
     "addr:street": "Via di Mezzo Lago",
     "amenity": "restaurant",
     "check_date": "2025-02-23",
-    "contact:email": "valcanovervillage@gmail.com",
-    "contact:facebook": "https://www.facebook.com/p/Ristorante-Pizzeria-Albergo-Valcanover-100047713644753/",
+    "contact:email": "albergo.valcanover@virgilio.it",
     "contact:mobile": "+39 346 740 4082",
     "contact:phone": "+39 0461 548 037",
-    "contact:website": "https://www.valcanover.it/",
     "cuisine": "regional",
+    "facebook": "http://www.facebook.com/pages/Albergo-Ristorante-Pizzeria-Valcanover",
     "indoor_seating": "yes",
     "name": "Ristorante Valcanover",
     "opening_hours": "Mo-Su 08:00-24:00",
-    "operator": "Valcanover Village S.R.L.",
     "outdoor_seating": "yes",
-    "ref:vatin": "IT02718570225",
-    "source": "local_knowledge"
+    "source": "local_knowledge",
+    "website": "http://www.albergovalcanover.it"
   }
 },
 {
@@ -1996,7 +1961,7 @@
     "addr:street": "Via dei Laghi",
     "amenity": "restaurant",
     "contact:email": "info@gardaslowemotion.it",
-    "contact:facebook": "https://www.facebook.com/anticacroce",
+    "contact:facebook": "https://m.facebook.com/anticacroce/",
     "contact:phone": "+39 0464 500620",
     "indoor_seating": "yes",
     "name": "Hotel ristorante Antica Croce",
@@ -2125,7 +2090,7 @@
     "addr:postcode": "38122",
     "addr:street": "Via delle Orne",
     "amenity": "restaurant",
-    "check_date:opening_hours": "2026-08-21",
+    "check_date:opening_hours": "2025-06-17",
     "contact:email": "chiste-2011@live.it",
     "contact:phone": "+39 0461 262979",
     "cuisine": "neapolitan;pizza;fish",
@@ -2146,7 +2111,6 @@
     "addr:housenumber": "21",
     "addr:postcode": "38122",
     "addr:street": "Piazza Santa Maria Maggiore",
-    "air_conditioning": "yes",
     "amenity": "restaurant",
     "changing_table": "yes",
     "check_date": "2025-11-28",
@@ -2167,7 +2131,7 @@
     "name": "Rosa d'Oro",
     "opening_hours": "Mo-Sa 12:00-14:30,19:00-23:00; Su off",
     "operator": "Ristora snc di Calzà Stefano & C.",
-    "outdoor_seating": "garden",
+    "outdoor_seating": "yes",
     "payment:bancomat": "yes",
     "payment:cash": "yes",
     "payment:cash:EUR": "yes",
@@ -2181,6 +2145,27 @@
     "toilets": "yes",
     "toilets:wheelchair": "yes",
     "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 557197347,
+  "lat": 46.0674557,
+  "lon": 11.1178820,
+  "tags": {
+    "addr:city": "Trento",
+    "addr:country": "IT",
+    "addr:housenumber": "11/1",
+    "addr:postcode": "38122",
+    "addr:street": "Via Don Giovanni Battista Zanella",
+    "amenity": "restaurant",
+    "contact:phone": "+39 0461 234435",
+    "contact:website": "http://www.ristoranteorient.it",
+    "cuisine": "chinese;japanese;thai",
+    "layer": "-1",
+    "name": "Orient",
+    "ref:vatin": "IT01713660221",
+    "wheelchair": "no"
   }
 },
 {
@@ -2241,7 +2226,7 @@
     "amenity": "restaurant",
     "cuisine": "pizza",
     "name": "Pizzeria Dolomiti",
-    "opening_hours": "Sa,Su 18:30-23:00; Mo,We,Fr 11:45-14:30,18:30-23:00; Tu 11:45-14:30; Th off",
+    "opening_hours": "Sa,Su 18:30-23:00; Th off; Mo,We,Fr 11:45-14:30,18:30-23:00; Tu 11:45-14:30",
     "phone": "+39 0461 246795"
   }
 },
@@ -2307,17 +2292,14 @@
     "addr:street": "Piazza della Mostra",
     "amenity": "restaurant",
     "bar": "yes",
-    "contact:email": "ristorante_pizzeria_allamostra@yahoo.com",
-    "contact:facebook": "https://www.facebook.com/allamostra",
-    "contact:instagram": "ristorante_pizzeria_allamostra",
-    "contact:mobile": "+39 327 2865103; +39 351 8634371",
+    "contact:facebook": "https://it-it.facebook.com/allamostra/",
     "contact:phone": "+39 0461 1823484",
     "cuisine": "pizza;italian;indian",
     "entrance": "yes",
     "indoor_seating": "yes",
     "name": "Alla Mostra",
     "outdoor_seating": "yes",
-    "ref:vatin": "IT02467520223",
+    "ref:vatin": "IT02324920228",
     "takeaway": "yes",
     "toilets:wheelchair": "no",
     "wheelchair": "yes"
@@ -2372,7 +2354,7 @@
     "amenity": "restaurant",
     "bar": "yes",
     "brewery": "yes",
-    "check_date": "2026-07-11",
+    "check_date": "2023-11-25",
     "contact:email": "reservation.cadeicobj@gmail.com",
     "contact:phone": "+39 0461 262730",
     "cuisine": "pizza;regional",
@@ -2387,7 +2369,6 @@
     "reservation": "yes",
     "toilets": "yes",
     "toilets:wheelchair": "yes",
-    "website": "https://cadeigobj.it/menu/",
     "wheelchair": "yes"
   }
 },
@@ -2399,9 +2380,7 @@
   "tags": {
     "amenity": "restaurant",
     "cuisine": "regional",
-    "indoor_seating": "yes",
-    "name": "Pizzeria Ristorante Centrale",
-    "outdoor_seating": "yes"
+    "name": "Pizzeria Ristorante Centrale"
   }
 },
 {
@@ -2421,8 +2400,7 @@
   "lon": 11.2163572,
   "tags": {
     "amenity": "restaurant",
-    "name": "Restaurant PanoramaHotel Penegal",
-    "wheelchair": "yes"
+    "name": "Restaurant PanoramaHotel Penegal"
   }
 },
 {
@@ -2482,9 +2460,7 @@
   "tags": {
     "amenity": "restaurant",
     "cuisine": "regional",
-    "mobile": "+39 328 8033042",
     "name": "Al Molin",
-    "phone": "+39 463 985020",
     "tourism": "hotel",
     "website": "https://www.almolin.it/"
   }
@@ -2735,7 +2711,6 @@
     "addr:housenumber": "6",
     "addr:street": "Piazza Benacense",
     "amenity": "restaurant",
-    "check_date": "2026-09-25",
     "cuisine": "pizza",
     "indoor_seating": "yes",
     "name": "Bellavita",
@@ -2848,9 +2823,21 @@
 },
 {
   "type": "node",
+  "id": 765948541,
+  "lat": 46.1808333,
+  "lon": 11.3652947,
+  "tags": {
+    "amenity": "shelter",
+    "description": "Di proprietà dell' Ex Comune di Miola (ASUC Miola, Vigo, Montagnaga)",
+    "name": "Bivacco Malga Fregasoga",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "node",
   "id": 771959022,
-  "lat": 46.2638889,
-  "lon": 10.9527444,
+  "lat": 46.2638861,
+  "lon": 10.9527350,
   "tags": {
     "amenity": "restaurant",
     "cuisine": "regional",
@@ -2947,18 +2934,24 @@
   "lat": 45.8887242,
   "lon": 11.0431131,
   "tags": {
-    "addr:city": "Rovereto",
-    "addr:housenumber": "12",
-    "addr:postcode": "38068",
-    "addr:street": "Via Gerolamo Tartarotti",
     "amenity": "restaurant",
-    "cuisine": "japanese;chinese;sushi",
-    "name": "Sakura",
-    "opening_hours": "Mo-Su 11:30-14:30,18:00-22:30",
-    "phone": "0464 311794",
+    "cuisine": "japanese",
+    "name": "Sushi Sakura - alla Roza",
+    "opening_hours": "Tu-Su 12:00-14:30,19:00-22:30",
     "takeaway": "yes",
-    "website:menu": "https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=682021ff-4873-4398-a8f1-99e18c20c29a",
     "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 802567867,
+  "lat": 46.2796541,
+  "lon": 11.6484818,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "alpine_hut",
+    "name": "Agritur Malga Valmaggiore",
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -2971,17 +2964,13 @@
     "addr:country": "IT",
     "addr:housenumber": "28",
     "addr:street": "Via Fiume",
-    "air_conditioning": "yes",
     "amenity": "restaurant",
     "cuisine": "italian",
-    "diet:vegetarian": "yes",
     "indoor_seating": "yes",
     "name": "Leon D'Oro",
     "opening_hours": "Mo-Su 11:30-23:00",
-    "outdoor_seating": "pedestrian_zone",
-    "phone": "+39 0464 552341",
-    "smoking": "outside",
-    "website": "https://www.ristoranteleondororiva.it"
+    "outdoor_seating": "yes",
+    "phone": "+39 0464 552341"
   }
 },
 {
@@ -3170,8 +3159,7 @@
   "tags": {
     "amenity": "restaurant",
     "cuisine": "italian",
-    "name": "Astoria",
-    "stars": "4"
+    "name": "Astoria"
   }
 },
 {
@@ -3536,11 +3524,9 @@
     "contact:phone": "+39 046 1415386",
     "contact:website": "https://sushiotto.it/",
     "cuisine": "sushi;chinese;japanese",
-    "name": "Sushi Otto",
+    "name": "Sushi otto",
     "opening_hours": "12:00-15:00, 18:30-23:30",
-    "operator": "Yu Xixi & C.",
-    "outdoor_seating": "no",
-    "ref:vatin": "IT02772270225"
+    "outdoor_seating": "no"
   }
 },
 {
@@ -3653,7 +3639,6 @@
     "ref:vatin": "IT01291810222",
     "smoking": "no",
     "website": "https://www.labrace.net/",
-    "website:menu": "https://www.labrace.net/menu-ristorante-pizzeria",
     "wheelchair": "yes"
   }
 },
@@ -3761,7 +3746,7 @@
     "addr:housenumber": "27",
     "addr:street": "Piazza Tre Novembre",
     "amenity": "restaurant",
-    "check_date": "2026-06-25",
+    "check_date": "2022-10-12",
     "cuisine": "italian",
     "fax": "+39 0464 552138",
     "indoor_seating": "yes",
@@ -3995,9 +3980,7 @@
     "addr:postcode": "38036",
     "addr:street": "Strada Dolomites",
     "amenity": "restaurant",
-    "name": "Ristorante El Filò",
-    "opening_hours": "Mo-Sa 19:00-21:30",
-    "phone": "0462763210"
+    "name": "Ristorante El Filò"
   }
 },
 {
@@ -4258,32 +4241,15 @@
     "addr:street": "Via Camillo Benso Cavour",
     "amenity": "restaurant",
     "check_date": "2025-09-22",
-    "contact:phone": "+39 0461 1482485",
-    "contact:website": "https://www.ibrispizzeria.com/",
     "cuisine": "pizza",
     "diet:vegan": "yes",
     "diet:vegetarian": "yes",
     "name": "Ibris Pizzeria e Drink",
     "opening_hours": "Mo-Su 12:00-15:00,18:00-23:00",
-    "operator": "Songni Ibrahim",
-    "ref:vatin": "IT02509600223",
+    "phone": "+39 0461 1482485",
     "takeaway": "yes",
-    "toilets:access": "customers"
-  }
-},
-{
-  "type": "node",
-  "id": 997038212,
-  "lat": 46.0661987,
-  "lon": 11.1240438,
-  "tags": {
-    "addr:city": "Trento",
-    "addr:country": "IT",
-    "addr:housenumber": "20",
-    "addr:postcode": "38122",
-    "addr:street": "Piazza Giovanni Battista Garzetti",
-    "amenity": "restaurant",
-    "name": "Roccaforte Trentina"
+    "toilets:access": "customers",
+    "website": "https://www.ibrispizzeria.com/"
   }
 },
 {
@@ -4414,6 +4380,17 @@
 },
 {
   "type": "node",
+  "id": 1103418478,
+  "lat": 46.1172063,
+  "lon": 11.3632082,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Malga Pletzn",
+    "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
   "id": 1103418479,
   "lat": 46.1027884,
   "lon": 11.3396713,
@@ -4450,6 +4427,23 @@
     "amenity": "restaurant",
     "cuisine": "italian;regional",
     "name": "Le Migole"
+  }
+},
+{
+  "type": "node",
+  "id": 1108425608,
+  "lat": 46.0420421,
+  "lon": 11.3171368,
+  "tags": {
+    "addr:city": "Levico Terme",
+    "addr:country": "IT",
+    "addr:housenumber": "11",
+    "addr:postcode": "38056",
+    "addr:street": "Località Vetriolo",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Maso Vecchio Vetriolo",
+    "opening_hours": "Mo-Su,PH 09:00-19:00"
   }
 },
 {
@@ -4556,7 +4550,7 @@
     "addr:street": "Via Paolo Oss Mazzurana",
     "amenity": "restaurant",
     "brewery": "Forst",
-    "check_date": "2026-08-24",
+    "check_date": "2023-11-17",
     "check_date:currency:XBT": "2023-04-13",
     "contact:email": "fb.trento@forst.it",
     "contact:facebook": "https://www.facebook.com/forsttrento",
@@ -4605,7 +4599,6 @@
     "addr:street": "Via Oriola",
     "amenity": "restaurant",
     "name": "Perbene - Pizza o quasi",
-    "opening_hours": "Mo-Th 17:00-24:00; Fr,Sa 17:00-01:00",
     "operator": "ORSO INIZIATIVE S.R.L.",
     "shop": "pastry"
   }
@@ -4663,8 +4656,8 @@
 {
   "type": "node",
   "id": 1212207472,
-  "lat": 46.1560668,
-  "lon": 11.0803930,
+  "lat": 46.1560805,
+  "lon": 11.0803946,
   "tags": {
     "addr:city": "Terre d'Adige",
     "addr:country": "IT",
@@ -4743,6 +4736,24 @@
 },
 {
   "type": "node",
+  "id": 1229166759,
+  "lat": 46.4300746,
+  "lon": 11.6887936,
+  "tags": {
+    "addr:city": "Pozza di Fassa",
+    "addr:country": "IT",
+    "addr:housenumber": "32",
+    "addr:postcode": "38036",
+    "addr:street": "Strada de Meida",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Pizza Asporto",
+    "opening_hours": "Mo-Sa 11:30-14:00,17:00-20:30",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
   "id": 1230287511,
   "lat": 46.4358890,
   "lon": 11.6901100,
@@ -4754,9 +4765,7 @@
     "addr:street": "Strada Dolomites",
     "amenity": "restaurant",
     "cuisine": "pizza",
-    "name": "Pizzeria Da Salin",
-    "opening_hours": "Th-Tu 10:00-14:00, 17:30-23:00",
-    "phone": "0462760094"
+    "name": "Pizzeria Da Salin"
   }
 },
 {
@@ -4832,6 +4841,20 @@
     "phone": "+39 0462 340235",
     "stars": "4",
     "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1259738821,
+  "lat": 46.3815860,
+  "lon": 11.5806382,
+  "tags": {
+    "amenity": "shelter",
+    "ele": "2620",
+    "name": "Bivacco Mario Rigatti",
+    "shelter_type": "basic_hut",
+    "wikidata": "Q21235056",
+    "wikipedia": "it:Bivacco Mario Rigatti"
   }
 },
 {
@@ -5260,7 +5283,8 @@
   "lon": 11.0408045,
   "tags": {
     "amenity": "restaurant",
-    "name": "Ca' del Marco"
+    "cuisine": "italian",
+    "name": "Trattoria da Pierino"
   }
 },
 {
@@ -5324,7 +5348,6 @@
     "addr:postcode": "38062",
     "addr:street": "Via Vergolano",
     "amenity": "restaurant",
-    "check_date:opening_hours": "2026-09-27",
     "cuisine": "pizza;italian",
     "email": "info@pizzeriapace.it",
     "fax": "+39 0464 519495",
@@ -5452,14 +5475,11 @@
   "tags": {
     "addr:housenumber": "25",
     "amenity": "restaurant",
-    "check_date:diet:gluten_free": "2026-11-11",
     "contact:mobile": "+39 338 5284272",
-    "diet:gluten_free": "yes",
     "indoor_seating": "yes",
     "name": "Villa Aranci",
     "outdoor_seating": "no",
     "phone": "+39 0464 352570",
-    "source:diet:gluten_free": "survey",
     "website": "https://villa-aranci.it/"
   }
 },
@@ -5503,28 +5523,13 @@
     "addr:postcode": "38122",
     "addr:street": "Largo Giosuè Carducci",
     "amenity": "restaurant",
-    "check_date": "2026-06-03",
+    "check_date": "2023-11-20",
     "contact:email": "info@pizzeria-chef.it",
     "contact:mobile": "+39 349 3543895",
     "contact:website": "https://pizzeria-chef.it/",
     "contact:whatsapp": "+39 349 3543895",
     "name": "Pizzeria Chef",
     "opening_hours": "Mo-Sa 11:30-14:30, 18:00-23:30; Su 18:00-23:30"
-  }
-},
-{
-  "type": "node",
-  "id": 1503398830,
-  "lat": 46.0684006,
-  "lon": 11.1250253,
-  "tags": {
-    "addr:city": "Trento",
-    "addr:country": "IT",
-    "addr:housenumber": "41",
-    "addr:postcode": "38122",
-    "addr:street": "Largo Giosuè Carducci",
-    "amenity": "restaurant",
-    "name": "Choco Fragola"
   }
 },
 {
@@ -5575,34 +5580,6 @@
     "opening_hours": "Mo-Sa 19:00-24:00",
     "operator": "Zucconi Franco",
     "ref:it:vat": "01736180223"
-  }
-},
-{
-  "type": "node",
-  "id": 1523132849,
-  "lat": 46.0680972,
-  "lon": 11.1245432,
-  "tags": {
-    "addr:city": "Trento",
-    "addr:country": "IT",
-    "addr:housenumber": "24",
-    "addr:postcode": "38122",
-    "addr:street": "Largo Giosuè Carducci",
-    "amenity": "restaurant",
-    "check_date": "2026-07-11",
-    "check_date:diet:vegetarian": "2026-07-11",
-    "contact:facebook": "https://www.facebook.com/allaterzatrento",
-    "contact:instagram": "allaterzatrento",
-    "cuisine": "pinsa;regional;pasta",
-    "diet:vegetarian": "yes",
-    "indoor_seating": "yes",
-    "name": "Alla Terza",
-    "operator": "La emergente srl",
-    "outdoor_seating": "yes",
-    "phone": "+39  0461 1821912",
-    "ref:vatin": "IT02484540220",
-    "website": "https://www.allaterzatn.it/",
-    "wheelchair": "yes"
   }
 },
 {
@@ -5832,7 +5809,7 @@
     "level": "1",
     "name": "Trattoria Pizzeria Smorza",
     "opening_hours": "Tu off; Mo,We-Fr,Su 11:30-14:00,17:30-22:30; Sa 17:30-23:00",
-    "operator": "Caldonazzi Claudio e Giorgio s.n.c.",
+    "operator": "Caldonazzi A. & C. SNC",
     "ref:vatin": "IT01319320220",
     "surveillance": "indoor",
     "takeaway": "yes",
@@ -5888,14 +5865,13 @@
     "addr:street": "Via Torre Verde",
     "amenity": "restaurant",
     "check_date": "2025-09-20",
-    "cuisine": "mexican",
-    "diet:vegetarian": "yes",
+    "disused:shop": "yes",
     "indoor_seating": "yes",
     "internet_access": "wlan",
     "name": "Para Todos",
-    "operator": "PARA TODOS SRL",
-    "outdoor_seating": "yes",
-    "ref:vatin": "IT02758430223"
+    "operator": "Danil Bodgan Alexandru",
+    "outdoor_seating": "pedestrian_zone",
+    "ref:vatin": "IT04441510270"
   }
 },
 {
@@ -5982,28 +5958,6 @@
     "name": "To New York",
     "phone": "+39 0464 433213",
     "website": "https://sly230682.wixsite.com/tonewyork"
-  }
-},
-{
-  "type": "node",
-  "id": 1669284834,
-  "lat": 46.0715407,
-  "lon": 11.1248679,
-  "tags": {
-    "addr:city": "Trento",
-    "addr:country": "IT",
-    "addr:housenumber": "22",
-    "addr:postcode": "38122",
-    "addr:street": "Via del Suffragio",
-    "amenity": "restaurant",
-    "contact:facebook": "https://www.facebook.com/profile.php?id=100032295506939",
-    "contact:phone": "+39 0461 522975",
-    "contact:website": "https://ilgustoartigiano.eatbu.com/",
-    "cuisine": "pizza",
-    "name": "Il Gusto Pizza&Drink",
-    "operator": "Mataj 2.0 S.R.L.S.",
-    "outdoor_seating": "yes",
-    "ref:vatin": "IT02584960229"
   }
 },
 {
@@ -6225,10 +6179,9 @@
     "amenity": "restaurant",
     "cuisine": "regional",
     "indoor_seating": "yes",
-    "name": "Osteria Cima Capi",
-    "opening_hours": "Th-Fr 11:30-14:30, 18:00-22:30; Sa-Su 11:30-22:30",
+    "name": "Osteria dei Magasì",
     "outdoor_seating": "yes",
-    "phone": "+390464873554"
+    "phone": "+39 0464 508836"
   }
 },
 {
@@ -6312,9 +6265,7 @@
     "delivery": "no",
     "internet_access": "wlan",
     "name": "Rifugio Viote",
-    "operator": "Fabrizio Sola",
     "outdoor_seating": "yes",
-    "ref:vatin": "IT01774410227",
     "smoking": "outside",
     "takeaway": "no",
     "wikidata": "Q27030838"
@@ -6518,15 +6469,14 @@
 {
   "type": "node",
   "id": 1904668687,
-  "lat": 45.8855230,
-  "lon": 10.8390310,
+  "lat": 45.8855793,
+  "lon": 10.8390770,
   "tags": {
     "addr:housenumber": "15",
     "addr:street": "Via Fiume",
     "amenity": "restaurant",
-    "check_date": "2026-06-24",
     "indoor_seating": "yes",
-    "name": "OsteRiva",
+    "name": "Pizzeria Trieste",
     "outdoor_seating": "no"
   }
 },
@@ -6562,11 +6512,9 @@
   "lon": 11.6737903,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-08-10",
     "cuisine": "regional;italian;pizza",
     "email": "info@familyhotellagrotta.it",
     "name": "La Grotta",
-    "opening_hours": "Tu-Su 11:30-14:00, 18:00-22:30",
     "outdoor_seating": "yes",
     "phone": "+39 0462 764047",
     "smoking": "no",
@@ -6617,15 +6565,9 @@
   "lat": 46.0695816,
   "lon": 11.2062878,
   "tags": {
-    "addr:city": "Roncogno",
-    "addr:housenumber": "41",
-    "addr:street": "Via \"La Svizzera\"",
     "amenity": "restaurant",
     "cuisine": "pizza",
-    "name": "Alla Stella",
-    "opening_hours": "Mo-Sa 19:00-23:00",
-    "phone": "+39 0461 532715",
-    "website": "https://www.allastella.it"
+    "name": "Alla Stella"
   }
 },
 {
@@ -6659,6 +6601,21 @@
     "outdoor_seating": "yes",
     "phone": "+39 0464 723204",
     "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1992861127,
+  "lat": 46.2538169,
+  "lon": 10.8921961,
+  "tags": {
+    "amenity": "shelter",
+    "ele": "2780",
+    "name": "Bivacco Fratelli Bonvecchio",
+    "operator": "46,2538547, 10,8922097",
+    "ref:refuges.info": "2840",
+    "shelter_type": "basic_hut",
+    "wikidata": "Q105044081"
   }
 },
 {
@@ -6785,9 +6742,7 @@
   "lon": 11.1968545,
   "tags": {
     "amenity": "restaurant",
-    "name": "Ristorante La Madia",
-    "opening_hours": "Tu-Fr 18:30-23:00; Sa-Su 11:30-15:00,18:30-23:00",
-    "panoramax": "bf770da9-fe01-471f-a100-4416fc189ec1"
+    "name": "Ristorante La Madia"
   }
 },
 {
@@ -6890,7 +6845,7 @@
     "highchair": "yes",
     "image": "https://nuvola.novababilonia.me/apps/memories/s/oG8WbfaW7tAaHLw",
     "name": "Al Centro",
-    "opening_hours": "Th-Mo 12:00-24:00",
+    "opening_hours": "Th-Mo 12.00-24.00",
     "operator": "Edoardo Matteoda",
     "outdoor_seating": "yes",
     "payment:cash": "yes",
@@ -7015,11 +6970,8 @@
   "lat": 46.4040060,
   "lon": 11.6095668,
   "tags": {
-    "addr:housenumber": "5",
-    "addr:street": "Passo di Costalunga",
     "amenity": "restaurant",
-    "check_date": "2026-08-14",
-    "name": "Golf Hotel"
+    "name": "GolfHotel"
   }
 },
 {
@@ -7061,6 +7013,16 @@
 },
 {
   "type": "node",
+  "id": 2285641140,
+  "lat": 46.0779527,
+  "lon": 10.7455007,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Albergo - Ristorante \"Capanna Durmont\""
+  }
+},
+{
+  "type": "node",
   "id": 2297463811,
   "lat": 45.8857387,
   "lon": 10.7325320,
@@ -7070,7 +7032,6 @@
     "addr:postcode": "38067",
     "addr:street": "Viale Foletto",
     "amenity": "restaurant",
-    "check_date": "2026-08-23",
     "cuisine": "burger;steak_house",
     "indoor_seating": "yes",
     "name": "Speck Stube",
@@ -7183,7 +7144,7 @@
     "contact:facebook": "https://www.facebook.com/bistrotdolomieu/",
     "contact:website": "https://www.lacucinadifilippo.com/",
     "cuisine": "pizza",
-    "name": "Campo Base"
+    "name": "Bistrot Dolomieu"
   }
 },
 {
@@ -7316,7 +7277,6 @@
     "operator": "LA TALPA S.R.L.",
     "outdoor_seating": "yes",
     "ref:vatin": "IT02752370227",
-    "takeaway": "yes",
     "toilets": "yes"
   }
 },
@@ -7499,12 +7459,18 @@
     "addr:street": "Corso Antonio Rosmini",
     "amenity": "restaurant",
     "check_date": "2025-10-12",
+    "check_date:currency:XBT": "2025-10-12",
     "contact:facebook": "hotelrovereto",
     "contact:instagram": "hotelrovereto",
     "cuisine": "regional;pizza",
+    "currency:XBT": "yes",
+    "currency:XBT:operator": "bitcoinpos.it",
     "diet:vegan": "yes",
     "diet:vegetarian": "yes",
     "name": "Ristorante Novecento",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "no",
+    "payment:onchain": "yes",
     "phone": "+39 0464 435 222",
     "website": "https://www.hotelrovereto.it/en/restaurant",
     "wheelchair": "yes"
@@ -7533,7 +7499,6 @@
     "addr:postcode": "38062",
     "addr:street": "Via Linfano",
     "amenity": "restaurant",
-    "check_date": "2026-09-16",
     "cuisine": "pizza",
     "email": "info@pizzeriaalporto.com",
     "indoor_seating": "yes",
@@ -7567,8 +7532,7 @@
     "addr:postcode": "38061",
     "addr:street": "Corso Passo Buole",
     "amenity": "restaurant",
-    "check_date": "2026-11-08",
-    "check_date:opening_hours": "2026-11-08",
+    "check_date": "2025-09-23",
     "cuisine": "indian;pakistani",
     "delivery": "yes",
     "mobile": "+39 351 1566646;+39 338 4696368",
@@ -7591,8 +7555,6 @@
     "amenity": "restaurant",
     "contact:instagram": "twist_pizza_n_more",
     "cuisine": "pizza",
-    "diet:vegan": "yes",
-    "diet:vegetarian": "yes",
     "email": "twistpizzeria@gmail.com",
     "name": "Twist - Pizza 'n More",
     "opening_hours": "Mo,We-Fr 12:00-14:30,18:00-22:30; Sa,Su 18:00-22:30",
@@ -7644,7 +7606,6 @@
     "amenity": "restaurant",
     "cuisine": "italian;pizza",
     "name": "Pizzeria Ristorante Marosi",
-    "outdoor_seating": "yes",
     "phone": "+39 0464 532654"
   }
 },
@@ -7808,7 +7769,6 @@
     "addr:postcode": "38068",
     "addr:street": "Via Abetone",
     "amenity": "restaurant",
-    "check_date": "2026-08-29",
     "contact:email": "info@ristorantesushoku.it",
     "contact:facebook": "https://www.facebook.com/Ristorante-Sushoku-221257514553450/",
     "contact:phone": "+39 0464 433155",
@@ -8010,6 +7970,26 @@
 },
 {
   "type": "node",
+  "id": 2887068927,
+  "lat": 45.8778864,
+  "lon": 10.8868958,
+  "tags": {
+    "addr:city": "Nago",
+    "addr:housenumber": "26",
+    "addr:postcode": "38069",
+    "addr:street": "Via al Castel Penede",
+    "amenity": "restaurant",
+    "email": "info@alfortealto.it",
+    "indoor_seating": "yes",
+    "name": "Al Forte Alto",
+    "outdoor_seating": "no",
+    "phone": "+39 0464 505566",
+    "ref:vatin": "IT01824190225",
+    "website": "https://www.alfortealto.it/"
+  }
+},
+{
+  "type": "node",
   "id": 2887488211,
   "lat": 45.8867333,
   "lon": 10.8422942,
@@ -8025,7 +8005,7 @@
     "description": "Bar - Ristorante self service",
     "indoor_seating": "yes",
     "name": "San Marco cafè",
-    "opening_hours": "07:00-20:30",
+    "opening_hours": "7:00 - 20:30",
     "outdoor_seating": "yes",
     "phone": "+39 0464 551609",
     "smoking": "outside",
@@ -8057,20 +8037,10 @@
   "lat": 45.7341645,
   "lon": 10.9576676,
   "tags": {
-    "air_conditioning": "no",
     "amenity": "restaurant",
-    "contact:housenumber": "41",
-    "contact:street": "Via Cantore",
-    "cuisine": "indian;fish;italian",
-    "diet:vegan": "no",
-    "diet:vegetarian": "yes",
-    "indoor_seating": "yes",
-    "name": "BarTrattoria Alla Stazione",
-    "operator": "alla stazione sas",
-    "outdoor_seating": "veranda",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "ref:vatin": "02815350224"
+    "cuisine": "regional",
+    "fixme": "name",
+    "name": "BarTrattoria Alla Stazione"
   }
 },
 {
@@ -8194,7 +8164,6 @@
   "lon": 11.2585894,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-06-09",
     "name": "Agriturismo la Stropaia",
     "website": "https://lastropaia.it/"
   }
@@ -8352,7 +8321,7 @@
     "addr:province": "TN",
     "addr:street": "Via Paganini",
     "amenity": "restaurant",
-    "check_date": "2026-11-15",
+    "check_date": "2024-09-25",
     "cuisine": "pizza",
     "name": "Pizzeria Marco",
     "phone": "+39 0464 422053"
@@ -8494,7 +8463,6 @@
     "addr:postcode": "38066",
     "addr:street": "Viale Rovereto",
     "amenity": "restaurant",
-    "check_date": "2026-09-26",
     "cuisine": "italian;pizza;ice_cream",
     "image": "https://lorarivadelgarda.com/wp-content/uploads/2015/05/logo.png",
     "indoor_seating": "yes",
@@ -8568,7 +8536,8 @@
     "name": "Malga Bassa di Presson",
     "operator": "ASUC di Presson",
     "phone": "+39 0463 974183",
-    "tourism": "alpine_hut"
+    "tourism": "alpine_hut",
+    "website": "http://www.comune.monclassico.tn.it/page.php?c=24"
   }
 },
 {
@@ -8581,6 +8550,7 @@
     "alt_name": "Malga Auta",
     "contact:email": "asuc@comune.monclassico.tn.it",
     "contact:phone": "+39 0463 974183",
+    "contact:website": "http://www.comune.monclassico.tn.it/page.php?c=24",
     "name": "Malga Alta di Presson",
     "operator": "ASUC di Presson",
     "tourism": "alpine_hut"
@@ -8609,7 +8579,6 @@
   "tags": {
     "addr:street": "Via Segantini",
     "amenity": "restaurant",
-    "check_date": "2026-09-16",
     "indoor_seating": "yes",
     "name": "Al Pescatore",
     "outdoor_seating": "no"
@@ -8705,8 +8674,8 @@
     "addr:postcode": "38032",
     "addr:street": "Strèda Dolomites",
     "amenity": "restaurant",
-    "check_date": "2026-11-17",
-    "check_date:currency:XBT": "2026-11-17",
+    "check_date": "2026-05-17",
+    "check_date:currency:XBT": "2026-05-17",
     "contact:facebook": "scoiattolocanazei",
     "contact:instagram": "scoiattolo_canazei",
     "contact:phone": "+39 0462 601799",
@@ -8745,6 +8714,24 @@
 },
 {
   "type": "node",
+  "id": 3318400861,
+  "lat": 46.0533723,
+  "lon": 11.1319896,
+  "tags": {
+    "addr:city": "Trento",
+    "addr:country": "IT",
+    "addr:housenumber": "33",
+    "addr:postcode": "38123",
+    "addr:street": "Via Padre Eusebio Chini",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Pizza Planet",
+    "opening_hours": "Mo-Fr 11:00-14:00, Mo-Su 17:00-22:00",
+    "phone": "+39 0461 390836"
+  }
+},
+{
+  "type": "node",
   "id": 3356952305,
   "lat": 46.3879595,
   "lon": 11.7872559,
@@ -8760,7 +8747,6 @@
   "lon": 10.8766934,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-09-16",
     "email": "info@aquaristorante.com",
     "indoor_seating": "yes",
     "name": "Aqua",
@@ -8893,32 +8879,12 @@
   "lon": 10.8406478,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-06-23",
     "indoor_seating": "yes",
     "name": "Nuovo 900",
     "outdoor_seating": "yes",
     "toilets:wheelchair": "yes",
     "wheelchair": "limited",
     "wheelchair:description": "Kleine Stufe vorm Eingang, die etwas schwieriger zu überwinden ist, weil vor der Tür ein Gefälle ist. Große Toilette vorhanden."
-  }
-},
-{
-  "type": "node",
-  "id": 3590582368,
-  "lat": 45.8017413,
-  "lon": 10.5353340,
-  "tags": {
-    "addr:city": "Baitoni",
-    "addr:housenumber": "3",
-    "addr:street": "Via Porto Camarelle",
-    "amenity": "restaurant",
-    "cuisine": "pizza;italian",
-    "email": "info@miralagolakeidro.it",
-    "ice_cream": "yes",
-    "name": "Miralago",
-    "outdoor_seating": "yes",
-    "phone": "+39 0465 898753",
-    "website": "https://www.miralagolakeidro.it/"
   }
 },
 {
@@ -8981,8 +8947,6 @@
   "lon": 11.2505319,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-08-21",
-    "cuisine": "regional",
     "name": "Osteria Via dell'uncino"
   }
 },
@@ -8992,13 +8956,8 @@
   "lat": 46.4202833,
   "lon": 11.6733784,
   "tags": {
-    "addr:housenumber": "1",
-    "addr:street": "Strada Rezia",
     "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "Pizzeria da Bonny",
-    "opening_hours": "Mo-Su 12:00-14:00, 18:15-22:00",
-    "phone": "3474176232"
+    "name": "Rezia"
   }
 },
 {
@@ -9025,9 +8984,7 @@
     "check_date": "2024-09-16",
     "cuisine": "chinese",
     "name": "Drago d'Oro",
-    "operator": "Hu Yong Ping & C.",
     "phone": "+39 0464 436612",
-    "ref:vatin": "IT01990961201",
     "smoking": "no",
     "takeaway": "yes"
   }
@@ -9246,7 +9203,6 @@
     "amenity": "restaurant",
     "cuisine": "italian",
     "name": "Lo Sfizio Caffè Pizzeria Bar",
-    "opening_hours": "Mo-Su 18:30-23:00",
     "outdoor_seating": "yes",
     "phone": "+39 0462 574757"
   }
@@ -9287,7 +9243,6 @@
     "addr:postcode": "38068",
     "addr:street": "Via Azzolini",
     "amenity": "restaurant",
-    "check_date": "2026-06-07",
     "cuisine": "pizza",
     "name": "Margherita",
     "wheelchair": "designated"
@@ -9565,9 +9520,7 @@
     "addr:postcode": "38024",
     "addr:street": "Via delle Acque Acidule",
     "amenity": "restaurant",
-    "indoor_seating": "yes",
     "name": "Magna Rimini",
-    "outdoor_seating": "yes",
     "phone": "+39 335 650 7935"
   }
 },
@@ -9814,6 +9767,19 @@
 },
 {
   "type": "node",
+  "id": 4199168349,
+  "lat": 45.9779266,
+  "lon": 11.0354908,
+  "tags": {
+    "amenity": "shelter",
+    "bin": "no",
+    "ele": "1552",
+    "operator": "Sezione cacciatori Villalagarina",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "node",
   "id": 4202838209,
   "lat": 46.0625200,
   "lon": 11.5155508,
@@ -9958,16 +9924,16 @@
 },
 {
   "type": "node",
-  "id": 4313423619,
-  "lat": 45.8858159,
-  "lon": 10.8409132,
+  "id": 4308975128,
+  "lat": 46.3745936,
+  "lon": 11.5706957,
   "tags": {
-    "addr:postcode": "38066",
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "indoor_seating": "yes",
-    "name": "l'Albero",
-    "outdoor_seating": "yes"
+    "amenity": "shelter",
+    "ele": "2306",
+    "name": "Bivacco Latemar Attilio Sieff",
+    "shelter_type": "basic_hut",
+    "wikidata": "Q3640570",
+    "wikipedia": "it:Bivacco Sieff"
   }
 },
 {
@@ -10009,13 +9975,10 @@
   "lat": 46.4216236,
   "lon": 11.6717039,
   "tags": {
-    "addr:housenumber": "2",
-    "addr:street": "Strada Daniel Zen",
     "amenity": "restaurant",
     "check_date": "2024-07-25",
     "internet_access": "wlan",
-    "name": "Ristorante Pizzeria Daniel Zen",
-    "phone": "0462764294"
+    "name": "Ristorante Pizzeria Daniel Zen"
   }
 },
 {
@@ -10049,12 +10012,9 @@
     "addr:postcode": "38067",
     "addr:street": "Via San Giovanni Nepomuceno",
     "amenity": "restaurant",
-    "contact:facebook": "100054470830516",
     "cuisine": "pizza",
     "name": "La Passeggiata - BOTTEGA della PIZZA",
-    "opening_hours": "Th-Tu 11:30-14:00, 18:00-22:00; We 18:00-22:00",
-    "phone": "+39 0464 508000",
-    "self_service": "no"
+    "phone": "+39 0464 508000"
   }
 },
 {
@@ -10128,11 +10088,8 @@
   "lon": 10.7846341,
   "tags": {
     "amenity": "restaurant",
-    "indoor_seating": "yes",
     "name": "Agriturismo Bontempelli",
-    "outdoor_seating": "yes",
-    "tourism": "guest_house",
-    "website": "https://agriturbontempelli.com/"
+    "tourism": "guest_house"
   }
 },
 {
@@ -10374,8 +10331,8 @@
 {
   "type": "node",
   "id": 4707362017,
-  "lat": 46.1412013,
-  "lon": 10.7732938,
+  "lat": 46.1413407,
+  "lon": 10.7733153,
   "tags": {
     "addr:postcode": "38086",
     "addr:street": "via dei giardini",
@@ -10547,7 +10504,6 @@
     "phone": "+39 389 659 6808",
     "takeaway": "yes",
     "website": "https://www.dogaliburgers.com/",
-    "website:menu": "https://www.dogaliburgers.com/menu",
     "wheelchair": "yes"
   }
 },
@@ -10573,6 +10529,16 @@
   "tags": {
     "amenity": "restaurant",
     "name": "Pizzeria Lanterna - Brew and Pub"
+  }
+},
+{
+  "type": "node",
+  "id": 4944766111,
+  "lat": 46.1633430,
+  "lon": 10.9387277,
+  "tags": {
+    "amenity": "shelter",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -10655,9 +10621,8 @@
     "addr:street": "Strada della Funivia",
     "addr:village": "Sardagna",
     "amenity": "restaurant",
-    "contact:email": "info@trentoalta.it",
     "contact:facebook": "https://www.facebook.com/TrentoAlta/",
-    "contact:mobile": "+39 375 6675420",
+    "contact:mobile": "+39 349 8723869",
     "contact:website": "http://www.trentoalta.it/",
     "indoor_seating": "yes",
     "name": "Trento Alta",
@@ -10783,6 +10748,19 @@
 },
 {
   "type": "node",
+  "id": 5083826693,
+  "lat": 46.0275545,
+  "lon": 11.1656365,
+  "tags": {
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/rifugiomaranza",
+    "contact:website": "https://www.rifugiomaranza.it/",
+    "cuisine": "regional",
+    "name": "Maranza"
+  }
+},
+{
+  "type": "node",
   "id": 5115929421,
   "lat": 45.8851749,
   "lon": 10.8393578,
@@ -10902,12 +10880,13 @@
     "addr:postcode": "38066",
     "addr:street": "Via San Nazzaro",
     "amenity": "restaurant",
-    "cuisine": "pizza;indian",
-    "name": "Ristorante & Pizzeria Rudy",
-    "opening_hours": "17:00-22:30; Tu off",
-    "phone": "+39 0464 552559",
+    "cuisine": "pizza",
+    "email": "info@pizzeriatopdigamma.it",
+    "name": "Top di gamma",
+    "opening_hours": "17:00-23:00",
+    "phone": "+39 0464 712116",
     "takeaway": "yes",
-    "website": "https://www.hotelrudy.com/it/p/ristorante-13",
+    "website": "http://www.pizzeriatopdigamma.it/",
     "wheelchair": "yes"
   }
 },
@@ -10942,6 +10921,19 @@
 },
 {
   "type": "node",
+  "id": 5302481518,
+  "lat": 46.0000071,
+  "lon": 10.4966788,
+  "tags": {
+    "access": "yes",
+    "amenity": "shelter",
+    "fireplace": "yes",
+    "name": "Malga Gelo Bivacco Invernale",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "node",
   "id": 5306526859,
   "lat": 45.9124687,
   "lon": 10.8756088,
@@ -10957,14 +10949,7 @@
     "name": "Bioessere",
     "opening_hours": "Mo-Su 08:15-17:30",
     "outdoor_seating": "yes",
-    "payment:bancomat": "yes",
-    "payment:cash": "yes",
-    "payment:maestro": "yes",
-    "payment:visa_debit": "yes",
-    "smoking": "outside",
     "takeaway": "yes",
-    "toilets": "yes",
-    "toilets:unisex": "no",
     "wheelchair": "yes"
   }
 },
@@ -11008,9 +10993,7 @@
   "lon": 10.8358557,
   "tags": {
     "amenity": "restaurant",
-    "cuisine": "pizza;regional",
     "name": "Bucaneve",
-    "outdoor_seating": "yes",
     "phone": "+39 0463 974263"
   }
 },
@@ -11268,8 +11251,7 @@
   "lon": 11.7006380,
   "tags": {
     "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "Val Udai"
+    "cuisine": "pizza"
   }
 },
 {
@@ -11358,12 +11340,10 @@
     "addr:city": "Avio",
     "addr:place": "Madonna della Neve",
     "addr:postcode": "38063",
-    "addr:street": "Localita Madonna della Neve, Avio (TN)",
     "amenity": "restaurant",
-    "cuisine": "breakfast;coffee_shop;local",
-    "internet_access": "wlan",
-    "name": "Albergo Ristorante Alpino \"Da Tullio\"",
-    "phone": "3476017349"
+    "cuisine": "regional",
+    "name": "Albergo Alpino",
+    "phone": "+39 0464 391569"
   }
 },
 {
@@ -11386,12 +11366,8 @@
   "lat": 46.4201298,
   "lon": 11.6736526,
   "tags": {
-    "addr:housenumber": "9",
-    "addr:street": "Strada de Piazedela",
     "amenity": "restaurant",
-    "internet_access": "wlan",
-    "name": "El Tobia",
-    "phone": "3756476589"
+    "name": "El Tobia"
   }
 },
 {
@@ -11421,11 +11397,8 @@
     "addr:postcode": "38069",
     "addr:street": "Via Giacomo Matteotti",
     "amenity": "restaurant",
-    "diet:vegan": "no",
-    "diet:vegetarian": "yes",
     "indoor_seating": "yes",
     "name": "Pizzeria Nuova Garda",
-    "opening_hours": "Mo-Th 11:00-15:00,19:00-24:00; Fr,Su 12:00-22:30; Sa off",
     "outdoor_seating": "yes",
     "takeaway": "yes"
   }
@@ -11488,7 +11461,7 @@
   "tags": {
     "addr:postcode": "38066",
     "amenity": "restaurant",
-    "check_date": "2026-06-25",
+    "check_date": "2024-07-25",
     "indoor_seating": "yes",
     "name": "Ristorante pizzeria Commercio",
     "outdoor_seating": "yes"
@@ -11502,7 +11475,7 @@
   "tags": {
     "addr:postcode": "38066",
     "amenity": "restaurant",
-    "check_date": "2026-06-25",
+    "check_date": "2024-07-25",
     "indoor_seating": "yes",
     "name": "Ristorante pizzeria Mediterraneo",
     "outdoor_seating": "yes"
@@ -11519,7 +11492,6 @@
     "addr:postcode": "38068",
     "addr:street": "Via del Garda",
     "amenity": "restaurant",
-    "check_date": "2026-06-07",
     "contact:mobile": "+39 334 7732773",
     "contact:phone": "+39 0464 435941",
     "contact:website": "https://www.suyoshi.it/",
@@ -11935,7 +11907,7 @@
   "lon": 11.0414851,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-11-15",
+    "check_date": "2024-11-02",
     "contact:facebook": "https://www.facebook.com/bellarovereto/",
     "contact:mobile": "+39 324 6836182",
     "contact:mobile2": "+39 334 5783551",
@@ -12226,7 +12198,6 @@
     "amenity": "restaurant",
     "brewery": "Peroni;Erdinger;Augustiner Bräu München;Grevensteiner;Kbirr;Curmi;Audace;Ambita",
     "changing_table": "yes",
-    "check_date": "2026-06-22",
     "cuisine": "italian_pizza",
     "diet:halal": "no",
     "diet:kosher": "no",
@@ -12305,6 +12276,21 @@
 },
 {
   "type": "node",
+  "id": 7015155900,
+  "lat": 46.1612321,
+  "lon": 10.8696384,
+  "tags": {
+    "amenity": "shelter",
+    "capacity": "4",
+    "description": "46°09′40.3″N, 10°52′10.7″E",
+    "name": "Bivacco Castiglioni",
+    "shelter_type": "basic_hut",
+    "source": "https://www.alpenvereinaktiv.com/de/biwak/bivacco-castiglioni/62010493/#dmdtab=oax-tab3",
+    "wikidata": "Q106255805"
+  }
+},
+{
+  "type": "node",
   "id": 7054924421,
   "lat": 45.9174562,
   "lon": 11.1869697,
@@ -12330,6 +12316,16 @@
   "tags": {
     "amenity": "restaurant",
     "cuisine": "coffee_shop"
+  }
+},
+{
+  "type": "node",
+  "id": 7112994525,
+  "lat": 45.8712862,
+  "lon": 11.0433356,
+  "tags": {
+    "amenity": "shelter",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -12377,8 +12373,7 @@
   "lon": 11.7496342,
   "tags": {
     "amenity": "restaurant",
-    "name": "Fienile Monte",
-    "website": "https://www.fienilemonte.it"
+    "name": "Fienile"
   }
 },
 {
@@ -12441,7 +12436,6 @@
     "takeaway": "yes",
     "takeaway:description": "Tutte le sere",
     "tourism": "guest_house",
-    "website:menu": "https://www.miramonti-brentonico.com/menu",
     "wheelchair": "no"
   }
 },
@@ -12512,6 +12506,17 @@
 },
 {
   "type": "node",
+  "id": 7818078744,
+  "lat": 46.3263208,
+  "lon": 11.0226379,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Da Luca"
+  }
+},
+{
+  "type": "node",
   "id": 7818079599,
   "lat": 46.3535903,
   "lon": 11.0437670,
@@ -12530,9 +12535,7 @@
     "addr:housenumber": "55",
     "addr:street": "Via Giacomo Matteotti",
     "amenity": "restaurant",
-    "indoor_seating": "yes",
-    "name": "Osti",
-    "outdoor_seating": "yes"
+    "name": "Osti"
   }
 },
 {
@@ -12623,7 +12626,6 @@
   "lon": 11.0349273,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-07-06",
     "name": "Castel Corona"
   }
 },
@@ -12656,7 +12658,7 @@
     "facebook": "https://www.facebook.com/PutipuPizzeria",
     "level": "0",
     "name": "Putipù",
-    "opening_hours": "Tu-Fr,Su 12:00-14:30,19:00-22:30; Sa 19:00-22:30; Mo off",
+    "opening_hours": "Tu-Fr, Su 12:00-14:30,19:00-22:30; Sa: 19:00-22:30; Mo off",
     "operator": "Gigante, Massimiliano",
     "phone": "+39 0464 715398",
     "ref:vatin": "IT02415750229",
@@ -12667,8 +12669,8 @@
 {
   "type": "node",
   "id": 8232536591,
-  "lat": 46.0666413,
-  "lon": 11.1178894,
+  "lat": 46.0666112,
+  "lon": 11.1178943,
   "tags": {
     "addr:city": "Trento",
     "addr:country": "IT",
@@ -12765,8 +12767,7 @@
     "name": "Europa",
     "outdoor_seating": "yes",
     "phone": "+39 0471 632275",
-    "website": "https://www.facebook.com/barristoranteeuropa",
-    "wheelchair": "yes"
+    "website": "https://www.facebook.com/barristoranteeuropa"
   }
 },
 {
@@ -12812,6 +12813,49 @@
   "tags": {
     "amenity": "restaurant",
     "name": "Chalet Fiat"
+  }
+},
+{
+  "type": "node",
+  "id": 8701286579,
+  "lat": 45.9622358,
+  "lon": 10.9116349,
+  "tags": {
+    "addr:city": "Dro",
+    "addr:housenumber": "6",
+    "addr:postcode": "38074",
+    "addr:street": "Via Torre",
+    "amenity": "restaurant",
+    "appointment": "required",
+    "booking": "yes",
+    "check_date": "2026-02-27",
+    "classes": "cooking",
+    "cuisine": "home_cooking",
+    "currency:DASH": "yes",
+    "currency:XBT": "yes",
+    "description": "Bed & Breakfast con centro olistico (yoga e massaggi Ayurveda), home restaurant e corsi di cucina. Servizi disponibili solo su prenotazione.",
+    "diet:gluten_free": "yes",
+    "diet:vegan": "yes",
+    "email": "info@untempoperte.it",
+    "guest_house": "bed_and_breakfast",
+    "healthcare": "massage",
+    "healthcare:speciality": "ayurveda",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "leisure": "fitness_station",
+    "name": "Un tempo per Te",
+    "opening_hours": "\"by appointment\"",
+    "payment:cash": "yes",
+    "payment:gold": "yes",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "yes",
+    "payment:silver": "yes",
+    "phone": "+39 333 364 9554",
+    "reservation": "only",
+    "sport": "yoga",
+    "tourism": "guest_house",
+    "website": "https://www.untempoperte.it"
   }
 },
 {
@@ -12913,12 +12957,12 @@
   "lon": 11.1212414,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-06-13",
+    "check_date": "2025-11-29",
     "contact:instagram": "https://www.instagram.com/blacksheep_raw",
     "diet:vegan": "only",
     "level": "0",
-    "name": "BlackSheep lab",
-    "opening_hours": "We-Fr 11:00-15:00, Sa 09:00-18:00, Fr 19:00-22:00",
+    "name": "BlackSheep",
+    "opening_hours": "We-Th 09:00-15:00; Fr 09:00-15:00,19:00-22:00; Sa 09:00-18:00; Su 11:30-15:00",
     "wheelchair": "limited"
   }
 },
@@ -13038,13 +13082,10 @@
     "addr:postcode": "38066",
     "addr:street": "Viale Nino Pernici",
     "amenity": "restaurant",
-    "check_date": "2026-06-20",
     "cuisine": "pizza",
-    "level": "0",
     "name": "Dolce Pizza",
     "opening_hours": "Mo-Sa 11:00-14:00,17:00-22:00; Su 17:00-22:00",
-    "phone": "+390464013724",
-    "self_service": "no"
+    "phone": "+390464013724"
   }
 },
 {
@@ -13110,7 +13151,7 @@
     "addr:postcode": "38074",
     "addr:street": "Località Matoni",
     "amenity": "restaurant",
-    "cuisine": "burger;pizza;steak_house",
+    "cuisine": "burger;pizza;steakhouse",
     "indoor_seating": "yes",
     "name": "Bella Vita (Ex Gigajoy e Jollyblue)",
     "outdoor_seating": "no"
@@ -13166,29 +13207,28 @@
   "lon": 10.9138168,
   "tags": {
     "addr:city": "Dro",
-    "addr:housenumber": "7a",
+    "addr:housenumber": "7",
     "addr:postcode": "38074",
     "addr:street": "Strada Statale Gardesana Occidentale",
+    "addr:unit": "A",
     "amenity": "restaurant",
-    "check_date": "2026-08-03",
-    "check_date:currency:XBT": "2026-08-03",
-    "contact:facebook": "RistoranteAlfio",
-    "contact:instagram": "ristorantealfio",
     "cuisine": "italian;pizza",
     "currency:XBT": "yes",
-    "description": "Bitcoin payments qualify for a 10% discount.",
+    "currency:XBT:discount": "10%",
     "email": "info@ristorantealfio.it",
     "full_name": "Bar-ristorante-pizzeria Alfio S.r.l.",
     "name": "Ristorante Alfio",
-    "opening_hours": "Mo-Su 12:00-14:30, 18:30-22:00",
+    "opening_hours": "10:00-14:30,18:00-22:30",
+    "opening_hours:bar": "11:00-14:30,18:00-22:30",
+    "opening_hours:kitchen": "12:00-14:30,19:00-22:30",
     "payment:lightning": "yes",
     "payment:lightning:operator": "bitcoinpos.it",
-    "payment:lightning_contactless": "no",
     "payment:onchain": "yes",
-    "phone": "+39 0464 504 208",
+    "phone": "+39 0464 543043;+39 0464 504 208",
     "ref:vatin": "IT01878420221",
     "reservation": "yes",
     "website": "https://www.ristorantealfio.it/",
+    "website:booking": "https://ristorantealfiopizzeriabar.plateform.app/",
     "website:menu": "https://www.alfio-labrace.it/menu/"
   }
 },
@@ -13325,7 +13365,6 @@
     "addr:postcode": "38010",
     "addr:street": "Via Santi Gervasio e Protasio",
     "amenity": "restaurant",
-    "check_date": "2026-07-13",
     "contact:facebook": "https://www.facebook.com/lafilandarelaxegourmet/",
     "contact:instagram": "https://www.instagram.com/_lafilanda_/",
     "contact:mail": "info@lafilandagourmet.com",
@@ -13444,24 +13483,6 @@
 },
 {
   "type": "node",
-  "id": 9431174994,
-  "lat": 46.0622023,
-  "lon": 11.1153287,
-  "tags": {
-    "addr:city": "Trento",
-    "addr:country": "IT",
-    "addr:housenumber": "3",
-    "addr:postcode": "38122",
-    "addr:street": "Viale Adriano Olivetti",
-    "amenity": "restaurant",
-    "contact:instagram": "https://www.instagram.com/dispensadolomiti/",
-    "cuisine": "local",
-    "name": "Dispensa Dolomiti",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
   "id": 9466639676,
   "lat": 45.9169563,
   "lon": 10.8810111,
@@ -13535,7 +13556,6 @@
     "diet:vegetarian": "yes",
     "name": "Acquaefarina",
     "opening_hours": "Tu-Sa 12:00-14:30,19:00-23:00; Su 19:00-23:00; Mo off",
-    "website": "https://www.acquaefarinatrento.com/#barbers",
     "wheelchair": "yes"
   }
 },
@@ -13953,7 +13973,6 @@
     "addr:postcode": "38066",
     "addr:street": "Via Montanara",
     "amenity": "restaurant",
-    "check_date": "2026-10-18",
     "indoor_seating": "yes",
     "name": "La Montanara",
     "outdoor_seating": "yes",
@@ -13971,7 +13990,6 @@
     "addr:postcode": "38066",
     "addr:street": "Via Montanara",
     "amenity": "restaurant",
-    "check_date": "2026-10-18",
     "indoor_seating": "yes",
     "name": "Osteria PaneSalame",
     "opening_hours": "Mo-Su 11:30-22:00",
@@ -13990,9 +14008,8 @@
     "addr:postcode": "38066",
     "addr:street": "Viale Rovereto",
     "amenity": "restaurant",
-    "changing_table": "no",
     "indoor_seating": "yes",
-    "name": "Capannina Pool Restaurant",
+    "name": "Capannina Pizza & Grill",
     "opening_hours": "Mo-Su 12:30-17:30",
     "outdoor_seating": "yes",
     "phone": "+39 0464 566600",
@@ -14209,7 +14226,7 @@
     "addr:city": "Vigo di Fassa",
     "addr:postcode": "38039",
     "amenity": "restaurant",
-    "contact:facebook": "https://www.facebook.com/100039533395380",
+    "contact:facebook": "https://m.facebook.com/100039533395380/",
     "contact:tripadvisor": "https://www.tripadvisor.it/Restaurant_Review-g668546-d1991146-Reviews-Baita_la_Zondra-Vigo_di_Fassa_San_Giovanni_di_Fassa_Province_of_Trento_Trentino_A.html",
     "cuisine": "italian",
     "email": "lazondra@tiscali.it",
@@ -14319,23 +14336,20 @@
   "tags": {
     "addr:city": "Rovereto",
     "addr:housenumber": "54",
-    "addr:postcode": "38068",
     "addr:street": "Corso Antonio Rosmini",
     "amenity": "restaurant",
-    "check_date": "2026-07-27",
+    "check_date:currency:XBT": "2024-06-19",
     "cuisine": "sushi",
-    "delivery": "yes",
-    "level": "0",
-    "name": "Azai Sushi e Poke",
-    "outdoor_seating": "no",
-    "payment:cash": "yes",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "phone": "+393927575982",
-    "smoking": "no",
-    "takeaway": "yes",
-    "toilets": "yes",
-    "wheelchair": "yes"
+    "currency:XBT": "no",
+    "currency:XBT:discount": "10%",
+    "currency:XBT:operator": "bitcoinpos.it",
+    "email": "rovereto.rainbowsushi20rv@gmail.com",
+    "name": "Rainbow Sushi 2.0",
+    "payment:lightning": "no",
+    "payment:onchain": "no",
+    "phone": "+390464666998",
+    "survey:date": "2024-03-21",
+    "website": "https://rovereto.rainbowsushibar.com/"
   }
 },
 {
@@ -14386,6 +14400,16 @@
 },
 {
   "type": "node",
+  "id": 10798039263,
+  "lat": 46.0715262,
+  "lon": 11.1248642,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Il Gusto"
+  }
+},
+{
+  "type": "node",
   "id": 10813258870,
   "lat": 46.1925265,
   "lon": 11.1615168,
@@ -14430,8 +14454,7 @@
   "lat": 46.4770020,
   "lon": 11.7741450,
   "tags": {
-    "amenity": "restaurant",
-    "name": "Ristorante Hotel Garni"
+    "amenity": "restaurant"
   }
 },
 {
@@ -14533,17 +14556,25 @@
 {
   "type": "node",
   "id": 11102621312,
-  "lat": 46.1706909,
-  "lon": 11.2204056,
+  "lat": 46.1709639,
+  "lon": 11.2202286,
   "tags": {
-    "addr:city": "Cembra",
-    "addr:housenumber": "25",
-    "addr:street": "Via San Carlo",
     "amenity": "restaurant",
-    "contact:phone": "+39 0461 682252",
-    "contact:website": "https://www.il-quadrifoglio.it",
-    "cuisine": "italian;regional;pizza",
     "name": "Il Quadrifoglio"
+  }
+},
+{
+  "type": "node",
+  "id": 11132224043,
+  "lat": 46.1370082,
+  "lon": 10.7271972,
+  "tags": {
+    "amenity": "shelter",
+    "name": "Malga Campostril",
+    "note": "identify which building and adjust accordingly!",
+    "ref:refuges.info": "5816",
+    "shelter_type": "basic_hut",
+    "source": "refuges.info"
   }
 },
 {
@@ -14553,15 +14584,7 @@
   "lon": 10.8491579,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-06-25",
-    "check_date:diet:vegan": "2026-06-25",
-    "check_date:diet:vegetarian": "2026-06-25",
-    "diet:vegan": "no",
-    "diet:vegetarian": "yes",
-    "indoor_seating": "yes",
-    "name": "Villino Beach",
-    "outdoor_seating": "yes",
-    "wheelchair": "yes"
+    "name": "Villino Beach"
   }
 },
 {
@@ -14571,7 +14594,6 @@
   "lon": 10.8423994,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-06-25",
     "indoor_seating": "yes",
     "name": "Le Magnolie",
     "outdoor_seating": "yes"
@@ -14612,7 +14634,6 @@
   "lat": 46.1642022,
   "lon": 10.5927936,
   "tags": {
-    "abandoned": "yes",
     "access": "yes",
     "amenity": "shelter",
     "building": "yes",
@@ -14753,33 +14774,8 @@
   "lat": 46.2833187,
   "lon": 11.5168966,
   "tags": {
-    "addr:city": "Tesero",
-    "addr:floor": "G",
-    "addr:housenumber": "2e",
-    "addr:place": "Località Lago",
-    "addr:postcode": "38038",
-    "addr:street": "Via Lago",
     "amenity": "restaurant",
-    "bar": "yes",
-    "changing_table": "yes",
-    "contact:facebook": "https://www.facebook.com/RistoranteLaMoa/",
-    "contact:instagram": "https://www.instagram.com/ristorante_la_moa",
-    "contact:phone": "+39 347 971 6896",
-    "contact:website": "https://www.ristorantelamoa.it/",
-    "cuisine": "italian;salad",
-    "highchair": "yes",
-    "level": "0",
-    "name": "La Moa",
-    "opening_hours": "08:00-22:00",
-    "operator": "Avisio Park S.A.S.",
-    "outdoor_seating": "yes",
-    "payment:bancomat": "yes",
-    "payment:cash": "yes",
-    "payment:contactless": "yes",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "ref:vatin": "IT01982170225",
-    "toilets": "yes"
+    "name": "La Moa"
   }
 },
 {
@@ -15172,12 +15168,10 @@
     "indoor_seating": "yes",
     "name": "Caprizza",
     "opening_hours:signed": "no",
-    "operator": "Restart Food S.r.l.s.",
     "outdoor_seating": "no",
     "panoramax": "d2fd5176-5eca-4ae5-b0b1-71ecbc031a37",
     "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "ref:vatin": "IT10938831210"
+    "payment:debit_cards": "yes"
   }
 },
 {
@@ -15357,15 +15351,8 @@
     "addr:postcode": "38066",
     "addr:street": "Viale Dante Alighieri",
     "amenity": "restaurant",
-    "check_date": "2026-06-25",
-    "check_date:diet:gluten_free": "2026-11-11",
     "cuisine": "italian",
-    "diet:gluten_free": "yes",
-    "indoor_seating": "yes",
-    "name": "RivaMia",
-    "outdoor_seating": "yes",
-    "source:diet:gluten_free": "survey",
-    "wheelchair": "no"
+    "name": "RivaMia"
   }
 },
 {
@@ -15434,7 +15421,7 @@
     "amenity": "restaurant",
     "mobile": "+39 347 8960232",
     "name": "Bar Trattoria Cescatti",
-    "opening_hours": "Mo-Fr 08:00-14:30,16:00-19:00; Sa 09:00-12:00; Su 08:00-12:30"
+    "opening_hours": "Mo-FR 08:00-14:30,16:00-19:00; Sa 09:00-12:00; Su 08:00-12:30"
   }
 },
 {
@@ -15475,8 +15462,8 @@
 {
   "type": "node",
   "id": 12189590458,
-  "lat": 46.1201071,
-  "lon": 10.7578611,
+  "lat": 46.1201371,
+  "lon": 10.7578840,
   "tags": {
     "amenity": "restaurant",
     "name": "Golf Rendena"
@@ -15628,7 +15615,7 @@
     "amenity": "restaurant",
     "cuisine": "d'asporto;italian",
     "name": "Macelleria Gastronomia Bonat di Luigi Valline",
-    "opening_hours": "08:00-12:00, 16:00-19:00",
+    "opening_hours": "08:00/12:00 16.00/19:00",
     "phone": "+39 0439 725292",
     "website": "https://www.macelleriabonat.com/"
   }
@@ -15651,9 +15638,7 @@
     "cuisine": "sushi;japanese",
     "diet:vegetarian": "yes",
     "name": "Kayi Sushi",
-    "opening_hours": "12:00-15:00 ,18:30-23:00",
-    "operator": "VETTA S.R.L.",
-    "ref:vatin": "IT04130490362"
+    "opening_hours": "12:00-15:00 ,18:30-23:00"
   }
 },
 {
@@ -15665,21 +15650,6 @@
     "amenity": "restaurant",
     "name": "Edy",
     "website": "https://www.facebook.com/ristopizzaedy/"
-  }
-},
-{
-  "type": "node",
-  "id": 12496229960,
-  "lat": 46.0532403,
-  "lon": 11.4536390,
-  "tags": {
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "Lievitiamo",
-    "opening_hours": "Mo-We,Fr,Sa 11:30-14:30,18:00-22:00; Su 18:00-22:00; Th off",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "wheelchair": "yes"
   }
 },
 {
@@ -15768,8 +15738,8 @@
 {
   "type": "node",
   "id": 12578429304,
-  "lat": 46.0402307,
-  "lon": 10.7475168,
+  "lat": 46.0405124,
+  "lon": 10.7478375,
   "tags": {
     "amenity": "restaurant",
     "cuisine": "sushi",
@@ -15865,6 +15835,17 @@
 },
 {
   "type": "node",
+  "id": 12738954989,
+  "lat": 46.3025516,
+  "lon": 11.6354330,
+  "tags": {
+    "amenity": "shelter",
+    "name": "Bait dele Fontane",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "node",
   "id": 12827982430,
   "lat": 46.0658667,
   "lon": 11.1197438,
@@ -15938,19 +15919,15 @@
 {
   "type": "node",
   "id": 12862101949,
-  "lat": 46.0849642,
-  "lon": 11.1134580,
+  "lat": 46.0849096,
+  "lon": 11.1135455,
   "tags": {
     "addr:city": "Trento",
     "addr:country": "IT",
-    "addr:housenumber": "94B",
+    "addr:housenumber": "94",
     "addr:postcode": "38121",
     "addr:street": "Via Ezio Maccani",
     "amenity": "restaurant",
-    "contact:email": "bruognologiuseppe58@gmail.com",
-    "contact:facebook": "https://www.facebook.com/profile.php?id=100072568324768",
-    "contact:phone": "+39 0461 1432326",
-    "contact:website": "https://pizzerianapoletanatrento.it/",
     "name": "Goodfellas"
   }
 },
@@ -16123,8 +16100,7 @@
   "lat": 46.0300599,
   "lon": 10.9244843,
   "tags": {
-    "tourism": "wilderness_hut",
-    "website": "https://www.sat.tn.it/rifugio-don-zio-pisoni-al-monte-casale/"
+    "tourism": "wilderness_hut"
   }
 },
 {
@@ -16301,6 +16277,18 @@
 },
 {
   "type": "node",
+  "id": 13159428231,
+  "lat": 46.0714793,
+  "lon": 11.1248664,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "mexican",
+    "diet:vegetarian": "yes",
+    "name": "Para Todos"
+  }
+},
+{
+  "type": "node",
   "id": 13160547380,
   "lat": 46.0666002,
   "lon": 11.5234948,
@@ -16342,8 +16330,6 @@
   "lon": 10.8751693,
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-07-04",
-    "cuisine": "pizza",
     "name": "Locanda Elisa"
   }
 },
@@ -16447,10 +16433,26 @@
     "addr:postcode": "38122",
     "addr:street": "Piazza Santa Maria Maggiore",
     "amenity": "restaurant",
-    "check_date": "2026-08-25",
-    "check_date:opening_hours": "2026-08-25",
-    "name": "L'è Bon",
-    "opening_hours": "We-Su 12:00-14:00,19:00-21:30"
+    "check_date": "2025-11-28",
+    "name": "L'è Bon"
+  }
+},
+{
+  "type": "node",
+  "id": 13352898314,
+  "lat": 46.0752837,
+  "lon": 11.1378391,
+  "tags": {
+    "addr:country": "IT",
+    "addr:housenumber": "36",
+    "addr:postcode": "38121",
+    "addr:street": "Via San Vito",
+    "amenity": "restaurant",
+    "description": "Un ambiente familiare sulle pendici della collina di Cognola",
+    "name": "Ristorante Pizzeria 4 Stagioni",
+    "opening_hours": "Tu-Su 12:00-14:00, 18:30-23:00",
+    "phone": "+390461987031",
+    "website": "https://www.quattrostagionisrl.it/"
   }
 },
 {
@@ -16595,8 +16597,7 @@
   "tags": {
     "amenity": "restaurant",
     "cuisine": "italian_pizza",
-    "name": "La Telia",
-    "outdoor_seating": "yes"
+    "name": "La Telia"
   }
 },
 {
@@ -16673,6 +16674,17 @@
 },
 {
   "type": "node",
+  "id": 13691760515,
+  "lat": 46.0030108,
+  "lon": 11.2822651,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Spaghetti Club",
+    "phone": "+390461701494"
+  }
+},
+{
+  "type": "node",
   "id": 13700954235,
   "lat": 45.9969081,
   "lon": 10.8978707,
@@ -16680,19 +16692,13 @@
     "addr:city": "Comano Terme",
     "addr:postcode": "38077",
     "addr:street": "Strada forestale Naone",
-    "description": "Esercizio rurale, servizio bar e pranzo, cene su prenotazione, 4 camere",
     "ele": "1350",
-    "email": "info@chaletbrento.it",
     "internet_access": "wlan",
     "internet_access:fee": "customers",
-    "loc_name": "Malga dei Bepini",
     "name": "Chalet Brento",
-    "opening_hours": "6.00 - 20.00 tutti i giorni, cena su prenotazione",
     "operator": "Ilaria Osti",
     "phone": "+39 328 767 6120",
-    "reservation": "recommended",
-    "tourism": "alpine_hut",
-    "website": "https://chaletbrento.it/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -16722,16 +16728,16 @@
 },
 {
   "type": "node",
-  "id": 13830932697,
-  "lat": 46.0591115,
-  "lon": 10.9782906,
+  "id": 13817971501,
+  "lat": 46.0715404,
+  "lon": 11.1248683,
   "tags": {
+    "addr:housenumber": "22",
+    "addr:postcode": "38122",
+    "addr:street": "Via del Suffragio",
     "amenity": "restaurant",
-    "cuisine": "pizza;italian;regional",
-    "email": "allastretta@gmail.com",
-    "name": "Alla Stretta",
-    "phone": "+39 0461 340157",
-    "website": "https://www.ristoranteallastretta.it/"
+    "cuisine": "pizza",
+    "name": "Il Gisto Pizza&Drinks"
   }
 },
 {
@@ -16780,506 +16786,11 @@
     "addr:postcode": "38122",
     "addr:street": "Via Rodolfo Belenzani",
     "amenity": "restaurant",
-    "check_date": "2026-06-13",
     "contact:facebook": "blacksheepraw",
     "contact:instagram": "blacksheep_raw",
     "diet:vegan": "yes",
-    "name": "Black sheep bistrot",
-    "opening_hours": "We-Fr 11:00-15:00, Sa 09:00-18:00, Fr 19:00-22:00",
+    "name": "Black sheep raw",
     "phone": "+393517374943"
-  }
-},
-{
-  "type": "node",
-  "id": 13900178015,
-  "lat": 45.9980654,
-  "lon": 10.9542695,
-  "tags": {
-    "addr:city": "Cavedine",
-    "addr:housenumber": "39",
-    "addr:postcode": "38073",
-    "addr:street": "Via Lungo Lago",
-    "amenity": "restaurant",
-    "changing_table": "yes",
-    "contact:phone": "+39 0461 1431314",
-    "cuisine": "local;fish;italian;pizza",
-    "indoor_seating": "yes",
-    "internet_access": "wlan",
-    "name": "Osteria da Gio",
-    "opening_hours": "Sa-Su 11:30-14:00",
-    "outdoor_seating": "yes",
-    "toilets": "yes",
-    "wheelchair": "designated"
-  }
-},
-{
-  "type": "node",
-  "id": 13904025540,
-  "lat": 46.4205949,
-  "lon": 11.7076286,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Ristorante Pizzeria Vidor"
-  }
-},
-{
-  "type": "node",
-  "id": 13905958453,
-  "lat": 45.9829875,
-  "lon": 10.9220858,
-  "tags": {
-    "addr:city": "Dro",
-    "addr:country": "IT",
-    "addr:housenumber": "1",
-    "addr:postcode": "38074",
-    "addr:street": "Località Lago Bagattoli",
-    "amenity": "restaurant",
-    "email": "info@oasilagobagatol.it",
-    "name": "Oasi Lago Bagattoli 2.0",
-    "phone": "+39 340 3914677",
-    "website": "http://www.oasilagobagatol.it/"
-  }
-},
-{
-  "type": "node",
-  "id": 13918490536,
-  "lat": 45.9654936,
-  "lon": 10.9737769,
-  "tags": {
-    "addr:city": "Cavedine",
-    "addr:housenumber": "1",
-    "addr:postcode": "38073",
-    "addr:street": "Via Zurlon",
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "Pizzeria Ristorante Genzianella",
-    "phone": "+39 0461 566084"
-  }
-},
-{
-  "type": "node",
-  "id": 13923187921,
-  "lat": 46.3298791,
-  "lon": 11.0245295,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Taverna dell'orso"
-  }
-},
-{
-  "type": "node",
-  "id": 13929029909,
-  "lat": 45.8833902,
-  "lon": 11.0343520,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Chandi"
-  }
-},
-{
-  "type": "node",
-  "id": 13948729820,
-  "lat": 46.0509278,
-  "lon": 11.2223902,
-  "tags": {
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "Pizzeria Terra Rossa"
-  }
-},
-{
-  "type": "node",
-  "id": 13952712901,
-  "lat": 46.0569198,
-  "lon": 11.1281125,
-  "tags": {
-    "addr:housenumber": "42",
-    "addr:postcode": "38123",
-    "addr:street": "Viale Verona",
-    "amenity": "restaurant",
-    "check_date": "2026-06-19",
-    "check_date:opening_hours": "2026-06-19",
-    "cuisine": "chinese",
-    "name": "China gusto",
-    "opening_hours": "Mo-Su 12:30-14:30, 18:00-22:30"
-  }
-},
-{
-  "type": "node",
-  "id": 13964122112,
-  "lat": 45.8858255,
-  "lon": 10.8408102,
-  "tags": {
-    "amenity": "restaurant",
-    "check_date:diet:gluten_free": "2026-11-11",
-    "cuisine": "seafood",
-    "diet:gluten_free": "only",
-    "indoor_seating": "yes",
-    "name": "Maria",
-    "outdoor_seating": "yes",
-    "source:diet:gluten_free": "survey",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 13964126353,
-  "lat": 45.8861606,
-  "lon": 10.8406873,
-  "tags": {
-    "amenity": "restaurant",
-    "cuisine": "italian",
-    "indoor_seating": "yes",
-    "name": "Riva Mia",
-    "outdoor_seating": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 13967242887,
-  "lat": 45.8830894,
-  "lon": 10.8537029,
-  "tags": {
-    "amenity": "restaurant",
-    "indoor_seating": "yes",
-    "level": "1",
-    "name": "Machapoke",
-    "outdoor_seating": "no",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 13995932646,
-  "lat": 45.8896337,
-  "lon": 11.0433225,
-  "tags": {
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "Volta"
-  }
-},
-{
-  "type": "node",
-  "id": 14080846547,
-  "lat": 45.9240126,
-  "lon": 11.3180832,
-  "tags": {
-    "addr:city": "Luserna",
-    "addr:country": "IT",
-    "addr:housenumber": "43",
-    "addr:postcode": "38040",
-    "addr:street": "via Tezze",
-    "amenity": "restaurant",
-    "contact:email": "posta@amapama.it",
-    "contact:instagram": "https://www.instagram.com/lusernarhof_amapama/",
-    "contact:mobile": "+39 347 182 4006",
-    "contact:website": "https://www.lusernarhof.it/",
-    "name": "Lusernarhof - Amapama",
-    "operator": "Zuccolo Dolores",
-    "ref:vatin": "IT01738100229"
-  }
-},
-{
-  "type": "node",
-  "id": 14096865737,
-  "lat": 46.1753071,
-  "lon": 11.2225771,
-  "tags": {
-    "amenity": "restaurant",
-    "cuisine": "italian;regional;pizza;indian",
-    "name": "Ristorante San Rocco"
-  }
-},
-{
-  "type": "node",
-  "id": 14113446280,
-  "lat": 45.9377116,
-  "lon": 11.2555010,
-  "tags": {
-    "amenity": "restaurant",
-    "check_date": "2026-08-21",
-    "name": "901"
-  }
-},
-{
-  "type": "node",
-  "id": 14119918741,
-  "lat": 46.0469031,
-  "lon": 10.9519207,
-  "tags": {
-    "amenity": "restaurant"
-  }
-},
-{
-  "type": "node",
-  "id": 14128693701,
-  "lat": 46.3764828,
-  "lon": 11.6609829,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Ostaria Tyrol"
-  }
-},
-{
-  "type": "node",
-  "id": 14143930831,
-  "lat": 45.9662226,
-  "lon": 10.8116365,
-  "tags": {
-    "addr:city": "Fiavé",
-    "addr:country": "IT",
-    "addr:housenumber": "6",
-    "addr:place": "Ballino",
-    "addr:postcode": "38057",
-    "addr:street": "Frazione Ballino",
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "email": "info@tirolinbalin.it",
-    "name": "Pizzeria Ristorante da Lucio",
-    "opening_hours": "We-Mo 12:00-14:00, 17:00-22:00",
-    "phone": "+39 0465 735238",
-    "short_name": "Lucio",
-    "website": "https://www.tirolinbalin.it/"
-  }
-},
-{
-  "type": "node",
-  "id": 14143930833,
-  "lat": 45.9669414,
-  "lon": 10.8111092,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "La Ruzza Bike Grill",
-    "website": "https://www.tirolinbalin.it"
-  }
-},
-{
-  "type": "node",
-  "id": 14159060598,
-  "lat": 46.1770109,
-  "lon": 11.8289084,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Ritratti e sapori"
-  }
-},
-{
-  "type": "node",
-  "id": 14159262861,
-  "lat": 46.1897260,
-  "lon": 11.8291738,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Osteria Pan e vin"
-  }
-},
-{
-  "type": "node",
-  "id": 14173113796,
-  "lat": 46.3378388,
-  "lon": 10.6660175,
-  "tags": {
-    "amenity": "restaurant"
-  }
-},
-{
-  "type": "node",
-  "id": 14221725662,
-  "lat": 45.7421182,
-  "lon": 10.9195655,
-  "tags": {
-    "addr:city": "Avio",
-    "addr:housenumber": "11",
-    "addr:street": "Via Valle dei Molini",
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "mobile": "+39 351 5542747",
-    "name": "Pizzeria Al Mulino",
-    "opening_hours": "Tu-Fr 17:00-23:00; Sa-Su 12:00-14:00, 17:00-23:00",
-    "outdoor_seating": "no",
-    "wheelchair": "yes"
-  }
-},
-{
-  "type": "node",
-  "id": 14273724211,
-  "lat": 46.1400120,
-  "lon": 11.2523717,
-  "tags": {
-    "addr:housenumber": "43",
-    "addr:street": "Via Miralago",
-    "amenity": "restaurant",
-    "name": "Ristorante el Filò",
-    "phone": "0461 553156",
-    "website": "https://www.elfilo.it/"
-  }
-},
-{
-  "type": "node",
-  "id": 14279398301,
-  "lat": 46.0983330,
-  "lon": 11.0586568,
-  "tags": {
-    "addr:housenumber": "12",
-    "addr:postcode": "38096",
-    "addr:street": "Via al Lago di Terlago",
-    "amenity": "restaurant",
-    "cuisine": "italian;italian_pizza",
-    "email": "ristorantepizzerialilla.terlago@gmail.com",
-    "name": "Ristorante Pizzeria Lilla",
-    "phone": "+393297181578",
-    "website": "https://www.ristorantepizzerialilla.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 14281257064,
-  "lat": 46.1580853,
-  "lon": 10.7645319,
-  "tags": {
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "Pizzeria all'Angolo"
-  }
-},
-{
-  "type": "node",
-  "id": 14292915791,
-  "lat": 45.8878697,
-  "lon": 10.7308244,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Dalla Fattoria"
-  }
-},
-{
-  "type": "node",
-  "id": 14306794234,
-  "lat": 46.0998257,
-  "lon": 10.7368782,
-  "tags": {
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "La Grosta"
-  }
-},
-{
-  "type": "node",
-  "id": 14321528240,
-  "lat": 45.9283400,
-  "lon": 11.0934897,
-  "tags": {
-    "addr:city": "Calliano",
-    "addr:housenumber": "6",
-    "addr:postcode": "38060",
-    "addr:street": "via Brennero",
-    "amenity": "restaurant",
-    "building": "yes",
-    "contact:mobile": "+39 375 745 6420",
-    "cuisine": "pizza;italian",
-    "indoor_seating": "yes",
-    "name": "Dovial",
-    "operator": "Chesini Kallanxhi Altin",
-    "outdoor_seating": "yes",
-    "ref:vatin": "IT02533180226"
-  }
-},
-{
-  "type": "node",
-  "id": 14321639509,
-  "lat": 46.1508926,
-  "lon": 10.7675062,
-  "tags": {
-    "amenity": "restaurant",
-    "name": "Mildas"
-  }
-},
-{
-  "type": "node",
-  "id": 14336078128,
-  "lat": 46.1733529,
-  "lon": 11.8271776,
-  "tags": {
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "A soleder"
-  }
-},
-{
-  "type": "node",
-  "id": 14338247556,
-  "lat": 46.1129887,
-  "lon": 11.5612295,
-  "tags": {
-    "access": "yes",
-    "bin": "no",
-    "capacity": "4",
-    "capacity:bed": "4",
-    "check_date": "2026-10-31",
-    "cooking": "yes",
-    "fee": "no",
-    "fireplace": "yes",
-    "lit": "no",
-    "locked": "no",
-    "mattress": "yes",
-    "note": "Bivacco situato in una stanza della malga, infissi e tetto recenti",
-    "operator": "Comune di Bienno",
-    "power_supply": "no",
-    "reservation": "no",
-    "toilets": "no",
-    "tourism": "wilderness_hut"
-  }
-},
-{
-  "type": "node",
-  "id": 14341718039,
-  "lat": 46.0532230,
-  "lon": 11.1327266,
-  "tags": {
-    "addr:housenumber": "2/3",
-    "addr:street": "Via padre Eusebio Chini",
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "Pizza Planet",
-    "opening_hours": "Mo-Fr 11:00-14:00; Mo-Su 17:00-22:00",
-    "phone": "+39 3246925384"
-  }
-},
-{
-  "type": "node",
-  "id": 14342134827,
-  "lat": 46.1441142,
-  "lon": 11.1943720,
-  "tags": {
-    "addr:city": "Albiano",
-    "addr:country": "IT",
-    "addr:postcode": "38041",
-    "addr:street": "Piazza Alcide Degasperi",
-    "amenity": "restaurant",
-    "bar": "yes",
-    "contact:email": "info@borgoanticoalbiano.it",
-    "contact:instagram": "https://www.instagram.com/borgoanticoalbiano",
-    "contact:phone": "+39 0461 047252",
-    "contact:website": "https://borgoanticoalbiano.it/",
-    "contact:whatsapp": "+39 345 914 2981",
-    "cuisine": "regional;pizza",
-    "name": "Hotel Borgo Antico",
-    "operator": "F.lli Pellegrini S.N.C.",
-    "ref:vatin": "IT02757800228",
-    "stars": "3",
-    "tourism": "hostel"
-  }
-},
-{
-  "type": "node",
-  "id": 14345451387,
-  "lat": 46.1696167,
-  "lon": 10.7624098,
-  "tags": {
-    "amenity": "restaurant",
-    "cuisine": "pizza",
-    "name": "La Grosta"
   }
 },
 {
@@ -17319,6 +16830,25 @@
     "tourism": "attraction",
     "wikidata": "Q1048609",
     "wikipedia": "it:Castel Pergine"
+  }
+},
+{
+  "type": "way",
+  "id": 29179675,
+  "center": {
+    "lat": 46.0679630,
+    "lon": 11.1842844
+  },
+  "tags": {
+    "addr:city": "Trento",
+    "addr:country": "IT",
+    "addr:housenumber": "19",
+    "addr:postcode": "38123",
+    "addr:street": "Località Passo Cimirlo",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Zimirlo Biergarten",
+    "wheelchair": "yes"
   }
 },
 {
@@ -17408,6 +16938,19 @@
     "building": "yes",
     "cuisine": "regional",
     "name": "Malga Panciana"
+  }
+},
+{
+  "type": "way",
+  "id": 34960158,
+  "center": {
+    "lat": 46.0075171,
+    "lon": 11.0253524
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -17630,6 +17173,7 @@
     "ele": "1820",
     "name": "Rifugio Cacciatore",
     "tourism": "alpine_hut",
+    "website": "http://www.rifugiocacciatore.com",
     "wikidata": "Q126179539"
   }
 },
@@ -17651,9 +17195,6 @@
     "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0465 734138",
-    "ref": "921800118",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.rifugioagostini.com/",
     "wikidata": "Q937299",
@@ -17678,10 +17219,7 @@
     "name:de": "Brentei-Hütte",
     "operator": "Club Alpino Italiano",
     "operator:type": "private_non_profit",
-    "ref": "921600804",
     "shower": "yes",
-    "source": "survey:CAI",
-    "source:ref": "9216008",
     "tourism": "alpine_hut",
     "website": "https://www.rifugiobrentei.it",
     "wikidata": "Q974667",
@@ -17725,11 +17263,8 @@
   },
   "tags": {
     "building": "yes",
-    "capacity": "6",
     "ele": "1856",
-    "fee": "no",
     "name": "Malga Termoncello",
-    "power_supply": "yes",
     "tourism": "wilderness_hut",
     "wikidata": "Q125400239",
     "wikimedia_commons": "File:Termoncello 2.jpg"
@@ -17744,9 +17279,7 @@
   },
   "tags": {
     "building": "yes",
-    "name": "Rifugio Viote",
-    "tourism": "alpine_hut",
-    "website": "https://rifugioviote.com/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -17786,8 +17319,6 @@
     "contact:website": "http://www.hotelalpian.com/",
     "ele": "878",
     "name": "Hotel al Pian Bar Restaurant Pizzeria",
-    "operator": "Martinelli Michele & C. Sas",
-    "ref:vatin": "IT02005120221",
     "smoking": "no",
     "stars": "3",
     "tourism": "hotel",
@@ -17878,9 +17409,6 @@
     "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0471 847303",
-    "ref": "921800106",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.rifugioboe.it/",
     "wikidata": "Q3935426",
@@ -17903,7 +17431,6 @@
     "name:de": "Pordoihütte",
     "name:it": "Rifugio Forcella Pordoi",
     "tourism": "alpine_hut",
-    "website": "https://www.rifugioforcellapordoi.com/",
     "wikidata": "Q64577853"
   }
 },
@@ -18099,20 +17626,43 @@
 },
 {
   "type": "way",
+  "id": 56096108,
+  "center": {
+    "lat": 45.7842637,
+    "lon": 11.1857210
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "shelter",
+    "building": "yes",
+    "capacity": "7",
+    "description": "7 posti su due piani",
+    "drinking_water": "no",
+    "ele": "1940",
+    "name": "Bivacco Marzotto-Sacchi",
+    "opening_hours": "Nov 01 - May 31",
+    "operator": "Club Alpino Italiano sezione Schio",
+    "reservation": "no",
+    "shelter_type": "basic_hut",
+    "source": "Regione_del_Veneto_LR28_16.7.1976_Formazione_CTR_auth_39164-5700-1100_23.01.2009",
+    "toilets": "no",
+    "wikidata": "Q3640560",
+    "wikipedia": "it:Bivacco Marzotto-Sacchi"
+  }
+},
+{
+  "type": "way",
   "id": 58425582,
   "center": {
     "lat": 46.4310219,
     "lon": 11.6885554
   },
   "tags": {
-    "addr:housenumber": "20",
-    "addr:street": "Piaza del Malghèr",
     "amenity": "restaurant",
     "building": "yes",
     "cuisine": "italian;pizza;regional",
     "name": "Ristorante Pizzeria Le Giare",
-    "opening_hours": "Mo-Su 12:00-14:00, 18:30-00:00",
-    "phone": "0462764696",
+    "opening_hours": "Mo-Su,PH 12:00-14:00,18:00-22:00",
     "website": "https://www.legiare.net/"
   }
 },
@@ -18142,12 +17692,9 @@
     "building": "yes",
     "capacity": "9",
     "ele": "1435",
-    "name": "Rifugio Fos-Ce",
+    "name": "Rifugio Fos-ce",
     "operator": "SAT - Sezione di Brentonico",
     "phone": "+39 0464 391450",
-    "ref": "921800158",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.satbrentonico.com/sezione-1/rifugio-fos-ce/",
     "winter_room": "yes"
@@ -18240,7 +17787,6 @@
     "phone": "+39 0464 462282",
     "source": "PCN ortofoto_colore 2006 - autorizzazione 10687/TRI",
     "website": "https://www.locandadalbarba.it/",
-    "website:menu": "https://www.locandadalbarba.it/menu/",
     "wheelchair": "yes"
   }
 },
@@ -18341,6 +17887,21 @@
     "cuisine": "pizza",
     "name": "Baita Al Parco",
     "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 59278202,
+  "center": {
+    "lat": 45.9094813,
+    "lon": 10.5374305
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "fireplace": "yes",
+    "name": "Casine de Pere",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -18594,8 +18155,7 @@
     "elevation": "1335 m slm",
     "name": "Rifugio Vederna",
     "operator": "privato",
-    "tourism": "alpine_hut",
-    "website": "https://www.rifugiovederna.com/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -18658,6 +18218,21 @@
 },
 {
   "type": "way",
+  "id": 60133606,
+  "center": {
+    "lat": 45.9793207,
+    "lon": 10.7348855
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "ele": "1387",
+    "name": "Malga Gavardina",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
   "id": 60134014,
   "center": {
     "lat": 45.9492169,
@@ -18707,13 +18282,31 @@
     "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0464 867130",
-    "ref": "921800134",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "wikidata": "Q28952977",
     "wikipedia": "it:Rifugio Damiano Chiesa",
     "winter_room": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 60537891,
+  "center": {
+    "lat": 45.9829692,
+    "lon": 10.9220676
+  },
+  "tags": {
+    "addr:city": "Dro",
+    "addr:country": "IT",
+    "addr:housenumber": "1",
+    "addr:postcode": "38074",
+    "addr:street": "Località Lago Bagattoli",
+    "amenity": "restaurant",
+    "building": "yes",
+    "email": "info@oasilagobagatol.it",
+    "name": "Oasi Lago Bagattoli 2.0",
+    "phone": "+39 340 3914677",
+    "website": "http://www.oasilagobagatol.it/"
   }
 },
 {
@@ -18783,7 +18376,7 @@
   "tags": {
     "building": "yes",
     "capacity": "30",
-    "contact:facebook": "https://www.facebook.com/profile.php?id=100090098801374",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=100090098801374&locale=it_IT",
     "contact:mobile": "+39 3663000522",
     "ele": "1600",
     "email": "rif.pernici@gmail.com",
@@ -18794,10 +18387,7 @@
     "payment:cash": "yes",
     "payment:contactless": "yes",
     "payment:credit_cards": "yes",
-    "ref": "921800154",
     "reservation": "yes",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "winter_room": "yes"
   }
@@ -18913,6 +18503,31 @@
 },
 {
   "type": "way",
+  "id": 61672116,
+  "center": {
+    "lat": 45.9662661,
+    "lon": 10.8115172
+  },
+  "tags": {
+    "addr:city": "Fiavé",
+    "addr:country": "IT",
+    "addr:housenumber": "6",
+    "addr:place": "Ballino",
+    "addr:postcode": "38057",
+    "addr:street": "Frazione Ballino",
+    "amenity": "restaurant",
+    "building": "commercial",
+    "cuisine": "pizza",
+    "email": "info@tirolinbalin.it",
+    "name": "Pizzeria Ristorante da Lucio",
+    "opening_hours": "We-Mo 12:00-14:00, 17:00-22:00",
+    "phone": "+39 0465 735238",
+    "short_name": "Lucio",
+    "website": "https://www.tirolinbalin.it/"
+  }
+},
+{
+  "type": "way",
   "id": 61672117,
   "center": {
     "lat": 45.9645296,
@@ -18953,8 +18568,8 @@
   "type": "way",
   "id": 61925531,
   "center": {
-    "lat": 46.2603012,
-    "lon": 10.9439894
+    "lat": 46.2602284,
+    "lon": 10.9440256
   },
   "tags": {
     "addr:city": "Ville D'Anaunia",
@@ -19002,7 +18617,6 @@
     "lon": 10.8386438
   },
   "tags": {
-    "addr:city": "Tenno",
     "addr:postcode": "38060",
     "building": "yes",
     "capacity": "18",
@@ -19036,9 +18650,6 @@
     "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0461 948080",
-    "ref": "921800115",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "http://www.carealto.it/",
     "wikidata": "Q3935438",
@@ -19075,26 +18686,6 @@
     "building": "yes",
     "cuisine": "italian;regional",
     "name": "Cà Briosi"
-  }
-},
-{
-  "type": "way",
-  "id": 62283414,
-  "center": {
-    "lat": 45.9155692,
-    "lon": 10.8468128
-  },
-  "tags": {
-    "addr:city": "Tenno",
-    "addr:postcode": "38060",
-    "addr:street": "Località Teggiole",
-    "amenity": "restaurant",
-    "building": "yes",
-    "cuisine": "italian",
-    "diet:local": "yes",
-    "name": "Snack Bar Panorama",
-    "opening_hours": "saisonal wechselnd",
-    "outdoor_seating": "yes"
   }
 },
 {
@@ -19184,8 +18775,7 @@
     "building": "yes",
     "ele": "2387",
     "name": "Rifugio Des Alpes",
-    "tourism": "alpine_hut",
-    "website": "https://www.rifugiodesalpes.it/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -19226,13 +18816,9 @@
     "lon": 11.6801606
   },
   "tags": {
-    "addr:housenumber": "18",
-    "addr:street": "Strada de Pra dal Monech",
     "amenity": "restaurant",
     "building": "yes",
-    "name": "Osteria da Carpano",
-    "opening_hours": "Mo-Su 08:00-23:00",
-    "phone": "0462888036"
+    "name": "Osteria da Carpano"
   }
 },
 {
@@ -19302,9 +18888,6 @@
     "name": "Rifugio Cima d'Asta Ottone Brentari",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0461 594100;+39 340 3262094",
-    "ref": "921800114",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "toilets": "yes",
     "tourism": "alpine_hut",
     "website": "https://www.rifugio-cimadasta.it",
@@ -19406,8 +18989,7 @@
     "payment:bancomat": "yes",
     "phone": "+39 0464 425 537",
     "source": "PCN ortofoto_colore 2006 - autorizzazione 10687/TRI",
-    "website": "https://www.singhrestaurant.it",
-    "website:menu": "https://www.singhrestaurant.it/menu"
+    "website": "https://www.singhrestaurant.it"
   }
 },
 {
@@ -19437,7 +19019,6 @@
     "addr:street": "Via Benacense",
     "amenity": "restaurant",
     "building": "yes",
-    "check_date": "2026-06-12",
     "cuisine": "italian",
     "name": "Pizzeria Celeste",
     "source": "PCN ortofoto_colore 2006 - autorizzazione 10687/TRI",
@@ -19552,8 +19133,7 @@
     "building": "yes",
     "name": "Monti Pallidi",
     "source": "PCN ortofoto_colore 2006 - autorizzazione 10687/TRI",
-    "tourism": "alpine_hut",
-    "website": "https://montipallidi.it/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -19578,6 +19158,21 @@
     "source": "PCN ortofoto_colore 2006 - autorizzazione 10687/TRI",
     "tourism": "alpine_hut",
     "website": "https://www.rifugiocarlovalentini.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 69623842,
+  "center": {
+    "lat": 45.7754931,
+    "lon": 10.9390718
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "name": "Malga Susine",
+    "source": "PCN ortofoto_colore 2006 - autorizzazione 10687/TRI"
   }
 },
 {
@@ -19712,7 +19307,8 @@
     "email": "sat.lagorai@libero.it",
     "name": "Hotel SAT Lagorai",
     "phone": "+39 333 652 8048",
-    "tourism": "alpine_hut"
+    "tourism": "alpine_hut",
+    "website": "https://www.satlagorai.it/"
   }
 },
 {
@@ -20113,7 +19709,6 @@
     "addr:street": "Via Sarca Vecchio",
     "amenity": "restaurant",
     "building": "retail",
-    "check_date": "2026-07-12",
     "indoor_seating": "yes",
     "name": "Surfer's Grill",
     "opening_hours": "Mo-Su,PH 11:30-15:00,18:00-01:00",
@@ -20132,11 +19727,8 @@
     "addr:street": "Via del Sarca Vecchio",
     "amenity": "restaurant",
     "building": "yes",
-    "diet:vegan": "no",
-    "diet:vegetarian": "yes",
     "indoor_seating": "yes",
     "name": "Villa Cian",
-    "opening_hours": "Mo-Su 07:00-24:00",
     "outdoor_seating": "yes"
   }
 },
@@ -20166,6 +19758,19 @@
     "reservation": "recommended",
     "tourism": "wilderness_hut",
     "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 72785844,
+  "center": {
+    "lat": 46.1756786,
+    "lon": 11.4161339
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -20310,8 +19915,8 @@
   "type": "way",
   "id": 74495656,
   "center": {
-    "lat": 46.4770453,
-    "lon": 11.6639392
+    "lat": 46.4770349,
+    "lon": 11.6639322
   },
   "tags": {
     "amenity": "restaurant",
@@ -20325,11 +19930,8 @@
     "opening_hours": "Jun 12 - Oct 11",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0462 602272",
-    "ref": "921800111",
     "reservation": "recommended",
     "smoking": "outside",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.rifugioantermoia.com/",
     "wikidata": "Q3935404",
@@ -20362,7 +19964,6 @@
     "takeaway": "yes",
     "toilets": "yes",
     "tourism": "alpine_hut",
-    "website": "http://www.rifugiopaulpreuss.com/",
     "wheelchair": "limited",
     "wikidata": "Q3935608",
     "wikipedia": "it:Rifugio Preuss"
@@ -20391,17 +19992,27 @@
     "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0462 763292",
-    "ref": "921800129",
     "ref:vatin": "IT01214460220",
     "reservation": "recommended",
     "smoking": "no",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.rifugiovajolet.com/",
     "wikidata": "Q3935664",
     "wikipedia": "it:Rifugio Vajolet",
     "winter_room": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 74817159,
+  "center": {
+    "lat": 45.7963556,
+    "lon": 11.0246227
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "source": "PCN ortofoto_colore 2006 - autorizzazione 10687/TRI"
   }
 },
 {
@@ -20545,9 +20156,6 @@
     "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0463 751386",
-    "ref": "921800101",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.rifugiovioz.it/",
     "wikidata": "Q3935672",
@@ -20643,9 +20251,8 @@
     "building": "yes",
     "cuisine": "pizza",
     "indoor_seating": "yes",
-    "name": "La Roccia",
+    "name": "Seesons",
     "outdoor_seating": "yes",
-    "phone": "0464874719",
     "ref:vatin": "IT02152240228"
   }
 },
@@ -20751,7 +20358,6 @@
     "addr:street": "Via Lungolago Sarca",
     "amenity": "restaurant",
     "building": "yes",
-    "check_date": "2026-09-16",
     "cuisine": "italian",
     "indoor_seating": "yes",
     "name": "Pizzeria Meeting",
@@ -20829,7 +20435,6 @@
     "addr:street": "Via Nazionale",
     "amenity": "restaurant",
     "building": "yes",
-    "check_date": "2026-06-03",
     "cuisine": "italian",
     "loc_name": "Posta Vecia",
     "name": "Ristorante Posta Vecchia",
@@ -20986,7 +20591,6 @@
     "takeaway": "no",
     "toilets": "yes",
     "website": "https://detarczal.com/la-vineria/",
-    "website:menu": "https://www.detarczal.com/menu-ita",
     "wheelchair": "yes"
   }
 },
@@ -21021,7 +20625,6 @@
     "addr:street": "Via Linfano",
     "amenity": "restaurant",
     "building": "retail",
-    "check_date": "2026-09-16",
     "cuisine": "regional",
     "indoor_seating": "yes",
     "name": "La Cantinota",
@@ -21126,9 +20729,6 @@
     "opening_hours": "May-Oct",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0465 674525",
-    "ref": "921800142",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "start_date": "1960-09-04",
     "tourism": "alpine_hut",
     "website": "https://www.sat.tn.it/rifugio-val-di-fumo/",
@@ -21153,6 +20753,29 @@
 },
 {
   "type": "way",
+  "id": 83813427,
+  "center": {
+    "lat": 45.9980727,
+    "lon": 10.9542570
+  },
+  "tags": {
+    "addr:housenumber": "39",
+    "addr:street": "Via Lungo Lago",
+    "amenity": "restaurant",
+    "building": "yes",
+    "changing_table": "yes",
+    "contact:phone": "+39 0461 143 1314",
+    "contact:website": "https://osteriadagio.it/",
+    "cuisine": "local;fish;italian;pizza",
+    "internet_access": "wlan",
+    "name": "Osteria da Gio",
+    "outdoor_seating": "yes",
+    "toilets": "yes",
+    "wheelchair": "designated"
+  }
+},
+{
+  "type": "way",
   "id": 83825361,
   "center": {
     "lat": 46.0767531,
@@ -21165,7 +20788,7 @@
     "diet:vegetarian": "yes",
     "indoor_seating": "yes",
     "name": "Albergo pizzeria Vezzano",
-    "opening_hours": "Tu-Su 17:00-22:00",
+    "opening_hours": "Tu-Su 10:00-15:00,17:00-23:00",
     "outdoor_seating": "no",
     "payment:credit_cards": "yes",
     "payment:debit_cards": "yes",
@@ -21448,20 +21071,6 @@
 },
 {
   "type": "way",
-  "id": 87441306,
-  "center": {
-    "lat": 46.1395633,
-    "lon": 10.7637606
-  },
-  "tags": {
-    "amenity": "restaurant",
-    "building": "yes",
-    "name": "Lago Mago",
-    "phone": "+39 333 7331125"
-  }
-},
-{
-  "type": "way",
   "id": 87513890,
   "center": {
     "lat": 46.1462761,
@@ -21475,7 +21084,6 @@
     "building": "yes",
     "contact:email": "info@agriturmasopan.it",
     "name": "Agritur Maso Pan",
-    "opening_hours": "Mo-Su 12:00-14:00,19:30-21:00",
     "phone": "+39 0465 804500",
     "website": "https://www.agriturmasopan.it/"
   }
@@ -21511,13 +21119,10 @@
   "type": "way",
   "id": 87793181,
   "center": {
-    "lat": 45.7236209,
-    "lon": 11.1289165
+    "lat": 45.7236204,
+    "lon": 11.1290037
   },
   "tags": {
-    "addr:city": "Ala",
-    "addr:postcode": "38061",
-    "addr:street": "Località Cima Carega",
     "building": "yes",
     "ele": "2239",
     "name": "Rifugio Mario Fraccaroli",
@@ -21826,6 +21431,21 @@
 },
 {
   "type": "way",
+  "id": 88488964,
+  "center": {
+    "lat": 45.7343948,
+    "lon": 11.1075943
+  },
+  "tags": {
+    "amenity": "shelter",
+    "bin": "no",
+    "building": "yes",
+    "name": "Bivacco Sinel",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
   "id": 88488966,
   "center": {
     "lat": 45.7342833,
@@ -21955,26 +21575,7 @@
   "tags": {
     "amenity": "restaurant",
     "building": "yes",
-    "name": "Chalet Heidi",
-    "website": "https://www.skilagorai.it/chalet/chalet-heidi/"
-  }
-},
-{
-  "type": "way",
-  "id": 93282666,
-  "center": {
-    "lat": 46.2252074,
-    "lon": 10.9306867
-  },
-  "tags": {
-    "building": "yes",
-    "capacity": "7",
-    "ele": "1858",
-    "fee": "no",
-    "internet_access": "no",
-    "name": "Malga Flavona",
-    "tourism": "alpine_hut",
-    "wikidata": "Q131841047"
+    "name": "Chalet Heidi"
   }
 },
 {
@@ -22360,20 +21961,6 @@
 },
 {
   "type": "way",
-  "id": 95540853,
-  "center": {
-    "lat": 46.4037923,
-    "lon": 10.7779580
-  },
-  "tags": {
-    "building": "yes",
-    "ele": "1867",
-    "name": "Bivacco Malga Fratte Alta",
-    "tourism": "wilderness_hut"
-  }
-},
-{
-  "type": "way",
   "id": 95540954,
   "center": {
     "lat": 46.3906057,
@@ -22500,9 +22087,6 @@
     "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0463 758187",
-    "ref": "921800124",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.rifugiodenza.com/",
     "wikidata": "Q3935642",
@@ -22523,6 +22107,21 @@
     "ele": "1976",
     "name": "Malga Artuic",
     "tourism": "wilderness_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 95877649,
+  "center": {
+    "lat": 46.2750209,
+    "lon": 10.7084237
+  },
+  "tags": {
+    "amenity": "shelter",
+    "bench": "no",
+    "bin": "no",
+    "building": "hut",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -22591,14 +22190,27 @@
     "opening_hours": "Jun 20-Sep 20 06:00-22:00",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0463 536221",
-    "ref": "921800137",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.satcles.it/rifpeller/",
     "wikidata": "Q3935590",
     "wikipedia": "it:Rifugio Peller",
     "winter_room": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 96109726,
+  "center": {
+    "lat": 46.3078658,
+    "lon": 10.9270191
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "fee": "no",
+    "fireplace": "no",
+    "name": "Bivacco delle Salare",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -22793,8 +22405,8 @@
   "type": "way",
   "id": 97941683,
   "center": {
-    "lat": 46.5044282,
-    "lon": 11.7008981
+    "lat": 46.5044298,
+    "lon": 11.7009175
   },
   "tags": {
     "access": "yes",
@@ -22926,6 +22538,22 @@
     "cuisine": "italian",
     "name": "Bar Trattoria alla Lepre",
     "stars": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 102027360,
+  "center": {
+    "lat": 46.0000110,
+    "lon": 10.4967503
+  },
+  "tags": {
+    "access": "private",
+    "amenity": "shelter",
+    "building": "yes",
+    "fireplace": "yes",
+    "name": "Malga Leno",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -23222,7 +22850,6 @@
   "tags": {
     "amenity": "restaurant",
     "building": "yes",
-    "check_date": "2026-07-04",
     "cuisine": "italian",
     "microbrewery": "yes",
     "name": "Ristorante Al Pescatore"
@@ -23372,6 +22999,22 @@
 },
 {
   "type": "way",
+  "id": 114275389,
+  "center": {
+    "lat": 46.0612111,
+    "lon": 11.3393359
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "description": "Ricostruzione integrale di una delle baracche militari della 1ª Guerra Mondiale usate dal Battaglione Zillertal",
+    "fireplace": "no",
+    "name": "Baracca Battaglione Zillertal",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
   "id": 114275538,
   "center": {
     "lat": 46.0538318,
@@ -23467,16 +23110,13 @@
   "type": "way",
   "id": 116268507,
   "center": {
-    "lat": 46.1178360,
-    "lon": 11.4610391
+    "lat": 46.1178361,
+    "lon": 11.4610350
   },
   "tags": {
-    "building": "hut",
+    "building": "yes",
     "fireplace": "yes",
     "mattress": "no",
-    "name": "Baita Alpini",
-    "opening_hours": "24/7",
-    "operator": "Alpini e Fanti Telve di Sopra",
     "tourism": "wilderness_hut"
   }
 },
@@ -23557,16 +23197,8 @@
   "tags": {
     "amenity": "restaurant",
     "building": "yes",
-    "check_date": "2026-08-20",
-    "cuisine": "sandwich;italian",
-    "name": "Baita Bucaneve",
-    "opening_hours": "09:00-17:00",
-    "payment:bancomat": "yes",
-    "payment:cash": "yes",
-    "payment:contactless": "yes",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
-    "ref:vatin": "IT01103490221"
+    "check_date": "2024-08-03",
+    "name": "Baita Bucaneve"
   }
 },
 {
@@ -23714,8 +23346,7 @@
     "building": "yes",
     "ele": "1770",
     "name": "Rifugio Lago di Nambino",
-    "tourism": "alpine_hut",
-    "website": "https://nambino.com/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -23956,7 +23587,7 @@
     "highchair": "yes",
     "microbrewery": "no",
     "name": "Pizzeria il Picchio",
-    "opening_hours": "Tu-Fr 12:00-14:00,18:00-23:00, Sa-Su 18:00-23:00",
+    "opening_hours": "Tu-fri 12:00-14:00,18:00-23:00 Sat-Sun 18:00-23:00",
     "outdoor_seating": "yes",
     "payment:cash": "yes",
     "payment:coins": "yes",
@@ -24013,7 +23644,7 @@
     "name": "Rifugio La Montanara",
     "phone": "+39 0461 585603",
     "tourism": "alpine_hut",
-    "website": "https://www.rifugiolamontanara.it"
+    "website": "http://www.montanara.ea23.com"
   }
 },
 {
@@ -24130,7 +23761,6 @@
     "name": "Rifugio Gardeccia",
     "operator:type": "private",
     "tourism": "alpine_hut",
-    "website": "http://www.gardeccia.it",
     "wikidata": "Q305225",
     "wikipedia": "it:Rifugio Gardeccia"
   }
@@ -24237,8 +23867,7 @@
     "ele": "2530",
     "name": "Rifugio Passo delle Selle",
     "operator": "private",
-    "tourism": "alpine_hut",
-    "website": "https://www.rifugioselle.it/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -24441,16 +24070,28 @@
   "tags": {
     "addr:city": "Lona-Lases",
     "addr:country": "IT",
-    "addr:housenumber": "16",
+    "addr:housenumber": "7",
     "addr:postcode": "38040",
     "addr:street": "Via Nazionale",
     "amenity": "restaurant",
     "building": "yes",
     "cuisine": "italian;pizza",
-    "name": "La Locanda del Professore",
-    "operator": "H.L. S.R.L.S.",
-    "outdoor_seating": "yes",
-    "ref:vatin": "IT02801800224"
+    "name": "Al Lago"
+  }
+},
+{
+  "type": "way",
+  "id": 126997248,
+  "center": {
+    "lat": 46.1171019,
+    "lon": 11.4244206
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "ele": "1847",
+    "name": "Malga Mendana",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -24478,7 +24119,7 @@
     "ele": "2200",
     "name": "Baita Segantini",
     "tourism": "alpine_hut",
-    "website": "https://www.baitasegantini.com/",
+    "website": "https://www.baitasegantini.it/",
     "wikidata": "Q28670163",
     "wikipedia": "it:Baita_Segantini"
   }
@@ -24497,7 +24138,6 @@
     "kids_area:outdoor": "yes",
     "name": "Capanna Cervino",
     "tourism": "alpine_hut",
-    "website": "https://www.capannacervino.it/",
     "wikidata": "Q3935439",
     "wikipedia": "it:Rifugio Capanna Cervino"
   }
@@ -24598,6 +24238,28 @@
 },
 {
   "type": "way",
+  "id": 129947077,
+  "center": {
+    "lat": 46.2436279,
+    "lon": 11.8781784
+  },
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "building": "hut",
+    "capacity": "12",
+    "drinking_water": "yes",
+    "ele": "2294",
+    "mattress": "yes",
+    "name": "Bivacco Carlo Minazio",
+    "operator": "Club Alpino Italiano Sezione di Padova",
+    "shelter_type": "basic_hut",
+    "wikidata": "Q3640559",
+    "wikipedia": "it:Bivacco Minazio"
+  }
+},
+{
+  "type": "way",
   "id": 129947081,
   "center": {
     "lat": 46.2442914,
@@ -24608,9 +24270,6 @@
     "ele": "2278",
     "name": "Rifugio Pradidali",
     "phone": "+39 0439 64180",
-    "ref": "922000902",
-    "source": "survey:CAI",
-    "source:ref": "9220009",
     "tourism": "alpine_hut",
     "website": "https://www.rifugiopradidali.com",
     "wikidata": "Q55450765"
@@ -24630,7 +24289,8 @@
     "ele": "2484",
     "name": "Rifugio Col Rodella",
     "phone": "+39 346 2381529",
-    "tourism": "alpine_hut"
+    "tourism": "alpine_hut",
+    "website": "https://www.fassa.com/it/servizi/rifugio-col-rodella"
   }
 },
 {
@@ -24696,7 +24356,7 @@
     "addr:street": "Via del Bomport",
     "amenity": "restaurant",
     "building": "yes",
-    "contact:instagram": "https://www.instagram.com/trattoria_bar_la_grotta",
+    "contact:instagram": "https://www.instagram.com/trattoria_bar_la_grotta/?hl=it",
     "cuisine": "regional",
     "name": "Trattoria bar Grotta di Bort Nadia",
     "phone": "+39 0461 922134"
@@ -24760,11 +24420,10 @@
     "amenity": "restaurant",
     "building": "retail",
     "cuisine": "sushi",
-    "name": "Shirayuki Sushi Wok",
+    "name": "Shi Ra Yuki Sushi Wok",
     "opening_hours": "Tu-Su 12:00-15:00,19:00-23:00; Mo off",
     "payment:credit_cards": "yes",
     "payment:debit_cards": "yes",
-    "phone": "+39 351 822 5888",
     "wheelchair": "yes"
   }
 },
@@ -24960,9 +24619,27 @@
     "operator": "private",
     "ref:refuges.info": "10402",
     "tourism": "alpine_hut",
-    "website": "https://www.fassa.com/it/servizi/rifugio-passo-principe-grasleitenpasshutte",
+    "website": "https://www.rifugiopassoprincipe.com/",
     "wikidata": "Q201709",
     "wikipedia": "it:Rifugio Passo Principe"
+  }
+},
+{
+  "type": "way",
+  "id": 152409700,
+  "center": {
+    "lat": 46.4043467,
+    "lon": 11.7091895
+  },
+  "tags": {
+    "alt_name": "Bivacco Vallaccia - \"Donato Zeni\"",
+    "amenity": "shelter",
+    "building": "yes",
+    "ele": "2100",
+    "name": "Bivacco Donato Zeni",
+    "shelter_type": "basic_hut",
+    "wikidata": "Q85859906",
+    "wikipedia": "it:Bivacco Donato Zeni"
   }
 },
 {
@@ -25037,8 +24714,7 @@
   },
   "tags": {
     "amenity": "restaurant",
-    "building": "hotel",
-    "check_date": "2026-06-01",
+    "building": "apartments",
     "cuisine": "regional",
     "ele": "1600",
     "name": "Malga Pletzn",
@@ -25064,10 +24740,7 @@
     "fireplace": "yes",
     "name": "Bivacco Raffaele Bailoni",
     "operator": "SAT Villazzano",
-    "ref": "921800170",
     "reservation": "no",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "wilderness_hut",
     "website": "https://www.comune.vigolana.tn.it/Territorio/Cosa-visitare/A-Vigolo-Vattaro/Bivacco-De-la-Marzola-o-Raffaele-Bailoni-mt-1644"
   }
@@ -25154,15 +24827,7 @@
     "amenity": "restaurant",
     "building": "yes",
     "cuisine": "italian;pizza",
-    "diet:gluten_free": "yes",
-    "diet:lactose_free": "yes",
-    "diet:sugar_free": "yes",
-    "diet:vegan": "limited",
-    "diet:vegetarian": "yes",
-    "name": "Miravalle",
-    "toilets": "yes",
-    "toilets:access": "customers",
-    "toilets:fee": "no"
+    "name": "Miravalle"
   }
 },
 {
@@ -25202,17 +24867,10 @@
     "lon": 11.3497526
   },
   "tags": {
-    "addr:city": "Levico Terme",
-    "addr:housenumber": "140",
-    "addr:postcode": "38056",
-    "addr:street": "Strada Statale di Val D'Assa e Pedemontana Costo",
-    "altitude": "1376",
     "amenity": "restaurant",
     "building": "yes",
-    "contact:facebook": "https://www.facebook.com/profile.php?id=100068975764328",
     "name": "Malga Fratte",
-    "phone": "+39 366 956 0622",
-    "website": "https://www.laviadellemalghe.it/altopiano/malga-fratte/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -25409,7 +25067,7 @@
     "amenity": "restaurant",
     "building": "hotel",
     "cuisine": "regional",
-    "name": "Rifugio Albergo Bar Ristorante Limes",
+    "name": "Albergo Bar Ristorante Limes",
     "operator": "regional",
     "tourism": "hotel",
     "website": "http://www.visittrentino.it/it/a/valli-giudicarie-e-valle-del-chiese/albergo-breguzzo-limes"
@@ -25538,6 +25196,23 @@
 },
 {
   "type": "way",
+  "id": 170790525,
+  "center": {
+    "lat": 46.1591949,
+    "lon": 11.5576531
+  },
+  "tags": {
+    "alt_name": "Baito delle Buse Todesche",
+    "amenity": "shelter",
+    "building": "yes",
+    "ele": "1991",
+    "name": "Baito Cengello",
+    "shelter_type": "basic_hut",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 170799073,
   "center": {
     "lat": 46.3818617,
@@ -25626,13 +25301,13 @@
     "capacity": "23",
     "ele": "2432",
     "email": "info@rifugiovieldalpan.com",
-    "name": "Rifugio Vièl dal Pan",
+    "name": "Rifugio Vièl dal Pan - Bindelweghütte",
     "name:de": "Bindelweghütte",
     "name:it": "Rifugio Vièl dal Pan",
     "phone": "+39 339 3865241",
     "shower": "yes",
     "tourism": "alpine_hut",
-    "website": "https://www.rifugiovieldalpan.it"
+    "website": "https://www.rifugiovieldalpan.com/"
   }
 },
 {
@@ -25657,15 +25332,17 @@
   "type": "way",
   "id": 172785021,
   "center": {
-    "lat": 46.4154792,
-    "lon": 11.6145855
+    "lat": 46.4154803,
+    "lon": 11.6146017
   },
   "tags": {
-    "addr:city": "San Giovanni di Fassa - Sèn Jan",
+    "addr:city": "Vigo di Fassa",
     "addr:housenumber": "17",
     "addr:postcode": "38039",
     "addr:street": "Karerpass",
+    "amenity": "restaurant",
     "building": "yes",
+    "cuisine": "regional",
     "ele": "2125",
     "email": "info@paolina-huette.com",
     "name": "Rifugio Paolina",
@@ -25674,6 +25351,7 @@
     "phone": "+39 0471 613281",
     "tourism": "alpine_hut",
     "website": "https://www.paolina-huette.com/",
+    "website:menu": "https://qrco.de/paolinahuette",
     "wikidata": "Q17493505"
   }
 },
@@ -25764,8 +25442,7 @@
     "fax": "+39 0465 458709",
     "name": "Rifugio Viviani Pradalago",
     "phone": "+39 0465 441200",
-    "tourism": "alpine_hut",
-    "website": "https://rifugioviviani.it/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -26033,6 +25710,22 @@
 },
 {
   "type": "way",
+  "id": 183406899,
+  "center": {
+    "lat": 46.1130420,
+    "lon": 11.5612135
+  },
+  "tags": {
+    "amenity": "shelter",
+    "bin": "no",
+    "building": "yes",
+    "ele": "2030",
+    "name": "Malga Rava di Sopra",
+    "tourism": "wilderness_hut"
+  }
+},
+{
+  "type": "way",
   "id": 183407453,
   "center": {
     "lat": 46.1144909,
@@ -26102,7 +25795,6 @@
     "tourism": "alpine_hut",
     "website": "https://www.rifugiotosapedrotti.it/",
     "wikidata": "Q1924065",
-    "wikimedia_commons": "File:Rifugio Pedrotti Agosto 2026.jpg",
     "wikipedia": "it:Rifugio Tommaso Pedrotti",
     "winter_room": "yes"
   }
@@ -26196,7 +25888,8 @@
     "name": "Malga Tuena",
     "note": "Prodotti Tipici",
     "phone": "+393471701201",
-    "tourism": "alpine_hut"
+    "tourism": "alpine_hut",
+    "website": "https://www.malgatuena.it"
   }
 },
 {
@@ -26215,7 +25908,7 @@
     "cuisine": "tipica_trentina",
     "ele": "1260",
     "name": "Solarium Predaia",
-    "opening_hours": "09:00-23:00",
+    "opening_hours": "9:00-23:00",
     "smoking": "outside",
     "website": "www.solariumpredaia-malgacoredo.it"
   }
@@ -26273,15 +25966,22 @@
 },
 {
   "type": "way",
-  "id": 199051690,
+  "id": 199053150,
   "center": {
-    "lat": 46.3675360,
-    "lon": 11.7935872
+    "lat": 46.2472815,
+    "lon": 11.9234933
   },
   "tags": {
-    "amenity": "restaurant",
-    "building": "commercial",
-    "name": "InAlto Alfio Ghezzi Dolomites"
+    "amenity": "shelter",
+    "bin": "no",
+    "building": "hut",
+    "capacity": "6",
+    "drinking_water": "no",
+    "ele": "2650",
+    "mattress": "yes",
+    "name": "Bivacco Renato Reali",
+    "operator": "Guardia di Finanza",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -26316,7 +26016,6 @@
     "rooms": "1",
     "shelter_type": "basic_hut",
     "tourism": "wilderness_hut",
-    "website": "https://www.clubalpinoaccademico.it/index.php/bivacchi/item/144-bivacco-marco-dal-bianco",
     "wikidata": "Q70206914"
   }
 },
@@ -26384,8 +26083,7 @@
     "building": "yes",
     "ele": "2478",
     "name": "Rifugio Luigi Gorza",
-    "tourism": "alpine_hut",
-    "website": "https://rifugiogorza.it/"
+    "tourism": "alpine_hut"
   }
 },
 {
@@ -26512,14 +26210,7 @@
   "tags": {
     "amenity": "restaurant",
     "building": "yes",
-    "check_date": "2026-08-15",
-    "contact:website": "https://www.baitagardone.com",
-    "cuisine": "italian",
-    "internet_access": "wlan",
-    "name": "Baita Ganis Gardoné The Mountain Riviera",
-    "outdoor_seating": "yes",
-    "reservation": "recommended",
-    "toilets": "yes"
+    "name": "Baita Gardoné The Mountain Riviera"
   }
 },
 {
@@ -26534,7 +26225,6 @@
     "ele": "2064",
     "name": "Baita Natalia",
     "tourism": "alpine_hut",
-    "website": "https://baitanatalia.com/",
     "wheelchair": "no"
   }
 },
@@ -26593,9 +26283,6 @@
     "ele": "1631",
     "name": "Rifugio Treviso",
     "name:de": "Canali Hutte",
-    "ref": "922000904",
-    "source": "survey:CAI",
-    "source:ref": "9220009",
     "tourism": "alpine_hut",
     "website": "http://www.rifugiotreviso.it/",
     "wikidata": "Q56295091"
@@ -26677,6 +26364,23 @@
     "name:de": "Plattkofelalm",
     "name:it": "Malga Sasso Piatto",
     "website": "https://www.plattkofelalm.info/"
+  }
+},
+{
+  "type": "way",
+  "id": 213244240,
+  "center": {
+    "lat": 46.2535388,
+    "lon": 11.8513902
+  },
+  "tags": {
+    "amenity": "shelter",
+    "capacity": "4 (+2)",
+    "name": "Bivacco Guide Alpine di San Martino",
+    "note": "capacity 4 beds , 2 on the floor",
+    "operator": "AGAI",
+    "shelter_type": "basic_hut",
+    "source": "CAI Veneto;survey:CAI"
   }
 },
 {
@@ -26903,27 +26607,6 @@
 },
 {
   "type": "way",
-  "id": 228406316,
-  "center": {
-    "lat": 46.4636684,
-    "lon": 11.7850765
-  },
-  "tags": {
-    "addr:housenumber": "60",
-    "addr:street": "Strèda Do Veisc",
-    "amenity": "restaurant",
-    "building": "retail",
-    "check_date": "2026-08-16",
-    "name": "Tobià de Zéli",
-    "payment:bancomat": "yes",
-    "payment:cash": "yes",
-    "payment:contactless": "yes",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes"
-  }
-},
-{
-  "type": "way",
   "id": 228420324,
   "center": {
     "lat": 46.0831881,
@@ -26933,7 +26616,7 @@
     "building": "yes",
     "capacity": "10",
     "ele": "2360",
-    "name": "Bivacco Casina Dosson",
+    "name": "Bivacco Dosson",
     "operator": "CAI - SAT Carè Alto di Vigo Rendena",
     "shelter_type": "basic_hut",
     "tourism": "wilderness_hut"
@@ -26976,9 +26659,6 @@
     "name": "Rifugio Guido Larcher al Cevedale",
     "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
-    "ref": "921800109",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "wikidata": "Q1826551",
     "wikipedia": "it:Rifugio Larcher",
@@ -27044,6 +26724,21 @@
     "phone2": "+39 349 802 2389",
     "ref:vatin": "IT02497690228",
     "website": "https://www.allegno.it/"
+  }
+},
+{
+  "type": "way",
+  "id": 230358758,
+  "center": {
+    "lat": 45.9569232,
+    "lon": 10.7575777
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "fireplace": "yes",
+    "name": "Baita di Pasoria",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -27576,10 +27271,28 @@
 },
 {
   "type": "way",
+  "id": 255404032,
+  "center": {
+    "lat": 45.9216740,
+    "lon": 11.3240282
+  },
+  "tags": {
+    "addr:city": "Luserna",
+    "addr:city:cim": "Lusérn",
+    "addr:city:de": "Lusern",
+    "amenity": "restaurant",
+    "building": "yes",
+    "check_date": "2025-08-22",
+    "cuisine": "regional",
+    "name": "Bar Ristorante Rossi"
+  }
+},
+{
+  "type": "way",
   "id": 255405172,
   "center": {
-    "lat": 45.9211471,
-    "lon": 11.3247338
+    "lat": 45.9211512,
+    "lon": 11.3247522
   },
   "tags": {
     "addr:city": "Luserna",
@@ -27705,6 +27418,23 @@
 },
 {
   "type": "way",
+  "id": 259199862,
+  "center": {
+    "lat": 45.9939308,
+    "lon": 10.7456290
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "ele": "1658",
+    "name": "Malga Meda",
+    "shelter_type": "basic_hut",
+    "wikidata": "Q3843896",
+    "wikipedia": "it:Malga Meda"
+  }
+},
+{
+  "type": "way",
   "id": 259537211,
   "center": {
     "lat": 46.1442969,
@@ -27749,13 +27479,14 @@
     "lon": 10.5702800
   },
   "tags": {
-    "abandoned:building": "yes",
-    "access": "no",
+    "access": "private",
     "alt_name": "Bivacco Amici della Montagna",
     "amenity": "shelter",
+    "building": "yes",
     "contact:email": "capannalagoscuro@libero.it",
     "contact:phone": "+39 338 9415416;+39 036 491371",
-    "contact:website": "https://www.capannalagoscuro.it",
+    "contact:website": "www.capannalagoscuro.it",
+    "ele": "3160",
     "name": "Capanna Lagoscuro",
     "old_name": "Capanna Faustinelli",
     "opening_hours": "Aug Sa,Su; Sep week 01,02 Sa,Su; PH off; \"on appointment\"",
@@ -28042,6 +27773,22 @@
 },
 {
   "type": "way",
+  "id": 286955749,
+  "center": {
+    "lat": 45.9943680,
+    "lon": 11.4368069
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "shelter",
+    "building": "hut",
+    "name": "Bivacco Aldo e Mario",
+    "owner": "Comune di Borgo Valsugana",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
   "id": 286961709,
   "center": {
     "lat": 46.0153203,
@@ -28131,10 +27878,8 @@
     "opening_hours": "Jun 20-Sep 30; Dec 20-Jan6; Fr-Su; Nov off",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0461 550101",
-    "ref": "921800139",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
+    "website": "http://www.setteselle.altervista.org/",
     "wikidata": "Q3935630",
     "wikipedia": "it:Rifugio Sette Selle",
     "winter_room": "yes"
@@ -28231,9 +27976,6 @@
     "opening_hours": "End of Mai - Mid of Oct",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0462 764450",
-    "ref": "921800125",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.rodadivael.it/",
     "wikidata": "Q2483343",
@@ -28280,22 +28022,11 @@
   },
   "tags": {
     "amenity": "restaurant",
-    "bar": "yes",
     "building": "yes",
-    "changing_table": "yes",
-    "check_date": "2026-08-11",
     "contact:mobile": "+39 347 991 9582",
-    "cuisine": "pizza;italian",
-    "highchair": "yes",
-    "indoor_seating": "yes",
     "name": "Baita Passo Feudo Hütte",
     "operator": "Felicetti Alberto & C. Snc",
     "outdoor_seating": "terrace",
-    "payment:bancomat": "yes",
-    "payment:cash": "yes",
-    "payment:contactless": "yes",
-    "payment:credit_cards": "yes",
-    "payment:debit_cards": "yes",
     "ref:vatin": "IT01672130224",
     "toilets": "yes",
     "toilets:access": "customers"
@@ -28417,8 +28148,8 @@
   "type": "way",
   "id": 308903127,
   "center": {
-    "lat": 46.0011840,
-    "lon": 11.4805665
+    "lat": 46.0012011,
+    "lon": 11.4805580
   },
   "tags": {
     "access": "yes",
@@ -28484,6 +28215,32 @@
     "shelter_type": "basic_hut",
     "tourism": "wilderness_hut",
     "wikipedia": "it:Malga Arzon"
+  }
+},
+{
+  "type": "way",
+  "id": 318979634,
+  "center": {
+    "lat": 45.9917725,
+    "lon": 10.7071990
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 318979643,
+  "center": {
+    "lat": 45.9903070,
+    "lon": 10.7109729
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -28727,9 +28484,6 @@
     "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0439 768731",
-    "ref": "921800123",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.rifugiovelodellamadonna.it/",
     "wikidata": "Q2152728"
@@ -28755,9 +28509,7 @@
     "opening_hours": "Jun 12-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0464 783677",
-    "ref": "921800155",
-    "source": "Mapbox;survey:CAI",
-    "source:ref": "9218001",
+    "source": "Mapbox",
     "tourism": "alpine_hut",
     "tourism_2": "information",
     "wikidata": "Q3935440",
@@ -28804,7 +28556,6 @@
   "tags": {
     "amenity": "restaurant",
     "building": "house",
-    "check_date": "2026-06-21",
     "name": "Agritur Malga Sadole"
   }
 },
@@ -28867,6 +28618,32 @@
     "ele": "1920",
     "name": "Rifugio Albergo Miralago",
     "tourism": "alpine_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 363605931,
+  "center": {
+    "lat": 46.2114954,
+    "lon": 11.5844826
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "shelter",
+    "bench": "yes",
+    "capacity": "0",
+    "drinking_water": "no",
+    "ele": "1544",
+    "fee": "no",
+    "fireplace": "yes",
+    "name": "Malga Cupolà di Sotto",
+    "reservation": "no",
+    "shelter_type": "basic_hut",
+    "shower": "no",
+    "table": "yes",
+    "toilets": "no",
+    "toilets:access": "no",
+    "toilets:wheelchair": "no"
   }
 },
 {
@@ -29004,6 +28781,22 @@
     "shelter_type": "basic_hut",
     "tourism": "wilderness_hut",
     "website": "https://www.caicanzo.it/bivacco.php"
+  }
+},
+{
+  "type": "way",
+  "id": 368283752,
+  "center": {
+    "lat": 46.2554691,
+    "lon": 10.7373195
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "hut",
+    "capacity": "4",
+    "ele": "2156",
+    "name": "Bivacco - Caldura baito",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -29310,8 +29103,39 @@
     "name": "Rifugio Refavaie",
     "power_supply": "yes",
     "shower": "yes",
-    "tourism": "alpine_hut",
-    "website": "https://www.rifugiorefavaie.com/"
+    "tourism": "alpine_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 402332427,
+  "center": {
+    "lat": 46.2086982,
+    "lon": 11.6259106
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "ele": "1420",
+    "fireplace": "yes",
+    "mattress": "no",
+    "name": "Rifugio Forestale Renato Sordo",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 402615800,
+  "center": {
+    "lat": 46.1780245,
+    "lon": 11.6615779
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "ele": "1712",
+    "name": "Bivacco Baita Reganel",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -29420,11 +29244,11 @@
     "building": "hotel",
     "cafe": "yes",
     "cuisine": "regional",
-    "email": "albergopassobrocon@gmail.com",
+    "email": "info@brocon.it",
     "name": "Albergo Passo Brocon",
     "phone": "+39 0461 594364",
-    "phone2": "+39 327 1344555",
-    "ref:vatin": "IT04952180273",
+    "phone2": "+39 340 546 3072",
+    "ref:vatin": "IT00223480229",
     "start_date": "1966",
     "tourism": "hotel",
     "website": "https://www.albergopassobrocon.it/"
@@ -29549,34 +29373,13 @@
     "access": "yes",
     "beds": "4",
     "building": "yes",
-    "capacity": "4",
-    "fee": "no",
+    "drinking_water": "yes",
     "fireplace": "yes",
     "lit": "no",
     "mattress": "no",
     "name": "Bivacco Malga Moregna",
-    "power_supply": "no",
-    "shower": "no",
     "toilets": "no",
     "tourism": "wilderness_hut"
-  }
-},
-{
-  "type": "way",
-  "id": 433028320,
-  "center": {
-    "lat": 46.2797508,
-    "lon": 11.6484383
-  },
-  "tags": {
-    "amenity": "restaurant",
-    "building": "yes",
-    "cuisine": "alpine_hut",
-    "name": "Agritur Malga Valmaggiore",
-    "note": "dal 6 guigno al 30 settembre",
-    "opening_hours": "Mo-Su 09:00-17:00",
-    "tourism": "alpine_hut",
-    "website": "https://www.malgavalmaggiore.it/"
   }
 },
 {
@@ -29717,31 +29520,15 @@
 },
 {
   "type": "way",
-  "id": 438244395,
-  "center": {
-    "lat": 46.4228503,
-    "lon": 10.8199867
-  },
-  "tags": {
-    "building": "yes",
-    "ele": "1835",
-    "name": "Malga Caldesa bassa",
-    "phone": "+39 339 1029549",
-    "tourism": "alpine_hut"
-  }
-},
-{
-  "type": "way",
   "id": 438248493,
   "center": {
     "lat": 46.3173856,
     "lon": 11.5360054
   },
   "tags": {
-    "alt_name": "Bato de Valvassoi",
     "building": "yes",
-    "ele": "1880",
-    "name": "Baito Val Sossoi",
+    "ele": "1922",
+    "name": "Bato de Valvassoi",
     "tourism": "wilderness_hut"
   }
 },
@@ -29756,6 +29543,21 @@
     "amenity": "restaurant",
     "building": "yes",
     "name": "Pizzeria alle piazze"
+  }
+},
+{
+  "type": "way",
+  "id": 441520112,
+  "center": {
+    "lat": 46.1149354,
+    "lon": 10.6379314
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "hut",
+    "name": "Malga Niscli",
+    "ref:refuges.info": "5813",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -29794,6 +29596,21 @@
     "locked": "no",
     "name": "Baito della Portela",
     "tourism": "wilderness_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 446102622,
+  "center": {
+    "lat": 46.4036376,
+    "lon": 11.6900122
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "ele": "1700",
+    "name": "Rifugio Pociace",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -29929,6 +29746,20 @@
 },
 {
   "type": "way",
+  "id": 470292146,
+  "center": {
+    "lat": 46.1360476,
+    "lon": 11.5495023
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "name": "Aia della Pesa",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
   "id": 470494799,
   "center": {
     "lat": 46.2609906,
@@ -29962,20 +29793,15 @@
 },
 {
   "type": "way",
-  "id": 478895566,
+  "id": 476242683,
   "center": {
-    "lat": 46.2646547,
-    "lon": 11.7234387
+    "lat": 46.1856846,
+    "lon": 11.5840036
   },
   "tags": {
-    "beds": "9",
+    "amenity": "shelter",
     "building": "yes",
-    "ele": "2565",
-    "fee": "no",
-    "fireplace": "no",
-    "name": "Bivacco Aldo Moro",
-    "operator": "CAI sezione Fiamme Gialle",
-    "tourism": "wilderness_hut"
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -30016,24 +29842,32 @@
     "lon": 11.2244053
   },
   "tags": {
-    "addr:housenumber": "1",
-    "addr:postcode": "38049",
-    "addr:street": "Località Paludei",
     "building": "yes",
     "capacity": "16",
     "contact:mobile": "+39 347 7406438",
-    "contact:website": "https://www.sat.tn.it/rifugio-paludei/QQ",
     "ele": "1059",
-    "email": "paludeirifugio@gmail.com",
+    "email": "rifugiosatpaludei1@virgilio.it",
     "name": "Rifugio Paludei",
-    "opening_hours": "Th-Fr 11:00-15:00,18:00-22:00; Sa-Su 09:00-22:00",
+    "opening_hours": "Jun 20-Sep 20",
     "operator": "Società degli Alpinisti Tridentini",
-    "phone": "+39 379 3776226",
-    "ref": "921800161",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
+    "phone": "+39 0461 722130",
     "tourism": "alpine_hut",
     "winter_room": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 490919066,
+  "center": {
+    "lat": 46.1024630,
+    "lon": 11.5613527
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "ele": "1671",
+    "name": "Malga Rava di Sotto",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -30046,19 +29880,6 @@
   "tags": {
     "amenity": "restaurant",
     "building": "yes"
-  }
-},
-{
-  "type": "way",
-  "id": 492124900,
-  "center": {
-    "lat": 46.2761254,
-    "lon": 11.5624099
-  },
-  "tags": {
-    "building": "yes",
-    "name": "Baita Busa Prima",
-    "tourism": "wilderness_hut"
   }
 },
 {
@@ -30079,11 +29900,9 @@
     "locked": "no",
     "mattress": "yes",
     "name": "Bivacco Paolo e Nicola",
-    "operator": "Centro Turistico Giovanile (CTG) \"Lusia\" di Predazzo",
-    "power_supply": "no",
+    "operator": "Società degli Alpinisti Tridentini",
     "reservation": "no",
     "seasonal": "no",
-    "shower": "no",
     "toilets": "no",
     "tourism": "wilderness_hut",
     "wikidata": "Q139900035"
@@ -30099,9 +29918,7 @@
   "tags": {
     "amenity": "restaurant",
     "building": "yes",
-    "indoor_seating": "yes",
-    "name": "La Bolp",
-    "outdoor_seating": "yes"
+    "name": "La Bolp"
   }
 },
 {
@@ -30214,6 +30031,23 @@
 },
 {
   "type": "way",
+  "id": 537438693,
+  "center": {
+    "lat": 46.1444839,
+    "lon": 11.5500998
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "drinking_water": "yes",
+    "ele": "2010",
+    "name": "Baito Lastei",
+    "note": "Ricovero di emergenza",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
   "id": 552234234,
   "center": {
     "lat": 46.2252589,
@@ -30276,7 +30110,6 @@
     "building:colour": "#800000",
     "building:levels": "3",
     "building:part": "yes",
-    "check_date": "2026-06-08",
     "cuisine": "italian",
     "height": "11",
     "name": "Tema",
@@ -30323,6 +30156,23 @@
     "layer": "-1",
     "name": "Pizzeria Ristorante ai Giardini",
     "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 589870874,
+  "center": {
+    "lat": 46.1466892,
+    "lon": 11.5547590
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "shelter",
+    "building": "yes",
+    "drinking_water": "yes",
+    "ele": "2139",
+    "name": "Baito Scagni",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -30458,19 +30308,13 @@
   "type": "way",
   "id": 659379663,
   "center": {
-    "lat": 46.0520472,
-    "lon": 11.5836564
+    "lat": 46.0520896,
+    "lon": 11.5836393
   },
   "tags": {
     "building": "yes",
-    "capacity": "5",
-    "drinking_water": "no",
-    "ele": "1650",
-    "fee": "no",
     "fireplace": "yes",
     "name": "Baita della Pace",
-    "shower": "no",
-    "toilets": "no",
     "tourism": "wilderness_hut"
   }
 },
@@ -30670,6 +30514,21 @@
 },
 {
   "type": "way",
+  "id": 734416618,
+  "center": {
+    "lat": 45.7657291,
+    "lon": 10.9829941
+  },
+  "tags": {
+    "access": "no",
+    "amenity": "shelter",
+    "building": "hut",
+    "name": "Bivacco Prà dei Lazi",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
   "id": 765413904,
   "center": {
     "lat": 46.2415273,
@@ -30712,6 +30571,19 @@
 },
 {
   "type": "way",
+  "id": 785329750,
+  "center": {
+    "lat": 46.4206671,
+    "lon": 11.7076109
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Ristorante Pizzeria Vidor"
+  }
+},
+{
+  "type": "way",
   "id": 804657591,
   "center": {
     "lat": 46.1765502,
@@ -30722,6 +30594,22 @@
     "building": "yes",
     "name": "Baita Stablel",
     "tourism": "wilderness_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 805586121,
+  "center": {
+    "lat": 46.2739374,
+    "lon": 10.7614096
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "capacity": "6",
+    "ele": "2006",
+    "name": "Bivacco Malga Baselga",
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -30794,12 +30682,11 @@
     "lon": 11.5656212
   },
   "tags": {
+    "amenity": "shelter",
     "building": "yes",
     "ele": "1827",
-    "fireplace": "yes",
-    "mattress": "yes",
     "name": "Malga Cupolà di Sopra",
-    "tourism": "wilderness_hut"
+    "shelter_type": "basic_hut"
   }
 },
 {
@@ -30842,8 +30729,8 @@
   "type": "way",
   "id": 964320024,
   "center": {
-    "lat": 46.5010368,
-    "lon": 11.7545681
+    "lat": 46.5010377,
+    "lon": 11.7545516
   },
   "tags": {
     "addr:city": "Canazei",
@@ -30940,6 +30827,27 @@
     "amenity": "restaurant",
     "building": "yes",
     "name": "Bandus"
+  }
+},
+{
+  "type": "way",
+  "id": 1033323465,
+  "center": {
+    "lat": 45.9283876,
+    "lon": 11.0935300
+  },
+  "tags": {
+    "addr:city": "Calliano",
+    "addr:housenumber": "6",
+    "addr:postcode": "38060",
+    "addr:street": "via Brennero",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza;italian",
+    "indoor_seating": "yes",
+    "name": "Dovial Chesini",
+    "outdoor_seating": "yes",
+    "phone": "+39 375 745 6420"
   }
 },
 {
@@ -31049,9 +30957,6 @@
     "opening_hours": "Jun 04-Oct 10",
     "operator": "Società degli Alpinisti Tridentini",
     "phone": "+39 0462 764432",
-    "ref": "921800141",
-    "source": "survey:CAI",
-    "source:ref": "9218001",
     "tourism": "alpine_hut",
     "website": "https://www.rifugiociampedie.it/",
     "wikidata": "Q1526124",
@@ -31165,6 +31070,28 @@
 },
 {
   "type": "way",
+  "id": 1202709454,
+  "center": {
+    "lat": 46.0759195,
+    "lon": 11.3504403
+  },
+  "tags": {
+    "alt_name": "Bivacco Fravort",
+    "amenity": "shelter",
+    "bench": "yes",
+    "building": "yes",
+    "capacity": "6",
+    "fireplace": "no",
+    "mattress": "yes",
+    "name": "Bivacco dell'Amicizia",
+    "operator": "Gruppo Alpini Frassilongo Roveda - Alpini Gruppe Garait Oachlait",
+    "shelter_type": "basic_hut",
+    "start_date": "2022-07-17",
+    "table": "yes"
+  }
+},
+{
+  "type": "way",
   "id": 1207369723,
   "center": {
     "lat": 46.3838444,
@@ -31226,7 +31153,6 @@
   },
   "tags": {
     "amenity": "restaurant",
-    "check_date": "2026-11-08",
     "indoor": "room",
     "level": "0",
     "name": "Bottega Bontadi",
@@ -31395,21 +31321,6 @@
 },
 {
   "type": "way",
-  "id": 1410575290,
-  "center": {
-    "lat": 46.4255670,
-    "lon": 11.6911014
-  },
-  "tags": {
-    "amenity": "restaurant",
-    "building": "retail",
-    "cuisine": "regional",
-    "name": "Masc Aloch",
-    "smoking": "outside"
-  }
-},
-{
-  "type": "way",
   "id": 1414138413,
   "center": {
     "lat": 46.1754782,
@@ -31426,6 +31337,21 @@
 },
 {
   "type": "way",
+  "id": 1422138677,
+  "center": {
+    "lat": 46.1765829,
+    "lon": 11.3951999
+  },
+  "tags": {
+    "amenity": "shelter",
+    "building": "yes",
+    "height": "3",
+    "name": "Bivacco pastori \"Le Celesti\"",
+    "shelter_type": "basic_hut"
+  }
+},
+{
+  "type": "way",
   "id": 1434887326,
   "center": {
     "lat": 45.9324793,
@@ -31436,34 +31362,6 @@
     "building": "service",
     "cuisine": "italian",
     "name": "Zoo Bar"
-  }
-},
-{
-  "type": "way",
-  "id": 1529611722,
-  "center": {
-    "lat": 46.3229651,
-    "lon": 10.6169350
-  },
-  "tags": {
-    "beds": "4",
-    "building:levels": "1",
-    "ele": "2315",
-    "height": "4.10",
-    "name": "Comediolo \"Massimiliano Lucietti\"",
-    "tourism": "wilderness_hut"
-  }
-},
-{
-  "type": "way",
-  "id": 1545964826,
-  "center": {
-    "lat": 45.9776624,
-    "lon": 11.6474428
-  },
-  "tags": {
-    "building": "yes",
-    "tourism": "wilderness_hut"
   }
 },
 {

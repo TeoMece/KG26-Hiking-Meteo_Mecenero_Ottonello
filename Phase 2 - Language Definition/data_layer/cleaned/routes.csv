@@ -1,0 +1,147 @@
+osmId,name,ref,network,length,totalDuration,elevationGain,composedOf,memberWays
+relation/253619,Sentiero Monsignor Giovanni Antonioli,SGA,rwn,109000,,4025,,226
+relation/404914,Alta Via n. 2 delle Dolomiti - Dolomiten-Höhenweg Nr. 2,AV2,rwn,185000,,,,449
+relation/934999,"Sentiero Europeo E5, Italia",E5,iwn,,,,,1011
+relation/1021024,,SI,nwn,,,,,82
+relation/1029179,,SI,nwn,,,,,58
+relation/1029221,,SI,nwn,,,,,80
+relation/1029244,,SI,nwn,,,,,53
+relation/1029260,,SI,nwn,,,,,24
+relation/1029261,,SI,nwn,,,,,42
+relation/1066068,Alta Via del Monte Baldo,,rwn,,,,,45
+relation/1524702,Sentiero alpinistico attrezzato delle Cime,500,rwn,52560,,3857,,110
+relation/1736379,Traumpfad München-Venedig,,iwn,550000,,,,1818
+relation/2063160,Cammino Jacopeo d'Anaunia - Sesta Tappa,,rwn,,,,,28
+relation/2063657,Sentiero Frassati,SF,rwn,,,,relation/14046357;relation/14046404;relation/14046407;relation/14054360;relation/14054431;relation/14056126;relation/14056174;relation/14056194,0
+relation/2939860,Itinerario Garda Brenta - Tappa 1,GB,rwn,,,,,64
+relation/2945917,Itinerario Garda Brenta - Tappa 3,GB,rwn,,,,,44
+relation/2945926,Itinerario Garda Brenta - Tappa 2,GB,rwn,,,,,15
+relation/2948294,Itinerario Garda Brenta - Tappa 4,GB,rwn,,,,,28
+relation/2950997,Itinerario Garda Brenta - Tappa 5,GB,rwn,,,,,68
+relation/3161210,European long distance path E7 - part Italy,E7,iwn,,,,,476
+relation/3312655,Via Claudia Augusta,VIA,iwn,,,,,1403
+relation/3477430,Sentiero della Pace,SdP,nwn,520000,,,relation/16393683;relation/16393812;relation/16393861;relation/16394710;relation/16393862;relation/16395100;relation/16398794,1049
+relation/5481171,Strada degli Eroi,,rwn,,,,,28
+relation/5487056,Ultner Höhenweg,12,rwn,,,,,105
+relation/5976653,Alpiedi Ledro Alps Trek - Tappa 5,ALPIEDI,rwn,,,,,59
+relation/5976654,Alpiedi Ledro Alps Trek - Tappa 1,ALPIEDI,rwn,,,,,58
+relation/5978051,Alpiedi Ledro Alps Trek - Tappa 4,ALPIEDI,rwn,,,,,36
+relation/5979514,Alpiedi Ledro Alps Trek - Tappa 3,ALPIEDI,rwn,,,,,49
+relation/5995455,Alpiedi Ledro Alps Trek - Tappa 2,ALPIEDI,rwn,,,,,54
+relation/6892714,,SI,nwn,,,,,61
+relation/6892715,,SI,nwn,,,,,37
+relation/6897278,,SI,nwn,,,,,66
+relation/6897292,,SI,nwn,,,,,41
+relation/6899726,,SI,nwn,,,,,66
+relation/6899864,,SI,nwn,,,,,82
+relation/6900797,,SI,nwn,,,,,24
+relation/6900798,,SI,nwn,,,,,48
+relation/6900853,,SI,nwn,,,,,33
+relation/6900863,,SI,nwn,,,,,41
+relation/7027992,,300,rwn,64520,,2349,,225
+relation/7396852,Sentiero Aldo Bonacossa,133,rwn,38620,,2673,,72
+relation/7719882,Strada degli Scarubbi,,rwn,10300,,,,26
+relation/8020784,Bassa Via del Garda,BVG,nwn,109000,,,,326
+relation/8123541,Alta Via n. 10 - Garda Brenta,10,nwn,,,,,191
+relation/8677663,Cammino Jacopeo d'Anaunia - Prima Tappa,,rwn,,,,,103
+relation/8688052,Cammino Jacopeo d'Anaunia - Settima Tappa,,rwn,,,,,1
+relation/9349718,,SI,nwn,,,,,35
+relation/9349748,,SI,nwn,,,,,38
+relation/9349887,,SI,nwn,,,,,17
+relation/10014677,,SI,nwn,,,,,18
+relation/11094256,Alta via n. 9 delle Dolomiti - Dolomiten-Höhenweg Nr. 9,AV9,rwn,140000,,,,374
+relation/11189215,Alta Via del Caffaro - Tappa 1,AVC,rwn,,,,,19
+relation/11189292,Alta Via del Caffaro - Tappa 2,AVC,rwn,,,,,18
+relation/11539317,Alta Via del Granito,AVG,rwn,,,,,58
+relation/11626828,,SI,nwn,,,,,63
+relation/11627481,,SI,nwn,,,,,54
+relation/11627625,,SI,nwn,,,,,22
+relation/11725851,Alta via dei Forti - Terza tappa (3),,rwn,,,,,63
+relation/12036067,Dürerweg,,rwn,,,,,113
+relation/12295344,,SI,nwn,,,,,31
+relation/13484998,CamminaForeste - Tappa 2D,CF,rwn,,,,,70
+relation/13557305,Anello Valsabbino,550,rwn,157000,,6936,,641
+relation/14046357,Sentiero Frassati - Tappa 1,SF,rwn,5900,,874,,55
+relation/14046404,Sentiero Frassati - Tappa 2,SF,rwn,21100,,,,73
+relation/14046407,Sentiero Frassati - Tappa 3,SF,rwn,19200,,743,,56
+relation/14054360,Sentiero Frassati - Tappa 4,SF,rwn,17200,,569,,83
+relation/14054431,Sentiero Frassati - Tappa 5,SF,rwn,11400,,681,,64
+relation/14056126,Sentiero Frassati - Tappa 6,SF,rwn,14300,,597,,26
+relation/14056174,Sentiero Frassati - Tappa 7 via per Sanzeno,SF,rwn,10600,,360,,61
+relation/14056194,Sentiero Frassati - Tappa 7 via per Smarano,SF,rwn,8600,,280,,35
+relation/14730695,Via Romea - Tratto Trentino,VR,iwn,,,,,525
+relation/14907921,Via Alpina Yellow B22,VA-B22,iwn,,,,,66
+relation/15698788,Via Alpina Yellow B23,VA-B23,iwn,,,,,31
+relation/15698789,Via Alpina Yellow B24,VA-B24,iwn,,,,,15
+relation/15698790,Via Alpina Yellow B25,VA-B25,iwn,,,,,25
+relation/16011397,Alta Via dell'Adamello-Tappa 3 (Tita Secchi-Maria e Franco),601,rwn,10000,,840,,12
+relation/16013612,Alta Via dell'Adamello-Tappa 4 (Maria e Franco-Città di Lissone),601,rwn,,,,,19
+relation/16066233,Ponte Caffaro - Rifugio Stino,SdL,rwn,,,,,73
+relation/16148539,Dolomites World Heritage Geotrail 7,,nwn,,,,,57
+relation/16148596,Dolomites World Heritage Geotrail 1,,nwn,,,,,12
+relation/16148597,Dolomites World Heritage Geotrail 2,,nwn,,,,,18
+relation/16148627,Dolomites World Heritage Geotrail 3,,nwn,,,,,8
+relation/16148628,Dolomites World Heritage Geotrail 4,,nwn,,,,,27
+relation/16148629,Dolomites World Heritage Geotrail 5,,nwn,,,,,16
+relation/16148630,Dolomites World Heritage Geotrail 6,,nwn,,,,,25
+relation/16148671,Dolomites World Heritage Geotrail 8,,nwn,,,,,53
+relation/16150721,Dolomites World Heritage Geotrail 9,,nwn,,,,,51
+relation/16151667,Dolomites World Heritage Geotrail 10,,nwn,,,,,65
+relation/16226698,Dolomites World Heritage Geotrail 34,,nwn,,,,,10
+relation/16226804,Dolomites World Heritage Geotrail 35,,nwn,,,,,18
+relation/16226945,Dolomites World Heritage Geotrail 36,,nwn,,,,,21
+relation/16227060,Dolomites World Heritage Geotrail 37,,nwn,,,,,11
+relation/16229098,Dolomites World Heritage Geotrail 39,,nwn,,,,,27
+relation/16229125,Dolomites World Heritage Geotrail 40,,nwn,,,,,12
+relation/16229233,Dolomites World Heritage Geotrail 42,,nwn,,,,,60
+relation/16393683,Sentiero della Pace - Tappa 1,SdP,nwn,,,,,51
+relation/16393812,Sentiero della Pace - Tappa 2,SdP,nwn,,,,,52
+relation/16393861,Sentiero della Pace - Tappa 3,SdP,nwn,,,,,32
+relation/16570024,Cammino del beato Enrico - Tappa 3,CBE,nwn,,,,,147
+relation/16623499,Cammino del beato Enrico - Tappa 4,CBE,nwn,,,,,147
+relation/16635126,Cammino del beato Enrico - Tappa 5,CBE,nwn,,,,,119
+relation/16641812,Cammino del beato Enrico - Tappa 6,CBE,nwn,,,,,92
+relation/16867356,TransLagorai - Tappa 1,TL,rwn,,,,,34
+relation/16868565,TransLagorai - Tappa 1 variante Erdemolo,TL,rwn,,,,,9
+relation/16946669,TransLagorai - Tappa 2,TL,rwn,,,,,7
+relation/17017471,TransLagorai - Tappa 3,TL,rwn,,,,,35
+relation/17017699,TransLagorai - Tappa 4,TL,rwn,,,,,39
+relation/17017754,TransLagorai - Tappa 3 variante Lago Buse,TL,rwn,,,,,8
+relation/17046257,TransLagorai - Tappa 5,TL,rwn,,,,,9
+relation/17051109,TransLagorai - Tappa 6,TL,rwn,,,,,22
+relation/17051110,TransLagorai - Tappa 6 variante Malacarne,TL,rwn,,,,,11
+relation/17051182,TransLagorai - Tappa 4 variante Copolà,TL,rwn,,,,,15
+relation/17147407,Sentiero San Vili basso - Tappa 1,SV,rwn,,,,,105
+relation/17147408,Sentiero San Vili alto - Tappa 1,SV,rwn,,,,,119
+relation/17147409,Sentiero San Vili basso - Tappa 2,SV,rwn,,,,,127
+relation/17147416,Sentiero San Vili basso - Tappa 3,SV,rwn,,,,,40
+relation/17147433,Sentiero San Vili alto - Tappa 2,SV,rwn,,,,,109
+relation/17147434,Sentiero San Vili alto - Tappa 3,SV,rwn,,,,,115
+relation/17147435,Sentiero San Vili basso - Tappa 4,SV,rwn,,,,,130
+relation/17164724,Sentiero San Vili basso - Tappa 5,SV,rwn,,,,,96
+relation/17164725,Sentiero San Vili alto - Tappa 4,SV,rwn,,,,,49
+relation/17164760,Sentiero San Vili alto - Tappa 5,SV,rwn,,,,,69
+relation/17164761,Sentiero San Vili basso - Tappa 6,SV,rwn,,,,,69
+relation/17174345,Via Vigilius - Tappa 3,Via Vigilius,rwn,,,,,39
+relation/17174346,Via Vigilius - Tappa 4,Via Vigilius,rwn,,,,,64
+relation/17174384,Via Vigilius - Tappa 5,Via Vigilius,rwn,,,,,31
+relation/17174391,Via Vigilius - Tappa 6,Via Vigilius,rwn,,,,,22
+relation/17174417,Via Vigilius - Tappa 7,Via Vigilius,rwn,,,,,112
+relation/17174484,Via Vigilius - Tappa 8,Via Vigilius,rwn,,,,,99
+relation/17187699,Alta Via del Porfido - Tappa 1,AVP,rwn,,,,,17
+relation/17187700,Alta Via del Porfido - Tappa 2,AVP,rwn,,,,,12
+relation/17187701,Alta Via del Porfido - Tappa 3,AVP,rwn,,,,,34
+relation/17187702,Alta Via del Porfido - Tappa 4,AVP,rwn,,,,,37
+relation/17187703,Alta Via del Porfido - Tappa 4 variante Malga Prese - Val Portela,AVP,rwn,,,,,11
+relation/17245007,Itinerario Garda Brenta - Tappa 6,GB,rwn,,,,,54
+relation/17245051,Itinerario Garda Brenta - Tappa 7,GB,rwn,,,,,82
+relation/17582413,,300A,rwn,,,,,7
+relation/18010099,Sentiero Orizzonti Liberi,SOL,rwn,10180,360,1067,,10
+relation/19323550,Schwarz-Weiss-Weg/Cammino/Trail schwarz e,e,rwn,,,,,39
+relation/19323551,Schwarz-Weiss-Weg/Cammino/Trail weiß e,e,rwn,,,,,39
+relation/19428306,Cammino delle terre sospese - Tappa 1,,rwn,,,,,89
+relation/19434038,Cammino delle terre sospese - Tappa 2,,rwn,,,,,70
+relation/19434247,Cammino delle terre sospese - Tappa 3,,rwn,,,,,57
+relation/19436389,Cammino delle terre sospese - Tappa 4,,rwn,,,,,57
+relation/19439215,Cammino delle terre sospese - Tappa 5,,rwn,,,,,108
+relation/19567416,Cammino delle terre sospese - Tappa 6,,rwn,,,,,81

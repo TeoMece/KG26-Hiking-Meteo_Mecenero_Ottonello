@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-20T17:21:50Z",
-    "timestamp_areas_base": "2026-11-20T15:04:13Z",
+    "timestamp_osm_base": "2026-11-27T10:28:47Z",
+    "timestamp_areas_base": "2026-11-27T06:44:59Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -269,8 +269,8 @@
 {
   "type": "node",
   "id": 514927166,
-  "lat": 45.8542796,
-  "lon": 10.5345036,
+  "lat": 45.8540293,
+  "lon": 10.5347611,
   "tags": {
     "name": "Malga Plas",
     "place": "locality"
@@ -795,6 +795,22 @@
 },
 {
   "type": "node",
+  "id": 1493626932,
+  "lat": 46.0608333,
+  "lon": 11.1280020,
+  "tags": {
+    "addr:city": "Trento",
+    "addr:country": "IT",
+    "addr:housenumber": "62",
+    "addr:postcode": "38122",
+    "addr:street": "Via Milano",
+    "name": "Biocesta del Gusto",
+    "opening_hours": "Mo-Fr 08:30-19:30; Sa 08:30-13:30",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
   "id": 1584766272,
   "lat": 46.3537542,
   "lon": 11.6824337,
@@ -1022,6 +1038,24 @@
     "ref": "40092",
     "shelter": "no",
     "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2298688954,
+  "lat": 45.8878804,
+  "lon": 10.7307540,
+  "tags": {
+    "addr:city": "Ledro",
+    "addr:housenumber": "4",
+    "addr:postcode": "38067",
+    "addr:street": "Via Alzer",
+    "check_date": "2023-07-28",
+    "mobile": "+39 347 10331145",
+    "name": "Dalla Fattoria",
+    "opening_hours": "Tu-Su 08:30-20:30",
+    "shop": "farm",
+    "website": "https://www.dallafattoria.it/"
   }
 },
 {
@@ -1324,6 +1358,21 @@
 },
 {
   "type": "node",
+  "id": 2974794622,
+  "lat": 45.8890755,
+  "lon": 11.0439841,
+  "tags": {
+    "addr:city": "Rovereto",
+    "addr:country": "IT",
+    "addr:housenumber": "15",
+    "addr:postcode": "38068",
+    "addr:street": "Via Mercerie",
+    "name": "Da Mi a Ti",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
   "id": 3002405388,
   "lat": 45.8109862,
   "lon": 10.9098849,
@@ -1344,6 +1393,25 @@
     "information": "guidepost",
     "name": "Malga Fratte e Passo Pian delle Fugazze - Campogrosso",
     "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 3039951213,
+  "lat": 46.2158406,
+  "lon": 11.1947076,
+  "tags": {
+    "addr:city": "Giovo",
+    "addr:housenumber": "1",
+    "addr:postcode": "38030",
+    "addr:street": "Località Sauch",
+    "contact:email": "herbae@agrisauch.com",
+    "contact:phone": "+39 3478810928",
+    "ele": "950",
+    "name": "Azienda Agricola Sauch",
+    "official_name": "Azienda Agricola \"Sauch\" sul sentiero del Dürer",
+    "operator": "Rita Roman",
+    "shop": "farm"
   }
 },
 {
@@ -1498,6 +1566,27 @@
 },
 {
   "type": "node",
+  "id": 3299347511,
+  "lat": 45.8678921,
+  "lon": 10.9353410,
+  "tags": {
+    "name": "Azienda agricola Agriverde",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 3440511112,
+  "lat": 45.8581079,
+  "lon": 10.5668623,
+  "tags": {
+    "name": "Agri90",
+    "shop": "farm",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
   "id": 3577216871,
   "lat": 45.9871534,
   "lon": 10.5958906,
@@ -1535,6 +1624,29 @@
   "tags": {
     "name": "Malga Lanciada",
     "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 3627001074,
+  "lat": 46.2227134,
+  "lon": 11.2680238,
+  "tags": {
+    "addr:city": "Altavalle",
+    "addr:housenumber": "7",
+    "addr:postcode": "38092",
+    "addr:street": "Loc. Maso Giovanni",
+    "contact:website": "https://www.masozepp.it/",
+    "description": "Produzione e vendita (anche consegna a domicilio) di uova, verdura di stagione, erbe officinali e frutta.\nAgricoltura naturale, formazione e consulenza per agricoltori, didattica all'aperto per bambini e famiglie, eventi gastronomici e culturali.",
+    "designation": "Vendita diretta prodotti agricoli",
+    "ele": "1100",
+    "email": "info@masozepp.it",
+    "image": "https://images.squarespace-cdn.com/content/v1/5d3ad3624ad6170001ef0fdf/50e86bbe-cebe-4498-9ca4-367810a83fd6/Maso+Zepp+Logo.jpg",
+    "name": "Maso Zepp Azienda Agricola",
+    "opening_hours": "Mo-Sa 09:00-12:00,14:30-18:00",
+    "organic": "only",
+    "phone": "+39 338 530 2632",
+    "shop": "farm"
   }
 },
 {
@@ -1709,6 +1821,18 @@
 },
 {
   "type": "node",
+  "id": 3926033278,
+  "lat": 46.1686863,
+  "lon": 11.2977535,
+  "tags": {
+    "description": "Produzione formaggi",
+    "name": "Azienda Agricola \"Le Mandre\"",
+    "organic": "yes",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
   "id": 3981788253,
   "lat": 46.0932749,
   "lon": 11.5366372,
@@ -1829,6 +1953,17 @@
     "ele": "1415",
     "name": "Malga Stue Bassa",
     "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 4202838206,
+  "lat": 46.0590006,
+  "lon": 11.5048071,
+  "tags": {
+    "name": "Azienda agricola Lenzi Enrico",
+    "sells:apple": "yes",
+    "shop": "farm"
   }
 },
 {
@@ -1981,6 +2116,19 @@
 },
 {
   "type": "node",
+  "id": 4369831145,
+  "lat": 45.9247496,
+  "lon": 10.7606472,
+  "tags": {
+    "name": "Azienda Agricola La Genziana",
+    "opening_hours": "Mo-Su 09:00-21:00 \"estivo\"",
+    "operator": "Sartori Angelo & C.",
+    "payment:cash": "yes",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
   "id": 4369831147,
   "lat": 45.9249371,
   "lon": 10.7610501,
@@ -2076,6 +2224,16 @@
     "ele": "1665",
     "name": "Malga Tremalzo",
     "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 4436793889,
+  "lat": 46.0028255,
+  "lon": 11.3695361,
+  "tags": {
+    "name": "Naturalmente Trentino",
+    "shop": "farm"
   }
 },
 {
@@ -2204,6 +2362,23 @@
 },
 {
   "type": "node",
+  "id": 4836395915,
+  "lat": 45.9781704,
+  "lon": 11.0694982,
+  "tags": {
+    "addr:city": "Cimone",
+    "addr:housenumber": "40",
+    "addr:postcode": "38060",
+    "addr:street": "Frazione Covelo",
+    "contact:phone": "+39 329 7206393",
+    "contact:website": "https://sites.google.com/site/aziendaagricoladanilafrizzi/home",
+    "name": "Profumi di campagna",
+    "organic": "only",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
   "id": 4880435022,
   "lat": 45.8328536,
   "lon": 11.1924564,
@@ -2283,6 +2458,23 @@
     "name": "Malga di Breguzzo",
     "support": "pole",
     "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 5001187302,
+  "lat": 46.0849737,
+  "lon": 10.5595427,
+  "tags": {
+    "addr:city": "Vobarno",
+    "addr:housenumber": "7",
+    "addr:postcode": "25079",
+    "addr:street": "Via Asilo",
+    "operator": "Ai Rucc e Dintorni Società Cooperativa Sociale Onlus",
+    "organic": "only",
+    "payment:cash": "yes",
+    "ref:vatin": "IT00669900987",
+    "shop": "farm"
   }
 },
 {
@@ -2716,6 +2908,21 @@
   "tags": {
     "name": "Malga Plaz",
     "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 6517910319,
+  "lat": 46.0876923,
+  "lon": 11.1216749,
+  "tags": {
+    "addr:city": "Trento",
+    "addr:country": "IT",
+    "addr:housenumber": "41/2",
+    "addr:postcode": "38121",
+    "addr:street": "Via dei Solteri",
+    "name": "Biocesta del Gusto",
+    "shop": "farm"
   }
 },
 {
@@ -3612,6 +3819,63 @@
 },
 {
   "type": "node",
+  "id": 7997089049,
+  "lat": 46.1635780,
+  "lon": 11.1037525,
+  "tags": {
+    "addr:city": "Terre d'Adige",
+    "addr:country": "IT",
+    "addr:hamlet": "Nave San Rocco",
+    "addr:housenumber": "1-2",
+    "addr:place": "Maso del Gusto",
+    "addr:postcode": "38097",
+    "contact:email": "info@masodelgusto.it",
+    "contact:website": "https://masodelgusto.it",
+    "name": "Maso del Gusto",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 8225108015,
+  "lat": 45.9693099,
+  "lon": 10.9440540,
+  "tags": {
+    "addr:city": "Drena",
+    "addr:housenumber": "16",
+    "addr:postcode": "38074",
+    "addr:street": "Via Giovanni Segantini",
+    "description": "Oltre al classico latte crudo, i prodotti lavorati sono formaggio, salame ed altri affettati, yogurt, succo di mela,confetture, olio d'oliva e frutta fresca.",
+    "name": "Azienda agricola La Quadra",
+    "opening_hours": "Mo-Su 09:30-18:30",
+    "operator": "Soc. Agricola La Quadra di Bortolotti S. e R.",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "phone": "+393476854168",
+    "ref:vatin": "IT01971680226",
+    "shop": "farm",
+    "website": "https://www.bortolottilaquadra.it/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8245054458,
+  "lat": 45.9680272,
+  "lon": 10.9450371,
+  "tags": {
+    "addr:city": "Drena",
+    "addr:housenumber": "1",
+    "addr:postcode": "38074",
+    "addr:street": "Via al Molino",
+    "name": "Azienda Agricola Chiarani Alice",
+    "note": "coltivazione marroni; castagne",
+    "phone": "+39 348 7917407",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
   "id": 8365277772,
   "lat": 45.8966590,
   "lon": 10.9200035,
@@ -3651,6 +3915,19 @@
   "tags": {
     "name": "Malga Valsorda",
     "place": "locality"
+  }
+},
+{
+  "type": "node",
+  "id": 8953423763,
+  "lat": 46.1555355,
+  "lon": 11.1021291,
+  "tags": {
+    "email": "silvia@ortodasporto.net",
+    "name": "L'Orto d'Asporto",
+    "operator": "Azienda Agricola Silvia Chini",
+    "phone": "+3934907171241",
+    "shop": "farm"
   }
 },
 {
@@ -3939,6 +4216,24 @@
     "phone": "+39 3331239012",
     "tourism": "guest_house",
     "website": "https://www.agriturplanc.it/"
+  }
+},
+{
+  "type": "node",
+  "id": 9872175322,
+  "lat": 45.8867651,
+  "lon": 10.8556351,
+  "tags": {
+    "addr:city": "Riva del Garda",
+    "addr:housenumber": "1b",
+    "addr:postcode": "38066",
+    "addr:street": "Via Maso Belli",
+    "name": "OlioCRU Shop",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-19:00",
+    "organic": "yes",
+    "phone": "+39 0464 715344",
+    "shop": "farm",
+    "website": "https://oliocru.it/"
   }
 },
 {
@@ -4295,6 +4590,21 @@
 },
 {
   "type": "node",
+  "id": 11199141160,
+  "lat": 46.1584418,
+  "lon": 11.0740424,
+  "tags": {
+    "addr:city": "Terre d'Adige",
+    "addr:street": "Via per Zambana",
+    "email": "asparagobianco.zambana@gmail.com",
+    "mobile": "+393401668640",
+    "name": "Asparago Bianco De.Co. di Zambana",
+    "shop": "farm",
+    "website": "https://www.asparagozambana.it/"
+  }
+},
+{
+  "type": "node",
   "id": 11295293660,
   "lat": 46.5077868,
   "lon": 11.0728210,
@@ -4317,6 +4627,67 @@
     "name": "Azienda agricola Pinabel",
     "phone": "+39 349 3212193",
     "tourism": "guest_house"
+  }
+},
+{
+  "type": "node",
+  "id": 11522812065,
+  "lat": 45.8741522,
+  "lon": 10.7430435,
+  "tags": {
+    "addr:city": "Ledro",
+    "addr:housenumber": "221",
+    "addr:postcode": "38067",
+    "addr:street": "Via val Maria",
+    "mobile": "+39 320 165 6229",
+    "name": "Sartori Organic Farm",
+    "phone": "+39 339 244 5014",
+    "shop": "farm",
+    "website": "https://www.sartoriorganicfarm.com"
+  }
+},
+{
+  "type": "node",
+  "id": 11535657195,
+  "lat": 45.9154039,
+  "lon": 10.7264490,
+  "tags": {
+    "addr:city": "Ledro",
+    "addr:postcode": "38067",
+    "addr:street": "Via Mario Bianchi",
+    "email": "segallafabio63@gmail.com",
+    "mobile": "+39 368 7471632",
+    "name": "Segalla Fabio",
+    "opening_hours": "Mo-Fr 08:00-12:30, 15:00-18:00",
+    "phone": "+39 0464 591046",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 11536513404,
+  "lat": 46.0536893,
+  "lon": 11.5178788,
+  "tags": {
+    "name": "Serene Star",
+    "operator": "Consorzio ortofrutticolo Bassa Valsugana - SOCIETÀ COOPERATIVA AGRICOLA",
+    "organic": "yes",
+    "ref:vatin": "IT01574980221",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 11563435081,
+  "lat": 45.9043475,
+  "lon": 10.8861529,
+  "tags": {
+    "addr:city": "Arco",
+    "addr:housenumber": "8",
+    "addr:postcode": "38062",
+    "addr:street": "Località Dossi",
+    "name": "Azienda Agricola Maestranzi Fabio",
+    "shop": "farm"
   }
 },
 {
@@ -4557,6 +4928,70 @@
     "mtb": "yes",
     "name": "Malga Trattesoli",
     "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 12527297540,
+  "lat": 46.0050192,
+  "lon": 11.3171618,
+  "tags": {
+    "name": "Maso Moser",
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 12527319197,
+  "lat": 46.0038058,
+  "lon": 11.3093462,
+  "tags": {
+    "check_date:opening_hours": "2025-01-23",
+    "name": "Azienda Agricola ai Masi",
+    "opening_hours:signed": "no",
+    "shop": "farm",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12527561559,
+  "lat": 46.0038485,
+  "lon": 11.3049580,
+  "tags": {
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 12527568235,
+  "lat": 46.0030222,
+  "lon": 11.2814921,
+  "tags": {
+    "shop": "farm"
+  }
+},
+{
+  "type": "node",
+  "id": 12527579261,
+  "lat": 46.0108577,
+  "lon": 11.3265987,
+  "tags": {
+    "check_date:opening_hours": "2025-01-24",
+    "name": "Azienda agricola Pedrin",
+    "opening_hours:signed": "no",
+    "shop": "farm",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12635867904,
+  "lat": 45.9941321,
+  "lon": 10.9733355,
+  "tags": {
+    "name": "L'ortofrutta di Giuseppe e Viviana",
+    "shop": "farm"
   }
 },
 {
@@ -4869,6 +5304,21 @@
 },
 {
   "type": "node",
+  "id": 13968656839,
+  "lat": 46.4207946,
+  "lon": 11.6832780,
+  "tags": {
+    "email": "booking@fiores.it",
+    "name": "Azienda Agricola Biologica Fiores",
+    "phone": "+393899309667",
+    "shop": "farm",
+    "website": "https://www.fiores.it/azienda-agricola/",
+    "website:de": "https://www.fiores.it/de/agrarbetrieb/",
+    "website:en": "https://www.fiores.it/en/organic-farm/"
+  }
+},
+{
+  "type": "node",
   "id": 14079915868,
   "lat": 46.2662949,
   "lon": 10.9864167,
@@ -5021,6 +5471,16 @@
     "operator": "Società degli Alpinisti Tridentini",
     "support": "pole",
     "tourism": "information"
+  }
+},
+{
+  "type": "node",
+  "id": 14405881473,
+  "lat": 45.9989553,
+  "lon": 11.2474873,
+  "tags": {
+    "name": "ORTOFRUTTA DI DONATI FABRIZIO & C SNC",
+    "shop": "farm"
   }
 },
 {
@@ -5438,6 +5898,18 @@
     "building:levels": "1",
     "ele": "1650",
     "name": "Malga Capre"
+  }
+},
+{
+  "type": "way",
+  "id": 44030324,
+  "center": {
+    "lat": 45.8542116,
+    "lon": 10.5345942
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Malga Plaz"
   }
 },
 {
@@ -7070,6 +7542,19 @@
     "shower": "no",
     "toilets": "no",
     "tourism": "wilderness_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 70108720,
+  "center": {
+    "lat": 45.9045201,
+    "lon": 10.8899494
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Bertamini",
+    "shop": "farm"
   }
 },
 {
@@ -9622,6 +10107,28 @@
 },
 {
   "type": "way",
+  "id": 105642436,
+  "center": {
+    "lat": 46.0222168,
+    "lon": 11.2555584
+  },
+  "tags": {
+    "addr:city": "Tenna",
+    "addr:housenumber": "23",
+    "addr:postcode": "38050",
+    "addr:street": "Via dei Pianari",
+    "building": "yes",
+    "contact:email": "miriam.motter@gmail.com",
+    "contact:facebook": "https://www.facebook.com/aamottermiriam/",
+    "contact:phone": "+39 347 4488826",
+    "description": "Azienda agricola che produce mirtilli, ciliegie, ribes rosso e bianco, kiwi e mele. La frutta fresca viene trasformata in gustosi succhi e confetture.",
+    "name": "Azienda Agricola Motter Miriam",
+    "shop": "farm",
+    "start_date": "2016"
+  }
+},
+{
+  "type": "way",
   "id": 106610838,
   "center": {
     "lat": 46.1982250,
@@ -10102,6 +10609,30 @@
 },
 {
   "type": "way",
+  "id": 122163968,
+  "center": {
+    "lat": 46.0891953,
+    "lon": 11.2964010
+  },
+  "tags": {
+    "addr:city": "Frassilongo",
+    "addr:housenumber": "79",
+    "addr:postcode": "38050",
+    "addr:street": "Maso Villata",
+    "addr:unit": "1",
+    "building": "yes",
+    "building:levels": "1",
+    "height": "6",
+    "name": "La capra felice",
+    "operator": "Ideo Gudeta Agitu",
+    "phone": "+39 333 380 2553",
+    "shop": "farm",
+    "source": "local knowledge;aerial imagery",
+    "website": "http://www.lacaprafelice.com/"
+  }
+},
+{
+  "type": "way",
   "id": 122374772,
   "center": {
     "lat": 46.4008907,
@@ -10450,6 +10981,29 @@
     "building": "yes",
     "name": "Malga Pegol",
     "tourism": "wilderness_hut"
+  }
+},
+{
+  "type": "way",
+  "id": 139502977,
+  "center": {
+    "lat": 46.0528127,
+    "lon": 11.4640087
+  },
+  "tags": {
+    "building": "commercial",
+    "contact:facebook": "https://facebook.com/pages/category/Retail-Company/Market-Frutta-e-Verdura-di-Dalle-Fratte-Sergio-C-868910413119274/",
+    "contact:phone": "+39 0461 753099",
+    "delivery": "yes",
+    "name": "Market frutta e verdura",
+    "opening_hours": "Mo-Sa 09:00-12:30,15:30-19:00",
+    "operator": "Dalle Fratte Sergio & C. S.N.C.",
+    "payment:bancomat": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "farm",
+    "wheelchair": "yes"
   }
 },
 {
@@ -12433,6 +12987,19 @@
 },
 {
   "type": "way",
+  "id": 268692765,
+  "center": {
+    "lat": 45.9919494,
+    "lon": 11.6645935
+  },
+  "tags": {
+    "building": "yes",
+    "shop": "farm",
+    "website": "https://elpizo.it"
+  }
+},
+{
+  "type": "way",
   "id": 271586001,
   "center": {
     "lat": 46.0643419,
@@ -13532,6 +14099,20 @@
 },
 {
   "type": "way",
+  "id": 446398655,
+  "center": {
+    "lat": 46.0062616,
+    "lon": 11.3781220
+  },
+  "tags": {
+    "building": "cabin",
+    "description": "lampone, fragole, marmellata, miele",
+    "organic": "only",
+    "shop": "farm"
+  }
+},
+{
+  "type": "way",
   "id": 448207393,
   "center": {
     "lat": 45.7006940,
@@ -13835,6 +14416,22 @@
 },
 {
   "type": "way",
+  "id": 484063985,
+  "center": {
+    "lat": 46.1335289,
+    "lon": 11.2557853
+  },
+  "tags": {
+    "building": "kiosk",
+    "description": "solo nel periodo estivo",
+    "name": "Vendita Piccoli frutti",
+    "opening_hours": "\"Aperto nei mesi estivi\"",
+    "seasonal": "yes",
+    "shop": "farm"
+  }
+},
+{
+  "type": "way",
   "id": 490919066,
   "center": {
     "lat": 46.1024630,
@@ -13859,6 +14456,19 @@
     "building": "yes",
     "ele": "1751",
     "name": "Malga Fraton"
+  }
+},
+{
+  "type": "way",
+  "id": 492079066,
+  "center": {
+    "lat": 46.4412459,
+    "lon": 11.1320195
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Az. Agricola Genetti",
+    "shop": "farm"
   }
 },
 {
@@ -13977,6 +14587,19 @@
     "description": "struttura ad uso dell'alpigiano",
     "ele": "1534",
     "name": "Malga Pura"
+  }
+},
+{
+  "type": "way",
+  "id": 545048765,
+  "center": {
+    "lat": 46.1017358,
+    "lon": 10.7440938
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Apicoltura Villi",
+    "shop": "farm"
   }
 },
 {
@@ -14194,6 +14817,19 @@
     "name": "8 Grappoli Agritur",
     "tourism": "guest_house",
     "website": "https://www.8grappoliagritur.com/p"
+  }
+},
+{
+  "type": "way",
+  "id": 775426621,
+  "center": {
+    "lat": 45.9298050,
+    "lon": 11.2839718
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Azienda agricola Le Mitrie di Bertoldi Lorenzo",
+    "shop": "farm"
   }
 },
 {
@@ -14550,6 +15186,45 @@
 },
 {
   "type": "way",
+  "id": 1163865544,
+  "center": {
+    "lat": 46.0150251,
+    "lon": 11.2652947
+  },
+  "tags": {
+    "addr:city": "Tenna",
+    "addr:housenumber": "16",
+    "addr:postcode": "38050",
+    "addr:street": "Via Pellere",
+    "building": "yes",
+    "contact:twitter": "https://twitter.com/Bee_Raniero",
+    "description": "local organic honey in sinergy with the ecosystem",
+    "email": "raniero.beber@gmail.com",
+    "name": "AGRIBeeBER Apicoltura",
+    "opening_hours": "Mo-Su,PH 08:00-19:00",
+    "organic": "only",
+    "phone": "+39 340 989 0845",
+    "product": "honey",
+    "shop": "farm",
+    "start_date": "2022"
+  }
+},
+{
+  "type": "way",
+  "id": 1174402326,
+  "center": {
+    "lat": 46.0637074,
+    "lon": 11.4929105
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Azienda Agricola Lagorai Berry",
+    "shop": "farm",
+    "website": "https://www.lagoraiberry.it/"
+  }
+},
+{
+  "type": "way",
   "id": 1205850338,
   "center": {
     "lat": 45.9885204,
@@ -14599,6 +15274,25 @@
     "building": "yes",
     "ele": "1355",
     "name": "Malga Rivetta"
+  }
+},
+{
+  "type": "way",
+  "id": 1228053081,
+  "center": {
+    "lat": 45.8955349,
+    "lon": 10.8879957
+  },
+  "tags": {
+    "addr:city": "Arco",
+    "addr:housenumber": "22",
+    "addr:postcode": "38062",
+    "addr:street": "Loc. Fibbie",
+    "building": "yes",
+    "caravans": "yes",
+    "fee": "yes",
+    "name": "Agrisalus",
+    "shop": "farm"
   }
 },
 {
