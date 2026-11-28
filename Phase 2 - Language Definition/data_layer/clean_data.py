@@ -1,8 +1,8 @@
 """Phase 2 – Language Definition, data layer: data cleaning and dataset filtering.
 
 Reads the raw files of Phase 1 (information_gathering/raw/) and writes one CSV per entity type in
-cleaned/, with the columns named after the terms of the Purpose Formalization Sheet (to be renamed
-if the Language Resource Table changes them). For every source it:
+cleaned/, with the columns named after the terms of "Terms alignment.xlsx" (the Language Resource
+Table in this folder). For every source it:
   - renames the fields to the language terms,
   - standardises datatypes and units (see UNITS below),
   - handles missing values (empty cell = unknown),
@@ -190,7 +190,7 @@ def clean_areas():
         if centre is None:
             b = e["bounds"]
             centre, how = ((b["minlat"] + b["maxlat"]) / 2, (b["minlon"] + b["maxlon"]) / 2), "bounding box"
-        rows.append({"name": text(t.get("name")), "istatCode": t.get("ref:ISTAT", ""), "osmId": f"relation/{e['id']}",
+        rows.append({"name": text(t.get("name")), "osmId": f"relation/{e['id']}",
                      "latitude": round(centre[0], 7), "longitude": round(centre[1], 7), "centreFrom": how})
         # bilingual names ('Lusérn - Luserna', 'Fierozzo - Vlarotz'): every part is a key, and name:it too
         for variant in (t.get("name"), t.get("name:it"), *re.split(r"\s+-\s+", t.get("name", ""))):
@@ -198,7 +198,7 @@ def clean_areas():
                 by_key.setdefault(norm_name(variant), text(t.get("name")))
     log("  centre taken from:", dict(Counter(r["centreFrom"] for r in rows)))
     write("municipalities.csv", sorted(rows, key=lambda r: r["name"]),
-          ["name", "istatCode", "osmId", "latitude", "longitude"])
+          ["name", "osmId", "latitude", "longitude"])
     valleys = [{"name": text(e["tags"].get("name")), "osmId": f"relation/{e['id']}"} for e in osm("osm_valley_boundaries.json")]
     write("valleys.csv", sorted(valleys, key=lambda r: r["name"]), ["name", "osmId"])
     return by_key
@@ -300,7 +300,7 @@ def clean_trails(municipality_by_key):
             "durationReturn": hhmm_to_min(d["t_ritorno"]), "length": length,
             "osmAscent": next(iter(ascents)) if len(ascents) == 1 else None,
             "minAltitude": int(d["quota_min"]), "maxAltitude": int(d["quota_max"]),
-            "mountainGroup": text(d["gr_mont"]), "crosses": ";".join(crosses),
+            "isInMountainGroup": text(d["gr_mont"]), "crosses": ";".join(crosses),
             "startsAt": ends[0], "endsAt": ends[1], "geometry": wkt_line([d["points"]])})
 
     med = statistics.median(ratio_len)
@@ -316,7 +316,7 @@ def clean_trails(municipality_by_key):
     log(f"  municipality names not found in OSM (kept as written): {dict(unmatched_mun) or 'none'}")
     log(f"  old names of merged municipalities replaced: {dict(merged_used) or 'none'} -> {MERGED}")
     write("trails.csv", trails, ["satCode", "osmId", "name", "difficulty", "durationOutbound", "durationReturn",
-                                 "length", "osmAscent", "minAltitude", "maxAltitude", "mountainGroup", "crosses",
+                                 "length", "osmAscent", "minAltitude", "maxAltitude", "isInMountainGroup", "crosses",
                                  "startsAt", "endsAt", "geometry"])
     tp = []
     conflicts = 0
@@ -328,7 +328,7 @@ def clean_trails(municipality_by_key):
         tp.append(p)
     log(f"  trail points: {len(tp)} (start/end of {len(trails)} trails); points with different names in different trails: {conflicts} (most frequent name kept)")
     write("trail_points.csv", sorted(tp, key=lambda r: r["placeId"]), ["placeId", "name", "latitude", "longitude", "elevation"])
-    groups = sorted({t["mountainGroup"] for t in trails if t["mountainGroup"]})
+    groups = sorted({t["isInMountainGroup"] for t in trails if t["isInMountainGroup"]})
     write("mountain_groups.csv", [{"name": g} for g in groups], ["name"])
     return rels, {t["satCode"] for t in trails}
 
@@ -347,24 +347,22 @@ def clean_routes(rels, sat_codes):
             continue
         members = [m for m in r.get("members", []) if m["type"] == "relation" and m["ref"] in ids]
         length = km_to_m(t.get("distance"))
-        rows.append({"osmId": f"relation/{r['id']}", "name": text(t.get("name")), "ref": text(t.get("ref")),
-                     "network": net, "length": length, "totalDuration": hhmm_to_min(t.get("duration")),
+        rows.append({"osmId": f"relation/{r['id']}", "name": text(t.get("name")),
+                     "length": length, "totalDuration": hhmm_to_min(t.get("duration")),
                      "elevationGain": round(number(t["ascent"])) if number(t.get("ascent")) is not None else None,
-                     "composedOf": ";".join(f"relation/{m['ref']}" for m in members),
-                     "memberWays": sum(1 for m in r.get("members", []) if m["type"] == "way")})
+                     "composedOf": ";".join(f"relation/{m['ref']}" for m in members)})
     log("  relations not kept as Route:", dict(dropped))
     long = [(r["name"], r["length"]) for r in rows if r["length"] and r["length"] > 300000]
     log(f"  routes with length > 300 km (OSM 'distance' of the whole long-distance path, kept): {long}")
     log(f"  with length: {sum(1 for r in rows if r['length'])}, totalDuration: {sum(1 for r in rows if r['totalDuration'])}, "
         f"elevationGain: {sum(1 for r in rows if r['elevationGain'] is not None)}, with member relations: {sum(1 for r in rows if r['composedOf'])}")
-    write("routes.csv", rows, ["osmId", "name", "ref", "network", "length", "totalDuration", "elevationGain",
-                               "composedOf", "memberWays"])
+    write("routes.csv", rows, ["osmId", "name", "length", "totalDuration", "elevationGain", "composedOf"])
 
 
 # ---------------------------------------------------------------- via ferratas
 # OSM via_ferrata_scale -> SAT grade. The OSM wiki (Key:via_ferrata_scale) gives the Italian grades
 # 0 F, 1 PD, 2 PD, 3 D, 4 TD, 5 ED, 6 ED; SAT has F / PD / D / MD, so TD and ED become MD (its top grade).
-SAT_GRADE = {"0": "EEA-F", "1": "EEA-PD", "2": "EEA-PD", "3": "EEA-D", "4": "EEA-MD", "5": "EEA-MD", "6": "EEA-MD"}
+SAT_GRADE = {"0": "F", "1": "PD", "2": "PD", "3": "D", "4": "MD", "5": "MD", "6": "MD"}
 
 
 def near(a, b, metres=100):
@@ -438,22 +436,22 @@ def clean_via_ferratas():
             matched[code].append(r["osmId"])
         if not hits:
             only_osm.append(r)
-    out = [{"viaFerrataId": f"sat:{d['numero']}", "satCode": d["numero"], "osmId": ";".join(matched[d["numero"]]),
-            "name": text(d["denominaz"]), "difficulty": d["difficolta"], "length": int(d["lun_planim"]),
-            "minAltitude": int(d["quota_min"]), "maxAltitude": int(d["quota_max"]), "mountainGroup": text(d["gr_mont"]),
+    # key: satCode for the SAT rows, osmId for the OSM-only rows; viaFerrataScale is the SAT grade (F, PD, D, MD)
+    out = [{"satCode": d["numero"], "osmId": ";".join(matched[d["numero"]]),
+            "name": text(d["denominaz"]), "viaFerrataScale": d["difficolta"].removeprefix("EEA-"), "length": int(d["lun_planim"]),
+            "minAltitude": int(d["quota_min"]), "maxAltitude": int(d["quota_max"]), "isInMountainGroup": text(d["gr_mont"]),
             "durationOutbound": hhmm_to_min(d["t_andata"]), "source": "SAT", "geometry": wkt_line([d["points"]])}
            for d in sat]
     for r in only_osm:
-        out.append({**r, "viaFerrataId": f"osm:{r['osmId']}", "difficulty": SAT_GRADE.get(r["viaFerrataScale"][:1], ""),
-                    "source": "OSM"})
+        out.append({**r, "viaFerrataScale": SAT_GRADE.get(r["viaFerrataScale"][:1], ""), "source": "OSM"})
     log(f"  SAT: {len(sat)} EEA segments, {sum(1 for d in sat if matched[d['numero']])} with an OSM via ferrata within 100 m")
     log(f"  OSM via ferratas already in SAT (filtered out, id kept in osmId of the SAT row): {len(rows) - len(only_osm)}; "
         f"only in OSM (added): {len(only_osm)}, of which named {sum(1 for r in only_osm if r['name'])}, "
-        f"with a scale converted to the SAT grade {sum(1 for r in out if r['source'] == 'OSM' and r['difficulty'])}")
+        f"with a scale converted to the SAT grade {sum(1 for r in out if r['source'] == 'OSM' and r['viaFerrataScale'])}")
     lengths = [r["length"] for r in out]
     log(f"  via ferratas: {len(out)}; length min/median/max: {min(lengths)}/{round(statistics.median(lengths))}/{max(lengths)} m")
-    write("via_ferratas.csv", out, ["viaFerrataId", "satCode", "osmId", "name", "difficulty", "viaFerrataScale", "length",
-                                    "minAltitude", "maxAltitude", "mountainGroup", "durationOutbound", "source", "geometry"])
+    write("via_ferratas.csv", out, ["satCode", "osmId", "name", "viaFerrataScale", "length", "minAltitude", "maxAltitude",
+                                    "isInMountainGroup", "durationOutbound", "source", "geometry"])
 
 
 # ---------------------------------------------------------------- OSM points of interest
@@ -512,17 +510,15 @@ def clean_pois():
     write("lakes.csv", [place_row(e) for e in lv if e["tags"].get("water") == "lake"], PLACE)
     write("viewpoints.csv", [place_row(e) for e in lv if e["tags"].get("tourism") == "viewpoint"], PLACE)
 
-    # all parkings are kept (team decision 27/11); access says which ones are private or for customers
+    # all parkings are kept (team decision 27/11)
     parking = []
     for e in osm("osm_parking.json"):
         t = e["tags"]
         row = place_row(e)
         row["capacity"] = int(t["capacity"]) if t.get("capacity", "").isdigit() else None
         row["fee"] = {"yes": True, "no": False}.get(t.get("fee", ""))
-        row["access"] = t.get("access", "")
         parking.append(row)
-    log("  parking access:", dict(Counter(r["access"] or "(not set)" for r in parking).most_common()))
-    write("parkings.csv", parking, PLACE + ["capacity", "fee", "access"])
+    write("parkings.csv", parking, PLACE + ["capacity", "fee"])
 
 
 # ---------------------------------------------------------------- public transport
@@ -606,18 +602,14 @@ def clean_transport():
         f"{len(stations) - len(chosen)} other aerialway stations (ski lifts) filtered out")
     write("public_transport_stops.csv", rows, ["placeId", "stopId", "osmId", "name", "latitude", "longitude", "elevation",
                                                "stopType", "operator", "lines", "openingPeriod"])
-    jr = []
-    for l in lines:
-        a, b = l["geometry"][0], l["geometry"][-1]
-        jr.append({"osmId": f"way/{l['id']}", "name": text(l["tags"].get("name")), "aerialwayType": l["tags"]["aerialway"],
-                   "travelTime": aerialway_minutes(l["tags"].get("aerialway:duration")),
-                   "length": round(line_length([(p["lat"], p["lon"]) for p in l["geometry"]])),
-                   "fromLatitude": a["lat"], "fromLongitude": a["lon"], "toLatitude": b["lat"], "toLongitude": b["lon"],
-                   "openingPeriod": text(l["tags"].get("opening_hours"))})
+    # from / to (the stations at the two ends) are linked in Phase 4 from the line geometry in raw/
+    jr = [{"osmId": f"way/{l['id']}", "name": text(l["tags"].get("name")),
+           "travelTime": aerialway_minutes(l["tags"].get("aerialway:duration")),
+           "length": round(line_length([(p["lat"], p["lon"]) for p in l["geometry"]])),
+           "openingPeriod": text(l["tags"].get("opening_hours"))} for l in lines]
     log(f"  cable car journeys: {len(jr)}, with travelTime: {sum(1 for r in jr if r['travelTime'])}; "
         f"unparsed durations: {[l['tags']['aerialway:duration'] for l in lines if l['tags'].get('aerialway:duration') and aerialway_minutes(l['tags']['aerialway:duration']) is None]}")
-    write("cable_car_journeys.csv", jr, ["osmId", "name", "aerialwayType", "travelTime", "length", "fromLatitude",
-                                         "fromLongitude", "toLatitude", "toLongitude", "openingPeriod"])
+    write("cable_car_journeys.csv", jr, ["osmId", "name", "travelTime", "length", "openingPeriod"])
 
 
 # ---------------------------------------------------------------- weather (snow fields)
@@ -669,12 +661,12 @@ def clean_snow():
         hs = number(r["HSnum"])
         hn = number(r["HNnum"])
         assert hs is not None and 0 <= hs <= 600, f"snow depth out of range: {r}"
-        obs.append({"pointId": code, "date": day, "source": "Meteotrentino", "snowDepth": round(hs),
+        obs.append({"observedAt": code, "date": day, "source": "Meteotrentino", "snowDepth": round(hs),
                     "newSnow": round(hn) if hn is not None else None})
     log(f"  observations from fields not in the field list (no coordinates), filtered out: {dict(not_in_list)}")
     log(f"  field-days with more than one observation: {dup} (latest of the day kept)")
     log(f"  newSnow missing ('///' or empty in HN): {sum(1 for o in obs if o['newSnow'] is None)} of {len(obs)}")
-    write("weather_observations_snow.csv", obs, ["pointId", "date", "source", "snowDepth", "newSnow"])
+    write("weather_observations_snow.csv", obs, ["observedAt", "date", "source", "snowDepth", "newSnow"])
 
 
 def clean_openmeteo(path, id_field, out_name):
@@ -689,13 +681,13 @@ def clean_openmeteo(path, id_field, out_name):
             assert u[k] == unit, f"{k} is in {u[k]}, expected {unit}"
         for i, day in enumerate(d["time"]):
             sd = d["snow_depth_max"][i]
-            rows.append({"pointId": p[id_field], "date": day, "source": "Open-Meteo",
+            rows.append({"observedAt": p[id_field], "date": day, "source": "Open-Meteo",
                          "precipitation": d["precipitation_sum"][i], "rain": d["rain_sum"][i],
                          "snowfall": d["snowfall_sum"][i],
                          "snowDepth": round(sd * 100) if sd is not None else None,  # m -> cm
                          "weatherCode": d["weather_code"][i], "cloudCover": d["cloud_cover_mean"][i],
                          "windGustMax": d["wind_gusts_10m_max"][i]})
-    write(out_name, rows, ["pointId", "date", "source", "precipitation", "rain", "snowfall", "snowDepth",
+    write(out_name, rows, ["observedAt", "date", "source", "precipitation", "rain", "snowfall", "snowDepth",
                            "weatherCode", "cloudCover", "windGustMax"])
 
 

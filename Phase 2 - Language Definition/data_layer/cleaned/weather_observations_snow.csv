@@ -1,4 +1,4 @@
-pointId,date,source,snowDepth,newSnow
+observedAt,date,source,snowDepth,newSnow
 10MS,2025-11-30,Meteotrentino,20,0
 10MS,2025-12-02,Meteotrentino,20,1
 10MS,2025-12-03,Meteotrentino,20,0

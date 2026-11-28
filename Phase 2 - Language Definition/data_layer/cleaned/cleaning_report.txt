@@ -45,7 +45,6 @@
   -> mountain_passes.csv: 732 rows
   -> lakes.csv: 254 rows
   -> viewpoints.csv: 939 rows
-  parking access: {'(not set)': 4167, 'yes': 2768, 'private': 1927, 'customers': 1757, 'permissive': 84, 'no': 83, 'permit': 55, 'destination': 6, 'designated': 5, 'unknown': 3, 'limited': 1, 'residents': 1}
   -> parkings.csv: 10857 rows
 
 == Public transport stops (GTFS + OSM) and cable car journeys
