@@ -496,15 +496,14 @@ def clean_pois():
         row["capacity"] = int(t["capacity"]) if t.get("capacity", "").isdigit() else None
         row["isFreeAccess"] = {"no": True, "yes": False}.get(t.get("fee", ""))
         row["cuisine"] = text(t.get("cuisine")).replace(";", ", ")
-        row["servesFood"] = True if (t.get("amenity") in food or t.get("food") == "yes") else (False if cls == "Bivouac" else None)
         classes[cls].append(row)
     log("  kept:", {k: len(v) for k, v in classes.items()})
     log("  filtered out:", dict(dropped))
     write("mountain_huts.csv", classes["MountainHut"], PLACE + ["openingHours"])
     write("bivouacs.csv", classes["Bivouac"], PLACE + ["capacity", "isFreeAccess"])
-    write("restaurants.csv", classes["Restaurant"], PLACE + ["cuisine", "servesFood", "openingHours"])
-    write("malghe.csv", classes["Malga"], PLACE + ["servesFood", "openingHours"])
-    write("agriturismi.csv", classes["Agriturismo"], PLACE + ["servesFood", "openingHours"])
+    write("restaurants.csv", classes["Restaurant"], PLACE + ["cuisine", "openingHours"])
+    write("malghe.csv", classes["Malga"], PLACE + ["openingHours"])
+    write("agriturismi.csv", classes["Agriturismo"], PLACE + ["openingHours"])
 
     pp = osm("osm_peaks_passes.json")
     write("peaks.csv", [place_row(e) for e in pp if e["tags"].get("natural") == "peak"], PLACE)

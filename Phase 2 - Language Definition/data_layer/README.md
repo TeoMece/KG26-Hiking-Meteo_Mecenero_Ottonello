@@ -104,11 +104,11 @@ Common terms: `placeId` (`osm:<type>/<id>`), `osmId`, `name`, `latitude`, `longi
 
 | File | Rows | Rule | Extra terms |
 |---|---|---|---|
-| `malghe.csv` | 159 | name starts with "Malga" and it is a restaurant, café, hut, bivouac or farm shop | `servesFood`, `openingHours` |
+| `malghe.csv` | 159 | name starts with "Malga" and it is a restaurant, café, hut, bivouac or farm shop | `openingHours` |
 | `mountain_huts.csv` | 185 | `tourism=alpine_hut` (also when it has `amenity=restaurant`) | `openingHours` |
 | `bivouacs.csv` | 157 | `tourism=wilderness_hut` or `amenity=shelter` + `shelter_type=basic_hut` | `capacity`, `isFreeAccess` (from `fee`) |
-| `agriturismi.csv` | 41 | `guest_house=agritourism` or `agritourism` | `servesFood`, `openingHours` |
-| `restaurants.csv` | 1378 | `amenity=restaurant`, not one of the above | `cuisine`, `servesFood`, `openingHours` |
+| `agriturismi.csv` | 41 | `guest_house=agritourism` or `agritourism` | `openingHours` |
+| `restaurants.csv` | 1378 | `amenity=restaurant`, not one of the above | `cuisine`, `openingHours` |
 | `peaks.csv` | 1981 | `natural=peak` | |
 | `mountain_passes.csv` | 732 | `natural=saddle` or `mountain_pass=yes` | |
 | `lakes.csv` | 254 | `natural=water` + `water=lake` | |
@@ -116,7 +116,6 @@ Common terms: `placeId` (`osm:<type>/<id>`), `osmId`, `name`, `latitude`, `longi
 | `parkings.csv` | 10857 | `amenity=parking`, all (team decision of 27/11) | `capacity`, `fee` |
 
 - The food and shelter classes are exclusive: each element goes to one of them only, in the order of the table (Malga first). Peaks and viewpoints are not: 6 summits are tagged in OSM as both (for example Piz Galin, Cima Celva) and appear in both files with the same `placeId`.
-- `servesFood` is `True` for restaurants and cafés, `False` for bivouacs, empty when unknown.
 - **Parkings:** public, private (1927) and customer (1757) parkings stay together, without an `access` term (team decision of 28/11).
 - **Filtered out:** 947 elements named "Malga" that are buildings (520), place names (253), tourism objects such as signposts (92), others (82); 45 farm shops not named "Malga". Text capacities ("ca. 20") → empty.
 

@@ -263,9 +263,6 @@
         <DataProperty IRI="#satCode"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#servesFood"/>
-    </Declaration>
-    <Declaration>
         <DataProperty IRI="#snowFieldCode"/>
     </Declaration>
     <Declaration>
@@ -821,12 +818,12 @@
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#WeatherPoint</IRI>
-        <Literal>UKC-110296</Literal>
+        <Literal>HMKG-40</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#WeatherPoint</IRI>
-        <Literal xml:lang="en">a station at which weather elements are recorded</Literal>
+        <Literal xml:lang="en">a geographic point for which daily weather observations are recorded, identified by its coordinates and elevation: either a node of the 2.5 km grid laid over the province or a Meteotrentino snow measurement field</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -1585,21 +1582,6 @@
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#servesFood</IRI>
-        <Literal>UKC-98323</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#servesFood</IRI>
-        <Literal xml:lang="en">provide (usually but not necessarily food)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#servesFood</IRI>
-        <Literal xml:lang="en">servesFood</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
         <IRI>#snowFieldCode</IRI>
         <Literal>HMKG-31</Literal>
     </AnnotationAssertion>
@@ -1786,7 +1768,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#viaFerrataScale</IRI>
-        <Literal xml:lang="en">the difficulty grade of a via ferrata on a via ferrata difficulty scale (e.g. A–F, or the SAT grades F, PD, D, MD)</Literal>
+        <Literal xml:lang="en">the difficulty grade of a via ferrata on the SAT scale (F &lt; PD &lt; D &lt; MD, from easiest to hardest); OSM grades on the A–F scale are converted to it</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>

@@ -131,7 +131,7 @@ Legend:
 | CQ36 | routes; huts | ⚠️ | "multi-day" is not tagged: to define |
 | CQ37 | malghe; valleys | ✅ | spatial |
 | CQ38 | OSM agriturismi | ⚠️ | 41 only; Area not defined yet |
-| CQ39 | malghe (`servesFood`); weather | ⚠️ | waits for the Weather Points |
+| CQ39 | malghe; weather | ⚠️ | waits for the Weather Points |
 | CQ40 | SAT `comuni_toc`; OSM huts | ✅ | |
 
 **Total:** 18 ✅, 19 ⚠️, 3 ❌.
