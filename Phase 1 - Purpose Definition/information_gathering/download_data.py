@@ -4,10 +4,16 @@ Every file is saved in raw/ exactly as the source returns it (no renaming, no cl
 no filtering: that is Language Definition, Phase 2). A file that already exists is
 skipped, so delete it to download it again. The window for weather and snow is WINDOW.
 
+The weather is attached to Weather Points (decision of 22/11): weather_points.json is built here
+(a regular grid over the province + the Meteotrentino snow fields) and Open-Meteo is downloaded at
+those points. That download takes about three days on the free tier: progress is saved after every
+batch in raw/openmeteo_weather_points.json.partial, so just run the script again the next day.
+
 Run:  python3 download_data.py        (Python >= 3.9, standard library only)
       python3 download_data.py --summary   (only print what is in raw/)
 """
 import json
+import math
 import sys
 import time
 import urllib.error
@@ -55,16 +61,28 @@ FILES = {
     "meteotrentino_snow_fields.xml": "https://dati.meteotrentino.it/service.asmx/listaCampiNeve",
     "gtfs_extraurbano.zip": "https://www.trentinotrasporti.it/opendata/google_transit_extraurbano_tte.zip",
     "gtfs_urbano.zip": "https://www.trentinotrasporti.it/opendata/google_transit_urbano_tte.zip",
+    # Area: PAT geocatalogue "Ambiti turistici" (CC0): 20 tourism districts of the APT and of the Pro Loco
+    # consortia, built by merging cadastral municipalities. ESRI shapefile, ETRS89 / UTM 32N.
+    "pat_ambiti_turistici.zip": "https://siatservices.provincia.tn.it/idt/vector/p_TN_c740fbd5-62a0-4b3b-82c5-7a005f049378.zip",
+    # Agriturismo: Open Data Trentino "Agritur attivi in Provincia di Trento" (CC BY 4.0, Servizio Agricoltura,
+    # p_TN:05beb0f2-6ace-4991-838f-5fa344cfeb80). Its resource, version of 26/03/2024, was hosted on
+    # trentinoagricoltura.it, which now answers 410: this is the Internet Archive copy of 15/05/2024.
+    "pat_agritur_attivi.xls": "https://web.archive.org/web/20240515202340id_/http://www.trentinoagricoltura.it/"
+                              "content/download/3069/23052/version/17/file/open+data+26_03_2024.xls",
 }
 SNOW_DAY = "https://dati.meteotrentino.it/service.asmx/rilieviNeveDiUnGiornoCsv?anno={y}&mese={m}&giorno={d}"
-# Daily observed weather at every active Meteotrentino station. PROVISIONAL: the team decided (22/11)
-# to attach the weather to Weather Points instead of stations; this file is replaced once the
-# Weather Points are defined. The forecasts were dropped on 22/11 (Weather Forecast removed).
-OPEN_METEO = {
-    "openmeteo_observations.json": ("https://archive-api.open-meteo.com/v1/archive",
-        "precipitation_sum,rain_sum,snowfall_sum,snow_depth_max,weather_code,cloud_cover_mean,"
-        "wind_speed_10m_max,wind_gusts_10m_max,temperature_2m_max,temperature_2m_min"),
-}
+
+# Weather Points (decision of 22/11; the stations are no longer used, D4). Built by us, not downloaded:
+# a grid with GRID_STEP_M spacing, keeping the nodes inside a municipality boundary of the province,
+# plus the 55 snow fields, so that measured (Meteotrentino) and estimated (Open-Meteo) snow can be compared.
+WEATHER_POINTS = "weather_points.json"
+GRID_STEP_M = 2500
+ELEVATION_API = "https://api.open-meteo.com/v1/elevation"  # up to 100 coordinates per request
+# Daily observed weather (reanalysis) at every Weather Point. The forecasts were dropped on 22/11.
+# 10 variables: one more would make every request count ~10% more against the daily limit.
+OPEN_METEO = ("openmeteo_weather_points.json", "https://archive-api.open-meteo.com/v1/archive",
+              "precipitation_sum,rain_sum,snowfall_sum,snow_depth_max,weather_code,cloud_cover_mean,"
+              "wind_speed_10m_max,wind_gusts_10m_max,temperature_2m_max,temperature_2m_min")
 
 
 def get(url, data=None, timeout=300):
@@ -103,42 +121,152 @@ def snow_history(name):
     save(name, b"".join(out))
 
 
-def active_stations():
-    """Weather stations without an end date in meteotrentino_stations.xml."""
+def utm32_to_wgs84(easting, northing):
+    """UTM zone 32N -> (lat, lon), Snyder's inverse formulas (error < 1 m). Same function as in
+    clean_data.py, where it is checked on the Meteotrentino stations."""
+    a, f, k0 = 6378137.0, 1 / 298.257223563, 0.9996
+    e2 = f * (2 - f)
+    ep2 = e2 / (1 - e2)
+    x, y = easting - 500000.0, northing
+    mu = y / k0 / (a * (1 - e2 / 4 - 3 * e2 ** 2 / 64 - 5 * e2 ** 3 / 256))
+    e1 = (1 - math.sqrt(1 - e2)) / (1 + math.sqrt(1 - e2))
+    phi = (mu + (3 * e1 / 2 - 27 * e1 ** 3 / 32) * math.sin(2 * mu)
+           + (21 * e1 ** 2 / 16 - 55 * e1 ** 4 / 32) * math.sin(4 * mu)
+           + (151 * e1 ** 3 / 96) * math.sin(6 * mu) + (1097 * e1 ** 4 / 512) * math.sin(8 * mu))
+    n = a / math.sqrt(1 - e2 * math.sin(phi) ** 2)
+    t, c = math.tan(phi) ** 2, ep2 * math.cos(phi) ** 2
+    r = a * (1 - e2) / (1 - e2 * math.sin(phi) ** 2) ** 1.5
+    d = x / (n * k0)
+    lat = phi - (n * math.tan(phi) / r) * (d ** 2 / 2 - (5 + 3 * t + 10 * c - 4 * c ** 2 - 9 * ep2) * d ** 4 / 24
+                                           + (61 + 90 * t + 298 * c + 45 * t ** 2 - 252 * ep2 - 3 * c ** 2) * d ** 6 / 720)
+    lon = math.radians(9) + (d - (1 + 2 * t + c) * d ** 3 / 6
+                             + (5 - 2 * c + 28 * t - 3 * c ** 2 + 8 * ep2 + 24 * t ** 2) * d ** 5 / 120) / math.cos(phi)
+    return round(math.degrees(lat), 6), round(math.degrees(lon), 6)
+
+
+def boundary_segments():
+    """Segments of every municipality boundary (outer and inner ways), with the bounding box.
+    The even-odd rule works on the unordered segments, so the rings need not be assembled."""
+    out = []
+    for rel in json.loads((RAW / "osm_municipality_boundaries.json").read_bytes())["elements"]:
+        segs = []
+        for m in rel.get("members", []):
+            if m.get("type") == "way" and m.get("role") in ("outer", "inner") and m.get("geometry"):
+                g = m["geometry"]
+                segs += [(g[i]["lon"], g[i]["lat"], g[i + 1]["lon"], g[i + 1]["lat"]) for i in range(len(g) - 1)]
+        if segs:
+            xs, ys = [s[0] for s in segs], [s[1] for s in segs]
+            out.append(((min(xs), min(ys), max(xs), max(ys)), segs))
+    return out
+
+
+def inside(lon, lat, boundaries):
+    for (x0, y0, x1, y1), segs in boundaries:
+        if not (x0 <= lon <= x1 and y0 <= lat <= y1):
+            continue
+        odd = False
+        for ax, ay, bx, by in segs:
+            if (ay > lat) != (by > lat) and lon < ax + (lat - ay) * (bx - ax) / (by - ay):
+                odd = not odd
+        if odd:
+            return True
+    return False
+
+
+def elevations(points, batch=100):
+    """Terrain elevation (Copernicus DEM 90 m) of each point, from the Open-Meteo elevation API."""
+    out = []
+    for i in range(0, len(points), batch):
+        b = points[i:i + batch]
+        q = urllib.parse.urlencode({"latitude": ",".join(str(p["latitude"]) for p in b),
+                                    "longitude": ",".join(str(p["longitude"]) for p in b)})
+        out += json.loads(get(f"{ELEVATION_API}?{q}", timeout=60))["elevation"]
+        time.sleep(1)
+    return out
+
+
+def weather_points(name):
+    """Model points: grid nodes every GRID_STEP_M metres inside the province (local equirectangular
+    projection, error < 0.5% over Trentino). Snow fields: Meteotrentino listaCampiNeve, where the
+    labels are swapped (utmlat holds the easting, utmlon the northing)."""
+    if not (RAW / "osm_municipality_boundaries.json").exists():
+        return print(f"  SKIPPED {name}: needs osm_municipality_boundaries.json, run the script again")
+    boundaries = boundary_segments()
+    x0 = min(b[0][0] for b in boundaries); y0 = min(b[0][1] for b in boundaries)
+    x1 = max(b[0][2] for b in boundaries); y1 = max(b[0][3] for b in boundaries)
+    dy = GRID_STEP_M / 111320
+    dx = GRID_STEP_M / (111320 * math.cos(math.radians((y0 + y1) / 2)))
+    grid = []
+    for row in range(int((y1 - y0) / dy) + 1):
+        for col in range(int((x1 - x0) / dx) + 1):
+            lat, lon = y0 + (row + 0.5) * dy, x0 + (col + 0.5) * dx
+            if inside(lon, lat, boundaries):
+                grid.append({"pointId": f"G{row:03d}-{col:03d}", "kind": "model point",
+                             "latitude": round(lat, 6), "longitude": round(lon, 6)})
+    print(f"  {len(grid)} grid nodes inside the province; asking their elevation")
+    for p, ele in zip(grid, elevations(grid)):
+        p["elevation"] = ele
+
     ns = {"m": "http://www.meteotrentino.it/"}
-    root = ET.parse(RAW / "meteotrentino_stations.xml").getroot()
-    return [{"code": a.findtext("m:codice", namespaces=ns), "lat": a.findtext("m:latitudine", namespaces=ns),
-             "lon": a.findtext("m:longitudine", namespaces=ns), "ele": a.findtext("m:quota", namespaces=ns)}
-            for a in root.findall("m:anagrafica", ns) if not (a.findtext("m:fine", namespaces=ns) or "").strip()]
+    fields = []
+    for a in ET.parse(RAW / "meteotrentino_snow_fields.xml").getroot().iter():
+        code = a.findtext("m:codice", namespaces=ns)
+        if code is None or a.findtext("m:utmlat", namespaces=ns) is None:
+            continue
+        lat, lon = utm32_to_wgs84(float(a.findtext("m:utmlat", namespaces=ns)),
+                                  float(a.findtext("m:utmlon", namespaces=ns)))
+        fields.append({"pointId": code.strip(), "kind": "snow field", "latitude": lat, "longitude": lon,
+                       "elevation": float(a.findtext("m:quota", namespaces=ns)),
+                       "snowFieldCode": code.strip(), "snowFieldName": (a.findtext("m:nome", namespaces=ns) or "").strip()})
+    print(f"  {len(fields)} snow fields")
+    save(name, json.dumps(grid + fields, ensure_ascii=False, indent=1).encode())
 
 
-def open_meteo(name, url, variables, batch=20):
-    """Open-Meteo free tier: ~600 weighted calls/minute, 5000/hour; one year at one point costs ~26."""
-    stations, out = active_stations(), []
-    for i in range(0, len(stations), batch):
-        b = stations[i:i + batch]
-        q = urllib.parse.urlencode({"latitude": ",".join(s["lat"] for s in b),
-                                    "longitude": ",".join(s["lon"] for s in b),
-                                    "elevation": ",".join(s["ele"] for s in b),
+def open_meteo(name, url, variables, batch=20, pause=400):
+    """Open-Meteo free tier: 600 weighted calls/minute, 5000/hour, 10000/day; one year at one point
+    costs ~26, so a batch of 20 points costs ~520. `pause` keeps under the hourly limit (9 batches/hour);
+    the daily limit allows ~19 batches, so ~1060 points take three days. Progress is saved after every
+    batch in <name>.partial; when the daily limit is reached the script stops and the next run resumes."""
+    if not (RAW / WEATHER_POINTS).exists():
+        return print(f"  SKIPPED {name}: needs {WEATHER_POINTS}")
+    points = json.loads((RAW / WEATHER_POINTS).read_bytes())
+    partial = RAW / (name + ".partial")
+    out = json.loads(partial.read_bytes()) if partial.exists() else []
+    done = {r["point_id"] for r in out}
+    todo_points = [p for p in points if p["pointId"] not in done]
+    if done:
+        print(f"  resuming: {len(done)}/{len(points)} points already downloaded")
+    for i in range(0, len(todo_points), batch):
+        b = todo_points[i:i + batch]
+        q = urllib.parse.urlencode({"latitude": ",".join(str(p["latitude"]) for p in b),
+                                    "longitude": ",".join(str(p["longitude"]) for p in b),
+                                    "elevation": ",".join(str(p["elevation"]) for p in b),
                                     "start_date": WINDOW[0], "end_date": WINDOW[1],
                                     "daily": variables, "timezone": "Europe/Rome"})
-        for attempt in range(8):
+        for attempt in range(12):
             try:
-                resp = json.loads(get(f"{url}?{q}", timeout=120))
+                resp = json.loads(get(f"{url}?{q}", timeout=180))
                 break
             except urllib.error.HTTPError as err:
                 if err.code != 429:
                     raise
-                print(f"  rate limit reached, waiting 10 minutes ({err.read()[:120]!r})")
+                reason = err.read()[:200].decode(errors="replace")
+                if "daily" in reason.lower():
+                    print(f"  daily limit reached: {len(out)}/{len(points)} points saved in {partial.name}; "
+                          f"run the script again tomorrow")
+                    return
+                print(f"  rate limit ({reason!r}), waiting 10 minutes")
                 time.sleep(600)
         else:
-            raise SystemExit(f"could not download {name}")
-        for s, r in zip(b, resp if isinstance(resp, list) else [resp]):
-            out.append({"station_code": s["code"], **r})  # keeps the link to the station
-        print(f"  {name}: {len(out)}/{len(stations)} stations")
-        if i + batch < len(stations):
-            time.sleep(61)
+            raise SystemExit(f"could not download {name}: progress kept in {partial.name}")
+        for p, r in zip(b, resp if isinstance(resp, list) else [resp]):
+            out.append({"point_id": p["pointId"], **r})  # keeps the link to the Weather Point
+        partial.write_bytes(json.dumps(out).encode())
+        print(f"  {name}: {len(out)}/{len(points)} points")
+        if i + batch < len(todo_points):
+            time.sleep(pause)
     save(name, json.dumps(out).encode())
+    partial.unlink(missing_ok=True)
 
 
 def summary():
@@ -151,7 +279,10 @@ def summary():
             n = f"{len(els)} elements" + (f", {no_pos} WITHOUT COORDINATES" if no_pos else "")
         elif p.name.startswith("openmeteo_"):
             d = json.loads(p.read_bytes())
-            n = f"{len(d)} stations x {len(d[0]['daily']['time'])} days"
+            n = f"{len(d)} locations x {len(d[0]['daily']['time'])} days" if d else "empty"
+        elif p.name == WEATHER_POINTS:
+            d = json.loads(p.read_bytes())
+            n = ", ".join(f"{sum(1 for x in d if x['kind'] == k)} {k}s" for k in ("model point", "snow field"))
         elif p.suffix == ".csv":
             n = f"{len(p.read_bytes().splitlines()) - 1} rows"
         print(f"{p.name:34} {p.stat().st_size // 1024:>7} KB  {n}")
@@ -171,14 +302,15 @@ def main():
             save(name, get(url))
     if todo("meteotrentino_snow_history.csv"):
         snow_history("meteotrentino_snow_history.csv")
-    for name, (url, variables) in OPEN_METEO.items():
-        if todo(name):
-            open_meteo(name, url, variables)
-    for name, query in OVERPASS.items():  # last: Overpass is the least reliable source
+    for name, query in OVERPASS.items():
         if todo(name):
             overpass(name, query)
+    if todo(WEATHER_POINTS):  # needs the municipality boundaries and the snow fields
+        weather_points(WEATHER_POINTS)
+    if todo(OPEN_METEO[0]):  # last: it takes about three days, resumed at every run
+        open_meteo(*OPEN_METEO)
     summary()
-    missing = [n for n in [*OVERPASS, *FILES, "meteotrentino_snow_history.csv", *OPEN_METEO]
+    missing = [n for n in [*OVERPASS, *FILES, "meteotrentino_snow_history.csv", WEATHER_POINTS, OPEN_METEO[0]]
                if not (RAW / n).exists()]
     if missing:
         raise SystemExit(f"missing: {missing}")
