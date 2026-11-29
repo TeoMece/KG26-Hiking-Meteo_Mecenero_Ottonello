@@ -9,7 +9,7 @@
 python3 clean_data.py   # Python >= 3.9, standard library only; rewrites cleaned/ and cleaned/cleaning_report.txt
 ```
 
-The column names are the terms of `Phase 2 - Language Definition/Terms alignment.xlsx` (Language Resource Table of 27/11). Every column of every file is one of those terms, with one exception: `snowDepth` and `newSnow` in the weather observations, because the table still describes Weather Observation as one row per variable (`observationType`, `value`, `unit`), while the team decided on 27/11 for one row per point and day; the terms of the weather variables are still to be added. A relation is written with its term (`crosses`, `startsAt`, `isInMountainGroup`, `observedAt`, `composedOf`) and holds the key of the linked entity.
+The column names are the terms of `Phase 2 - Language Definition/Terms alignment.xlsx` (Language Resource Table of 27/11). Every column of every file is one of those terms. A relation is written with its term (`crosses`, `startsAt`, `isInMountainGroup`, `observedAt`, `composedOf`) and holds the key of the linked entity.
 
 **Not done here** (Entity Definition, Phase 4): links that need a computation between datasets, such as `passesNear`, `hasWeatherPoint`, `locatedIn`, `isInValley`, `connectsTo`, junctions between trails, the trails a route is made of when OSM lists only ways, car and public transport journeys, and merging the same place found in two sources (for example a GTFS rail stop and the OSM station). The only exception is the via ferratas, where the team chose one main source: OSM via ferratas already in SAT are filtered out (see below).
 
@@ -20,9 +20,7 @@ The column names are the terms of `Phase 2 - Language Definition/Terms alignment
 | length | metres, map (planimetric) length | `length` |
 | altitude, ascent | metres | `minAltitude`, `maxAltitude`, `elevation`, `osmAscent`, `elevationGain` |
 | duration | minutes | `durationOutbound`, `durationReturn`, `totalDuration`, `travelTime` |
-| snow | centimetres | `snowDepth`, `newSnow`, `snowfall` |
-| precipitation | millimetres | `precipitation`, `rain` |
-| wind | km/h | `windGustMax` |
+| weather observations | written in the `unit` column of each row: snow in `cm`, precipitation in `mm`, wind in `km/h` | `value`, `unit` |
 | coordinates | WGS84 degrees | `latitude`, `longitude`; geometries are WKT with `lon lat` order |
 
 An empty cell means the value is unknown. Booleans are `True`/`False`.
@@ -138,13 +136,13 @@ Terms: `placeId`, `stopId` (GTFS), `osmId`, `name`, `latitude`, `longitude`, `el
 
 Terms: `name` (key, as in OSM), `osmId`, `latitude`/`longitude` of the centre (the `admin_centre` node for 165, the middle of the bounding box for 1). The ISTAT code (`ref:ISTAT`, in OSM for all 166) is not a term and is not kept. Valleys are the 16 Comunità di Valle (`name`, `osmId`). Which valley a municipality is in is Phase 4 (spatial join on the boundaries).
 
-### Weather – `weather_points.csv` (55), `weather_observations_snow.csv` (3594)
+### Weather – `weather_points.csv` (55), `weather_observations_snow.csv` (6185)
 **Source:** `meteotrentino_snow_fields.xml`, `meteotrentino_snow_history.csv` (and `meteotrentino_stations.xml` for the UTM test). **Function:** `clean_snow`.
 
 - **Weather points:** the 55 snow fields, with `pointId` (= `snowFieldCode`), `latitude`/`longitude` converted from UTM 32N (the labels `utmlat`/`utmlon` are swapped in the source), `elevation`, `kind` = "snow field", `snowFieldName`. The 1007 model points are still missing.
-- **Snow observations:** one row per field and day: `observedAt` (the `pointId` of the snow field), `date` (ISO), `source`, `snowDepth` (`HSnum`, cm), `newSnow` (`HNnum`, cm; empty when HN is `///` or empty, 1003 rows). `snowDepth` and `newSnow` are not yet in the terms table (see above). Where `HN` is `999` (65 rows) Meteotrentino publishes `HNnum` = 1; the published `HNnum` is kept.
+- **Snow observations:** one row per field, day and variable, with the terms of the table: `observedAt` (the `pointId` of the snow field), `date` (ISO), `observationType`, `value`, `unit`, `source`. Two variables: `snow depth` (from `HSnum`, cm; 3594 rows) and `new snow` (from `HNnum`, cm; 2591 rows). When `HN` is `///` or empty (1003 field-days) fresh snow was not observed and there is no `new snow` row. Where `HN` is `999` (65 rows) Meteotrentino publishes `HNnum` = 1; the published `HNnum` is kept.
 - **Filtered out:** 95 rows of field 10AG, which is not in the field list and has no coordinates. On 19 field-days with more than one observation the latest of the day is kept.
-- Shape: one row per point and day, with the variables as columns (team decision of 27/11).
+- Shape: one row per point, day and variable, as Weather Observation is defined in the terms table (`observationType`, `value`, `unit`; key = point + date + type, as in Identifying attributes). Team decision of 29/11, replacing the one-row-per-day shape of 27/11.
 
 ### Open-Meteo – not cleaned yet
-`clean_openmeteo()` is ready but not run: it waits for the Weather Points. It keeps only the variables used by the CQs (`precipitation`, `rain`, `snowfall`, `snowDepth` m → cm, `weatherCode`, `cloudCover`, `windGustMax`) and drops temperature and mean wind. Tested on the provisional station file: 41,245 rows, snow depth 0–166 cm.
+`clean_openmeteo()` is ready but not run: it waits for the Weather Points. It writes the same shape as the snow observations, with the variables used by the CQs as `observationType`: `precipitation` (mm), `rain` (mm), `snowfall` (cm), `snow depth` (m → cm), `weather code` (WMO code), `cloud cover` (%), `maximum wind gust` (km/h). Temperature and mean wind are dropped. Tested on the provisional station file: 288,715 rows (113 stations × 365 days × 7 variables), snow depth 0–166 cm, gusts 7–110 km/h.

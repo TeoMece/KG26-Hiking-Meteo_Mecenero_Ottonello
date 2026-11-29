@@ -29,12 +29,15 @@ RAW = HERE.parent.parent / "Phase 1 - Purpose Definition" / "information_gatheri
 OUT = HERE / "cleaned"
 REPORT = []
 
-# Units of every cleaned column (also in README.md). Lengths in metres, altitudes in metres,
-# durations in minutes, snow in centimetres, precipitation in millimetres, wind in km/h.
+# Units of the cleaned numeric columns (also in README.md). Weather observations carry their own
+# unit in the `unit` column (snow in cm, precipitation in mm, wind in km/h).
 UNITS = {"length": "m", "minAltitude": "m", "maxAltitude": "m", "elevation": "m", "osmAscent": "m",
          "elevationGain": "m", "durationOutbound": "min", "durationReturn": "min", "totalDuration": "min",
-         "travelTime": "min", "snowDepth": "cm", "newSnow": "cm", "snowfall": "cm", "precipitation": "mm",
-         "rain": "mm", "cloudCover": "%", "windGustMax": "km/h"}
+         "travelTime": "min"}
+
+# Weather observations follow the terms table: one row per point, day and variable
+# (observedAt, date, observationType, value, unit, source).
+OBS = ["observedAt", "date", "observationType", "value", "unit", "source"]
 
 
 def log(*parts):
@@ -661,34 +664,38 @@ def clean_snow():
         hs = number(r["HSnum"])
         hn = number(r["HNnum"])
         assert hs is not None and 0 <= hs <= 600, f"snow depth out of range: {r}"
-        obs.append({"observedAt": code, "date": day, "source": "Meteotrentino", "snowDepth": round(hs),
-                    "newSnow": round(hn) if hn is not None else None})
+        obs.append({"observedAt": code, "date": day, "observationType": "snow depth", "value": round(hs),
+                    "unit": "cm", "source": "Meteotrentino"})
+        if hn is not None:  # fresh snow not observed ('///' or empty): no observation
+            obs.append({"observedAt": code, "date": day, "observationType": "new snow", "value": round(hn),
+                        "unit": "cm", "source": "Meteotrentino"})
     log(f"  observations from fields not in the field list (no coordinates), filtered out: {dict(not_in_list)}")
     log(f"  field-days with more than one observation: {dup} (latest of the day kept)")
-    log(f"  newSnow missing ('///' or empty in HN): {sum(1 for o in obs if o['newSnow'] is None)} of {len(obs)}")
-    write("weather_observations_snow.csv", obs, ["observedAt", "date", "source", "snowDepth", "newSnow"])
+    types = Counter(o["observationType"] for o in obs)
+    log(f"  observations: {dict(types)}; field-days without new snow ('///' or empty in HN, no row): "
+        f"{types['snow depth'] - types['new snow']}")
+    write("weather_observations_snow.csv", obs, OBS)
 
 
 def clean_openmeteo(path, id_field, out_name):
-    """Open-Meteo daily values -> one row per point and day (columns needed by the CQs only).
+    """Open-Meteo daily values -> one row per point, day and variable (only the variables used by the CQs).
     Not run yet: it waits for the Weather Points (see README)."""
-    expected = {"precipitation_sum": "mm", "rain_sum": "mm", "snowfall_sum": "cm", "snow_depth_max": "m",
-                "weather_code": "wmo code", "cloud_cover_mean": "%", "wind_gusts_10m_max": "km/h"}
+    # Open-Meteo variable -> (unit expected in the file, observationType, unit written, factor)
+    variables = {"precipitation_sum": ("mm", "precipitation", "mm", 1), "rain_sum": ("mm", "rain", "mm", 1),
+                 "snowfall_sum": ("cm", "snowfall", "cm", 1), "snow_depth_max": ("m", "snow depth", "cm", 100),
+                 "weather_code": ("wmo code", "weather code", "WMO code", 1),
+                 "cloud_cover_mean": ("%", "cloud cover", "%", 1),
+                 "wind_gusts_10m_max": ("km/h", "maximum wind gust", "km/h", 1)}
     rows = []
     for p in json.loads(Path(path).read_bytes()):
         u, d = p["daily_units"], p["daily"]
-        for k, unit in expected.items():
-            assert u[k] == unit, f"{k} is in {u[k]}, expected {unit}"
-        for i, day in enumerate(d["time"]):
-            sd = d["snow_depth_max"][i]
-            rows.append({"observedAt": p[id_field], "date": day, "source": "Open-Meteo",
-                         "precipitation": d["precipitation_sum"][i], "rain": d["rain_sum"][i],
-                         "snowfall": d["snowfall_sum"][i],
-                         "snowDepth": round(sd * 100) if sd is not None else None,  # m -> cm
-                         "weatherCode": d["weather_code"][i], "cloudCover": d["cloud_cover_mean"][i],
-                         "windGustMax": d["wind_gusts_10m_max"][i]})
-    write(out_name, rows, ["observedAt", "date", "source", "precipitation", "rain", "snowfall", "snowDepth",
-                           "weatherCode", "cloudCover", "windGustMax"])
+        for k, (unit_in, obs_type, unit_out, factor) in variables.items():
+            assert u[k] == unit_in, f"{k} is in {u[k]}, expected {unit_in}"
+            for day, v in zip(d["time"], d[k]):
+                if v is not None:
+                    rows.append({"observedAt": p[id_field], "date": day, "observationType": obs_type,
+                                 "value": round(v * factor, 1), "unit": unit_out, "source": "Open-Meteo"})
+    write(out_name, rows, OBS)
 
 
 def main():

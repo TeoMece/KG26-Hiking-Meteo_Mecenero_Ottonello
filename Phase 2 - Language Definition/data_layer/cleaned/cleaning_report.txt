@@ -60,5 +60,5 @@
   -> weather_points.csv: 55 rows
   observations from fields not in the field list (no coordinates), filtered out: {'10AG': 95}
   field-days with more than one observation: 19 (latest of the day kept)
-  newSnow missing ('///' or empty in HN): 1003 of 3594
-  -> weather_observations_snow.csv: 3594 rows
+  observations: {'snow depth': 3594, 'new snow': 2591}; field-days without new snow ('///' or empty in HN, no row): 1003
+  -> weather_observations_snow.csv: 6185 rows
