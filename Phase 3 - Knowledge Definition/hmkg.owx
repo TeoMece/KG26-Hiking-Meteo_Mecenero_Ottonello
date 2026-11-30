@@ -13,21 +13,12 @@
     <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
     <Annotation>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <Literal xml:lang="en">Purpose-specific domain language (language teleontology) of the Hiking &amp; Meteo Knowledge Graph (KG 2026, UniTN - Mecenero, Ottonello). Each term carries its concept ID (UKC, reference LTLO or custom HMKG) and its gloss.</Literal>
+        <Literal xml:lang="en">Knowledge teleontology of the Hiking &amp; Meteo Knowledge Graph (KG 2026, UniTN - Mecenero, Ottonello), formalised from the language teleontology: entity type hierarchy, object properties with domain, range and characteristics, data properties with domain and XSD datatype (or the list of allowed values), keys, disjointness axioms. Property IRIs follow the has_&lt;name&gt; pattern; labels keep the language-level term.</Literal>
     </Annotation>
     <Annotation>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <Literal xml:lang="en">HMKG Language Teleontology</Literal>
+        <Literal xml:lang="en">HMKG Knowledge Teleontology</Literal>
     </Annotation>
-    <Declaration>
-        <Class IRI="#Agriturismo"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#Area"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#Bivouac"/>
-    </Declaration>
     <Declaration>
         <Class IRI="#CarJourney"/>
     </Declaration>
@@ -35,34 +26,22 @@
         <Class IRI="#FoodPlace"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#Junction"/>
+        <Class IRI="#HikingPath"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#Lake"/>
+        <Class IRI="#Journey"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Landform"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#Malga"/>
-    </Declaration>
-    <Declaration>
         <Class IRI="#MountainGroup"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#MountainHut"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#MountainPass"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Municipality"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Parking"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#Peak"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Place"/>
@@ -72,9 +51,6 @@
     </Declaration>
     <Declaration>
         <Class IRI="#PublicTransportStop"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#Restaurant"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Route"/>
@@ -92,16 +68,10 @@
         <Class IRI="#TrailPoint"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#TransportFacility"/>
-    </Declaration>
-    <Declaration>
         <Class IRI="#Valley"/>
     </Declaration>
     <Declaration>
         <Class IRI="#ViaFerrata"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#Viewpoint"/>
     </Declaration>
     <Declaration>
         <Class IRI="#WeatherObservation"/>
@@ -110,245 +80,188 @@
         <Class IRI="#WeatherPoint"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#accessedBy"/>
+        <ObjectProperty IRI="#has_accessedBy"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#composedOf"/>
+        <ObjectProperty IRI="#has_composedOf"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#connectsTo"/>
+        <ObjectProperty IRI="#has_connectsTo"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#crosses"/>
+        <ObjectProperty IRI="#has_crosses"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#endsAt"/>
+        <ObjectProperty IRI="#has_endsAt"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#from"/>
+        <ObjectProperty IRI="#has_from"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#hasWeatherPoint"/>
+        <ObjectProperty IRI="#has_weatherPoint"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#includes"/>
+        <ObjectProperty IRI="#has_isInMountainGroup"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#isInArea"/>
+        <ObjectProperty IRI="#has_isInValley"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#isInMountainGroup"/>
+        <ObjectProperty IRI="#has_isNear"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#isInValley"/>
+        <ObjectProperty IRI="#has_locatedIn"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#isNear"/>
+        <ObjectProperty IRI="#has_observedAt"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#locatedIn"/>
+        <ObjectProperty IRI="#has_passesNear"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#observedAt"/>
+        <ObjectProperty IRI="#has_passesThrough"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#passesNear"/>
+        <ObjectProperty IRI="#has_startsAt"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#passesThrough"/>
+        <ObjectProperty IRI="#has_to"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#startsAt"/>
+        <DataProperty IRI="#has_date"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#to"/>
+        <DataProperty IRI="#has_demAscent"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#areaType"/>
+        <DataProperty IRI="#has_demDescent"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#capacity"/>
+        <DataProperty IRI="#has_difficulty"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#cuisine"/>
+        <DataProperty IRI="#has_durationOutbound"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#date"/>
+        <DataProperty IRI="#has_durationReturn"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#demAscent"/>
+        <DataProperty IRI="#has_elevation"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#demDescent"/>
+        <DataProperty IRI="#has_elevationGain"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#difficulty"/>
+        <DataProperty IRI="#has_geometry"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#durationOutbound"/>
+        <DataProperty IRI="#has_isMultiDay"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#durationReturn"/>
+        <DataProperty IRI="#has_kind"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#elevation"/>
+        <DataProperty IRI="#has_latitude"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#elevationGain"/>
+        <DataProperty IRI="#has_length"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#fee"/>
+        <DataProperty IRI="#has_longitude"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#geometry"/>
+        <DataProperty IRI="#has_maxAltitude"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#isFreeAccess"/>
+        <DataProperty IRI="#has_minAltitude"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#isMultiDay"/>
+        <DataProperty IRI="#has_name"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#kind"/>
+        <DataProperty IRI="#has_observationType"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#latitude"/>
+        <DataProperty IRI="#has_osmAscent"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#length"/>
+        <DataProperty IRI="#has_osmId"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#lines"/>
+        <DataProperty IRI="#has_pathId"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#longitude"/>
+        <DataProperty IRI="#has_placeId"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#maxAltitude"/>
+        <DataProperty IRI="#has_pointId"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#minAltitude"/>
+        <DataProperty IRI="#has_satCode"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#name"/>
+        <DataProperty IRI="#has_snowFieldCode"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#observationType"/>
+        <DataProperty IRI="#has_snowFieldName"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#odtId"/>
+        <DataProperty IRI="#has_source"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#openingHours"/>
+        <DataProperty IRI="#has_stopType"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#openingPeriod"/>
+        <DataProperty IRI="#has_totalDuration"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#operator"/>
+        <DataProperty IRI="#has_transfers"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#osmAscent"/>
+        <DataProperty IRI="#has_travelTime"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#osmId"/>
+        <DataProperty IRI="#has_unit"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#placeId"/>
+        <DataProperty IRI="#has_value"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#pointId"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#satCode"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#snowFieldCode"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#snowFieldName"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#source"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#stopId"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#stopType"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#totalDuration"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#transfers"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#travelTime"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#unit"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#value"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#viaFerrataScale"/>
+        <DataProperty IRI="#has_viaFerrataScale"/>
     </Declaration>
     <Declaration>
         <AnnotationProperty IRI="#conceptId"/>
     </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#kindValue"/>
+    </Declaration>
     <SubClassOf>
-        <Class IRI="#Agriturismo"/>
-        <Class IRI="#FoodPlace"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#Bivouac"/>
-        <Class IRI="#Shelter"/>
+        <Class IRI="#CarJourney"/>
+        <Class IRI="#Journey"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#FoodPlace"/>
         <Class IRI="#Place"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#Junction"/>
-        <Class IRI="#TrailPoint"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#Lake"/>
-        <Class IRI="#ScenicSpot"/>
-    </SubClassOf>
-    <SubClassOf>
         <Class IRI="#Landform"/>
         <Class IRI="#Place"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#Malga"/>
-        <Class IRI="#FoodPlace"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#MountainHut"/>
-        <Class IRI="#Shelter"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#MountainPass"/>
-        <Class IRI="#Landform"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#Parking"/>
-        <Class IRI="#TransportFacility"/>
+        <Class IRI="#Place"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#Peak"/>
-        <Class IRI="#Landform"/>
+        <Class IRI="#PublicTransportJourney"/>
+        <Class IRI="#Journey"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#PublicTransportStop"/>
-        <Class IRI="#TransportFacility"/>
+        <Class IRI="#Place"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#Restaurant"/>
-        <Class IRI="#FoodPlace"/>
+        <Class IRI="#Route"/>
+        <Class IRI="#HikingPath"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#ScenicSpot"/>
@@ -359,206 +272,705 @@
         <Class IRI="#Place"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#Trail"/>
+        <Class IRI="#HikingPath"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#TrailPoint"/>
         <Class IRI="#Place"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#TransportFacility"/>
+        <Class IRI="#ViaFerrata"/>
+        <Class IRI="#HikingPath"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#HikingPath"/>
         <Class IRI="#Place"/>
+        <Class IRI="#Municipality"/>
+        <Class IRI="#Valley"/>
+        <Class IRI="#MountainGroup"/>
+        <Class IRI="#WeatherPoint"/>
+        <Class IRI="#WeatherObservation"/>
+        <Class IRI="#Journey"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Trail"/>
+        <Class IRI="#Route"/>
+        <Class IRI="#ViaFerrata"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CarJourney"/>
+        <Class IRI="#PublicTransportJourney"/>
+    </DisjointClasses>
+    <SubClassOf>
+        <Class IRI="#Municipality"/>
+        <ObjectExactCardinality cardinality="1"><ObjectProperty IRI="#has_isInValley"/><Class IRI="#Valley"/></ObjectExactCardinality>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#Viewpoint"/>
-        <Class IRI="#ScenicSpot"/>
+        <Class IRI="#WeatherPoint"/>
+        <ObjectExactCardinality cardinality="1"><ObjectProperty IRI="#has_isInValley"/><Class IRI="#Valley"/></ObjectExactCardinality>
     </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CarJourney"/>
+        <ObjectAllValuesFrom><ObjectProperty IRI="#has_from"/><Class IRI="#Municipality"/></ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CarJourney"/>
+        <ObjectAllValuesFrom><ObjectProperty IRI="#has_to"/><Class IRI="#Parking"/></ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PublicTransportJourney"/>
+        <ObjectAllValuesFrom><ObjectProperty IRI="#has_from"/><Class IRI="#PublicTransportStop"/></ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PublicTransportJourney"/>
+        <ObjectAllValuesFrom><ObjectProperty IRI="#has_to"/><Class IRI="#PublicTransportStop"/></ObjectAllValuesFrom>
+    </SubClassOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_startsAt"/>
+        <Class IRI="#HikingPath"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_startsAt"/>
+        <Class IRI="#Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_endsAt"/>
+        <Class IRI="#HikingPath"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_endsAt"/>
+        <Class IRI="#Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_passesThrough"/>
+        <Class IRI="#Trail"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_passesThrough"/>
+        <Class IRI="#Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_passesNear"/>
+        <Class IRI="#Trail"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_passesNear"/>
+        <Class IRI="#Place"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_crosses"/>
+        <Class IRI="#Trail"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_crosses"/>
+        <Class IRI="#Municipality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_isInMountainGroup"/>
+        <ObjectUnionOf><Class IRI="#HikingPath"/><Class IRI="#Landform"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_isInMountainGroup"/>
+        <Class IRI="#MountainGroup"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_weatherPoint"/>
+        <ObjectUnionOf><Class IRI="#HikingPath"/><Class IRI="#Place"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_weatherPoint"/>
+        <Class IRI="#WeatherPoint"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_isInValley"/>
+        <ObjectUnionOf><Class IRI="#HikingPath"/><Class IRI="#Municipality"/><Class IRI="#WeatherPoint"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_isInValley"/>
+        <Class IRI="#Valley"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_connectsTo"/>
+        <Class IRI="#Trail"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_connectsTo"/>
+        <Class IRI="#Trail"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_composedOf"/>
+        <Class IRI="#Route"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_composedOf"/>
+        <Class IRI="#Trail"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_accessedBy"/>
+        <Class IRI="#ViaFerrata"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_accessedBy"/>
+        <Class IRI="#Trail"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_observedAt"/>
+        <Class IRI="#WeatherObservation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_observedAt"/>
+        <Class IRI="#WeatherPoint"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_from"/>
+        <Class IRI="#Journey"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_from"/>
+        <ObjectUnionOf><Class IRI="#Municipality"/><Class IRI="#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_to"/>
+        <Class IRI="#Journey"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_to"/>
+        <ObjectUnionOf><Class IRI="#Parking"/><Class IRI="#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_locatedIn"/>
+        <Class IRI="#Place"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_locatedIn"/>
+        <Class IRI="#Municipality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#has_isNear"/>
+        <Class IRI="#Place"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#has_isNear"/>
+        <Class IRI="#Place"/>
+    </ObjectPropertyRange>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#has_startsAt"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#has_endsAt"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#has_weatherPoint"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#has_observedAt"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#has_from"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#has_to"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#has_locatedIn"/>
+    </FunctionalObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="#has_connectsTo"/>
+    </SymmetricObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="#has_isNear"/>
+    </SymmetricObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#has_connectsTo"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#has_isNear"/>
+    </IrreflexiveObjectProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_satCode"/>
+        <Class IRI="#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_satCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_satCode"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_pathId"/>
+        <Class IRI="#HikingPath"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_pathId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_pathId"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_osmId"/>
+        <ObjectUnionOf><Class IRI="#HikingPath"/><Class IRI="#Place"/><Class IRI="#Municipality"/><Class IRI="#Valley"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_osmId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_name"/>
+        <ObjectUnionOf><Class IRI="#HikingPath"/><Class IRI="#Place"/><Class IRI="#Municipality"/><Class IRI="#Valley"/><Class IRI="#MountainGroup"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_durationOutbound"/>
+        <Class IRI="#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_durationOutbound"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_durationOutbound"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_durationReturn"/>
+        <Class IRI="#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_durationReturn"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_durationReturn"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_length"/>
+        <Class IRI="#HikingPath"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_length"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_length"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_osmAscent"/>
+        <Class IRI="#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_osmAscent"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_osmAscent"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_demAscent"/>
+        <Class IRI="#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_demAscent"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_demAscent"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_demDescent"/>
+        <Class IRI="#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_demDescent"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_demDescent"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_minAltitude"/>
+        <Class IRI="#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_minAltitude"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_minAltitude"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_maxAltitude"/>
+        <Class IRI="#HikingPath"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_maxAltitude"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_maxAltitude"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_difficulty"/>
+        <Class IRI="#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_difficulty"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">T</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">E</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EE</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EEA-F</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EEA-PD</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EEA-D</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EEA-MD</Literal></DataOneOf>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_difficulty"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_geometry"/>
+        <Class IRI="#HikingPath"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_geometry"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_geometry"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_totalDuration"/>
+        <Class IRI="#Route"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_totalDuration"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_totalDuration"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_elevationGain"/>
+        <Class IRI="#Route"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_elevationGain"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_elevationGain"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_isMultiDay"/>
+        <Class IRI="#Route"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_isMultiDay"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_isMultiDay"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_viaFerrataScale"/>
+        <Class IRI="#ViaFerrata"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_viaFerrataScale"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">F</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">PD</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">D</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">MD</Literal></DataOneOf>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_viaFerrataScale"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_date"/>
+        <Class IRI="#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_date"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_date"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_observationType"/>
+        <Class IRI="#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_observationType"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">precipitation</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">rain</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snowfall</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snow depth</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">new snow</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">weather code</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">cloud cover</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">maximum wind gust</Literal></DataOneOf>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_observationType"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_value"/>
+        <Class IRI="#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_value"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_value"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_unit"/>
+        <Class IRI="#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_unit"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_unit"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_source"/>
+        <Class IRI="#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_source"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Open-Meteo</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Meteotrentino</Literal></DataOneOf>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_source"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_latitude"/>
+        <ObjectUnionOf><Class IRI="#Place"/><Class IRI="#Municipality"/><Class IRI="#WeatherPoint"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_latitude"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_latitude"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_longitude"/>
+        <ObjectUnionOf><Class IRI="#Place"/><Class IRI="#Municipality"/><Class IRI="#WeatherPoint"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_longitude"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_longitude"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_elevation"/>
+        <ObjectUnionOf><Class IRI="#Place"/><Class IRI="#WeatherPoint"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_elevation"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_elevation"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_kind"/>
+        <ObjectUnionOf><Class IRI="#TrailPoint"/><Class IRI="#Landform"/><Class IRI="#ScenicSpot"/><Class IRI="#Shelter"/><Class IRI="#FoodPlace"/><Class IRI="#WeatherPoint"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_kind"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_pointId"/>
+        <Class IRI="#WeatherPoint"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_pointId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_pointId"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_snowFieldCode"/>
+        <Class IRI="#WeatherPoint"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_snowFieldCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_snowFieldCode"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_snowFieldName"/>
+        <Class IRI="#WeatherPoint"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_snowFieldName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_snowFieldName"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_placeId"/>
+        <Class IRI="#Place"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_placeId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_placeId"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_travelTime"/>
+        <Class IRI="#Journey"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_travelTime"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_travelTime"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_transfers"/>
+        <Class IRI="#PublicTransportJourney"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_transfers"/>
+        <Datatype abbreviatedIRI="xsd:nonNegativeInteger"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_transfers"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#has_stopType"/>
+        <Class IRI="#PublicTransportStop"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#has_stopType"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bus stop</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">train station</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">cable car station</Literal></DataOneOf>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#has_stopType"/>
+    </FunctionalDataProperty>
+    <SubClassOf>
+        <Class IRI="#TrailPoint"/>
+        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">junction</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">named point</Literal></DataOneOf></DataAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Landform"/>
+        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">peak</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain pass</Literal></DataOneOf></DataAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ScenicSpot"/>
+        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">lake</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">viewpoint</Literal></DataOneOf></DataAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Shelter"/>
+        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain hut</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bivouac</Literal></DataOneOf></DataAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FoodPlace"/>
+        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">restaurant</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">malga</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">agriturismo</Literal></DataOneOf></DataAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WeatherPoint"/>
+        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">model point</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snow field</Literal></DataOneOf></DataAllValuesFrom>
+    </SubClassOf>
+    <HasKey>
+        <Class IRI="#HikingPath"/>
+        <DataProperty IRI="#has_pathId"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#Place"/>
+        <DataProperty IRI="#has_placeId"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#WeatherPoint"/>
+        <DataProperty IRI="#has_pointId"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#Municipality"/>
+        <DataProperty IRI="#has_name"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#Valley"/>
+        <DataProperty IRI="#has_name"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#MountainGroup"/>
+        <DataProperty IRI="#has_name"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#WeatherObservation"/>
+        <ObjectProperty IRI="#has_observedAt"/><DataProperty IRI="#has_date"/><DataProperty IRI="#has_observationType"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#CarJourney"/>
+        <ObjectProperty IRI="#has_from"/><ObjectProperty IRI="#has_to"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#PublicTransportJourney"/>
+        <ObjectProperty IRI="#has_from"/><ObjectProperty IRI="#has_to"/>
+    </HasKey>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Agriturismo</IRI>
-        <Literal>HMKG-5</Literal>
+        <IRI>#Trail</IRI>
+        <Literal>UKC-24361</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Agriturismo</IRI>
-        <Literal xml:lang="en">a working farm that offers visitors meals made with its own produce and often lodging, registered as an agritourism business</Literal>
+        <IRI>#Trail</IRI>
+        <Literal xml:lang="en">a path or track roughly blazed through wild or hilly country</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Agriturismo</IRI>
-        <Literal xml:lang="en">Agriturismo</Literal>
+        <IRI>#Trail</IRI>
+        <Literal xml:lang="en">Trail</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Area</IRI>
-        <Literal>UKC-45029</Literal>
+        <IRI>#Route</IRI>
+        <Literal>UKC-45485</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Area</IRI>
-        <Literal xml:lang="en">a particular geographical region of indefinite boundary (usually serving some special purpose or distinguished by its people or culture or geography)</Literal>
+        <IRI>#Route</IRI>
+        <Literal xml:lang="en">an established line of travel or access</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Area</IRI>
-        <Literal xml:lang="en">Area</Literal>
+        <IRI>#Route</IRI>
+        <Literal xml:lang="en">Route</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Bivouac</IRI>
-        <Literal>HMKG-4</Literal>
+        <IRI>#ViaFerrata</IRI>
+        <Literal>HMKG-1</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Bivouac</IRI>
-        <Literal xml:lang="en">a small unstaffed mountain shelter, usually free to use, offering basic protection and a few beds for an overnight stay</Literal>
+        <IRI>#ViaFerrata</IRI>
+        <Literal xml:lang="en">a protected climbing route equipped with fixed steel cables, ladders and rungs that climbers clip onto for safety, graded on a via ferrata difficulty scale</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Bivouac</IRI>
-        <Literal xml:lang="en">Bivouac</Literal>
+        <IRI>#ViaFerrata</IRI>
+        <Literal xml:lang="en">Via Ferrata</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#CarJourney</IRI>
-        <Literal>UKC-1480</Literal>
+        <IRI>#WeatherObservation</IRI>
+        <Literal>HMKG-3</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#CarJourney</IRI>
-        <Literal xml:lang="en">a journey in a vehicle (usually an automobile)</Literal>
+        <IRI>#WeatherObservation</IRI>
+        <Literal xml:lang="en">an observation of a weather condition (e.g. precipitation, snow depth, wind gusts), recorded as a value with its unit at a given weather point and date</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#CarJourney</IRI>
-        <Literal xml:lang="en">Car Journey</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#FoodPlace</IRI>
-        <Literal>LTLO-catering</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#FoodPlace</IRI>
-        <Literal xml:lang="en">A point of interest about catering services.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#FoodPlace</IRI>
-        <Literal xml:lang="en">FoodPlace</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
-        <IRI>#FoodPlace</IRI>
-        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering</IRI>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Junction</IRI>
-        <Literal>UKC-19341</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Junction</IRI>
-        <Literal xml:lang="en">the place where two or more things come together</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Junction</IRI>
-        <Literal xml:lang="en">Junction</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Lake</IRI>
-        <Literal>UKC-46230</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Lake</IRI>
-        <Literal xml:lang="en">a body of (usually fresh) water surrounded by land</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Lake</IRI>
-        <Literal xml:lang="en">Lake</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Landform</IRI>
-        <Literal>UKC-46140</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Landform</IRI>
-        <Literal xml:lang="en">(geology) the geological features of the earth</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Landform</IRI>
-        <Literal xml:lang="en">Landform</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Malga</IRI>
-        <Literal>UKC-16763</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Malga</IRI>
-        <Literal xml:lang="en">a farm where dairy products are produced</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Malga</IRI>
-        <Literal xml:lang="en">Malga</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#MountainGroup</IRI>
-        <Literal>UKC-46423</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#MountainGroup</IRI>
-        <Literal xml:lang="en">a series of hills or mountains</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#MountainGroup</IRI>
-        <Literal xml:lang="en">Mountain Group</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#MountainHut</IRI>
-        <Literal>LTLO-alpine_hut</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#MountainHut</IRI>
-        <Literal xml:lang="en">An alpine hut is a building typically situated in mountains providing shelter and often food and beverages to visitors.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#MountainHut</IRI>
-        <Literal xml:lang="en">Mountain Hut</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
-        <IRI>#MountainHut</IRI>
-        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#alpine_hut</IRI>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#MountainPass</IRI>
-        <Literal>UKC-46373</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#MountainPass</IRI>
-        <Literal xml:lang="en">the location in a range of mountains of a geological formation that is lower than the surrounding peaks</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#MountainPass</IRI>
-        <Literal xml:lang="en">Mountain Pass</Literal>
+        <IRI>#WeatherObservation</IRI>
+        <Literal xml:lang="en">Weather Observation</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -577,6 +989,36 @@
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#Valley</IRI>
+        <Literal>UKC-46620</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Valley</IRI>
+        <Literal xml:lang="en">a long depression in the surface of the land that usually contains a river</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Valley</IRI>
+        <Literal xml:lang="en">Valley</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#MountainGroup</IRI>
+        <Literal>UKC-46423</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#MountainGroup</IRI>
+        <Literal xml:lang="en">a series of hills or mountains</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MountainGroup</IRI>
+        <Literal xml:lang="en">Mountain Group</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
         <IRI>#Parking</IRI>
         <Literal>UKC-65563</Literal>
     </AnnotationAssertion>
@@ -592,18 +1034,33 @@
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Peak</IRI>
-        <Literal>UKC-45494</Literal>
+        <IRI>#WeatherPoint</IRI>
+        <Literal>HMKG-40</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Peak</IRI>
-        <Literal xml:lang="en">the top point of a mountain or hill</Literal>
+        <IRI>#WeatherPoint</IRI>
+        <Literal xml:lang="en">a geographic point for which daily weather observations are recorded, identified by its coordinates and elevation: either a node of the 2.5 km grid laid over the province or a Meteotrentino snow measurement field</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Peak</IRI>
-        <Literal xml:lang="en">Peak</Literal>
+        <IRI>#WeatherPoint</IRI>
+        <Literal xml:lang="en">Weather Point</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#CarJourney</IRI>
+        <Literal>UKC-1480</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#CarJourney</IRI>
+        <Literal xml:lang="en">a journey in a vehicle (usually an automobile)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CarJourney</IRI>
+        <Literal xml:lang="en">Car Journey</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -637,48 +1094,48 @@
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#PublicTransportStop</IRI>
-        <Literal>HMKG-11</Literal>
+        <IRI>#TrailPoint</IRI>
+        <Literal>HMKG-7</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#PublicTransportStop</IRI>
-        <Literal xml:lang="en">a place where public transport vehicles (buses, trains or cable cars) regularly stop to let passengers board and alight, characterised by its stop type and the lines that serve it</Literal>
+        <IRI>#TrailPoint</IRI>
+        <Literal xml:lang="en">a point of the trail network, such as the starting or end point of a trail or via ferrata or a junction between trails</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#PublicTransportStop</IRI>
-        <Literal xml:lang="en">Public Transport Stop</Literal>
+        <IRI>#TrailPoint</IRI>
+        <Literal xml:lang="en">TrailPoint</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#TrailPoint</IRI>
+        <Literal xml:lang="en">junction (UKC-19341): the place where two or more things come together</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Restaurant</IRI>
-        <Literal>UKC-22077</Literal>
+        <IRI>#Landform</IRI>
+        <Literal>UKC-46140</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Restaurant</IRI>
-        <Literal xml:lang="en">a building where people go to eat</Literal>
+        <IRI>#Landform</IRI>
+        <Literal xml:lang="en">(geology) the geological features of the earth</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Restaurant</IRI>
-        <Literal xml:lang="en">Restaurant</Literal>
+        <IRI>#Landform</IRI>
+        <Literal xml:lang="en">Landform</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Route</IRI>
-        <Literal>UKC-45485</Literal>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#Landform</IRI>
+        <Literal xml:lang="en">peak (UKC-45494): the top point of a mountain or hill</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Route</IRI>
-        <Literal xml:lang="en">an established line of travel or access</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Route</IRI>
-        <Literal xml:lang="en">Route</Literal>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#Landform</IRI>
+        <Literal xml:lang="en">mountain pass (UKC-46373): the location in a range of mountains of a geological formation that is lower than the surrounding peaks</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -696,6 +1153,16 @@
         <Literal xml:lang="en">ScenicSpot</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#ScenicSpot</IRI>
+        <Literal xml:lang="en">lake (UKC-46230): a body of (usually fresh) water surrounded by land</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#ScenicSpot</IRI>
+        <Literal xml:lang="en">viewpoint (UKC-45740): a place from which something can be viewed</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#Shelter</IRI>
         <Literal>UKC-22730</Literal>
@@ -711,1073 +1178,1013 @@
         <Literal xml:lang="en">Shelter</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Trail</IRI>
-        <Literal>UKC-24361</Literal>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#Shelter</IRI>
+        <Literal xml:lang="en">mountain hut (LTLO-alpine_hut): An alpine hut is a building typically situated in mountains providing shelter and often food and beverages to visitors.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Trail</IRI>
-        <Literal xml:lang="en">a path or track roughly blazed through wild or hilly country</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Trail</IRI>
-        <Literal xml:lang="en">Trail</Literal>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#Shelter</IRI>
+        <Literal xml:lang="en">bivouac (HMKG-4): a small unstaffed mountain shelter, usually free to use, offering basic protection and a few beds for an overnight stay</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#TrailPoint</IRI>
-        <Literal>HMKG-7</Literal>
+        <IRI>#FoodPlace</IRI>
+        <Literal>LTLO-catering</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#TrailPoint</IRI>
-        <Literal xml:lang="en">a point of the trail network, such as the starting or end point of a trail or via ferrata or a junction between trails</Literal>
+        <IRI>#FoodPlace</IRI>
+        <Literal xml:lang="en">A point of interest about catering services.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#TrailPoint</IRI>
-        <Literal xml:lang="en">TrailPoint</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#TransportFacility</IRI>
-        <Literal>HMKG-10</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#TransportFacility</IRI>
-        <Literal xml:lang="en">a facility where travellers leave or board a means of transport, such as a car park or a public transport stop, used to reach the start of a trail</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#TransportFacility</IRI>
-        <Literal xml:lang="en">Transport Facility</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Valley</IRI>
-        <Literal>UKC-46620</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Valley</IRI>
-        <Literal xml:lang="en">a long depression in the surface of the land that usually contains a river</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Valley</IRI>
-        <Literal xml:lang="en">Valley</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#ViaFerrata</IRI>
-        <Literal>HMKG-1</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#ViaFerrata</IRI>
-        <Literal xml:lang="en">a protected climbing route equipped with fixed steel cables, ladders and rungs that climbers clip onto for safety, graded on a via ferrata difficulty scale</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#ViaFerrata</IRI>
-        <Literal xml:lang="en">Via Ferrata</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#Viewpoint</IRI>
-        <Literal>UKC-45740</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#Viewpoint</IRI>
-        <Literal xml:lang="en">a place from which something can be viewed</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#Viewpoint</IRI>
-        <Literal xml:lang="en">Viewpoint</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#WeatherObservation</IRI>
-        <Literal>HMKG-3</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#WeatherObservation</IRI>
-        <Literal xml:lang="en">an observation of a weather condition (e.g. precipitation, snow depth, wind gusts), recorded as a value with its unit at a given weather point and date</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#WeatherObservation</IRI>
-        <Literal xml:lang="en">Weather Observation</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#WeatherPoint</IRI>
-        <Literal>HMKG-40</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#WeatherPoint</IRI>
-        <Literal xml:lang="en">a geographic point for which daily weather observations are recorded, identified by its coordinates and elevation: either a node of the 2.5 km grid laid over the province or a Meteotrentino snow measurement field</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#WeatherPoint</IRI>
-        <Literal xml:lang="en">Weather Point</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#accessedBy</IRI>
-        <Literal>UKC-102543</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#accessedBy</IRI>
-        <Literal xml:lang="en">reach or gain access to</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#accessedBy</IRI>
-        <Literal xml:lang="en">accessedBy</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#areaType</IRI>
-        <Literal>HMKG-26</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#areaType</IRI>
-        <Literal xml:lang="en">the kind of area defined by us, such as a plateau or a district</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#areaType</IRI>
-        <Literal xml:lang="en">areaType</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#capacity</IRI>
-        <Literal>UKC-65568</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#capacity</IRI>
-        <Literal xml:lang="en">the amount that can be contained</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#capacity</IRI>
-        <Literal xml:lang="en">capacity</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#composedOf</IRI>
-        <Literal>UKC-105520</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#composedOf</IRI>
-        <Literal xml:lang="en">form the substance of</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#composedOf</IRI>
-        <Literal xml:lang="en">composedOf</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#conceptId</IRI>
-        <Literal xml:lang="en">identifier of the concept the term is aligned to: UKC-number (Universal Knowledge Core), LTLO-name (reference language teleontology) or HMKG-number (concept defined in this project)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#conceptId</IRI>
-        <Literal xml:lang="en">conceptId</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#connectsTo</IRI>
-        <Literal>UKC-105525</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#connectsTo</IRI>
-        <Literal xml:lang="en">be or become joined or united or linked</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#connectsTo</IRI>
-        <Literal xml:lang="en">connectsTo</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#crosses</IRI>
-        <Literal>UKC-102046</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#crosses</IRI>
-        <Literal xml:lang="en">travel across or pass over</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#crosses</IRI>
-        <Literal xml:lang="en">crosses</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#cuisine</IRI>
-        <Literal>UKC-40055</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#cuisine</IRI>
-        <Literal xml:lang="en">the practice or manner of preparing food or the food so prepared</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#cuisine</IRI>
-        <Literal xml:lang="en">cuisine</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#date</IRI>
-        <Literal>UKC-73014</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#date</IRI>
-        <Literal xml:lang="en">a particular day specified as the time something happens</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#date</IRI>
-        <Literal xml:lang="en">date</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#demAscent</IRI>
-        <Literal>HMKG-17</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#demAscent</IRI>
-        <Literal xml:lang="en">the total vertical distance climbed along a trail, computed from its geometry over a digital elevation model</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#demAscent</IRI>
-        <Literal xml:lang="en">demAscent</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#demDescent</IRI>
-        <Literal>HMKG-18</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#demDescent</IRI>
-        <Literal xml:lang="en">the total vertical distance descended along a trail, computed from its geometry over a digital elevation model</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#demDescent</IRI>
-        <Literal xml:lang="en">demDescent</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#difficulty</IRI>
-        <Literal>UKC-25672</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#difficulty</IRI>
-        <Literal xml:lang="en">the quality of being difficult</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#difficulty</IRI>
-        <Literal xml:lang="en">difficulty</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#durationOutbound</IRI>
-        <Literal>HMKG-14</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#durationOutbound</IRI>
-        <Literal xml:lang="en">the estimated walking time of a trail from its starting point to its end point</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#durationOutbound</IRI>
-        <Literal xml:lang="en">durationOutbound</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#durationReturn</IRI>
-        <Literal>HMKG-15</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#durationReturn</IRI>
-        <Literal xml:lang="en">the estimated walking time of a trail from its end point back to its starting point</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#durationReturn</IRI>
-        <Literal xml:lang="en">durationReturn</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#elevation</IRI>
-        <Literal>UKC-27798</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#elevation</IRI>
-        <Literal xml:lang="en">distance of something above a reference point (such as sea level)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#elevation</IRI>
-        <Literal xml:lang="en">elevation</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#elevationGain</IRI>
-        <Literal>HMKG-21</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#elevationGain</IRI>
-        <Literal xml:lang="en">the total vertical distance climbed along a route, summed over the trails it is composed of</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#elevationGain</IRI>
-        <Literal xml:lang="en">elevationGain</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#endsAt</IRI>
-        <Literal>UKC-105465</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#endsAt</IRI>
-        <Literal xml:lang="en">have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#endsAt</IRI>
-        <Literal xml:lang="en">endsAt</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#fee</IRI>
-        <Literal>UKC-62983</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#fee</IRI>
-        <Literal xml:lang="en">a fixed charge for a privilege or for professional services</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#fee</IRI>
-        <Literal xml:lang="en">fee</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#from</IRI>
-        <Literal>UKC-45068</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#from</IRI>
-        <Literal xml:lang="en">the place where something begins, where it springs into being</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#from</IRI>
-        <Literal xml:lang="en">from</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#geometry</IRI>
-        <Literal>UKC-27461</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#geometry</IRI>
-        <Literal xml:lang="en">any spatial attributes (especially as defined by outline)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#geometry</IRI>
-        <Literal xml:lang="en">geometry</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#hasWeatherPoint</IRI>
-        <Literal>HMKG-36</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#hasWeatherPoint</IRI>
-        <Literal xml:lang="en">be linked to the weather point used to describe the weather conditions at a place or along a trail</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#hasWeatherPoint</IRI>
-        <Literal xml:lang="en">hasWeatherPoint</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#includes</IRI>
-        <Literal>UKC-105576</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#includes</IRI>
-        <Literal xml:lang="en">have as a part, be made up out of</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#includes</IRI>
-        <Literal xml:lang="en">includes</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#isFreeAccess</IRI>
-        <Literal>HMKG-25</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#isFreeAccess</IRI>
-        <Literal xml:lang="en">whether a bivouac can be used free of charge and without booking</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#isFreeAccess</IRI>
-        <Literal xml:lang="en">isFreeAccess</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#isInArea</IRI>
-        <Literal>HMKG-38</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#isInArea</IRI>
-        <Literal xml:lang="en">be located within an area defined by us, such as a plateau or a district</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#isInArea</IRI>
-        <Literal xml:lang="en">isInArea</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#isInMountainGroup</IRI>
-        <Literal>HMKG-35</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#isInMountainGroup</IRI>
-        <Literal xml:lang="en">be located within a mountain group</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#isInMountainGroup</IRI>
-        <Literal xml:lang="en">isInMountainGroup</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#isInValley</IRI>
-        <Literal>HMKG-37</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#isInValley</IRI>
-        <Literal xml:lang="en">be located within a valley (Comunità di Valle)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#isInValley</IRI>
-        <Literal xml:lang="en">isInValley</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#isMultiDay</IRI>
-        <Literal>HMKG-22</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#isMultiDay</IRI>
-        <Literal xml:lang="en">whether a route takes more than one day to complete, requiring at least one overnight stop</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#isMultiDay</IRI>
-        <Literal xml:lang="en">isMultiDay</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#isNear</IRI>
-        <Literal>UKC-76467</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#isNear</IRI>
-        <Literal xml:lang="en">not far distant in time or space or degree or circumstances</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#isNear</IRI>
-        <Literal xml:lang="en">isNear</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#kind</IRI>
-        <Literal>UKC-31357</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#kind</IRI>
-        <Literal xml:lang="en">a category of things distinguished by some common characteristic or quality</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#kind</IRI>
-        <Literal xml:lang="en">kind</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#latitude</IRI>
-        <Literal>UKC-45423</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#latitude</IRI>
-        <Literal xml:lang="en">the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#latitude</IRI>
-        <Literal xml:lang="en">latitude</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#length</IRI>
-        <Literal>UKC-27787</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#length</IRI>
-        <Literal xml:lang="en">the linear extent in space from one end to the other; the longest horizontal dimension of something that is fixed in place</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#length</IRI>
-        <Literal xml:lang="en">length</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#lines</IRI>
-        <Literal>HMKG-27</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#lines</IRI>
-        <Literal xml:lang="en">the public transport lines that serve a public transport stop</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#lines</IRI>
-        <Literal xml:lang="en">lines</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#locatedIn</IRI>
-        <Literal>UKC-105846</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#locatedIn</IRI>
-        <Literal xml:lang="en">be located or situated somewhere; occupy a certain position</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#locatedIn</IRI>
-        <Literal xml:lang="en">locatedIn</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#longitude</IRI>
-        <Literal>UKC-45429</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#longitude</IRI>
-        <Literal xml:lang="en">the angular distance between a point on any meridian and the prime meridian at Greenwich</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#longitude</IRI>
-        <Literal xml:lang="en">longitude</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#maxAltitude</IRI>
-        <Literal>HMKG-20</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#maxAltitude</IRI>
-        <Literal xml:lang="en">the highest altitude above sea level reached along a trail, a route or a via ferrata</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#maxAltitude</IRI>
-        <Literal xml:lang="en">maxAltitude</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#minAltitude</IRI>
-        <Literal>HMKG-19</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#minAltitude</IRI>
-        <Literal xml:lang="en">the lowest altitude above sea level reached along a trail</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#minAltitude</IRI>
-        <Literal xml:lang="en">minAltitude</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#name</IRI>
-        <Literal>UKC-2</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#name</IRI>
-        <Literal xml:lang="en">a language unit by which a person or thing is known</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#name</IRI>
-        <Literal xml:lang="en">name</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#observationType</IRI>
-        <Literal>HMKG-24</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#observationType</IRI>
-        <Literal xml:lang="en">the weather variable measured by a weather observation, such as precipitation, snowfall, snow depth, weather code or maximum wind gusts</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#observationType</IRI>
-        <Literal xml:lang="en">observationType</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#observedAt</IRI>
-        <Literal>HMKG-39</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#observedAt</IRI>
-        <Literal xml:lang="en">be recorded at a given weather point</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#observedAt</IRI>
-        <Literal xml:lang="en">observedAt</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#odtId</IRI>
-        <Literal>HMKG-29</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#odtId</IRI>
-        <Literal xml:lang="en">an identifier assigned to an agriturismo by the Open Data Trentino dataset</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#odtId</IRI>
-        <Literal xml:lang="en">odtId</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#openingHours</IRI>
-        <Literal>UKC-72812</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#openingHours</IRI>
-        <Literal xml:lang="en">a period of time assigned for work</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#openingHours</IRI>
-        <Literal xml:lang="en">openingHours</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#openingPeriod</IRI>
-        <Literal>UKC-73445</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#openingPeriod</IRI>
-        <Literal xml:lang="en">a period of the year marked by special events or activities in some field</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#openingPeriod</IRI>
-        <Literal xml:lang="en">openingPeriod</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#operator</IRI>
-        <Literal>UKC-51409</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#operator</IRI>
-        <Literal xml:lang="en">someone who owns or operates a business</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#operator</IRI>
-        <Literal xml:lang="en">operator</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#osmAscent</IRI>
-        <Literal>HMKG-16</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#osmAscent</IRI>
-        <Literal xml:lang="en">the total vertical distance climbed along a trail, as recorded in the OpenStreetMap ascent tag</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#osmAscent</IRI>
-        <Literal xml:lang="en">osmAscent</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#osmId</IRI>
-        <Literal>LTLO-osm_id</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#osmId</IRI>
-        <Literal xml:lang="en">OSM Id taken from the Id of this feature (node_id, way_id, or relation_id) in the OSM database.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#osmId</IRI>
-        <Literal xml:lang="en">osmId</Literal>
+        <IRI>#FoodPlace</IRI>
+        <Literal xml:lang="en">FoodPlace</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
-        <IRI>#osmId</IRI>
-        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#osm_id</IRI>
+        <IRI>#FoodPlace</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#FoodPlace</IRI>
+        <Literal xml:lang="en">malga (UKC-16763): a farm where dairy products are produced</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#FoodPlace</IRI>
+        <Literal xml:lang="en">restaurant (UKC-22077): a building where people go to eat</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#kindValue"/>
+        <IRI>#FoodPlace</IRI>
+        <Literal xml:lang="en">agriturismo (HMKG-5): a working farm that offers visitors meals made with its own produce and often lodging, registered as an agritourism business</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#passesNear</IRI>
-        <Literal>UKC-102774</Literal>
+        <IRI>#PublicTransportStop</IRI>
+        <Literal>HMKG-11</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#passesNear</IRI>
-        <Literal xml:lang="en">pass by</Literal>
+        <IRI>#PublicTransportStop</IRI>
+        <Literal xml:lang="en">a place where public transport vehicles (buses, trains or cable cars) regularly stop to let passengers board and alight, characterised by its stop type</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#passesNear</IRI>
-        <Literal xml:lang="en">passesNear</Literal>
+        <IRI>#PublicTransportStop</IRI>
+        <Literal xml:lang="en">Public Transport Stop</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#passesThrough</IRI>
-        <Literal>UKC-102063</Literal>
+        <IRI>#HikingPath</IRI>
+        <Literal>HMKG-41</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#passesThrough</IRI>
-        <Literal xml:lang="en">make a passage or journey from one place to another</Literal>
+        <IRI>#HikingPath</IRI>
+        <Literal xml:lang="en">a marked line of travel used by hikers, such as a trail, a route or a via ferrata, characterised by its length, maximum altitude and geometry, with a starting point and possibly an end point</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#passesThrough</IRI>
-        <Literal xml:lang="en">passesThrough</Literal>
+        <IRI>#HikingPath</IRI>
+        <Literal xml:lang="en">HikingPath</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#placeId</IRI>
-        <Literal>HMKG-33</Literal>
+        <IRI>#Journey</IRI>
+        <Literal>UKC-1474</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#placeId</IRI>
-        <Literal xml:lang="en">an identifier of a place in the knowledge graph, derived from its source (e.g. osm:node/…, gtfs:…, odt:…)</Literal>
+        <IRI>#Journey</IRI>
+        <Literal xml:lang="en">the act of traveling from one place to another</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#placeId</IRI>
-        <Literal xml:lang="en">placeId</Literal>
+        <IRI>#Journey</IRI>
+        <Literal xml:lang="en">Journey</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#pointId</IRI>
-        <Literal>HMKG-30</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#pointId</IRI>
-        <Literal xml:lang="en">an identifier assigned by us to a weather point</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#pointId</IRI>
-        <Literal xml:lang="en">pointId</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#satCode</IRI>
+        <IRI>#has_satCode</IRI>
         <Literal>HMKG-12</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#satCode</IRI>
+        <IRI>#has_satCode</IRI>
         <Literal xml:lang="en">an identifier assigned to a trail by the SAT trail catalogue, made of a sector letter (E or O, east or west of the Adige) and a number, e.g. E101</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#satCode</IRI>
+        <IRI>#has_satCode</IRI>
         <Literal xml:lang="en">satCode</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#snowFieldCode</IRI>
-        <Literal>HMKG-31</Literal>
+        <IRI>#has_osmId</IRI>
+        <Literal>LTLO-osm_id</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#snowFieldCode</IRI>
-        <Literal xml:lang="en">an identifier assigned to a snow measurement field by Meteotrentino</Literal>
+        <IRI>#has_osmId</IRI>
+        <Literal xml:lang="en">OSM Id taken from the Id of this feature (node_id, way_id, or relation_id) in the OSM database.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#snowFieldCode</IRI>
-        <Literal xml:lang="en">snowFieldCode</Literal>
+        <IRI>#has_osmId</IRI>
+        <Literal xml:lang="en">osmId</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#snowFieldName</IRI>
-        <Literal>HMKG-32</Literal>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_osmId</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#osm_id</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#snowFieldName</IRI>
-        <Literal xml:lang="en">the name given by Meteotrentino to a snow measurement field</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#snowFieldName</IRI>
-        <Literal xml:lang="en">snowFieldName</Literal>
+        <IRI>#has_osmId</IRI>
+        <Literal xml:lang="en">Modelling note: Multivalued: a SAT trail can match several OSM relations, and a via ferrata can be made of several OSM ways.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#source</IRI>
-        <Literal>UKC-35156</Literal>
+        <IRI>#has_name</IRI>
+        <Literal>UKC-2</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#source</IRI>
-        <Literal xml:lang="en">a document (or organization) from which information is obtained</Literal>
+        <IRI>#has_name</IRI>
+        <Literal xml:lang="en">a language unit by which a person or thing is known</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#source</IRI>
-        <Literal xml:lang="en">source</Literal>
+        <IRI>#has_name</IRI>
+        <Literal xml:lang="en">name</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#startsAt</IRI>
-        <Literal>UKC-105460</Literal>
+        <IRI>#has_durationOutbound</IRI>
+        <Literal>HMKG-14</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#startsAt</IRI>
-        <Literal xml:lang="en">have a beginning, in a temporal, spatial, or evaluative sense</Literal>
+        <IRI>#has_durationOutbound</IRI>
+        <Literal xml:lang="en">the estimated walking time of a trail from its starting point to its end point</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#startsAt</IRI>
-        <Literal xml:lang="en">startsAt</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#stopId</IRI>
-        <Literal>HMKG-34</Literal>
+        <IRI>#has_durationOutbound</IRI>
+        <Literal xml:lang="en">durationOutbound</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#stopId</IRI>
-        <Literal xml:lang="en">an identifier assigned to a public transport stop by the GTFS feed of the transport operator</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#stopId</IRI>
-        <Literal xml:lang="en">stopId</Literal>
+        <IRI>#has_durationOutbound</IRI>
+        <Literal xml:lang="en">Modelling note: Value in minutes.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#stopType</IRI>
-        <Literal>HMKG-28</Literal>
+        <IRI>#has_durationReturn</IRI>
+        <Literal>HMKG-15</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#stopType</IRI>
-        <Literal xml:lang="en">the kind of public transport stop: bus stop, train station or cable car station</Literal>
+        <IRI>#has_durationReturn</IRI>
+        <Literal xml:lang="en">the estimated walking time of a trail from its end point back to its starting point</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#stopType</IRI>
-        <Literal xml:lang="en">stopType</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#to</IRI>
-        <Literal>UKC-45287</Literal>
+        <IRI>#has_durationReturn</IRI>
+        <Literal xml:lang="en">durationReturn</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#to</IRI>
-        <Literal xml:lang="en">the place designated as the end (as of a race or journey)</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#to</IRI>
-        <Literal xml:lang="en">to</Literal>
+        <IRI>#has_durationReturn</IRI>
+        <Literal xml:lang="en">Modelling note: Value in minutes.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#totalDuration</IRI>
+        <IRI>#has_length</IRI>
+        <Literal>UKC-27787</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_length</IRI>
+        <Literal xml:lang="en">the linear extent in space from one end to the other; the longest horizontal dimension of something that is fixed in place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_length</IRI>
+        <Literal xml:lang="en">length</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_length</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_osmAscent</IRI>
+        <Literal>HMKG-16</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_osmAscent</IRI>
+        <Literal xml:lang="en">the total vertical distance climbed along a trail, as recorded in the OpenStreetMap ascent tag</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_osmAscent</IRI>
+        <Literal xml:lang="en">osmAscent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_osmAscent</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_demAscent</IRI>
+        <Literal>HMKG-17</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_demAscent</IRI>
+        <Literal xml:lang="en">the total vertical distance climbed along a trail, computed from its geometry over a digital elevation model</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_demAscent</IRI>
+        <Literal xml:lang="en">demAscent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_demAscent</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_demDescent</IRI>
+        <Literal>HMKG-18</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_demDescent</IRI>
+        <Literal xml:lang="en">the total vertical distance descended along a trail, computed from its geometry over a digital elevation model</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_demDescent</IRI>
+        <Literal xml:lang="en">demDescent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_demDescent</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_minAltitude</IRI>
+        <Literal>HMKG-19</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_minAltitude</IRI>
+        <Literal xml:lang="en">the lowest altitude above sea level reached along a trail</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_minAltitude</IRI>
+        <Literal xml:lang="en">minAltitude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_minAltitude</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres above sea level.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_maxAltitude</IRI>
+        <Literal>HMKG-20</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_maxAltitude</IRI>
+        <Literal xml:lang="en">the highest altitude above sea level reached along a trail, a route or a via ferrata</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_maxAltitude</IRI>
+        <Literal xml:lang="en">maxAltitude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_maxAltitude</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres above sea level.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_difficulty</IRI>
+        <Literal>UKC-25672</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_difficulty</IRI>
+        <Literal xml:lang="en">the quality of being difficult</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_difficulty</IRI>
+        <Literal xml:lang="en">difficulty</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_geometry</IRI>
+        <Literal>UKC-27461</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_geometry</IRI>
+        <Literal xml:lang="en">any spatial attributes (especially as defined by outline)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_geometry</IRI>
+        <Literal xml:lang="en">geometry</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_geometry</IRI>
+        <Literal xml:lang="en">Modelling note: WKT literal (LINESTRING) in WGS84, longitude first.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_totalDuration</IRI>
         <Literal>UKC-72859</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#totalDuration</IRI>
+        <IRI>#has_totalDuration</IRI>
         <Literal xml:lang="en">the period of time during which something continues</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#totalDuration</IRI>
+        <IRI>#has_totalDuration</IRI>
         <Literal xml:lang="en">totalDuration</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_totalDuration</IRI>
+        <Literal xml:lang="en">Modelling note: Value in minutes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#transfers</IRI>
-        <Literal>UKC-1534</Literal>
+        <IRI>#has_elevationGain</IRI>
+        <Literal>HMKG-21</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#transfers</IRI>
-        <Literal xml:lang="en">shifting from one form of transportation to another</Literal>
+        <IRI>#has_elevationGain</IRI>
+        <Literal xml:lang="en">the total vertical distance climbed along a route, summed over the trails it is composed of</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#transfers</IRI>
-        <Literal xml:lang="en">transfers</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#travelTime</IRI>
-        <Literal>UKC-72818</Literal>
+        <IRI>#has_elevationGain</IRI>
+        <Literal xml:lang="en">elevationGain</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#travelTime</IRI>
-        <Literal xml:lang="en">a period of time spent traveling</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#travelTime</IRI>
-        <Literal xml:lang="en">travelTime</Literal>
+        <IRI>#has_elevationGain</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#unit</IRI>
-        <Literal>UKC-64359</Literal>
+        <IRI>#has_isMultiDay</IRI>
+        <Literal>HMKG-22</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#unit</IRI>
-        <Literal xml:lang="en">any division of quantity accepted as a standard of measurement or exchange</Literal>
+        <IRI>#has_isMultiDay</IRI>
+        <Literal xml:lang="en">whether a route takes more than one day to complete, requiring at least one overnight stop; derived from its total duration (more than about 8 hours of walking)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#unit</IRI>
-        <Literal xml:lang="en">unit</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#value</IRI>
-        <Literal>UKC-31440</Literal>
+        <IRI>#has_isMultiDay</IRI>
+        <Literal xml:lang="en">isMultiDay</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#value</IRI>
-        <Literal xml:lang="en">a numerical quantity measured or assigned or computed</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#value</IRI>
-        <Literal xml:lang="en">value</Literal>
+        <IRI>#has_isMultiDay</IRI>
+        <Literal xml:lang="en">Modelling note: Derived from totalDuration: true when the route takes more than about 8 hours of walking.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#viaFerrataScale</IRI>
+        <IRI>#has_viaFerrataScale</IRI>
         <Literal>HMKG-23</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#viaFerrataScale</IRI>
+        <IRI>#has_viaFerrataScale</IRI>
         <Literal xml:lang="en">the difficulty grade of a via ferrata on the SAT scale (F &lt; PD &lt; D &lt; MD, from easiest to hardest); OSM grades on the A–F scale are converted to it</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#viaFerrataScale</IRI>
+        <IRI>#has_viaFerrataScale</IRI>
         <Literal xml:lang="en">viaFerrataScale</Literal>
     </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_date</IRI>
+        <Literal>UKC-73014</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_date</IRI>
+        <Literal xml:lang="en">a particular day specified as the time something happens</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_date</IRI>
+        <Literal xml:lang="en">date</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_date</IRI>
+        <Literal xml:lang="en">Modelling note: xsd:dateTime because xsd:date is not in the OWL 2 datatype map (reasoners such as HermiT reject it): a day is written at midnight, e.g. 2025-11-30T00:00:00.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_observationType</IRI>
+        <Literal>HMKG-24</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_observationType</IRI>
+        <Literal xml:lang="en">the weather variable measured by a weather observation, such as precipitation, snowfall, snow depth, weather code or maximum wind gusts</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_observationType</IRI>
+        <Literal xml:lang="en">observationType</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_value</IRI>
+        <Literal>UKC-31440</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_value</IRI>
+        <Literal xml:lang="en">a numerical quantity measured or assigned or computed</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_value</IRI>
+        <Literal xml:lang="en">value</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_value</IRI>
+        <Literal xml:lang="en">Modelling note: The unit of the value is given by unit.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_unit</IRI>
+        <Literal>UKC-64359</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_unit</IRI>
+        <Literal xml:lang="en">any division of quantity accepted as a standard of measurement or exchange</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_unit</IRI>
+        <Literal xml:lang="en">unit</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_source</IRI>
+        <Literal>UKC-35156</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_source</IRI>
+        <Literal xml:lang="en">a document (or organization) from which information is obtained</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_source</IRI>
+        <Literal xml:lang="en">source</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_latitude</IRI>
+        <Literal>UKC-45423</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_latitude</IRI>
+        <Literal xml:lang="en">the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_latitude</IRI>
+        <Literal xml:lang="en">latitude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_latitude</IRI>
+        <Literal xml:lang="en">Modelling note: WGS84 decimal degrees.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_longitude</IRI>
+        <Literal>UKC-45429</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_longitude</IRI>
+        <Literal xml:lang="en">the angular distance between a point on any meridian and the prime meridian at Greenwich</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_longitude</IRI>
+        <Literal xml:lang="en">longitude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_longitude</IRI>
+        <Literal xml:lang="en">Modelling note: WGS84 decimal degrees.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_stopType</IRI>
+        <Literal>HMKG-28</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_stopType</IRI>
+        <Literal xml:lang="en">the kind of public transport stop: bus stop, train station or cable car station</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_stopType</IRI>
+        <Literal xml:lang="en">stopType</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_pointId</IRI>
+        <Literal>HMKG-30</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_pointId</IRI>
+        <Literal xml:lang="en">an identifier assigned by us to a weather point</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_pointId</IRI>
+        <Literal xml:lang="en">pointId</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_elevation</IRI>
+        <Literal>UKC-27798</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_elevation</IRI>
+        <Literal xml:lang="en">distance of something above a reference point (such as sea level)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_elevation</IRI>
+        <Literal xml:lang="en">elevation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_elevation</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres above sea level.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_kind</IRI>
+        <Literal>UKC-31357</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_kind</IRI>
+        <Literal xml:lang="en">a category of things distinguished by some common characteristic or quality</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_kind</IRI>
+        <Literal xml:lang="en">kind</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_kind</IRI>
+        <Literal xml:lang="en">Modelling note: Allowed values depend on the class (see the restrictions on each class): TrailPoint junction / named point; Landform peak / mountain pass; ScenicSpot lake / viewpoint; Shelter mountain hut / bivouac; FoodPlace restaurant / malga / agriturismo (multivalued); WeatherPoint model point / snow field.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_snowFieldCode</IRI>
+        <Literal>HMKG-31</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_snowFieldCode</IRI>
+        <Literal xml:lang="en">an identifier assigned to a snow measurement field by Meteotrentino</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_snowFieldCode</IRI>
+        <Literal xml:lang="en">snowFieldCode</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_snowFieldName</IRI>
+        <Literal>HMKG-32</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_snowFieldName</IRI>
+        <Literal xml:lang="en">the name given by Meteotrentino to a snow measurement field</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_snowFieldName</IRI>
+        <Literal xml:lang="en">snowFieldName</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_placeId</IRI>
+        <Literal>HMKG-33</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_placeId</IRI>
+        <Literal xml:lang="en">an identifier of a place in the knowledge graph, derived from its source (e.g. osm:node/…, gtfs:…, odt:…)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_placeId</IRI>
+        <Literal xml:lang="en">placeId</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_placeId</IRI>
+        <Literal xml:lang="en">Modelling note: Key of Place: osm:&lt;type&gt;/&lt;id&gt;, gtfs:&lt;feed&gt;:&lt;stop_id&gt;, odt:&lt;id&gt;, or tp:&lt;lat&gt;,&lt;lon&gt; for trail points.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_pathId</IRI>
+        <Literal>HMKG-42</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_pathId</IRI>
+        <Literal xml:lang="en">an identifier of a hiking path in the knowledge graph, derived from its source: sat:&lt;SAT code&gt; for trails and for via ferratas in the SAT catalogue, osm:&lt;type&gt;/&lt;id&gt; for routes and for the other via ferratas</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_pathId</IRI>
+        <Literal xml:lang="en">pathId</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_pathId</IRI>
+        <Literal xml:lang="en">Modelling note: Key of HikingPath: sat:&lt;SAT code&gt; for trails and for via ferratas in the SAT catalogue, osm:&lt;type&gt;/&lt;id&gt; for routes and the other via ferratas.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_travelTime</IRI>
+        <Literal>UKC-72818</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_travelTime</IRI>
+        <Literal xml:lang="en">a period of time spent traveling</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_travelTime</IRI>
+        <Literal xml:lang="en">travelTime</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_travelTime</IRI>
+        <Literal xml:lang="en">Modelling note: Value in minutes (decimal: cable car rides last a few minutes, e.g. 7.5).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_transfers</IRI>
+        <Literal>UKC-1534</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_transfers</IRI>
+        <Literal xml:lang="en">shifting from one form of transportation to another</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_transfers</IRI>
+        <Literal xml:lang="en">transfers</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_startsAt</IRI>
+        <Literal>UKC-105460</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_startsAt</IRI>
+        <Literal xml:lang="en">have a beginning, in a temporal, spatial, or evaluative sense</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_startsAt</IRI>
+        <Literal xml:lang="en">startsAt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_startsAt</IRI>
+        <Literal xml:lang="en">Modelling note: Functional: a hiking path has one starting point. For a route the start is stored directly from the OSM relation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_endsAt</IRI>
+        <Literal>UKC-105465</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_endsAt</IRI>
+        <Literal xml:lang="en">have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_endsAt</IRI>
+        <Literal xml:lang="en">endsAt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_endsAt</IRI>
+        <Literal xml:lang="en">Modelling note: Functional: at most one end point. Left empty for via ferratas whose data has no exit point. For a route the end is stored directly from the OSM relation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_passesThrough</IRI>
+        <Literal>UKC-102063</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_passesThrough</IRI>
+        <Literal xml:lang="en">make a passage or journey from one place to another</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_passesThrough</IRI>
+        <Literal xml:lang="en">passesThrough</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_passesThrough</IRI>
+        <Literal xml:lang="en">Modelling note: Intermediate points only: the start and end points of the trail are excluded (see startsAt / endsAt).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_passesNear</IRI>
+        <Literal>UKC-102774</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_passesNear</IRI>
+        <Literal xml:lang="en">pass by</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_passesNear</IRI>
+        <Literal xml:lang="en">passesNear</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_passesNear</IRI>
+        <Literal xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold between the trail geometry and the place.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_crosses</IRI>
+        <Literal>UKC-102046</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_crosses</IRI>
+        <Literal xml:lang="en">travel across or pass over</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_crosses</IRI>
+        <Literal xml:lang="en">crosses</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_isInMountainGroup</IRI>
+        <Literal>HMKG-35</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_isInMountainGroup</IRI>
+        <Literal xml:lang="en">be located within a mountain group</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_isInMountainGroup</IRI>
+        <Literal xml:lang="en">isInMountainGroup</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_isInMountainGroup</IRI>
+        <Literal xml:lang="en">Modelling note: Stored for trails (SAT catalogue); derived for routes and via ferratas from their trails.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_weatherPoint</IRI>
+        <Literal>HMKG-36</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_weatherPoint</IRI>
+        <Literal xml:lang="en">be linked to the weather point used to describe the weather conditions at a place or along a trail</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_weatherPoint</IRI>
+        <Literal xml:lang="en">hasWeatherPoint</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_weatherPoint</IRI>
+        <Literal xml:lang="en">Modelling note: Functional: one weather point per trail, via ferrata or place. Routes have none: their weather is read through the trails they are composed of.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_isInValley</IRI>
+        <Literal>HMKG-37</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_isInValley</IRI>
+        <Literal xml:lang="en">be located within a valley (Comunità di Valle)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_isInValley</IRI>
+        <Literal xml:lang="en">isInValley</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_isInValley</IRI>
+        <Literal xml:lang="en">Modelling note: Stored for municipalities and weather points (exactly one valley each); derived for trails and routes from their geometry.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_connectsTo</IRI>
+        <Literal>UKC-105525</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_connectsTo</IRI>
+        <Literal xml:lang="en">be or become joined or united or linked</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_connectsTo</IRI>
+        <Literal xml:lang="en">connectsTo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_connectsTo</IRI>
+        <Literal xml:lang="en">Modelling note: Derived: two trails are connected when they share a Place (start, end or intermediate point).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_composedOf</IRI>
+        <Literal>UKC-105520</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_composedOf</IRI>
+        <Literal xml:lang="en">form the substance of</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_composedOf</IRI>
+        <Literal xml:lang="en">composedOf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_composedOf</IRI>
+        <Literal xml:lang="en">Modelling note: Unordered set of trails; the start and end of the route are stored directly.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_accessedBy</IRI>
+        <Literal>UKC-102543</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_accessedBy</IRI>
+        <Literal xml:lang="en">reach or gain access to</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_accessedBy</IRI>
+        <Literal xml:lang="en">accessedBy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_accessedBy</IRI>
+        <Literal xml:lang="en">Modelling note: Derived: a trail gives access to a via ferrata when it ends at or passes through the Place where the via ferrata starts.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_observedAt</IRI>
+        <Literal>HMKG-39</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_observedAt</IRI>
+        <Literal xml:lang="en">be recorded at a given weather point</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_observedAt</IRI>
+        <Literal xml:lang="en">observedAt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_from</IRI>
+        <Literal>UKC-45068</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_from</IRI>
+        <Literal xml:lang="en">the place where something begins, where it springs into being</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_from</IRI>
+        <Literal xml:lang="en">from</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_to</IRI>
+        <Literal>UKC-45287</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_to</IRI>
+        <Literal xml:lang="en">the place designated as the end (as of a race or journey)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_to</IRI>
+        <Literal xml:lang="en">to</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_locatedIn</IRI>
+        <Literal>UKC-105846</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_locatedIn</IRI>
+        <Literal xml:lang="en">be located or situated somewhere; occupy a certain position</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_locatedIn</IRI>
+        <Literal xml:lang="en">locatedIn</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="#conceptId"/>
+        <IRI>#has_isNear</IRI>
+        <Literal>UKC-76467</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_isNear</IRI>
+        <Literal xml:lang="en">not far distant in time or space or degree or circumstances</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#has_isNear</IRI>
+        <Literal xml:lang="en">isNear</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#has_isNear</IRI>
+        <Literal xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold, only for the pairs used by the competency questions: trail start and Parking / Public Transport Stop, Landform of kind peak and Shelter.</Literal>
+    </AnnotationAssertion>
 </Ontology>
-
-
-
-<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
-
