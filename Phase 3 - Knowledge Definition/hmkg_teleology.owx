@@ -1,0 +1,2480 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://knowdive.disi.unitn.it/etype"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://knowdive.disi.unitn.it/etype/teleology">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal xml:lang="en">Knowledge teleology of the Hiking &amp; Meteo Knowledge Graph (KG 2026, UniTN - Mecenero, Ottonello): the flat version of the knowledge teleontology (hmkg.owx), describing the shape of the data. Only the entity types that have instances are kept, all directly under owl:Thing; the abstract superclasses (Place, HikingPath, Journey) are removed and their properties are pushed down to the leaves. Class and property IRIs are the same as in the teleontology. Alignment with the course KTLO and schema.org is kept as rdfs:seeAlso; teleontologyClass records the teleontology superclass of each class.</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <Literal xml:lang="en">HMKG Knowledge Teleology</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#CarJourney"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#MountainGroup"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Route"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Valley"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_accessedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_composedOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_connectsTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_crosses"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_endsAt"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_from"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_weatherPoint"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isInMountainGroup"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isInValley"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isNear"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_locatedIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_observedAt"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_passesNear"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_passesThrough"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_startsAt"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_to"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_date"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demAscent"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demDescent"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_difficulty"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_durationOutbound"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_durationReturn"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_elevation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_elevationGain"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_geometry"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_isMultiDay"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_latitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_length"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_longitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_maxAltitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_minAltitude"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_name"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_observationType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_osmAscent"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_osmId"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pathId"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_placeId"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pointId"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_satCode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_snowFieldCode"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_snowFieldName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_source"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_totalDuration"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_transfers"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_travelTime"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_unit"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_value"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_viaFerrataScale"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+    </Declaration>
+    <DisjointClasses>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Route"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Valley"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#MountainGroup"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#CarJourney"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </DisjointClasses>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/>
+        <ObjectExactCardinality cardinality="1"><ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isInValley"/><Class IRI="http://knowdive.disi.unitn.it/etype#Valley"/></ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <ObjectExactCardinality cardinality="1"><ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isInValley"/><Class IRI="http://knowdive.disi.unitn.it/etype#Valley"/></ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#CarJourney"/>
+        <ObjectAllValuesFrom><ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_from"/><Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/></ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#CarJourney"/>
+        <ObjectAllValuesFrom><ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_to"/><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/></ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/>
+        <ObjectAllValuesFrom><ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_from"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/>
+        <ObjectAllValuesFrom><ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_to"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectAllValuesFrom>
+    </SubClassOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_startsAt"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_startsAt"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_endsAt"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_endsAt"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_passesThrough"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_passesThrough"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_passesNear"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_passesNear"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_crosses"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_crosses"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isInMountainGroup"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isInMountainGroup"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#MountainGroup"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_weatherPoint"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_weatherPoint"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isInValley"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/><Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/><Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isInValley"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Valley"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_connectsTo"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_connectsTo"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_composedOf"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Route"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_composedOf"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_accessedBy"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_accessedBy"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_observedAt"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_observedAt"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_from"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#CarJourney"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_from"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_to"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#CarJourney"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_to"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_locatedIn"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_locatedIn"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isNear"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isNear"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </ObjectPropertyRange>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_startsAt"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_endsAt"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_weatherPoint"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_observedAt"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_from"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_to"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_locatedIn"/>
+    </FunctionalObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_connectsTo"/>
+    </SymmetricObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isNear"/>
+    </SymmetricObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_connectsTo"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_isNear"/>
+    </IrreflexiveObjectProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_satCode"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_satCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_satCode"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pathId"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pathId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pathId"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_osmId"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/><Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/><Class IRI="http://knowdive.disi.unitn.it/etype#Valley"/><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_osmId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_name"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/><Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/><Class IRI="http://knowdive.disi.unitn.it/etype#Valley"/><Class IRI="http://knowdive.disi.unitn.it/etype#MountainGroup"/><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_durationOutbound"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_durationOutbound"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_durationOutbound"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_durationReturn"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_durationReturn"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_durationReturn"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_length"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_length"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_length"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_osmAscent"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_osmAscent"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_osmAscent"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demAscent"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demAscent"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demAscent"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demDescent"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demDescent"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demDescent"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_minAltitude"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_minAltitude"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_minAltitude"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_maxAltitude"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_maxAltitude"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_maxAltitude"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_difficulty"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_difficulty"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">T</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">E</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EE</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EEA-F</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EEA-PD</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EEA-D</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">EEA-MD</Literal></DataOneOf>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_difficulty"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_geometry"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_geometry"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_geometry"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_totalDuration"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Route"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_totalDuration"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_totalDuration"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_elevationGain"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Route"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_elevationGain"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_elevationGain"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_isMultiDay"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Route"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_isMultiDay"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_isMultiDay"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_viaFerrataScale"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_viaFerrataScale"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">F</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">PD</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">D</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">MD</Literal></DataOneOf>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_viaFerrataScale"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_date"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_date"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_date"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_observationType"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_observationType"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">precipitation</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">rain</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snowfall</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snow depth</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">new snow</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">weather code</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">cloud cover</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">maximum wind gust</Literal></DataOneOf>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_observationType"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_value"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_value"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_value"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_unit"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_unit"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_unit"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_source"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_source"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Open-Meteo</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">Meteotrentino</Literal></DataOneOf>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_source"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_latitude"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_latitude"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_latitude"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_longitude"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_longitude"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_longitude"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_elevation"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_elevation"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_elevation"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">junction</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">named point</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">peak</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain pass</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">lake</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">viewpoint</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain hut</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bivouac</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">restaurant</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">malga</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">agriturismo</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bus stop</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">train station</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">cable car station</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">model point</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snow field</Literal></DataOneOf>
+    </DataPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pointId"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pointId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pointId"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_snowFieldCode"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_snowFieldCode"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_snowFieldCode"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_snowFieldName"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_snowFieldName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_snowFieldName"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_placeId"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_placeId"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_placeId"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_travelTime"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#CarJourney"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/></ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_travelTime"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_travelTime"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_transfers"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_transfers"/>
+        <Datatype abbreviatedIRI="xsd:nonNegativeInteger"/>
+    </DataPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_transfers"/>
+    </FunctionalDataProperty>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/>
+        <DataSomeValuesFrom><DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">junction</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">named point</Literal></DataOneOf></DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/>
+        <DataSomeValuesFrom><DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">peak</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain pass</Literal></DataOneOf></DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/>
+        <DataSomeValuesFrom><DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">lake</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">viewpoint</Literal></DataOneOf></DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/>
+        <DataSomeValuesFrom><DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain hut</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bivouac</Literal></DataOneOf></DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/>
+        <DataSomeValuesFrom><DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">restaurant</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">malga</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">agriturismo</Literal></DataOneOf></DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/>
+        <DataSomeValuesFrom><DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bus stop</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">train station</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">cable car station</Literal></DataOneOf></DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <DataSomeValuesFrom><DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">model point</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snow field</Literal></DataOneOf></DataSomeValuesFrom>
+    </SubClassOf>
+    <HasKey>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/><Class IRI="http://knowdive.disi.unitn.it/etype#Route"/><Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/></ObjectUnionOf>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pathId"/>
+    </HasKey>
+    <HasKey>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_placeId"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_pointId"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_name"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Valley"/>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_name"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#MountainGroup"/>
+        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_name"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_observedAt"/><DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_date"/><DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_observationType"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#CarJourney"/>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_from"/><ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_to"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/>
+        <ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_from"/><ObjectProperty IRI="http://knowdive.disi.unitn.it/etype#has_to"/>
+    </HasKey>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Trail</IRI>
+        <Literal>UKC-24361</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Trail</IRI>
+        <Literal xml:lang="en">a path or track roughly blazed through wild or hilly country</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Trail</IRI>
+        <Literal xml:lang="en">Trail</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Trail</IRI>
+        <Literal>HikingPath</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Trail</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#path</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Trail</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#footway</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Route</IRI>
+        <Literal>UKC-45485</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Route</IRI>
+        <Literal xml:lang="en">an established line of travel or access</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Route</IRI>
+        <Literal xml:lang="en">Route</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Route</IRI>
+        <Literal>HikingPath</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Route</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#path</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Route</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#footway</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ViaFerrata</IRI>
+        <Literal>HMKG-1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ViaFerrata</IRI>
+        <Literal xml:lang="en">a protected climbing route equipped with fixed steel cables, ladders and rungs that climbers clip onto for safety, graded on a via ferrata difficulty scale</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ViaFerrata</IRI>
+        <Literal xml:lang="en">Via Ferrata</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ViaFerrata</IRI>
+        <Literal>HikingPath</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ViaFerrata</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#path</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ViaFerrata</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#footway</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#WeatherObservation</IRI>
+        <Literal>HMKG-3</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#WeatherObservation</IRI>
+        <Literal xml:lang="en">an observation of a weather condition (e.g. precipitation, snow depth, wind gusts), recorded as a value with its unit at a given weather point and date</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#WeatherObservation</IRI>
+        <Literal xml:lang="en">Weather Observation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#WeatherObservation</IRI>
+        <IRI>https://schema.org/Observation</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Municipality</IRI>
+        <Literal>UKC-45537</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Municipality</IRI>
+        <Literal xml:lang="en">an urban district having corporate status and powers of self-government</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Municipality</IRI>
+        <Literal xml:lang="en">Municipality</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Municipality</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#places</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Municipality</IRI>
+        <IRI>https://schema.org/AdministrativeArea</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Valley</IRI>
+        <Literal>UKC-46620</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Valley</IRI>
+        <Literal xml:lang="en">a long depression in the surface of the land that usually contains a river</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Valley</IRI>
+        <Literal xml:lang="en">Valley</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Valley</IRI>
+        <IRI>https://schema.org/AdministrativeArea</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Valley</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#county</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#MountainGroup</IRI>
+        <Literal>UKC-46423</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#MountainGroup</IRI>
+        <Literal xml:lang="en">a series of hills or mountains</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#MountainGroup</IRI>
+        <Literal xml:lang="en">Mountain Group</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#MountainGroup</IRI>
+        <IRI>https://schema.org/Landform</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Parking</IRI>
+        <Literal>UKC-65563</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Parking</IRI>
+        <Literal xml:lang="en">space in which vehicles can be parked</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Parking</IRI>
+        <Literal xml:lang="en">Parking</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Parking</IRI>
+        <Literal>Place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Parking</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#parking</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Parking</IRI>
+        <IRI>https://schema.org/ParkingFacility</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Parking</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Parking</IRI>
+        <IRI>https://schema.org/Place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#WeatherPoint</IRI>
+        <Literal>HMKG-40</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#WeatherPoint</IRI>
+        <Literal xml:lang="en">a geographic point for which daily weather observations are recorded, identified by its coordinates and elevation: either a node of the 2.5 km grid laid over the province or a Meteotrentino snow measurement field</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#WeatherPoint</IRI>
+        <Literal xml:lang="en">Weather Point</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#WeatherPoint</IRI>
+        <IRI>https://schema.org/Place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#CarJourney</IRI>
+        <Literal>UKC-1480</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#CarJourney</IRI>
+        <Literal xml:lang="en">a journey in a vehicle (usually an automobile)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#CarJourney</IRI>
+        <Literal xml:lang="en">Car Journey</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#CarJourney</IRI>
+        <Literal>Journey</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#CarJourney</IRI>
+        <IRI>https://schema.org/Trip</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportJourney</IRI>
+        <Literal>HMKG-6</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportJourney</IRI>
+        <Literal xml:lang="en">a journey made by public transit from one public transport stop to another, possibly involving transfers between lines (bus, train or cable car), characterised by its total travel time and number of transfers</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportJourney</IRI>
+        <Literal xml:lang="en">Public Transport Journey</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportJourney</IRI>
+        <Literal>Journey</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportJourney</IRI>
+        <IRI>https://schema.org/BusTrip</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportJourney</IRI>
+        <IRI>https://schema.org/TrainTrip</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportJourney</IRI>
+        <IRI>https://schema.org/Trip</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#TrailPoint</IRI>
+        <Literal>HMKG-7</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#TrailPoint</IRI>
+        <Literal xml:lang="en">a point of the trail network, such as the starting or end point of a trail or via ferrata or a junction between trails</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#TrailPoint</IRI>
+        <Literal xml:lang="en">TrailPoint</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#TrailPoint</IRI>
+        <Literal>Place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#TrailPoint</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#TrailPoint</IRI>
+        <IRI>https://schema.org/Place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#TrailPoint</IRI>
+        <Literal xml:lang="en">junction (UKC-19341): the place where two or more things come together</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <Literal>UKC-46140</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <Literal xml:lang="en">(geology) the geological features of the earth</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <Literal xml:lang="en">Landform</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <Literal>Place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#natural</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <IRI>https://schema.org/Landform</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#peak</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <IRI>https://schema.org/Place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <Literal xml:lang="en">peak (UKC-45494): the top point of a mountain or hill</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Landform</IRI>
+        <Literal xml:lang="en">mountain pass (UKC-46373): the location in a range of mountains of a geological formation that is lower than the surrounding peaks</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <Literal>HMKG-8</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <Literal xml:lang="en">a place valued by hikers for its scenery, such as a lake or a viewpoint</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <Literal xml:lang="en">ScenicSpot</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <Literal>Place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <IRI>https://schema.org/TouristAttraction</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#viewpoint</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#water_water</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <IRI>https://schema.org/Place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <Literal xml:lang="en">lake (UKC-46230): a body of (usually fresh) water surrounded by land</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ScenicSpot</IRI>
+        <Literal xml:lang="en">viewpoint (UKC-45740): a place from which something can be viewed</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <Literal>UKC-22730</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <Literal xml:lang="en">a structure that provides privacy and protection from danger</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <Literal xml:lang="en">Shelter</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <Literal>Place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#outdoor</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <IRI>https://schema.org/Accommodation</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#alpine_hut</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#shelter</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <IRI>https://schema.org/Place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <Literal xml:lang="en">mountain hut (LTLO-alpine_hut): An alpine hut is a building typically situated in mountains providing shelter and often food and beverages to visitors.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Shelter</IRI>
+        <Literal xml:lang="en">bivouac (HMKG-4): a small unstaffed mountain shelter, usually free to use, offering basic protection and a few beds for an overnight stay</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <Literal>LTLO-catering</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <Literal xml:lang="en">A point of interest about catering services.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <Literal xml:lang="en">FoodPlace</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <Literal>Place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#restaurant</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <IRI>https://schema.org/Place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <Literal xml:lang="en">malga (UKC-16763): a farm where dairy products are produced</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <Literal xml:lang="en">restaurant (UKC-22077): a building where people go to eat</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#kindValue"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#FoodPlace</IRI>
+        <Literal xml:lang="en">agriturismo (HMKG-5): a working farm that offers visitors meals made with its own produce and often lodging, registered as an agritourism business</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <Literal>HMKG-11</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <Literal xml:lang="en">a place where public transport vehicles (buses, trains or cable cars) regularly stop to let passengers board and alight, characterised by its stop type</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <Literal xml:lang="en">Public Transport Stop</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#teleontologyClass"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <Literal>Place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#transport</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#bus_stop</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#railway_station</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#aerialway_station</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <IRI>https://schema.org/BusStop</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <IRI>https://schema.org/TrainStation</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#PublicTransportStop</IRI>
+        <IRI>https://schema.org/Place</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_satCode</IRI>
+        <Literal>HMKG-12</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_satCode</IRI>
+        <Literal xml:lang="en">an identifier assigned to a trail by the SAT trail catalogue, made of a sector letter (E or O, east or west of the Adige) and a number, e.g. E101</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_satCode</IRI>
+        <Literal xml:lang="en">satCode</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_osmId</IRI>
+        <Literal>LTLO-osm_id</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_osmId</IRI>
+        <Literal xml:lang="en">OSM Id taken from the Id of this feature (node_id, way_id, or relation_id) in the OSM database.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_osmId</IRI>
+        <Literal xml:lang="en">osmId</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_osmId</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#osm_id</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_osmId</IRI>
+        <Literal xml:lang="en">Modelling note: Multivalued: a SAT trail can match several OSM relations, and a via ferrata can be made of several OSM ways.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_name</IRI>
+        <Literal>UKC-2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_name</IRI>
+        <Literal xml:lang="en">a language unit by which a person or thing is known</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_name</IRI>
+        <Literal xml:lang="en">name</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_name</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#name</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_name</IRI>
+        <IRI>https://schema.org/name</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_durationOutbound</IRI>
+        <Literal>HMKG-14</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_durationOutbound</IRI>
+        <Literal xml:lang="en">the estimated walking time of a trail from its starting point to its end point</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_durationOutbound</IRI>
+        <Literal xml:lang="en">durationOutbound</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_durationOutbound</IRI>
+        <Literal xml:lang="en">Modelling note: Value in minutes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_durationReturn</IRI>
+        <Literal>HMKG-15</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_durationReturn</IRI>
+        <Literal xml:lang="en">the estimated walking time of a trail from its end point back to its starting point</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_durationReturn</IRI>
+        <Literal xml:lang="en">durationReturn</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_durationReturn</IRI>
+        <Literal xml:lang="en">Modelling note: Value in minutes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_length</IRI>
+        <Literal>UKC-27787</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_length</IRI>
+        <Literal xml:lang="en">the linear extent in space from one end to the other; the longest horizontal dimension of something that is fixed in place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_length</IRI>
+        <Literal xml:lang="en">length</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_length</IRI>
+        <IRI>https://schema.org/distance</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_length</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_osmAscent</IRI>
+        <Literal>HMKG-16</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_osmAscent</IRI>
+        <Literal xml:lang="en">the total vertical distance climbed along a trail, as recorded in the OpenStreetMap ascent tag</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_osmAscent</IRI>
+        <Literal xml:lang="en">osmAscent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_osmAscent</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_demAscent</IRI>
+        <Literal>HMKG-17</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_demAscent</IRI>
+        <Literal xml:lang="en">the total vertical distance climbed along a trail, computed from its geometry over a digital elevation model</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_demAscent</IRI>
+        <Literal xml:lang="en">demAscent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_demAscent</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_demDescent</IRI>
+        <Literal>HMKG-18</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_demDescent</IRI>
+        <Literal xml:lang="en">the total vertical distance descended along a trail, computed from its geometry over a digital elevation model</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_demDescent</IRI>
+        <Literal xml:lang="en">demDescent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_demDescent</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_minAltitude</IRI>
+        <Literal>HMKG-19</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_minAltitude</IRI>
+        <Literal xml:lang="en">the lowest altitude above sea level reached along a trail</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_minAltitude</IRI>
+        <Literal xml:lang="en">minAltitude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_minAltitude</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres above sea level.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_maxAltitude</IRI>
+        <Literal>HMKG-20</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_maxAltitude</IRI>
+        <Literal xml:lang="en">the highest altitude above sea level reached along a trail, a route or a via ferrata</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_maxAltitude</IRI>
+        <Literal xml:lang="en">maxAltitude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_maxAltitude</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres above sea level.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_difficulty</IRI>
+        <Literal>UKC-25672</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_difficulty</IRI>
+        <Literal xml:lang="en">the quality of being difficult</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_difficulty</IRI>
+        <Literal xml:lang="en">difficulty</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_geometry</IRI>
+        <Literal>UKC-27461</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_geometry</IRI>
+        <Literal xml:lang="en">any spatial attributes (especially as defined by outline)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_geometry</IRI>
+        <Literal xml:lang="en">geometry</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_geometry</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#st_astext</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_geometry</IRI>
+        <Literal xml:lang="en">Modelling note: WKT literal (LINESTRING) in WGS84, longitude first.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_totalDuration</IRI>
+        <Literal>UKC-72859</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_totalDuration</IRI>
+        <Literal xml:lang="en">the period of time during which something continues</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_totalDuration</IRI>
+        <Literal xml:lang="en">totalDuration</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_totalDuration</IRI>
+        <Literal xml:lang="en">Modelling note: Value in minutes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_elevationGain</IRI>
+        <Literal>HMKG-21</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_elevationGain</IRI>
+        <Literal xml:lang="en">the total vertical distance climbed along a route, summed over the trails it is composed of</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_elevationGain</IRI>
+        <Literal xml:lang="en">elevationGain</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_elevationGain</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isMultiDay</IRI>
+        <Literal>HMKG-22</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isMultiDay</IRI>
+        <Literal xml:lang="en">whether a route takes more than one day to complete, requiring at least one overnight stop; derived from its total duration (more than about 8 hours of walking)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isMultiDay</IRI>
+        <Literal xml:lang="en">isMultiDay</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isMultiDay</IRI>
+        <Literal xml:lang="en">Modelling note: Derived from totalDuration: true when the route takes more than about 8 hours of walking.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_viaFerrataScale</IRI>
+        <Literal>HMKG-23</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_viaFerrataScale</IRI>
+        <Literal xml:lang="en">the difficulty grade of a via ferrata on the SAT scale (F &lt; PD &lt; D &lt; MD, from easiest to hardest); OSM grades on the A–F scale are converted to it</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_viaFerrataScale</IRI>
+        <Literal xml:lang="en">viaFerrataScale</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_date</IRI>
+        <Literal>UKC-73014</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_date</IRI>
+        <Literal xml:lang="en">a particular day specified as the time something happens</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_date</IRI>
+        <Literal xml:lang="en">date</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_date</IRI>
+        <Literal xml:lang="en">Modelling note: xsd:dateTime because xsd:date is not in the OWL 2 datatype map (reasoners such as HermiT reject it): a day is written at midnight, e.g. 2025-11-30T00:00:00.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_observationType</IRI>
+        <Literal>HMKG-24</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_observationType</IRI>
+        <Literal xml:lang="en">the weather variable measured by a weather observation, such as precipitation, snowfall, snow depth, weather code or maximum wind gusts</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_observationType</IRI>
+        <Literal xml:lang="en">observationType</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_observationType</IRI>
+        <IRI>https://schema.org/measuredProperty</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_value</IRI>
+        <Literal>UKC-31440</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_value</IRI>
+        <Literal xml:lang="en">a numerical quantity measured or assigned or computed</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_value</IRI>
+        <Literal xml:lang="en">value</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_value</IRI>
+        <IRI>https://schema.org/value</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_value</IRI>
+        <Literal xml:lang="en">Modelling note: The unit of the value is given by unit.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_unit</IRI>
+        <Literal>UKC-64359</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_unit</IRI>
+        <Literal xml:lang="en">any division of quantity accepted as a standard of measurement or exchange</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_unit</IRI>
+        <Literal xml:lang="en">unit</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_unit</IRI>
+        <IRI>https://schema.org/unitText</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_source</IRI>
+        <Literal>UKC-35156</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_source</IRI>
+        <Literal xml:lang="en">a document (or organization) from which information is obtained</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_source</IRI>
+        <Literal xml:lang="en">source</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_latitude</IRI>
+        <Literal>UKC-45423</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_latitude</IRI>
+        <Literal xml:lang="en">the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_latitude</IRI>
+        <Literal xml:lang="en">latitude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_latitude</IRI>
+        <IRI>https://schema.org/latitude</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_latitude</IRI>
+        <Literal xml:lang="en">Modelling note: WGS84 decimal degrees.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_longitude</IRI>
+        <Literal>UKC-45429</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_longitude</IRI>
+        <Literal xml:lang="en">the angular distance between a point on any meridian and the prime meridian at Greenwich</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_longitude</IRI>
+        <Literal xml:lang="en">longitude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_longitude</IRI>
+        <IRI>https://schema.org/longitude</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_longitude</IRI>
+        <Literal xml:lang="en">Modelling note: WGS84 decimal degrees.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_pointId</IRI>
+        <Literal>HMKG-30</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_pointId</IRI>
+        <Literal xml:lang="en">an identifier assigned by us to a weather point</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_pointId</IRI>
+        <Literal xml:lang="en">pointId</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_elevation</IRI>
+        <Literal>UKC-27798</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_elevation</IRI>
+        <Literal xml:lang="en">distance of something above a reference point (such as sea level)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_elevation</IRI>
+        <Literal xml:lang="en">elevation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_elevation</IRI>
+        <IRI>https://schema.org/elevation</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_elevation</IRI>
+        <Literal xml:lang="en">Modelling note: Value in metres above sea level.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_kind</IRI>
+        <Literal>UKC-31357</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_kind</IRI>
+        <Literal xml:lang="en">a category of things distinguished by some common characteristic or quality</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_kind</IRI>
+        <Literal xml:lang="en">kind</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_kind</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fclass</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_kind</IRI>
+        <Literal xml:lang="en">Modelling note: The range lists every allowed value (catches misspelt values). Each class requires at least one value of its own set (kind some {...}), and an entity may also carry values of another class when it belongs to both (6 OSM peaks are also viewpoints): TrailPoint junction / named point; Landform peak / mountain pass; ScenicSpot lake / viewpoint; Shelter mountain hut / bivouac; FoodPlace restaurant / malga / agriturismo; PublicTransportStop bus stop / train station / cable car station; WeatherPoint model point / snow field (here kind tells how the point was produced: a node of the 2.5 km grid or a Meteotrentino snow field).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_snowFieldCode</IRI>
+        <Literal>HMKG-31</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_snowFieldCode</IRI>
+        <Literal xml:lang="en">an identifier assigned to a snow measurement field by Meteotrentino</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_snowFieldCode</IRI>
+        <Literal xml:lang="en">snowFieldCode</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_snowFieldName</IRI>
+        <Literal>HMKG-32</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_snowFieldName</IRI>
+        <Literal xml:lang="en">the name given by Meteotrentino to a snow measurement field</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_snowFieldName</IRI>
+        <Literal xml:lang="en">snowFieldName</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_placeId</IRI>
+        <Literal>HMKG-33</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_placeId</IRI>
+        <Literal xml:lang="en">an identifier of a place in the knowledge graph, derived from its source (e.g. osm:node/…, gtfs:…, odt:…)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_placeId</IRI>
+        <Literal xml:lang="en">placeId</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_placeId</IRI>
+        <Literal xml:lang="en">Modelling note: Key of Place: osm:&lt;type&gt;/&lt;id&gt;, gtfs:&lt;feed&gt;:&lt;stop_id&gt;, odt:&lt;id&gt;, or tp:&lt;lat&gt;,&lt;lon&gt; for trail points.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_pathId</IRI>
+        <Literal>HMKG-42</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_pathId</IRI>
+        <Literal xml:lang="en">an identifier of a hiking path in the knowledge graph, derived from its source: sat:&lt;SAT code&gt; for trails and for via ferratas in the SAT catalogue, osm:&lt;type&gt;/&lt;id&gt; for routes and for the other via ferratas</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_pathId</IRI>
+        <Literal xml:lang="en">pathId</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_pathId</IRI>
+        <Literal xml:lang="en">Modelling note: Key of HikingPath: sat:&lt;SAT code&gt; for trails and for via ferratas in the SAT catalogue, osm:&lt;type&gt;/&lt;id&gt; for routes and the other via ferratas.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_travelTime</IRI>
+        <Literal>UKC-72818</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_travelTime</IRI>
+        <Literal xml:lang="en">a period of time spent traveling</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_travelTime</IRI>
+        <Literal xml:lang="en">travelTime</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_travelTime</IRI>
+        <IRI>https://schema.org/duration</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_travelTime</IRI>
+        <Literal xml:lang="en">Modelling note: Value in minutes (decimal: cable car rides last a few minutes, e.g. 7.5).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_transfers</IRI>
+        <Literal>UKC-1534</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_transfers</IRI>
+        <Literal xml:lang="en">shifting from one form of transportation to another</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_transfers</IRI>
+        <Literal xml:lang="en">transfers</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_startsAt</IRI>
+        <Literal>UKC-105460</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_startsAt</IRI>
+        <Literal xml:lang="en">have a beginning, in a temporal, spatial, or evaluative sense</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_startsAt</IRI>
+        <Literal xml:lang="en">startsAt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_startsAt</IRI>
+        <Literal xml:lang="en">Modelling note: Functional: a hiking path has one starting point. For a route the start is stored directly from the OSM relation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_endsAt</IRI>
+        <Literal>UKC-105465</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_endsAt</IRI>
+        <Literal xml:lang="en">have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_endsAt</IRI>
+        <Literal xml:lang="en">endsAt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_endsAt</IRI>
+        <Literal xml:lang="en">Modelling note: Functional: at most one end point. Left empty for via ferratas whose data has no exit point. For a route the end is stored directly from the OSM relation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_passesThrough</IRI>
+        <Literal>UKC-102063</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_passesThrough</IRI>
+        <Literal xml:lang="en">make a passage or journey from one place to another</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_passesThrough</IRI>
+        <Literal xml:lang="en">passesThrough</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_passesThrough</IRI>
+        <IRI>https://schema.org/geoIntersects</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_passesThrough</IRI>
+        <Literal xml:lang="en">Modelling note: Intermediate points only: the start and end points of the trail are excluded (see startsAt / endsAt).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_passesNear</IRI>
+        <Literal>UKC-102774</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_passesNear</IRI>
+        <Literal xml:lang="en">pass by</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_passesNear</IRI>
+        <Literal xml:lang="en">passesNear</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_passesNear</IRI>
+        <Literal xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold between the trail geometry and the place.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_crosses</IRI>
+        <Literal>UKC-102046</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_crosses</IRI>
+        <Literal xml:lang="en">travel across or pass over</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_crosses</IRI>
+        <Literal xml:lang="en">crosses</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_crosses</IRI>
+        <IRI>https://schema.org/geoCrosses</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isInMountainGroup</IRI>
+        <Literal>HMKG-35</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isInMountainGroup</IRI>
+        <Literal xml:lang="en">be located within a mountain group</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isInMountainGroup</IRI>
+        <Literal xml:lang="en">isInMountainGroup</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isInMountainGroup</IRI>
+        <Literal xml:lang="en">Modelling note: Stored for trails (SAT catalogue); derived for routes and via ferratas from their trails.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_weatherPoint</IRI>
+        <Literal>HMKG-36</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_weatherPoint</IRI>
+        <Literal xml:lang="en">be linked to the weather point used to describe the weather conditions at a place or along a trail</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_weatherPoint</IRI>
+        <Literal xml:lang="en">hasWeatherPoint</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_weatherPoint</IRI>
+        <Literal xml:lang="en">Modelling note: Functional: one weather point per trail, via ferrata or place. Routes have none: their weather is read through the trails they are composed of.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isInValley</IRI>
+        <Literal>HMKG-37</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isInValley</IRI>
+        <Literal xml:lang="en">be located within a valley (Comunità di Valle)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isInValley</IRI>
+        <Literal xml:lang="en">isInValley</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isInValley</IRI>
+        <Literal xml:lang="en">Modelling note: Stored for municipalities and weather points (exactly one valley each); derived for trails and routes from their geometry.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_connectsTo</IRI>
+        <Literal>UKC-105525</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_connectsTo</IRI>
+        <Literal xml:lang="en">be or become joined or united or linked</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_connectsTo</IRI>
+        <Literal xml:lang="en">connectsTo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_connectsTo</IRI>
+        <Literal xml:lang="en">Modelling note: Derived: two trails are connected when they share a Place (start, end or intermediate point).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_composedOf</IRI>
+        <Literal>UKC-105520</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_composedOf</IRI>
+        <Literal xml:lang="en">form the substance of</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_composedOf</IRI>
+        <Literal xml:lang="en">composedOf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_composedOf</IRI>
+        <IRI>https://schema.org/hasPart</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_composedOf</IRI>
+        <Literal xml:lang="en">Modelling note: Unordered set of trails; the start and end of the route are stored directly.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_accessedBy</IRI>
+        <Literal>UKC-102543</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_accessedBy</IRI>
+        <Literal xml:lang="en">reach or gain access to</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_accessedBy</IRI>
+        <Literal xml:lang="en">accessedBy</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_accessedBy</IRI>
+        <Literal xml:lang="en">Modelling note: Derived: a trail gives access to a via ferrata when it ends at or passes through the Place where the via ferrata starts.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_observedAt</IRI>
+        <Literal>HMKG-39</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_observedAt</IRI>
+        <Literal xml:lang="en">be recorded at a given weather point</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_observedAt</IRI>
+        <Literal xml:lang="en">observedAt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_observedAt</IRI>
+        <IRI>https://schema.org/observationAbout</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_from</IRI>
+        <Literal>UKC-45068</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_from</IRI>
+        <Literal xml:lang="en">the place where something begins, where it springs into being</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_from</IRI>
+        <Literal xml:lang="en">from</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_from</IRI>
+        <IRI>https://schema.org/tripOrigin</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_from</IRI>
+        <IRI>https://schema.org/departureBusStop</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_from</IRI>
+        <IRI>https://schema.org/departureStation</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_to</IRI>
+        <Literal>UKC-45287</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_to</IRI>
+        <Literal xml:lang="en">the place designated as the end (as of a race or journey)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_to</IRI>
+        <Literal xml:lang="en">to</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_to</IRI>
+        <IRI>https://schema.org/arrivalBusStop</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_to</IRI>
+        <IRI>https://schema.org/arrivalStation</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_locatedIn</IRI>
+        <Literal>UKC-105846</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_locatedIn</IRI>
+        <Literal xml:lang="en">be located or situated somewhere; occupy a certain position</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_locatedIn</IRI>
+        <Literal xml:lang="en">locatedIn</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_locatedIn</IRI>
+        <IRI>https://schema.org/containedInPlace</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isNear</IRI>
+        <Literal>UKC-76467</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isNear</IRI>
+        <Literal xml:lang="en">not far distant in time or space or degree or circumstances</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isNear</IRI>
+        <Literal xml:lang="en">isNear</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#has_isNear</IRI>
+        <Literal xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold, only for the pairs used by the competency questions: trail start and Parking / Public Transport Stop, Landform of kind peak and Shelter.</Literal>
+    </AnnotationAssertion>
+</Ontology>

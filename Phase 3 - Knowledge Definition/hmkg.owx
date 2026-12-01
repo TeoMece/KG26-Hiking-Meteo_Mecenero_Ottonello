@@ -13,7 +13,7 @@
     <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
     <Annotation>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <Literal xml:lang="en">Knowledge teleontology of the Hiking &amp; Meteo Knowledge Graph (KG 2026, UniTN - Mecenero, Ottonello), formalised from the language teleontology: entity type hierarchy, object properties with domain, range and characteristics, data properties with domain and XSD datatype (or the list of allowed values), keys, disjointness axioms. Property IRIs follow the has_&lt;name&gt; pattern; labels keep the language-level term.</Literal>
+        <Literal xml:lang="en">Knowledge teleontology of the Hiking &amp; Meteo Knowledge Graph (KG 2026, UniTN - Mecenero, Ottonello), formalised from the language teleontology: entity type hierarchy, object properties with domain, range and characteristics, data properties with domain and XSD datatype (or the list of allowed values), keys, schema alignment with the course KTLO (KTLO-KG.owl) and schema.org fragments, disjointness axioms. Property IRIs follow the has_&lt;name&gt; pattern; labels keep the language-level term.</Literal>
     </Annotation>
     <Annotation>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -207,9 +207,6 @@
     </Declaration>
     <Declaration>
         <DataProperty IRI="#has_source"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#has_stopType"/>
     </Declaration>
     <Declaration>
         <DataProperty IRI="#has_totalDuration"/>
@@ -769,11 +766,11 @@
     </FunctionalDataProperty>
     <DataPropertyDomain>
         <DataProperty IRI="#has_kind"/>
-        <ObjectUnionOf><Class IRI="#TrailPoint"/><Class IRI="#Landform"/><Class IRI="#ScenicSpot"/><Class IRI="#Shelter"/><Class IRI="#FoodPlace"/><Class IRI="#WeatherPoint"/></ObjectUnionOf>
+        <ObjectUnionOf><Class IRI="#TrailPoint"/><Class IRI="#Landform"/><Class IRI="#ScenicSpot"/><Class IRI="#Shelter"/><Class IRI="#FoodPlace"/><Class IRI="#PublicTransportStop"/><Class IRI="#WeatherPoint"/></ObjectUnionOf>
     </DataPropertyDomain>
     <DataPropertyRange>
         <DataProperty IRI="#has_kind"/>
-        <Datatype abbreviatedIRI="xsd:string"/>
+        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">junction</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">named point</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">peak</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain pass</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">lake</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">viewpoint</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain hut</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bivouac</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">restaurant</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">malga</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">agriturismo</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bus stop</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">train station</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">cable car station</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">model point</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snow field</Literal></DataOneOf>
     </DataPropertyRange>
     <DataPropertyDomain>
         <DataProperty IRI="#has_pointId"/>
@@ -841,40 +838,450 @@
     <FunctionalDataProperty>
         <DataProperty IRI="#has_transfers"/>
     </FunctionalDataProperty>
-    <DataPropertyDomain>
-        <DataProperty IRI="#has_stopType"/>
-        <Class IRI="#PublicTransportStop"/>
-    </DataPropertyDomain>
-    <DataPropertyRange>
-        <DataProperty IRI="#has_stopType"/>
-        <DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bus stop</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">train station</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">cable car station</Literal></DataOneOf>
-    </DataPropertyRange>
-    <FunctionalDataProperty>
-        <DataProperty IRI="#has_stopType"/>
-    </FunctionalDataProperty>
     <SubClassOf>
         <Class IRI="#TrailPoint"/>
-        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">junction</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">named point</Literal></DataOneOf></DataAllValuesFrom>
+        <DataSomeValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">junction</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">named point</Literal></DataOneOf></DataSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#Landform"/>
-        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">peak</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain pass</Literal></DataOneOf></DataAllValuesFrom>
+        <DataSomeValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">peak</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain pass</Literal></DataOneOf></DataSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#ScenicSpot"/>
-        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">lake</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">viewpoint</Literal></DataOneOf></DataAllValuesFrom>
+        <DataSomeValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">lake</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">viewpoint</Literal></DataOneOf></DataSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#Shelter"/>
-        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain hut</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bivouac</Literal></DataOneOf></DataAllValuesFrom>
+        <DataSomeValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">mountain hut</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bivouac</Literal></DataOneOf></DataSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#FoodPlace"/>
-        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">restaurant</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">malga</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">agriturismo</Literal></DataOneOf></DataAllValuesFrom>
+        <DataSomeValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">restaurant</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">malga</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">agriturismo</Literal></DataOneOf></DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PublicTransportStop"/>
+        <DataSomeValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">bus stop</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">train station</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">cable car station</Literal></DataOneOf></DataSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#WeatherPoint"/>
-        <DataAllValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">model point</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snow field</Literal></DataOneOf></DataAllValuesFrom>
+        <DataSomeValuesFrom><DataProperty IRI="#has_kind"/><DataOneOf><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">model point</Literal><Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#string">snow field</Literal></DataOneOf></DataSomeValuesFrom>
+    </SubClassOf>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+    </Declaration>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place</IRI>
+        <Literal xml:lang="en">openstreetmap_place</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#natural"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#natural"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#natural</IRI>
+        <Literal xml:lang="en">natural</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#natural</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois</IRI>
+        <Literal xml:lang="en">pois</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#accommodation"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#accommodation"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#accommodation</IRI>
+        <Literal xml:lang="en">accommodation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#accommodation</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#outdoor"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#outdoor"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#accommodation"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#outdoor</IRI>
+        <Literal xml:lang="en">outdoor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#outdoor</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering</IRI>
+        <Literal xml:lang="en">catering</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#traffic"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#traffic"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#traffic</IRI>
+        <Literal xml:lang="en">traffic</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#traffic</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fuel_and_parking"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fuel_and_parking"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#traffic"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fuel_and_parking</IRI>
+        <Literal xml:lang="en">fuel_and_parking</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fuel_and_parking</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#parking"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#parking"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fuel_and_parking"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#parking</IRI>
+        <Literal xml:lang="en">parking</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#parking</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#transport"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#transport"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#transport</IRI>
+        <Literal xml:lang="en">transport</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#transport</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#places"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#places"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#places</IRI>
+        <Literal xml:lang="en">places</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#places</IRI>
+        <Literal xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/Thing"/>
+    </Declaration>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/Thing</IRI>
+        <Literal xml:lang="en">Thing (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/Thing</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/Place"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://schema.org/Place"/>
+        <Class IRI="https://schema.org/Thing"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/Place</IRI>
+        <Literal xml:lang="en">Place (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/Place</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/Landform"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://schema.org/Landform"/>
+        <Class IRI="https://schema.org/Place"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/Landform</IRI>
+        <Literal xml:lang="en">Landform (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/Landform</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/Accommodation"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://schema.org/Accommodation"/>
+        <Class IRI="https://schema.org/Place"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/Accommodation</IRI>
+        <Literal xml:lang="en">Accommodation (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/Accommodation</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/CivicStructure"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://schema.org/CivicStructure"/>
+        <Class IRI="https://schema.org/Place"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/CivicStructure</IRI>
+        <Literal xml:lang="en">CivicStructure (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/CivicStructure</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/ParkingFacility"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://schema.org/ParkingFacility"/>
+        <Class IRI="https://schema.org/CivicStructure"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/ParkingFacility</IRI>
+        <Literal xml:lang="en">ParkingFacility (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/ParkingFacility</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/AdministrativeArea"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://schema.org/AdministrativeArea"/>
+        <Class IRI="https://schema.org/Place"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/AdministrativeArea</IRI>
+        <Literal xml:lang="en">AdministrativeArea (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/AdministrativeArea</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/Intangible"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://schema.org/Intangible"/>
+        <Class IRI="https://schema.org/Thing"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/Intangible</IRI>
+        <Literal xml:lang="en">Intangible (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/Intangible</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/Observation"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://schema.org/Observation"/>
+        <Class IRI="https://schema.org/Intangible"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/Observation</IRI>
+        <Literal xml:lang="en">Observation (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/Observation</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="https://schema.org/Trip"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="https://schema.org/Trip"/>
+        <Class IRI="https://schema.org/Intangible"/>
+    </SubClassOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>https://schema.org/Trip</IRI>
+        <Literal xml:lang="en">Trip (schema.org)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>https://schema.org/Trip</IRI>
+        <Literal xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</Literal>
+    </AnnotationAssertion>
+    <SubClassOf>
+        <Class IRI="#Place"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Place"/>
+        <Class IRI="https://schema.org/Place"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Landform"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#natural"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Landform"/>
+        <Class IRI="https://schema.org/Landform"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Shelter"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#outdoor"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Shelter"/>
+        <Class IRI="https://schema.org/Accommodation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FoodPlace"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Parking"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#parking"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Parking"/>
+        <Class IRI="https://schema.org/ParkingFacility"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PublicTransportStop"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#transport"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Municipality"/>
+        <Class IRI="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#places"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Municipality"/>
+        <Class IRI="https://schema.org/AdministrativeArea"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Valley"/>
+        <Class IRI="https://schema.org/AdministrativeArea"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MountainGroup"/>
+        <Class IRI="https://schema.org/Landform"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WeatherPoint"/>
+        <Class IRI="https://schema.org/Place"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#WeatherObservation"/>
+        <Class IRI="https://schema.org/Observation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Journey"/>
+        <Class IRI="https://schema.org/Trip"/>
     </SubClassOf>
     <HasKey>
         <Class IRI="#HikingPath"/>
@@ -1003,6 +1410,11 @@
         <Literal xml:lang="en">Valley</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#Valley</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#county</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#MountainGroup</IRI>
         <Literal>UKC-46423</Literal>
@@ -1093,6 +1505,16 @@
         <Literal xml:lang="en">Public Transport Journey</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#PublicTransportJourney</IRI>
+        <IRI>https://schema.org/BusTrip</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#PublicTransportJourney</IRI>
+        <IRI>https://schema.org/TrainTrip</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#TrailPoint</IRI>
         <Literal>HMKG-7</Literal>
@@ -1128,6 +1550,11 @@
         <Literal xml:lang="en">Landform</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#Landform</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#peak</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#kindValue"/>
         <IRI>#Landform</IRI>
         <Literal xml:lang="en">peak (UKC-45494): the top point of a mountain or hill</Literal>
@@ -1153,6 +1580,21 @@
         <Literal xml:lang="en">ScenicSpot</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#ScenicSpot</IRI>
+        <IRI>https://schema.org/TouristAttraction</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#ScenicSpot</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#viewpoint</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#ScenicSpot</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#water_water</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#kindValue"/>
         <IRI>#ScenicSpot</IRI>
         <Literal xml:lang="en">lake (UKC-46230): a body of (usually fresh) water surrounded by land</Literal>
@@ -1176,6 +1618,16 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#Shelter</IRI>
         <Literal xml:lang="en">Shelter</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#Shelter</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#alpine_hut</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#Shelter</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#shelter</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#kindValue"/>
@@ -1208,6 +1660,11 @@
         <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#FoodPlace</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#restaurant</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#kindValue"/>
         <IRI>#FoodPlace</IRI>
         <Literal xml:lang="en">malga (UKC-16763): a farm where dairy products are produced</Literal>
@@ -1238,6 +1695,31 @@
         <Literal xml:lang="en">Public Transport Stop</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#PublicTransportStop</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#bus_stop</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#PublicTransportStop</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#railway_station</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#PublicTransportStop</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#aerialway_station</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#PublicTransportStop</IRI>
+        <IRI>https://schema.org/BusStop</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#PublicTransportStop</IRI>
+        <IRI>https://schema.org/TrainStation</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#HikingPath</IRI>
         <Literal>HMKG-41</Literal>
@@ -1251,6 +1733,16 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#HikingPath</IRI>
         <Literal xml:lang="en">HikingPath</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#HikingPath</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#path</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#HikingPath</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#footway</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -1323,6 +1815,16 @@
         <Literal xml:lang="en">name</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_name</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#name</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_name</IRI>
+        <IRI>https://schema.org/name</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#has_durationOutbound</IRI>
         <Literal>HMKG-14</Literal>
@@ -1376,6 +1878,11 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#has_length</IRI>
         <Literal xml:lang="en">length</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_length</IRI>
+        <IRI>https://schema.org/distance</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -1513,6 +2020,11 @@
         <Literal xml:lang="en">geometry</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_geometry</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#st_astext</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#has_geometry</IRI>
         <Literal xml:lang="en">Modelling note: WKT literal (LINESTRING) in WGS84, longitude first.</Literal>
@@ -1628,6 +2140,11 @@
         <Literal xml:lang="en">observationType</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_observationType</IRI>
+        <IRI>https://schema.org/measuredProperty</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#has_value</IRI>
         <Literal>UKC-31440</Literal>
@@ -1641,6 +2158,11 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#has_value</IRI>
         <Literal xml:lang="en">value</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_value</IRI>
+        <IRI>https://schema.org/value</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -1661,6 +2183,11 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#has_unit</IRI>
         <Literal xml:lang="en">unit</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_unit</IRI>
+        <IRI>https://schema.org/unitText</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -1693,6 +2220,11 @@
         <Literal xml:lang="en">latitude</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_latitude</IRI>
+        <IRI>https://schema.org/latitude</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#has_latitude</IRI>
         <Literal xml:lang="en">Modelling note: WGS84 decimal degrees.</Literal>
@@ -1713,24 +2245,14 @@
         <Literal xml:lang="en">longitude</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_longitude</IRI>
+        <IRI>https://schema.org/longitude</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#has_longitude</IRI>
         <Literal xml:lang="en">Modelling note: WGS84 decimal degrees.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#has_stopType</IRI>
-        <Literal>HMKG-28</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#has_stopType</IRI>
-        <Literal xml:lang="en">the kind of public transport stop: bus stop, train station or cable car station</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#has_stopType</IRI>
-        <Literal xml:lang="en">stopType</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -1763,6 +2285,11 @@
         <Literal xml:lang="en">elevation</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_elevation</IRI>
+        <IRI>https://schema.org/elevation</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#has_elevation</IRI>
         <Literal xml:lang="en">Modelling note: Value in metres above sea level.</Literal>
@@ -1783,9 +2310,14 @@
         <Literal xml:lang="en">kind</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_kind</IRI>
+        <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fclass</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#has_kind</IRI>
-        <Literal xml:lang="en">Modelling note: Allowed values depend on the class (see the restrictions on each class): TrailPoint junction / named point; Landform peak / mountain pass; ScenicSpot lake / viewpoint; Shelter mountain hut / bivouac; FoodPlace restaurant / malga / agriturismo (multivalued); WeatherPoint model point / snow field.</Literal>
+        <Literal xml:lang="en">Modelling note: The range lists every allowed value (catches misspelt values). Each class requires at least one value of its own set (kind some {...}), and an entity may also carry values of another class when it belongs to both (6 OSM peaks are also viewpoints): TrailPoint junction / named point; Landform peak / mountain pass; ScenicSpot lake / viewpoint; Shelter mountain hut / bivouac; FoodPlace restaurant / malga / agriturismo; PublicTransportStop bus stop / train station / cable car station; WeatherPoint model point / snow field (here kind tells how the point was produced: a node of the 2.5 km grid or a Meteotrentino snow field).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -1873,6 +2405,11 @@
         <Literal xml:lang="en">travelTime</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_travelTime</IRI>
+        <IRI>https://schema.org/duration</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#has_travelTime</IRI>
         <Literal xml:lang="en">Modelling note: Value in minutes (decimal: cable car rides last a few minutes, e.g. 7.5).</Literal>
@@ -1948,6 +2485,11 @@
         <Literal xml:lang="en">passesThrough</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_passesThrough</IRI>
+        <IRI>https://schema.org/geoIntersects</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#has_passesThrough</IRI>
         <Literal xml:lang="en">Modelling note: Intermediate points only: the start and end points of the trail are excluded (see startsAt / endsAt).</Literal>
@@ -1986,6 +2528,11 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#has_crosses</IRI>
         <Literal xml:lang="en">crosses</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_crosses</IRI>
+        <IRI>https://schema.org/geoCrosses</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -2083,6 +2630,11 @@
         <Literal xml:lang="en">composedOf</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_composedOf</IRI>
+        <IRI>https://schema.org/hasPart</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#has_composedOf</IRI>
         <Literal xml:lang="en">Modelling note: Unordered set of trails; the start and end of the route are stored directly.</Literal>
@@ -2123,6 +2675,11 @@
         <Literal xml:lang="en">observedAt</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_observedAt</IRI>
+        <IRI>https://schema.org/observationAbout</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#has_from</IRI>
         <Literal>UKC-45068</Literal>
@@ -2136,6 +2693,21 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#has_from</IRI>
         <Literal xml:lang="en">from</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_from</IRI>
+        <IRI>https://schema.org/tripOrigin</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_from</IRI>
+        <IRI>https://schema.org/departureBusStop</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_from</IRI>
+        <IRI>https://schema.org/departureStation</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -2153,6 +2725,16 @@
         <Literal xml:lang="en">to</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_to</IRI>
+        <IRI>https://schema.org/arrivalBusStop</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_to</IRI>
+        <IRI>https://schema.org/arrivalStation</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#has_locatedIn</IRI>
         <Literal>UKC-105846</Literal>
@@ -2166,6 +2748,11 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#has_locatedIn</IRI>
         <Literal xml:lang="en">locatedIn</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#has_locatedIn</IRI>
+        <IRI>https://schema.org/containedInPlace</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>

@@ -209,9 +209,6 @@
         <DataProperty IRI="#source"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#stopType"/>
-    </Declaration>
-    <Declaration>
         <DataProperty IRI="#totalDuration"/>
     </Declaration>
     <Declaration>
@@ -1002,21 +999,6 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#longitude</IRI>
         <Literal xml:lang="en">longitude</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#stopType</IRI>
-        <Literal>HMKG-28</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#stopType</IRI>
-        <Literal xml:lang="en">the kind of public transport stop: bus stop, train station or cable car station</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#stopType</IRI>
-        <Literal xml:lang="en">stopType</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
