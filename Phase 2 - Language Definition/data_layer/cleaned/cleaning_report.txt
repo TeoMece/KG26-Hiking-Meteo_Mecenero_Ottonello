@@ -60,3 +60,24 @@
   field-days with more than one observation: 19 (latest of the day kept)
   observations: {'snow depth': 3594, 'new snow': 2591}; field-days without new snow ('///' or empty in HN, no row): 1003
   -> weather_observations_snow.csv: 6185 rows
+
+== Spatial joins on the OSM boundaries: isInValley, locatedIn
+  municipalities -> valley: 166, grid points every 0.003° (80391 in all, at least 21 per municipality, Carzano); points in the same valley: lowest share 100.0% (Carzano)
+  municipalities per valley: {'Comunità delle Giudicarie': 25, 'Comunità della Val di Non': 23, 'Comunità Valsugana e Tesino': 18, 'Comunità della Vallagarina': 17, 'Comunità Alta Valsugana e Bersntol': 15, 'Comunità della Valle di Sole': 13, 'Comunità territoriale della Val di Fiemme': 9, 'Comunità Alto Garda e Ledro': 7, 'Comunità della Valle di Cembra': 7, 'Comunità Rotaliana-Königsberg': 6, 'Comun General de Fascia': 6, 'Comunità di Primiero': 5, 'Comunità della Paganella': 5, "Territorio Val d'Adige": 4, 'Magnifica Comunità degli Altipiani Cimbri': 3, 'Comunità della Valle dei Laghi': 3}
+  -> municipalities.csv: 166 rows
+  -> weather_points.csv: 55 rows
+    isInValley: {'outside': 2, 'inside': 53}; not inside: ['PAMPEAGO - MONSORNO (outside)', 'PASSO VALLES (outside)']
+  -> trail_points.csv: 2284 rows
+    locatedIn: {'outside': 44, 'inside': 2230, 'border': 10}
+  -> landforms.csv: 2713 rows
+    locatedIn: {'inside': 2708, 'border': 5}; not inside: ['Passo di Campogrosso (border)', 'Sas Becè - Sasso Beccé (border)', 'Monte Serauta (border)', 'Forcella a Vu (border)', 'Passo di Ombrettola (border)']
+  -> scenic_spots.csv: 1193 rows
+    locatedIn: {'inside': 1191, 'outside': 2}; not inside: ['Lago di Garda (outside)', "Lago d'Idro (outside)"]
+  -> shelters.csv: 342 rows
+    locatedIn: {'inside': 340, 'outside': 1, 'border': 1}; not inside: ['Rifugio Flora Alpina (outside)', 'Capanna Lagoscuro (border)']
+  -> food_places.csv: 1578 rows
+    locatedIn: {'inside': 1578}
+  -> parkings.csv: 10857 rows
+    locatedIn: {'inside': 10855, 'outside': 1, 'border': 1}; not inside: ['osm:way/129475939 (outside)', 'osm:way/233233513 (border)']
+  -> public_transport_stops.csv: 4027 rows
+    locatedIn: {'inside': 4027}

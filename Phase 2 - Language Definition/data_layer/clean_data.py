@@ -9,8 +9,9 @@ Table in this folder). For every source it:
   - filters out the elements and fields that no concept covers.
 Linking entities to each other (spatial joins, weather point of a trail, journeys, ...) is NOT done
 here: that is Entity Definition (Phase 4). The exceptions are the links read from the sources
-themselves: trail points and junctions of the SAT tracks (startsAt, endsAt, passesThrough) and the
-trails of an OSM route (composedOf).
+themselves: trail points and junctions of the SAT tracks (startsAt, endsAt, passesThrough), the
+trails of an OSM route (composedOf), and the point in polygon on the OSM boundaries (locatedIn of
+the places, isInValley of the municipalities and of the weather points).
 
 Run:  python3 clean_data.py        (Python >= 3.9, standard library only)
 """
@@ -724,26 +725,57 @@ def clean_pois():
     write("parkings.csv", [place_row(e) for e in osm("osm_parking.json")], PLACE)
 
 
-# ---------------------------------------------------------------- public transport
-def province_test():
-    """Point-in-polygon on the 16 Comunità di Valle, which together are the Provincia di Trento
-    (even-odd ray casting on all the boundary segments, with a bounding box first)."""
-    valleys = []
-    for e in osm("osm_valley_boundaries.json"):
-        segs = [((a["lat"], a["lon"]), (b["lat"], b["lon"])) for m in e["members"] if m["type"] == "way"
-                for a, b in zip(m["geometry"], m["geometry"][1:])]
-        b = e["bounds"]
-        valleys.append(((b["minlat"], b["maxlat"], b["minlon"], b["maxlon"]), segs))
+# ---------------------------------------------------------------- administrative areas (point in polygon)
+BAND = 0.01  # degrees of latitude: the boundary segments are indexed by latitude band
 
-    def inside(lat, lon):
-        for (la0, la1, lo0, lo1), segs in valleys:
+
+def area_index(name):
+    """OSM boundary relations in raw/<name> -> (locate, areas).
+
+    locate(lat, lon) -> (area name or None, how):
+      "inside":  the point is in the area (even-odd ray casting on all the member ways, so inner rings
+                 are holes; a bounding box and the latitude band of the point first);
+      "border":  outside every area but within SNAP_M of a boundary (a pass or a peak on the province
+                 border): the nearest area;
+      "outside": farther than that;
+      "several": in two areas (overlapping boundaries), no area given.
+    areas: [(name, (minlat, maxlat, minlon, maxlon), latitude band -> segments)]."""
+    areas = []
+    for e in osm(name):
+        bands = defaultdict(list)
+        for m in e["members"]:
+            if m["type"] == "way":
+                for a, b in zip(m["geometry"], m["geometry"][1:]):
+                    for k in range(int(min(a["lat"], b["lat"]) // BAND), int(max(a["lat"], b["lat"]) // BAND) + 1):
+                        bands[k].append((a["lat"], a["lon"], b["lat"], b["lon"]))
+        bx = e["bounds"]
+        areas.append((text(e["tags"].get("name")), (bx["minlat"], bx["maxlat"], bx["minlon"], bx["maxlon"]), bands))
+    kx, ky = 111320 * math.cos(math.radians(46.0)), 110574.0  # metres per degree around Trentino
+    dlat, dlon = SNAP_M / ky, SNAP_M / kx
+
+    def locate(lat, lon):
+        found = []
+        for nm, (la0, la1, lo0, lo1), bands in areas:
             if la0 <= lat <= la1 and lo0 <= lon <= lo1:
-                n = sum(1 for (y1, x1), (y2, x2) in segs
+                n = sum(1 for y1, x1, y2, x2 in bands.get(int(lat // BAND), ())
                         if (y1 > lat) != (y2 > lat) and x1 + (lat - y1) * (x2 - x1) / (y2 - y1) > lon)
                 if n % 2:
-                    return True
-        return False
-    return inside
+                    found.append(nm)
+        if found:
+            return (found[0], "inside") if len(found) == 1 else (None, "several")
+        p, best = (lon * kx, lat * ky), (math.inf, None)
+        for nm, (la0, la1, lo0, lo1), bands in areas:
+            if la0 - dlat <= lat <= la1 + dlat and lo0 - dlon <= lon <= lo1 + dlon:
+                for k in range(int((lat - dlat) // BAND), int((lat + dlat) // BAND) + 1):
+                    for y1, x1, y2, x2 in bands.get(k, ()):
+                        d = point_seg(p, (x1 * kx, y1 * ky), (x2 * kx, y2 * ky))[0]
+                        if d < best[0]:
+                            best = (d, nm)
+        return (best[1], "border") if best[0] <= SNAP_M else (None, "outside")
+    return locate, areas
+
+
+# ---------------------------------------------------------------- public transport
 
 
 def gtfs_bus_stops(feed, in_province):
@@ -774,7 +806,9 @@ def gtfs_bus_stops(feed, in_province):
 
 def clean_transport():
     log("\n== Public transport stops (GTFS + OSM) and cable car journeys")
-    in_province = province_test()  # the OSM data are limited to the province, the GTFS feeds are not
+    # the OSM data are limited to the province (the 16 Comunità di Valle), the GTFS feeds are not
+    valley, _ = area_index("osm_valley_boundaries.json")
+    in_province = lambda lat, lon: valley(lat, lon)[1] in ("inside", "several")
     rows = gtfs_bus_stops("extraurbano", in_province) + gtfs_bus_stops("urbano", in_province)
     els = osm("osm_transport.json")
     for e in els:
@@ -888,6 +922,68 @@ def clean_openmeteo(path, id_field, out_name):
     write(out_name, rows, OBS)
 
 
+# ---------------------------------------------------------------- spatial joins
+PLACE_FILES = ["trail_points.csv", "landforms.csv", "scenic_spots.csv", "shelters.csv", "food_places.csv",
+               "parkings.csv", "public_transport_stops.csv"]  # the entity types with locatedIn
+SAMPLE_STEP = 0.003  # degrees (about 300 m): grid of points inside each municipality
+
+
+def add_column(name, column, value):
+    """Rewrite cleaned/<name> with one more column, value(row) for every row."""
+    with open(OUT / name, encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        fields, rows = reader.fieldnames, list(reader)
+    for r in rows:
+        r[column] = value(r)
+    write(name, rows, [*fields, column])
+
+
+def spatial_joins():
+    """isInValley of the municipalities and of the weather points, locatedIn of the places: point in
+    polygon on the OSM boundaries of the 16 Comunità di Valle and of the 166 municipalities."""
+    log("\n== Spatial joins on the OSM boundaries: isInValley, locatedIn")
+    municipality, municipality_areas = area_index("osm_municipality_boundaries.json")
+    valley, _ = area_index("osm_valley_boundaries.json")
+
+    # municipality -> valley: the valley of a grid of points inside the municipality (the teleology
+    # wants exactly one valley per municipality: the script stops if the points do not agree)
+    valley_of, checks = {}, []
+    for nm, (la0, la1, lo0, lo1), _ in municipality_areas:
+        votes = Counter()
+        for i in range(int((la1 - la0) / SAMPLE_STEP) + 1):
+            for j in range(int((lo1 - lo0) / SAMPLE_STEP) + 1):
+                lat, lon = la0 + (i + 0.5) * SAMPLE_STEP, lo0 + (j + 0.5) * SAMPLE_STEP
+                if municipality(lat, lon) == (nm, "inside"):
+                    votes[valley(lat, lon)[0]] += 1
+        assert votes, f"no grid point inside {nm}"
+        top, n = max(((v, c) for v, c in votes.items() if v), key=lambda x: x[1])
+        valley_of[nm] = top
+        checks.append((n / sum(votes.values()), sum(votes.values()), nm))
+    low = min(checks)
+    assert low[0] >= 0.99, f"{low[2]}: only {low[0]:.1%} of its points are in {valley_of[low[2]]}"
+    log(f"  municipalities -> valley: {len(valley_of)}, grid points every {SAMPLE_STEP}° "
+        f"({sum(c[1] for c in checks)} in all, at least {min(checks, key=lambda c: c[1])[1]} per municipality, "
+        f"{min(checks, key=lambda c: c[1])[2]}); points in the same valley: lowest share {low[0]:.1%} ({low[2]})")
+    log(f"  municipalities per valley: {dict(Counter(valley_of.values()).most_common())}")
+    add_column("municipalities.csv", "isInValley", lambda r: valley_of[r["name"]])
+
+    def join(name, column, locate, label):
+        how, notes = Counter(), []
+
+        def value(r):
+            area, h = locate(float(r["latitude"]), float(r["longitude"]))
+            how[h] += 1
+            if h != "inside":
+                notes.append(f"{r.get(label) or r['placeId']} ({h})")
+            return area
+        add_column(name, column, value)
+        log(f"    {column}: {dict(how)}" + (f"; not inside: {notes}" if notes and len(notes) <= 15 else ""))
+
+    join("weather_points.csv", "isInValley", valley, "snowFieldName")
+    for f in PLACE_FILES:
+        join(f, "locatedIn", municipality, "name")
+
+
 def main():
     municipality_by_key = clean_areas()
     rels, trail_rels, trail_max_alt = clean_trails(municipality_by_key)
@@ -896,6 +992,7 @@ def main():
     clean_pois()
     clean_transport()
     clean_snow()
+    spatial_joins()
     (OUT / "cleaning_report.txt").write_text("\n".join(REPORT) + "\n", encoding="utf-8")
 
 

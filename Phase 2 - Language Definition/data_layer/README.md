@@ -13,7 +13,7 @@ The column names are the terms of `Phase 2 - Language Definition/Terms alignment
 
 **Dataset alignment (Phase 3, L19 slide 29):** there is one file per entity type of the teleology (`Phase 3 - Knowledge Definition/hmkg_teleology.owx`), and every column is a property of that entity type, without the `has_` prefix of the OWL IRIs. The subtype goes in `kind` (`landforms.csv`: peak / mountain pass, and so on). The fields that are not in the teleology are removed. `cable_car_journeys.csv` is the only exception, see below.
 
-**Not done here** (Entity Definition, Phase 4): links that need a computation between datasets, such as `passesNear`, `hasWeatherPoint`, `locatedIn`, `isInValley`, `connectsTo`, car and public transport journeys (`from`, `to`), and merging the same place found in two sources (for example a GTFS rail stop and the OSM station). The only exception is the via ferratas, where the team chose one main source: OSM via ferratas already in SAT are filtered out (see below).
+**Not done here** (Entity Definition, Phase 4): links that need a computation between datasets, such as `passesNear`, `hasWeatherPoint`, `isInValley` of trails, routes and via ferratas (from their geometry, as the teleology notes), `connectsTo`, car and public transport journeys (`from`, `to`), and merging the same place found in two sources (for example a GTFS rail stop and the OSM station). The only exception is the via ferratas, where the team chose one main source: OSM via ferratas already in SAT are filtered out (see below).
 
 ## Units
 
@@ -113,7 +113,7 @@ Team decision of 27/11: the SAT EEA segments are the main source (71 named via f
 ### Points of interest – one file per entity type
 **Source:** `osm_restaurants_huts.json`, `osm_malghe_agriturismi.json`, `osm_peaks_passes.json`, `osm_lakes_viewpoints.json`, `osm_parking.json`. **Function:** `clean_pois`.
 
-Terms of every file: `placeId` (`osm:<type>/<id>`, key), `osmId`, `name`, `latitude`, `longitude`, `elevation` (OSM `ele`, m; `ele=0`, 1 restaurant, → empty), plus `kind` except for parkings.
+Terms of every file: `placeId` (`osm:<type>/<id>`, key), `osmId`, `name`, `latitude`, `longitude`, `elevation` (OSM `ele`, m; `ele=0`, 1 restaurant, → empty), `locatedIn` (see Spatial joins), plus `kind` except for parkings.
 
 | File | Rows | `kind` (rows) | Rule |
 |---|---|---|---|
@@ -135,7 +135,7 @@ Terms of every file: `placeId` (`osm:<type>/<id>`, key), `osmId`, `name`, `latit
 ### Public transport – `public_transport_stops.csv` (4027), `cable_car_journeys.csv` (71)
 **Source:** `gtfs_extraurbano.zip`, `gtfs_urbano.zip`, `osm_transport.json`. **Function:** `clean_transport`.
 
-Terms: `placeId` (`gtfs:<feed>:<stop_id>` or `osm:<type>/<id>`, key), `osmId`, `name`, `latitude`, `longitude`, `elevation`, `kind` (bus stop / train station / cable car station). The operator, the GTFS lines and the opening period are not in the teleology and are removed.
+Terms: `placeId` (`gtfs:<feed>:<stop_id>` or `osm:<type>/<id>`, key), `osmId`, `name`, `latitude`, `longitude`, `elevation`, `kind` (bus stop / train station / cable car station), `locatedIn` (see Spatial joins). The operator, the GTFS lines and the opening period are not in the teleology and are removed.
 
 - **Bus stops:** 2719 (extraurbano) + 1114 (urbano) GTFS stops served by at least one bus. The 38 stops served only by train or cable car are taken from OSM instead.
 - **Filtered out:** 102 extraurbano stops outside the Provincia di Trento (for example Salorno and Egna in South Tyrol, Falcade and Primolano in Veneto), because all the other sources are limited to the province. The test is point-in-polygon on the 16 Comunità di Valle boundaries.
@@ -146,15 +146,37 @@ Terms: `placeId` (`gtfs:<feed>:<stop_id>` or `osm:<type>/<id>`, key), `osmId`, `
 ### Municipalities and valleys – `municipalities.csv` (166), `valleys.csv` (16)
 **Source:** `osm_municipality_boundaries.json`, `osm_valley_boundaries.json`, `osm_places.json`. **Function:** `clean_areas`.
 
-Terms: `name` (key, as in OSM), `osmId`, `latitude`/`longitude` of the centre (the `admin_centre` node for 165, the middle of the bounding box for 1). The ISTAT code (`ref:ISTAT`, in OSM for all 166) is not a term and is not kept. Valleys are the 16 Comunità di Valle (`name`, `osmId`). Which valley a municipality is in is Phase 4 (spatial join on the boundaries).
+Terms: `name` (key, as in OSM), `osmId`, `latitude`/`longitude` of the centre (the `admin_centre` node for 165, the middle of the bounding box for 1). The ISTAT code (`ref:ISTAT`, in OSM for all 166) is not a term and is not kept. Valleys are the 16 Comunità di Valle (`name`, `osmId`). `isInValley` of each municipality: see Spatial joins.
 
 ### Weather – `weather_points.csv` (55), `weather_observations_snow.csv` (6185)
 **Source:** `meteotrentino_snow_fields.xml`, `meteotrentino_snow_history.csv` (and `meteotrentino_stations.xml` for the UTM test). **Function:** `clean_snow`.
 
-- **Weather points:** the 55 snow fields, with `pointId` (= `snowFieldCode`), `latitude`/`longitude` converted from UTM 32N (the labels `utmlat`/`utmlon` are swapped in the source), `elevation`, `kind` = "snow field", `snowFieldName`. The 1007 model points are still missing.
+- **Weather points:** the 55 snow fields, with `pointId` (= `snowFieldCode`), `latitude`/`longitude` converted from UTM 32N (the labels `utmlat`/`utmlon` are swapped in the source), `elevation`, `kind` = "snow field", `snowFieldName`, `isInValley` (see Spatial joins). The 1007 model points are still missing.
 - **Snow observations:** one row per field, day and variable, with the terms of the table: `observedAt` (the `pointId` of the snow field), `date` (xsd:dateTime, `2025-11-30T00:00:00`), `observationType`, `value`, `unit`, `source`. Two variables: `snow depth` (from `HSnum`, cm; 3594 rows) and `new snow` (from `HNnum`, cm; 2591 rows). When `HN` is `///` or empty (1003 field-days) fresh snow was not observed and there is no `new snow` row. Where `HN` is `999` (65 rows) Meteotrentino publishes `HNnum` = 1; the published `HNnum` is kept.
 - **Filtered out:** 95 rows of field 10AG, which is not in the field list and has no coordinates. On 19 field-days with more than one observation the latest of the day is kept.
 - Shape: one row per point, day and variable, as Weather Observation is defined in the terms table (`observationType`, `value`, `unit`; key = point + date + type, as in Identifying attributes). Team decision of 29/11, replacing the one-row-per-day shape of 27/11.
+
+### Spatial joins – `locatedIn`, `isInValley`
+**Source:** `osm_municipality_boundaries.json`, `osm_valley_boundaries.json`. **Function:** `spatial_joins`, the last step on the cleaned files. Its point in polygon, `area_index`, is also the province filter of the GTFS stops.
+
+- **Point in polygon:** even-odd ray casting on all the member ways of a boundary relation, so the 3 inner rings of the municipalities are holes. A point outside every area but within 5 m of a boundary takes the nearest area. This is the same tolerance as for the trail points, and these points are passes and peaks on the province border. Farther than 5 m the cell is empty: the place is outside the Provincia di Trento, whose municipalities are not in the data.
+- **`isInValley` of the municipalities:** the valley of a grid of points every 0.003° (about 300 m) inside each municipality, 80,391 points in all, at least 21 per municipality (Carzano). For all 166 municipalities 100% of the points are in the same valley, so each has exactly one valley, as the teleology requires; the script stops if a municipality has less than 99% of its points in one valley. Municipalities per valley: Giudicarie 25, Val di Non 23, Valsugana e Tesino 18, Vallagarina 17, Alta Valsugana e Bersntol 15, Valle di Sole 13, Val di Fiemme 9, Alto Garda e Ledro 7, Valle di Cembra 7, Rotaliana-Königsberg 6, Fascia 6, Primiero 5, Paganella 5, Territorio Val d'Adige 4, Altipiani Cimbri 3, Valle dei Laghi 3.
+- **`isInValley` of the weather points:** 53 of the 55 snow fields. PAMPEAGO - MONSORNO (17 m) and PASSO VALLES (36 m) fall just outside the province boundary with their coordinates converted from UTM, and have no valley. The source gives no municipality to check them. *Open point.*
+- **`locatedIn`** (one municipality per place, as the teleology wants):
+
+| File | Inside a municipality | On the province border (≤ 5 m) | Outside (empty) |
+|---|---|---|---|
+| `trail_points.csv` | 2230 | 10 | 44: SAT trails that leave the province, up to 2.2 km beyond the border |
+| `landforms.csv` | 2708 | 5: Passo di Campogrosso, Monte Serauta, Sas Becè, Forcella a Vu, Passo di Ombrettola (0 m) | 0 |
+| `scenic_spots.csv` | 1191 | 0 | 2: Lago di Garda, Lago d'Idro (the centre of the lake is outside the province) |
+| `shelters.csv` | 340 | 1: Capanna Lagoscuro (4.9 m) | 1: Rifugio Flora Alpina (16 m) |
+| `food_places.csv` | 1578 | 0 | 0 |
+| `parkings.csv` | 10855 | 1 | 1 |
+| `public_transport_stops.csv` | 4027 | 0 | 0 |
+
+- **Points on the line between two municipalities:** a point exactly on the boundary between two municipalities belongs to both. These are often peaks and passes, because the boundary runs along the ridge. The ray casting gives one of the two. The check found 45 such points where another method picks the other municipality.
+- **Checks:** a separate script rebuilds the closed rings from the OSM ways and runs the point in polygon with matplotlib. Every place inside one municipality gets the same municipality; for the points on a boundary line the written municipality touches the point; the 5 m rule is confirmed with haversine distances. 300 random points inside each municipality fall in its written valley (100%). 16 known municipalities, one per valley, have the right valley (for example Trento → Territorio Val d'Adige, Cles → Val di Non, Canazei → Comun General de Fascia). Known places are in their municipality: the train stations of Trento, Rovereto, Pergine Valsugana, Mezzocorona, Malé and Ala, and the lakes of Molveno, Levico, Tovel and Cei. The other columns of the files are unchanged, and a second run gives the same files.
+- **Note for Phase 1:** Lago di Ledro is not in the raw data. The download keeps `water=lake` only, so lakes tagged otherwise in OSM are missing. To check in `download_data.py`.
 
 ### Open-Meteo – not cleaned yet
 `clean_openmeteo()` is ready but not run: it waits for the Weather Points. It writes the same shape as the snow observations, with the variables used by the CQs as `observationType`: `precipitation` (mm), `rain` (mm), `snowfall` (cm), `snow depth` (m → cm), `weather code` (WMO code), `cloud cover` (%), `maximum wind gust` (km/h). Temperature and mean wind are dropped. Tested on the provisional station file: 288,715 rows (113 stations × 365 days × 7 variables), snow depth 0–166 cm, gusts 7–110 km/h.
