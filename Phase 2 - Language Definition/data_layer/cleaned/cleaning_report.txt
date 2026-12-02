@@ -36,6 +36,13 @@
   via ferratas: 117; length min/median/max: 7/1640/50930 m
   -> via_ferratas.csv: 117 rows
 
+== Via ferratas: startsAt / endsAt
+  via ferratas: {'SAT, from trails.csv': 72, 'OSM, 4 free ends: endsAt empty': 5, 'OSM, one line': 39, 'OSM, 8 free ends: endsAt empty': 1}; ends of the OSM via ferratas: {'new trail point': 82, 'existing trail point': 2}; SAT trails that now pass through a new trail point: {'sat:E343B': 1, 'sat:E324': 1, 'sat:E109': 1, 'sat:E108': 1, 'sat:E105': 1, 'sat:E120': 1, 'sat:E634A': 1, 'sat:O110': 1, 'sat:O111': 2}
+  trail points: 2366; kind: {'named point': 671, 'junction;named point': 1320, 'junction': 375}
+  -> trail_points.csv: 2366 rows
+  -> trails.csv: 1080 rows
+  -> via_ferratas.csv: 117 rows
+
 == Points of interest (OSM)
   kept: {'Restaurant': 1378, 'Malga': 159, 'MountainHut': 185, 'Bivouac': 157, 'Agriturismo': 41}
   filtered out: {"named 'Malga', tagged as place (not a food place)": 253, "named 'Malga', tagged as other tags (not a food place)": 64, "named 'Malga', tagged as tourism (not a food place)": 92, "named 'Malga', tagged as amenity (not a food place)": 14, "shop=farm not named 'Malga' (farm shop, not a malga)": 45, "named 'Malga', tagged as building (not a food place)": 520, "named 'Malga', tagged as landuse (not a food place)": 4}
@@ -45,13 +52,13 @@
   -> scenic_spots.csv: 1193 rows
   -> parkings.csv: 10857 rows
 
-== Public transport stops (GTFS + OSM) and cable car journeys
+== Public transport stops (GTFS + OSM) and journeys (cable cars)
   GTFS extraurbano: 2719 bus stops; skipped {'outside the Provincia di Trento': 102, 'only rail / cable car (taken from OSM)': 36}
   GTFS urbano: 1114 bus stops; skipped {'only rail / cable car (taken from OSM)': 2}
   OSM: 71 train stations; 123 cable car stations (nearest station within 50 m of each of the 142 line ends; 13 ends without a station); 459 other aerialway stations (ski lifts) filtered out
   -> public_transport_stops.csv: 4027 rows
-  cable car journeys: 71, with travelTime: 50; unparsed durations: []
-  -> cable_car_journeys.csv: 71 rows
+  cable car journeys: 122 = 2 directions x 61 lines with a station at both ends (of 71 lines), with travelTime: 86; unparsed durations: []
+  -> public_transport_journeys.csv: 122 rows
 
 == Weather points (snow fields) and snow observations (Meteotrentino)
   UTM check on 208 stations: median error 0.0 m; 4 stations where UTM and lat/lon disagree by more than 100 m in the source itself
@@ -61,14 +68,19 @@
   observations: {'snow depth': 3594, 'new snow': 2591}; field-days without new snow ('///' or empty in HN, no row): 1003
   -> weather_observations_snow.csv: 6185 rows
 
+== Car journeys (OSRM, osrm_car_journeys.json): municipality -> parking near a via ferrata
+  166 municipalities x 1037 parkings within 1000 m of a via ferrata; parkings farther than 500 m from a road open to cars, not kept: 4 ['way/125330145', 'way/618271365', 'way/1225428334', 'way/1552361148']
+  unit check, road distance / driving time: median 57 km/h (journeys over 2 km); road shorter than the straight line: 0
+  -> car_journeys.csv: 171478 rows
+
 == Spatial joins on the OSM boundaries: isInValley, locatedIn
   municipalities -> valley: 166, grid points every 0.003° (80391 in all, at least 21 per municipality, Carzano); points in the same valley: lowest share 100.0% (Carzano)
   municipalities per valley: {'Comunità delle Giudicarie': 25, 'Comunità della Val di Non': 23, 'Comunità Valsugana e Tesino': 18, 'Comunità della Vallagarina': 17, 'Comunità Alta Valsugana e Bersntol': 15, 'Comunità della Valle di Sole': 13, 'Comunità territoriale della Val di Fiemme': 9, 'Comunità Alto Garda e Ledro': 7, 'Comunità della Valle di Cembra': 7, 'Comunità Rotaliana-Königsberg': 6, 'Comun General de Fascia': 6, 'Comunità di Primiero': 5, 'Comunità della Paganella': 5, "Territorio Val d'Adige": 4, 'Magnifica Comunità degli Altipiani Cimbri': 3, 'Comunità della Valle dei Laghi': 3}
   -> municipalities.csv: 166 rows
   -> weather_points.csv: 55 rows
     isInValley: {'outside': 2, 'inside': 53}; not inside: ['PAMPEAGO - MONSORNO (outside)', 'PASSO VALLES (outside)']
-  -> trail_points.csv: 2284 rows
-    locatedIn: {'outside': 44, 'inside': 2230, 'border': 10}
+  -> trail_points.csv: 2366 rows
+    locatedIn: {'outside': 50, 'inside': 2304, 'border': 12}
   -> landforms.csv: 2713 rows
     locatedIn: {'inside': 2708, 'border': 5}; not inside: ['Passo di Campogrosso (border)', 'Sas Becè - Sasso Beccé (border)', 'Monte Serauta (border)', 'Forcella a Vu (border)', 'Passo di Ombrettola (border)']
   -> scenic_spots.csv: 1193 rows

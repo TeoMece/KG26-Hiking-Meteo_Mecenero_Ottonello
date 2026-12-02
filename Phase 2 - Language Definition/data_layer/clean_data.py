@@ -666,6 +666,115 @@ def clean_via_ferratas():
                                     "isInMountainGroup", "geometry"])
 
 
+# ---------------------------------------------------------------- via ferrata start / end
+def read_csv(name):
+    with open(OUT / name, encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        return reader.fieldnames, list(reader)
+
+
+def via_ferrata_ends():
+    """startsAt / endsAt of the via ferratas, as trail points.
+    - SAT via ferratas: those of the same entity in trails.csv.
+    - OSM-only via ferratas: the free ends of the OSM geometry (the ends that are not shared by two pieces).
+      OSM gives no direction: startsAt is the free end that comes first in the geometry (it can be the top),
+      endsAt the other one; endsAt is empty when the pieces have more than two free ends (no single line).
+    A point within SNAP_M of a trail point is that trail point; otherwise it is a new trail point, without
+    name and elevation. kind follows trail_network ("named point" at the start / end of a path, "junction"
+    where two or more paths meet), and a SAT track within SNAP_M of a new point passes through it."""
+    log("\n== Via ferratas: startsAt / endsAt")
+    trail_fields, trails = read_csv("trails.csv")
+    tp_fields, tps = read_csv("trail_points.csv")
+    vf_fields, vfs = read_csv("via_ferratas.csv")
+    kx, ky = 111320 * math.cos(math.radians(46.0)), 110574.0
+    xy = lambda lat, lon: (lon * kx, lat * ky)
+    line = lambda w: [[(float(b), float(a)) for a, b in re.findall(r"(-?\d+\.\d+) (-?\d+\.\d+)", p)]
+                      for p in re.findall(r"\(([^()]+)\)", w)]
+    tracks = {t["pathId"]: [xy(*p) for p in line(t["geometry"])[0]] for t in trails}
+    boxes = {k: (min(x for x, _ in v), max(x for x, _ in v), min(y for _, y in v), max(y for _, y in v)) for k, v in tracks.items()}
+    trail_of = {t["pathId"]: t for t in trails}
+    paths, ends = defaultdict(set), defaultdict(set)  # trail point -> paths that meet there / start or end there
+    for t in trails:
+        for c in ("startsAt", "endsAt"):
+            paths[t[c]].add(t["pathId"])
+            ends[t[c]].add(t["pathId"])
+        for p in filter(None, t["passesThrough"].split(";")):
+            paths[p].add(t["pathId"])
+
+    def position(code, p):
+        """nearest segment of a track and distance along it: the order of a point along the track"""
+        pts, best = tracks[code], None
+        for i, (a, b) in enumerate(zip(pts, pts[1:])):
+            d, q = point_seg(p, a, b)
+            if best is None or d < best[0]:
+                best = (d, i, math.dist(a, q))
+        return best
+
+    how, through = Counter(), Counter()
+
+    def trail_point(lat, lon, path):
+        p = xy(lat, lon)
+        d, pid = min((math.dist(p, xy(float(r["latitude"]), float(r["longitude"]))), r["placeId"]) for r in tps)
+        if d > SNAP_M:
+            lat, lon = round(lat, 7), round(lon, 7)
+            pid = f"tp:{lat:.5f},{lon:.5f}"
+            assert all(r["placeId"] != pid for r in tps), f"trail point id {pid} already used"
+            tps.append({"placeId": pid, "name": "", "latitude": lat, "longitude": lon, "elevation": ""})
+            for code, (x0, x1, y0, y1) in boxes.items():  # SAT tracks through the new point
+                if x0 - SNAP_M <= p[0] <= x1 + SNAP_M and y0 - SNAP_M <= p[1] <= y1 + SNAP_M and position(code, p)[0] <= SNAP_M:
+                    t = trail_of[code]
+                    on = [*filter(None, t["passesThrough"].split(";")), pid]
+                    coords = {r["placeId"]: xy(float(r["latitude"]), float(r["longitude"])) for r in tps if r["placeId"] in on}
+                    t["passesThrough"] = ";".join(sorted(on, key=lambda x: position(code, coords[x])[1:]))
+                    paths[pid].add(code)
+                    through[code] += 1
+            how["new trail point"] += 1
+        else:
+            how["existing trail point"] += 1
+        paths[pid].add(path)
+        ends[pid].add(path)
+        return pid
+
+    shape = Counter()
+    for v in vfs:
+        if v["pathId"] in trail_of:  # SAT: the same entity as the trail
+            v["startsAt"], v["endsAt"] = trail_of[v["pathId"]]["startsAt"], trail_of[v["pathId"]]["endsAt"]
+            shape["SAT, from trails.csv"] += 1
+            continue
+        parts = line(v["geometry"])
+        count = Counter((round(q[0], 6), round(q[1], 6)) for part in parts for q in (part[0], part[-1]))
+        free = [q for part in parts for q in (part[0], part[-1]) if count[(round(q[0], 6), round(q[1], 6))] % 2]
+        free = list(dict.fromkeys(free))  # in geometry order, each once
+        if not free:  # a closed loop: it starts and ends at the same point
+            free = [parts[0][0]] * 2
+        v["startsAt"] = trail_point(*free[0], v["pathId"])
+        v["endsAt"] = trail_point(*free[1], v["pathId"]) if len(free) == 2 else ""
+        shape["OSM, one line" if len(free) == 2 else f"OSM, {len(free)} free ends: endsAt empty"] += 1
+    # an OSM via ferrata that passes within SNAP_M of a trail point also meets the paths there (for kind;
+    # the teleology has no passesThrough for via ferratas): for example a variant that starts on it
+    for v in vfs:
+        if v["pathId"] not in trail_of:
+            for part in line(v["geometry"]):
+                pts = [xy(*q) for q in part]
+                x0, x1 = min(x for x, _ in pts) - SNAP_M, max(x for x, _ in pts) + SNAP_M
+                y0, y1 = min(y for _, y in pts) - SNAP_M, max(y for _, y in pts) + SNAP_M
+                for r in tps:
+                    p = xy(float(r["latitude"]), float(r["longitude"]))
+                    if x0 <= p[0] <= x1 and y0 <= p[1] <= y1 and \
+                            any(point_seg(p, a, b)[0] <= SNAP_M for a, b in zip(pts, pts[1:])):
+                        paths[r["placeId"]].add(v["pathId"])
+    for r in tps:
+        r["kind"] = ";".join(k for k, ok in (("junction", len(paths[r["placeId"]]) >= 2),
+                                            ("named point", bool(ends[r["placeId"]]))) if ok)
+    log(f"  via ferratas: {dict(shape)}; ends of the OSM via ferratas: {dict(how)}; "
+        f"SAT trails that now pass through a new trail point: {dict(through)}")
+    log(f"  trail points: {len(tps)}; kind: {dict(Counter(r['kind'] for r in tps))}")
+    write("trail_points.csv", sorted(tps, key=lambda r: r["placeId"]), tp_fields)
+    write("trails.csv", trails, trail_fields)
+    fields = [f for f in vf_fields if f != "geometry"] + ["startsAt", "endsAt", "geometry"]
+    write("via_ferratas.csv", vfs, fields)
+
+
 # ---------------------------------------------------------------- OSM points of interest
 KIND = {"MountainHut": "mountain hut", "Bivouac": "bivouac", "Restaurant": "restaurant", "Malga": "malga",
         "Agriturismo": "agriturismo"}
@@ -805,7 +914,7 @@ def gtfs_bus_stops(feed, in_province):
 
 
 def clean_transport():
-    log("\n== Public transport stops (GTFS + OSM) and cable car journeys")
+    log("\n== Public transport stops (GTFS + OSM) and journeys (cable cars)")
     # the OSM data are limited to the province (the 16 Comunità di Valle), the GTFS feeds are not
     valley, _ = area_index("osm_valley_boundaries.json")
     in_province = lambda lat, lon: valley(lat, lon)[1] in ("inside", "several")
@@ -817,12 +926,14 @@ def clean_transport():
     lines = [e for e in els if e["type"] == "way" and e["tags"].get("aerialway") in ("cable_car", "gondola")]
     stations = [e for e in els if e["tags"].get("aerialway") == "station"]
     # for every end of a cable car / gondola line, the nearest station within 50 m; the others serve ski lifts
-    chosen, no_station = {}, 0
+    chosen, no_station, ends_of = {}, 0, {}
     for l in lines:
+        ends_of[l["id"]] = []
         for p in (l["geometry"][0], l["geometry"][-1]):
             d, s = min(((haversine((p["lat"], p["lon"]), point(s)), s) for s in stations), key=lambda x: x[0])
             if d <= 50:
                 chosen[(s["type"], s["id"])] = s
+                ends_of[l["id"]].append(f"osm:{s['type']}/{s['id']}")
             else:
                 no_station += 1
     rows += [{**place_row(s), "kind": "cable car station"} for s in chosen.values()]
@@ -830,13 +941,20 @@ def clean_transport():
         f"(nearest station within 50 m of each of the {2 * len(lines)} line ends; {no_station} ends without a station); "
         f"{len(stations) - len(chosen)} other aerialway stations (ski lifts) filtered out")
     write("public_transport_stops.csv", rows, ["placeId", "osmId", "name", "latitude", "longitude", "elevation", "kind"])
-    # from / to (the stations at the two ends) are linked in Phase 4 from the line geometry in raw/;
-    # osmId and name are not in the teleology, they stay until then to find the line of each ride
-    jr = [{"osmId": f"way/{l['id']}", "name": text(l["tags"].get("name")),
-           "travelTime": aerialway_minutes(l["tags"].get("aerialway:duration"))} for l in lines]
-    log(f"  cable car journeys: {len(jr)}, with travelTime: {sum(1 for r in jr if r['travelTime'])}; "
-        f"unparsed durations: {[l['tags']['aerialway:duration'] for l in lines if l['tags'].get('aerialway:duration') and aerialway_minutes(l['tags']['aerialway:duration']) is None]}")
-    write("cable_car_journeys.csv", jr, ["osmId", "name", "travelTime"])
+    # Public Transport Journeys: a ride from one station of a line to the other, in both directions (a cable
+    # car carries people up and down); only the lines with a station at both ends; no change of vehicle
+    jr = []
+    for l in lines:
+        if len(ends_of[l["id"]]) == 2 and ends_of[l["id"]][0] != ends_of[l["id"]][1]:
+            a, b = ends_of[l["id"]]
+            minutes = aerialway_minutes(l["tags"].get("aerialway:duration"))
+            jr += [{"from": x, "to": y, "travelTime": minutes, "transfers": 0} for x, y in ((a, b), (b, a))]
+    keys = Counter((r["from"], r["to"]) for r in jr)
+    assert max(keys.values()) == 1, f"two lines between the same stations: {[k for k, n in keys.items() if n > 1]}"
+    log(f"  cable car journeys: {len(jr)} = 2 directions x {len(jr) // 2} lines with a station at both ends "
+        f"(of {len(lines)} lines), with travelTime: {sum(1 for r in jr if r['travelTime'])}; unparsed durations: "
+        f"{[l['tags']['aerialway:duration'] for l in lines if l['tags'].get('aerialway:duration') and aerialway_minutes(l['tags']['aerialway:duration']) is None]}")
+    write("public_transport_journeys.csv", jr, ["from", "to", "travelTime", "transfers"])
 
 
 # ---------------------------------------------------------------- weather (snow fields)
@@ -922,6 +1040,38 @@ def clean_openmeteo(path, id_field, out_name):
     write(out_name, rows, OBS)
 
 
+# ---------------------------------------------------------------- car journeys
+MAX_SNAP_M = 500  # a parking farther than this from a road open to cars: its driving time is not kept
+
+
+def clean_car_journeys():
+    """Car Journeys (CQ9): from the centre of a municipality to a parking near a via ferrata, driving time
+    from OSRM in seconds -> travelTime in minutes."""
+    log("\n== Car journeys (OSRM, osrm_car_journeys.json): municipality -> parking near a via ferrata")
+    d = json.loads((RAW / "osrm_car_journeys.json").read_bytes())
+    assert d["units"] == {"durations": "s", "distances": "m", "snapDistance": "m"}, d["units"]
+    far = [p for p in d["destinations"] if p["snapDistance"] > MAX_SNAP_M]
+    rows, speeds, shorter = [], [], 0
+    for i, o in enumerate(d["origins"]):
+        for j, p in enumerate(d["destinations"]):
+            sec, metres = d["durations"][i][j], d["distances"][i][j]
+            if sec is None or p["snapDistance"] > MAX_SNAP_M:
+                continue
+            # unit check: road distance (m) / driving time (s) is a driving speed; a road cannot be much
+            # shorter than the straight line between the two points
+            if metres > 2000:
+                speeds.append(metres / sec * 3.6)
+            shorter += metres < 0.9 * haversine((o["lat"], o["lon"]), (p["lat"], p["lon"])) - o["snapDistance"] - p["snapDistance"]
+            rows.append({"from": text(o["name"]), "to": f"osm:{p['osmId']}", "travelTime": round(sec / 60, 1)})
+    med = statistics.median(speeds)
+    log(f"  {len(d['origins'])} municipalities x {len(d['destinations'])} parkings within {d['radius_m']} m of a via ferrata; "
+        f"parkings farther than {MAX_SNAP_M} m from a road open to cars, not kept: {len(far)} {[p['osmId'] for p in far]}")
+    log(f"  unit check, road distance / driving time: median {med:.0f} km/h (journeys over 2 km); "
+        f"road shorter than the straight line: {shorter}")
+    assert 30 <= med <= 90 and shorter == 0, "OSRM durations or distances are not in s and m"
+    write("car_journeys.csv", rows, ["from", "to", "travelTime"])
+
+
 # ---------------------------------------------------------------- spatial joins
 PLACE_FILES = ["trail_points.csv", "landforms.csv", "scenic_spots.csv", "shelters.csv", "food_places.csv",
                "parkings.csv", "public_transport_stops.csv"]  # the entity types with locatedIn
@@ -989,9 +1139,11 @@ def main():
     rels, trail_rels, trail_max_alt = clean_trails(municipality_by_key)
     clean_routes(rels, trail_rels, trail_max_alt)
     clean_via_ferratas()
+    via_ferrata_ends()
     clean_pois()
     clean_transport()
     clean_snow()
+    clean_car_journeys()
     spatial_joins()
     (OUT / "cleaning_report.txt").write_text("\n".join(REPORT) + "\n", encoding="utf-8")
 

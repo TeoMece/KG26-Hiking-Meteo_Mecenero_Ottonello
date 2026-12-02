@@ -1,14 +1,19 @@
 placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:45.70017,11.07899",BOCCA GAIBANA,45.7001725,11.078986,1571,named point,
 "tp:45.70110,11.04726",RIFUGIO PODESTARÌA,45.7011044,11.0472644,1652,named point,
+"tp:45.70423,11.11529",,45.7042303,11.1152887,,junction;named point,Ala
 "tp:45.70457,11.11924",STRADA PER CAMPOBRÙN,45.70457,11.1192351,1582,junction;named point,Ala
 "tp:45.70857,11.12486",STRADA DI CAMPOBRÙN,45.7085666,11.1248552,1678,junction;named point,Ala
 "tp:45.70996,10.98809",MALGA LAVACCHIONE,45.7099561,10.9880917,1402,named point,Ala
+"tp:45.71349,11.15397",,45.7134864,11.1539745,,named point,
+"tp:45.71405,11.12193",,45.7140495,11.121929,,junction;named point,Ala
 "tp:45.71571,11.01621",VERSANTE S DEL MONTE CASTELBERTO,45.7157069,11.0162107,1735,named point,
 "tp:45.71856,11.03866",QUOTA 1494,45.7185617,11.0386573,1494,junction;named point,Ala
 "tp:45.71918,11.14142",VERSANTE S BOCCHETTA DEI FONDI,45.7191841,11.1414239,1986,junction;named point,Ala
 "tp:45.71926,10.85554","BIVIO ""STRADA GRAZIANI""",45.7192591,10.8555398,1553,named point,Avio
+"tp:45.72034,11.13391",,45.7203382,11.1339131,,named point,Ala
 "tp:45.72075,10.86104",ACQUENERE,45.7207491,10.8610436,1345,junction;named point,Avio
+"tp:45.72106,11.13327",,45.7210646,11.1332703,,named point,Ala
 "tp:45.72307,11.14827",QUOTA 1601,45.7230736,11.1482652,1601,junction;named point,Vallarsa
 "tp:45.72354,11.12930",,45.7235432,11.1293021,,junction,Ala
 "tp:45.72365,11.12943",RIFUGIO MARIO FRACCAROLI,45.7236548,11.1294341,2221,junction;named point,Ala
@@ -82,9 +87,13 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:45.78024,10.88326",TORRENTE AVIANA - Val Zocchi,45.7802372,10.883258,1106,junction;named point,Brentonico
 "tp:45.78095,11.10442",RIVA DI VALLARSA,45.7809488,11.1044154,715,named point,Vallarsa
 "tp:45.78098,11.01587","CUMERLOTTI - SS 12 Km 340,5",45.7809785,11.0158658,148,named point,Ala
+"tp:45.78245,11.20003",,45.7824467,11.2000255,,named point,Trambileno
 "tp:45.78248,11.12134",RAOSSI DI VALLARSA,45.7824775,11.1213391,729,named point,Vallarsa
 "tp:45.78325,10.90691",SAN VALENTINO,45.7832465,10.9069056,1331,junction;named point,Brentonico
+"tp:45.78338,11.20231",,45.7833764,11.2023148,,named point,Trambileno
+"tp:45.78344,11.20244",,45.7834408,11.2024386,,named point,Trambileno
 "tp:45.78388,11.18596",RIFUGIO GENERALE ACHILLE PAPA,45.7838759,11.1859635,1921,junction;named point,
+"tp:45.78409,11.18658",,45.7840877,11.186576,,junction;named point,Trambileno
 "tp:45.78452,11.18619",,45.7845225,11.186191,,junction,Trambileno
 "tp:45.78796,10.87292",BOCCA DI NAVENE,45.7879632,10.8729184,1417,junction;named point,Brentonico
 "tp:45.78819,11.17573",COGOLO ALTO,45.7881938,11.1757305,2171,junction;named point,Trambileno
@@ -166,6 +175,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:45.84314,10.80401",CRESTA S DI CIMA NARA,45.8431403,10.8040135,1350,junction;named point,Ledro
 "tp:45.84357,10.68152",TREMALZO - pr. Rifugio Garibaldi,45.8435678,10.6815246,1519,named point,Ledro
 "tp:45.84469,10.61099","PONTE REGÀ - SS 240 km 46,5",45.8446926,10.6109851,581,named point,Storo
+"tp:45.84604,10.82779",,45.8460407,10.8277895,,named point,Riva del Garda
 "tp:45.84642,10.72920",QUOTA 1292,45.8464197,10.7291971,1292,junction;named point,Ledro
 "tp:45.84654,10.89587",pr. MALGA CASINA,45.8465376,10.8958726,1005,junction;named point,Nago-Torbole
 "tp:45.84761,10.80765",,45.8476112,10.8076464,,junction,Riva del Garda
@@ -191,6 +201,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:45.85878,10.68993",BOCCA CASÉT,45.8587825,10.6899319,1596,junction;named point,Ledro
 "tp:45.85909,10.69851",pr. MALGA GIÙ,45.8590947,10.698506,1303,junction;named point,Ledro
 "tp:45.85927,10.69029",,45.859275,10.690287,,junction,Ledro
+"tp:45.85938,10.83234",,45.8593775,10.8323371,,named point,Riva del Garda
 "tp:45.85958,10.97828",ZÈLE,45.859584,10.9782761,611,junction;named point,Mori
 "tp:45.86047,11.19637",SP138 - Km 5 - pr. Val delle Calchere,45.8604736,11.1963666,917,named point,Terragnolo
 "tp:45.86055,10.69799",QUOTA 1345,45.8605478,10.6979933,1345,junction;named point,Ledro
@@ -354,6 +365,8 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:45.92946,10.88853",pr. CIMA COLODRI,45.9294557,10.8885291,368,junction;named point,Arco
 "tp:45.92994,10.82648",CANALE,45.9299448,10.8264752,600,junction;named point,Tenno
 "tp:45.92997,11.30198",SELLA DEL CAVALLO - bivio 599-CAI,45.9299657,11.3019834,754,junction;named point,Lavarone
+"tp:45.93033,10.88754",,45.9303279,10.8875362,,named point,Arco
+"tp:45.93044,10.88762",,45.9304423,10.8876241,,named point,Arco
 "tp:45.93126,10.89638",MOLETTA,45.9312636,10.8963787,95,named point,Arco
 "tp:45.93163,10.69242",CONCA DI CÀDRIA,45.9316316,10.6924215,1905,junction;named point,Ledro
 "tp:45.93196,10.58502",MALGA TABLE,45.9319559,10.5850176,1637,named point,Castel Condino
@@ -451,14 +464,19 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:45.96547,11.18734",BOCCA DI VAL LARGA,45.9654728,11.1873409,2056,junction;named point,Besenello
 "tp:45.96547,11.29481",SPIAZZO ALTO,45.9654696,11.2948113,1261,junction;named point,Caldonazzo
 "tp:45.96556,11.26687",MONTE CIMONE,45.9655627,11.2668677,1526,junction;named point,Caldonazzo
+"tp:45.96603,10.80229",,45.9660302,10.8022863,,named point,Fiavé
 "tp:45.96688,11.23902",MOLIN NOVO,45.9668812,11.2390186,609,named point,Altopiano della Vigolana
 "tp:45.96705,10.99901",BAIT DEI AMIZI,45.9670498,10.999014,1105,junction;named point,Cavedine
 "tp:45.96777,10.74433",,45.9677652,10.7443342,,junction,Ledro
 "tp:45.96845,10.87991",PRAI DA GOM,45.9684538,10.8799075,1126,junction;named point,Arco
 "tp:45.96854,10.76938",GREPÈR DE NARDÌS,45.9685379,10.7693755,1901,junction;named point,Fiavé
+"tp:45.96880,10.94076",,45.9688018,10.94076,,named point,Drena
 "tp:45.96882,11.31818",BUSA DELLE SCÀNDOLE,45.968822,11.3181818,1374,junction;named point,Levico Terme
 "tp:45.96944,11.18586",QUOTA 1954,45.9694382,11.1858603,1954,junction;named point,Altopiano della Vigolana
+"tp:45.96992,10.93520",,45.9699156,10.9351992,,junction;named point,Drena
 "tp:45.97000,10.75160",MONTE GAVARDINA,45.9700049,10.7515986,2043,junction;named point,Borgo Lares
+"tp:45.97002,10.93520",,45.9700229,10.9352042,,named point,Drena
+"tp:45.97011,10.93412",,45.9701081,10.9341155,,named point,Drena
 "tp:45.97022,11.31067",BAITA CANGI,45.9702216,11.3106709,1364,junction;named point,Levico Terme
 "tp:45.97037,10.77846",MALGA NARDÌS,45.9703665,10.7784568,1784,junction;named point,Fiavé
 "tp:45.97046,10.77840",,45.9704597,10.7783986,,junction,Fiavé
@@ -532,7 +550,9 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:45.99604,11.15097",MALGHETTA,45.9960402,11.1509742,950,junction;named point,Trento
 "tp:45.99608,11.04450",CIMA VERDE,45.9960815,11.0444973,2089,junction;named point,Trento
 "tp:45.99608,11.40018",VAL DELLE TÀOLE,45.9960759,11.4001782,1046,junction;named point,Borgo Valsugana
+"tp:45.99616,11.09497",,45.9961603,11.0949651,,named point,Trento
 "tp:45.99670,11.05468",ACQUA DEL MANDRÉT,45.9967044,11.0546753,1771,junction;named point,Cimone
+"tp:45.99693,11.09536",,45.9969329,11.0953625,,named point,Trento
 "tp:45.99717,11.47411",LA FORZELLETTA,45.9971683,11.4741091,2124,junction;named point,
 "tp:45.99806,10.81596",LE CORDE - pr. Duinella,45.9980589,10.8159619,836,junction;named point,Bleggio Superiore
 "tp:45.99813,11.46807",CIMA DODICI - bivio 835-CAI,45.9981262,11.4680723,2332,named point,Borgo Valsugana
@@ -654,9 +674,11 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.04460,11.10547",BELVEDERE DI RAVINA,46.0446018,11.1054712,255,named point,Trento
 "tp:46.04461,11.03377",PIANI DI MEZZAVIA,46.0446077,11.0337673,1206,junction;named point,Trento
 "tp:46.04537,10.62432",MALGA ACQUAFORTA,46.0453734,10.6243224,1371,junction;named point,Sella Giudicarie
+"tp:46.04573,10.74823",,46.0457349,10.7482337,,named point,Tre Ville
 "tp:46.04576,11.15128",GROTTA DI VILLAZZANO,46.045764,11.1512782,467,named point,Trento
 "tp:46.04608,10.66941",PIAN DI SAN MARTIN,46.0460755,10.6694058,1864,junction;named point,Tione di Trento
 "tp:46.04622,11.58777",STRADA FORESTALE,46.0462166,11.5877716,1404,junction;named point,Cinte Tesino
+"tp:46.04630,10.75159",,46.0462969,10.7515935,,named point,Tre Ville
 "tp:46.04685,10.98614",CALAVINO,46.0468539,10.9861439,409,junction;named point,Madruzzo
 "tp:46.04718,10.93832",QUOTA 499,46.0471831,10.9383243,499,junction;named point,Madruzzo
 "tp:46.04750,11.00396",MONPIANA,46.0474997,11.0039623,930,junction;named point,Madruzzo
@@ -689,7 +711,9 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.05177,10.51201",,46.0517721,10.5120064,,junction,Valdaone
 "tp:46.05183,10.62935",QUOTA 1889,46.051826,10.6293476,1889,junction;named point,Sella Giudicarie
 "tp:46.05201,11.17085",BUSA GRANDA,46.0520112,11.1708471,914,junction;named point,Trento
+"tp:46.05258,10.94859",,46.0525775,10.948586,,named point,Madruzzo
 "tp:46.05276,10.85363",,46.0527609,10.8536317,,junction,Stenico
+"tp:46.05280,10.95345",,46.0527954,10.9534477,,named point,Madruzzo
 "tp:46.05291,11.65477",pr. CELÀDO,46.0529131,11.6547695,1161,named point,Castello Tesino
 "tp:46.05318,10.51355",DIGA MALGA BISSINA - fine strada,46.0531756,10.51355,1800,named point,Valdaone
 "tp:46.05325,10.59943",PONTE DI REDONT,46.0532516,10.5994284,1960,junction;named point,Sella Giudicarie
@@ -767,6 +791,8 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.07353,11.38653",,46.0735345,11.3865299,,junction,Roncegno Terme
 "tp:46.07353,11.38914",,46.0735273,11.3891424,,junction,Roncegno Terme
 "tp:46.07354,11.38892",RIFUGIO SERÒT,46.0735421,11.3889229,1576,junction;named point,Roncegno Terme
+"tp:46.07363,10.97889",,46.0736299,10.9788898,,named point,Vallelaghi
+"tp:46.07373,10.97896",,46.073731,10.9789597,,named point,Vallelaghi
 "tp:46.07377,11.38809",RIFUGIO SERÒT,46.0737684,11.3880855,1576,junction;named point,Roncegno Terme
 "tp:46.07397,10.75267",PRAMARCIÙ,46.0739748,10.7526677,1420,junction;named point,Tre Ville
 "tp:46.07407,11.39030",,46.0740671,11.3903007,,junction,Roncegno Terme
@@ -930,6 +956,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.12208,11.54961",FORCELLA RAVETTA,46.1220753,11.549606,2223,junction;named point,Castel Ivano
 "tp:46.12213,11.62318",VAL TOLVÀ - divieto,46.1221275,11.6231774,1225,named point,Castello Tesino
 "tp:46.12284,11.67993",pr. CRESTA O - COL DEL BÒIA,46.1228447,11.6799275,1885,junction;named point,Castello Tesino
+"tp:46.12292,11.38285",,46.1229201,11.3828468,,junction;named point,Palù del Fersina - Palai en Bersntol
 "tp:46.12299,10.88368",PONT DE PARIDE,46.1229931,10.8836808,1549,named point,San Lorenzo Dorsino
 "tp:46.12303,11.37778",BIVIO MINIERA - GRUA HARDIMBL,46.1230297,11.3777836,1655,junction;named point,Palù del Fersina - Palai en Bersntol
 "tp:46.12340,10.62903",QUOTA 2473,46.1233982,10.6290251,2473,junction;named point,Pelugo
@@ -937,6 +964,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.12395,11.05017",PRADA,46.1239519,11.0501685,817,junction;named point,Vallelaghi
 "tp:46.12418,11.80384",SS-CIOSS,46.1241774,11.8038377,1227,junction;named point,Imer
 "tp:46.12420,11.56881",FORZELON DE RAVA,46.1242031,11.5688059,2396,junction;named point,Pieve Tesino
+"tp:46.12478,11.37887",,46.1247825,11.3788693,,junction;named point,Palù del Fersina - Palai en Bersntol
 "tp:46.12485,11.66719",COL DEL BÒIA,46.1248516,11.6671935,2043,junction;named point,Castello Tesino
 "tp:46.12505,10.62000",PASSO DEI POZZONI,46.1250509,10.6200042,2817,junction;named point,Pelugo
 "tp:46.12570,11.48032",PONTE DEL SALTÓN,46.1257023,11.4803223,1066,named point,Telve
@@ -1023,6 +1051,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.14293,11.59565",pr. PONTE SUL GRIGNO,46.1429255,11.5956466,1506,junction;named point,Pieve Tesino
 "tp:46.14307,10.86898",QUOTA 2429,46.1430715,10.8689783,2429,junction;named point,San Lorenzo Dorsino
 "tp:46.14320,11.57176",,46.1431993,11.5717558,,junction,Pieve Tesino
+"tp:46.14327,11.04338",,46.1432742,11.0433755,,named point,Fai della Paganella
 "tp:46.14330,11.57044",,46.1433029,11.5704449,,junction,Pieve Tesino
 "tp:46.14335,11.51231",CENÓN DI SOTTO - ponte delle Rùdole,46.1433505,11.5123079,1336,named point,Scurelle
 "tp:46.14337,11.19509",ALBIANO - biblioteca,46.1433741,11.1950901,645,named point,Albiano
@@ -1142,6 +1171,9 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.16737,11.79427",CAMP,46.1673698,11.7942664,1255,junction;named point,Mezzano
 "tp:46.16785,11.86495",PRA CAORIL,46.1678509,11.8649503,1633,junction;named point,Primiero San Martino di Castrozza
 "tp:46.16832,11.78466",CAPITELLO DI SANT'ANTONIO,46.1683172,11.7846578,1512,junction;named point,Mezzano
+"tp:46.16840,11.70974",,46.1684008,11.7097363,,named point,Canal San Bovo
+"tp:46.16843,11.70985",,46.1684332,11.7098513,,junction;named point,Canal San Bovo
+"tp:46.16849,11.70991",,46.168489,11.7099056,,junction;named point,Canal San Bovo
 "tp:46.16850,10.56505","RIF. LOBBIA ALTA ""CADUTI ADAMELLO""",46.1684996,10.5650462,3021,named point,Spiazzo
 "tp:46.16857,11.60247",LASTÈ DI CIMA D'ASTA,46.1685693,11.6024651,2366,junction;named point,Pieve Tesino
 "tp:46.16882,10.94897",QUOTA 1991,46.1688186,10.9489728,1991,junction;named point,Molveno
@@ -1149,6 +1181,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.16895,10.72094",pr. PONTE VERDE - Val di Genova,46.1689484,10.7209362,905,named point,Carisolo
 "tp:46.16909,10.95409",,46.1690885,10.9540907,,junction,Molveno
 "tp:46.16935,11.39249",MONTE CROCE,46.1693463,11.3924897,2488,named point,Valfloriana
+"tp:46.16955,11.71158",,46.1695477,11.7115757,,named point,Canal San Bovo
 "tp:46.16989,11.94953",pr. PASSO DEL COMEDON,46.1698867,11.9495323,2130,named point,
 "tp:46.17000,11.44866",QUOTA 2115,46.1699962,11.4486639,2115,junction;named point,Telve
 "tp:46.17030,11.60462",RIFUGIO CIMA D'ASTA,46.1702977,11.6046202,2474,junction;named point,Pieve Tesino
@@ -1250,11 +1283,13 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.18723,10.96744",TABELLE,46.1872269,10.9674386,1694,junction;named point,Spormaggiore
 "tp:46.18764,10.89857",VERSANTE NO DI CIMA SELLA,46.1876422,10.8985683,2721,junction;named point,Tre Ville
 "tp:46.18765,11.83028",SIROR,46.1876479,11.8302815,756,named point,Primiero San Martino di Castrozza
+"tp:46.18766,11.06935",,46.1876558,11.0693465,,named point,Fai della Paganella
 "tp:46.18786,11.90747",BIVIO STRADA PER PASSO CEREDA,46.187856,11.9074705,1567,junction;named point,Primiero San Martino di Castrozza
 "tp:46.18875,10.82751",VAL D'AGOLA - parcheggio,46.1887507,10.8275139,1309,named point,Tre Ville
 "tp:46.18944,11.53803",,46.1894418,11.5380295,,junction,Pieve Tesino
 "tp:46.18970,11.54889",MALGA VAL CION,46.1896975,11.5488879,1976,junction;named point,Pieve Tesino
 "tp:46.18976,10.96081",CAMPO DELLA SPORA,46.1897616,10.9608056,1864,junction;named point,Spormaggiore
+"tp:46.18983,11.06891",,46.1898339,11.0689084,,named point,Fai della Paganella
 "tp:46.18988,10.95119",MALGA SPORA,46.1898803,10.951186,1859,junction;named point,Spormaggiore
 "tp:46.19024,11.18639",CAPANNA MADERLINA,46.1902364,11.1863852,1001,junction;named point,Cembra Lisignago
 "tp:46.19031,11.82753",NOLÉSCA-ponte sul Torrente Cismòn,46.1903148,11.827531,766,junction;named point,Primiero San Martino di Castrozza
@@ -1341,6 +1376,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.20719,10.92166",,46.2071893,10.9216636,,junction,Ville d'Anaunia
 "tp:46.20769,11.85763",BIVIO FOSNE,46.2076863,11.8576319,1329,junction;named point,Primiero San Martino di Castrozza
 "tp:46.20791,11.34521",CAMORÈ,46.207908,11.3452081,1754,junction;named point,Sover
+"tp:46.20824,11.08843",,46.2082394,11.0884264,,named point,Mezzolombardo
 "tp:46.20913,10.71095","RIF. VAL D'ÀMOLA ""GIOVANNI SEGANTINI""",46.2091279,10.7109453,2372,junction;named point,Giustino
 "tp:46.20926,10.71094",,46.2092601,10.7109442,,junction,Giustino
 "tp:46.20932,10.71065",,46.2093187,10.7106453,,junction,Giustino
@@ -1417,11 +1453,13 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.22320,11.19911",CONFINE PROVINCIALE TN-BZ,46.223198,11.1991061,812,named point,Giovo
 "tp:46.22370,10.75364",MALGA VALLINA DI NAMBRÓNE,46.2237049,10.7536384,1666,junction;named point,Pinzolo
 "tp:46.22428,11.82820",pr. PRATI RONZI - bivio 724 PPPSM,46.2242765,11.8282023,1414,junction;named point,Primiero San Martino di Castrozza
+"tp:46.22450,11.50473",,46.2245031,11.50473,,named point,Cavalese
 "tp:46.22463,10.72580",,46.2246267,10.725802,,junction,Carisolo
 "tp:46.22475,10.93109",,46.2247515,10.9310907,,junction,Ville d'Anaunia
 "tp:46.22475,10.93129",,46.2247477,10.9312865,,junction,Ville d'Anaunia
 "tp:46.22492,11.12283",MONTE DI MEZZOCORONA,46.2249153,11.1228318,883,junction;named point,Mezzocorona
 "tp:46.22507,11.74195",CASINA FORESTALE VALSORDA,46.2250688,11.7419533,1565,junction;named point,Mezzano
+"tp:46.22569,11.51088",,46.2256904,11.510881,,named point,Cavalese
 "tp:46.22583,11.16501",NASSI DI CADINO - SS 12,46.2258304,11.1650082,211,named point,San Michele all'Adige
 "tp:46.22608,10.80117",RIFUGIO CINQUE LAGHI,46.2260756,10.8011731,2064,named point,Pinzolo
 "tp:46.22638,11.07331",AI PIANI - AL CASTAGNETO,46.2263771,11.0733113,320,named point,Mezzolombardo
@@ -1481,8 +1519,10 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.23746,11.89971",VAL CANALI,46.237457,11.8997067,1480,named point,Primiero San Martino di Castrozza
 "tp:46.23751,11.67123",FORCELLA PARADISI,46.237506,11.6712303,2074,junction;named point,Canal San Bovo
 "tp:46.23803,11.12202",BAIT DEI AISELI,46.2380344,11.1220151,1414,junction;named point,Mezzocorona
+"tp:46.23810,11.86191",,46.2381016,11.8619118,,named point,Primiero San Martino di Castrozza
 "tp:46.23812,11.79659",STRADA FORESTALE MALGA CREL,46.2381195,11.7965948,1523,junction;named point,Primiero San Martino di Castrozza
 "tp:46.23824,11.89185",VALON DELLE LEDE,46.238239,11.8918543,1615,junction;named point,Primiero San Martino di Castrozza
+"tp:46.23843,11.86049",,46.2384259,11.8604898,,named point,Primiero San Martino di Castrozza
 "tp:46.23856,11.58468",PASSO SADOLE NORD,46.23856,11.5846762,2071,junction;named point,Ziano di Fiemme
 "tp:46.23878,11.84780",QUOTA 2347,46.238778,11.8477997,2347,junction;named point,Primiero San Martino di Castrozza
 "tp:46.23919,11.81769",,46.2391889,11.8176904,,junction,Primiero San Martino di Castrozza
@@ -1555,6 +1595,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.25421,10.90713",LIVEZZA GRANDE,46.2542129,10.9071343,2159,junction;named point,Ville d'Anaunia
 "tp:46.25432,11.45461",PONTE DELLE CROSETTE,46.2543228,11.454608,1155,junction;named point,Cavalese
 "tp:46.25458,11.80037",PARGHEGGI FUNIVIA TOGNÒLA,46.2545815,11.8003665,1396,named point,Primiero San Martino di Castrozza
+"tp:46.25462,11.90836",,46.2546229,11.9083624,,named point,Primiero San Martino di Castrozza
 "tp:46.25535,11.90150",PASSO CANALI,46.2553508,11.9014988,2469,junction;named point,Primiero San Martino di Castrozza
 "tp:46.25547,10.73726",ex BAITO CALDURA,46.2554702,10.7372572,2153,named point,Ossana
 "tp:46.25552,10.92522",QUOTA 1414,46.2555241,10.9252153,1414,junction;named point,Ville d'Anaunia
@@ -1581,6 +1622,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.25952,11.78734",STRADA FORESTALE MALGA CREL,46.2595171,11.7873402,1497,junction;named point,Primiero San Martino di Castrozza
 "tp:46.25994,11.13411",CIMA ROCCAPIANA,46.2599357,11.1341144,1872,junction;named point,Roveré della Luna
 "tp:46.26018,11.54970",CAVELÓNTE - EX COLONIA,46.2601803,11.5497028,1300,named point,Panchià
+"tp:46.26025,11.91618",,46.2602522,11.9161788,,named point,
 "tp:46.26044,11.59886",MALGA SÀDOLE - BAITA MONTE CAURIÒL,46.2604369,11.5988559,1593,junction;named point,Ziano di Fiemme
 "tp:46.26046,11.62494",,46.2604598,11.6249422,,junction,Ziano di Fiemme
 "tp:46.26071,10.60814",SS 42 DEL TONALE - km 150,46.2607115,10.6081427,1807,named point,Vermiglio
@@ -1594,7 +1636,9 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.26271,10.64398",,46.262706,10.6439846,,junction,Vermiglio
 "tp:46.26274,11.33972",CAPRIANA,46.262743,11.3397191,1003,junction;named point,Capriana
 "tp:46.26277,10.98351",PRA DEI GOSI,46.2627677,10.9835064,1549,junction;named point,Denno
+"tp:46.26289,11.35221",,46.2628941,11.3522147,,named point,Valfloriana
 "tp:46.26292,10.64445",ex FORTE POZZI ALTI,46.2629203,10.6444491,1881,junction;named point,Vermiglio
+"tp:46.26347,11.35321",,46.263466,11.353213,,named point,Valfloriana
 "tp:46.26348,11.63038",,46.263479,11.6303847,,junction,Predazzo
 "tp:46.26381,11.33811",,46.263809,11.3381063,,junction,Capriana
 "tp:46.26397,10.94772",LAGO DI TÓVEL - Centro Visitatori,46.2639653,10.9477194,1189,junction;named point,Ville d'Anaunia
@@ -1659,12 +1703,14 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.27660,10.65989",STAVÈL,46.2765952,10.6598946,1239,named point,Vermiglio
 "tp:46.27757,10.58859",ROCK GLACIER,46.2775708,10.5885939,2156,junction;named point,Vermiglio
 "tp:46.27896,10.89576","BIVACCO ""CLAUDIO COSTANZI""",46.2789603,10.8957553,2362,junction;named point,Dimaro Folgarida
+"tp:46.27898,11.82466",,46.2789757,11.8246631,,named point,Primiero San Martino di Castrozza
 "tp:46.28047,10.87374",pr. MALGA SCALE - ruderi,46.2804687,10.8737396,1558,junction;named point,Dimaro Folgarida
 "tp:46.28087,11.64941",MALGA VALMAGGIÓRE,46.28087,11.6494117,1610,junction;named point,Predazzo
 "tp:46.28104,11.13722",VALICO PRA D'ARZA,46.2810448,11.1372211,1566,junction;named point,Ton
 "tp:46.28118,11.76659",LAGHI DI COLBRICON,46.2811783,11.7665907,1926,junction;named point,Primiero San Martino di Castrozza
 "tp:46.28240,11.67056",LAGO DI CÉCE,46.2823997,11.6705578,1879,junction;named point,Predazzo
 "tp:46.28244,10.90442",VERSANTE E DI CIMA NANA,46.2824446,10.9044173,2494,junction;named point,Cles
+"tp:46.28260,11.82735",,46.2825967,11.8273461,,named point,Primiero San Martino di Castrozza
 "tp:46.28583,10.60157",CITTÀ MORTA,46.2858253,10.601565,2477,junction;named point,Pellizzano
 "tp:46.28661,10.80924",VAL LORÉS,46.2866076,10.8092406,1857,junction;named point,Mezzana
 "tp:46.28700,11.56120",ZIANO - frazione Zanon,46.2869994,11.5612,952,named point,Ziano di Fiemme
@@ -1686,8 +1732,11 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.29096,10.88028",QUOTA 1287,46.2909634,10.8802821,1287,junction;named point,Dimaro Folgarida
 "tp:46.29206,10.59684",QUOTA 2529,46.292059,10.596843,2529,junction;named point,Pellizzano
 "tp:46.29218,10.60640",VAL STRINO,46.2921775,10.6063958,2202,junction;named point,Pellizzano
+"tp:46.29249,11.55876",,46.2924944,11.5587639,,named point,Ziano di Fiemme
 "tp:46.29261,10.76618",LAGO DI FAZZÓN,46.2926124,10.7661763,1306,named point,Pellizzano
+"tp:46.29264,11.55950",,46.2926444,11.559499,,named point,Ziano di Fiemme
 "tp:46.29293,11.61726",QUOTA 1319 STRADA FORESTALE DELLA VALMAGGIÓRE,46.2929341,11.6172646,1323,named point,Predazzo
+"tp:46.29302,10.57087",,46.2930166,10.5708673,,junction;named point,Vermiglio
 "tp:46.29315,10.61031",QUOTA 2104,46.2931493,10.6103083,2104,junction;named point,Pellizzano
 "tp:46.29405,10.91994",PASSO DELLA NANA,46.2940515,10.9199414,2206,junction;named point,Cles
 "tp:46.29421,10.91999",,46.2942104,10.9199911,,junction,Cles
@@ -1712,6 +1761,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.30329,11.53939",VAL DE CORNON,46.3032868,11.539392,1309,junction;named point,Tesero
 "tp:46.30348,11.52786",BUSE DELLE DOLAE,46.3034836,11.5278592,1803,junction;named point,Tesero
 "tp:46.30523,11.17740",VERSANTE SUD CORNO DEL CERVO,46.3052319,11.1774032,1649,junction;named point,Predaia
+"tp:46.30644,10.57534",,46.3064442,10.5753447,,junction;named point,Peio
 "tp:46.30647,11.62948",TÓF STRÉNT,46.3064676,11.6294845,1419,junction;named point,Predazzo
 "tp:46.30660,11.62938",,46.3065973,11.6293793,,junction,Predazzo
 "tp:46.30702,11.82367",QUOTA 2029,46.3070217,11.8236729,2025,junction;named point,Primiero San Martino di Castrozza
@@ -1728,6 +1778,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.30954,11.81922",CAMPIGOL DELLA VEZZANA,46.3095439,11.8192182,1886,junction;named point,Primiero San Martino di Castrozza
 "tp:46.30958,11.81927",,46.3095778,11.8192684,,junction,Primiero San Martino di Castrozza
 "tp:46.30963,11.74830",FORESTERIA DI PANEVEGGIO,46.3096331,11.7483001,1543,named point,Predazzo
+"tp:46.30964,11.83127",,46.3096365,11.8312662,,named point,Primiero San Martino di Castrozza
 "tp:46.30972,10.94642",QUOTA 2082,46.3097202,10.9464154,2082,junction;named point,Ville d'Anaunia
 "tp:46.30973,11.44727",POZAL,46.3097313,11.4472671,1312,named point,Ville di Fiemme
 "tp:46.30978,11.48594",MONTE CUCAL,46.3097826,11.485938,1699,named point,Ville di Fiemme
@@ -1735,6 +1786,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.31015,11.02275",TERRES,46.3101509,11.0227451,579,named point,Contà
 "tp:46.31026,11.59543",PONTE DELLE COSTE - Predazzo,46.310256,11.5954263,1005,named point,Predazzo
 "tp:46.31063,11.83706",,46.3106257,11.8370644,,junction,
+"tp:46.31072,11.82979",,46.3107152,11.8297927,,named point,Primiero San Martino di Castrozza
 "tp:46.31132,11.83780",,46.3113181,11.8378021,,junction,
 "tp:46.31137,11.83795","RIFUGIO MULÀZ ""GIUSEPPE VOLPI""",46.3113656,11.8379452,2570,junction;named point,
 "tp:46.31147,11.18036",QUOTA 1625,46.3114741,11.1803552,1625,junction;named point,Predaia
@@ -1839,7 +1891,9 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.34678,11.75832",FORCELLA LASTÉ DI BOCCHE - BOCE,46.3467752,11.7583245,2559,junction;named point,Primiero San Martino di Castrozza
 "tp:46.34743,10.88297",pr. MAS DE MÈZ,46.3474321,10.8829652,1356,named point,Malé
 "tp:46.34744,11.45368",PASSO OCLINI,46.3474424,11.4536837,1996,named point,
+"tp:46.34745,10.64301",,46.3474516,10.6430147,,named point,Peio
 "tp:46.34756,11.73374",SFORCELA DE LUJIA - o del Caserin,46.3475582,11.7337424,2363,junction;named point,Moena
+"tp:46.34762,10.64360",,46.3476188,10.6436001,,junction;named point,Peio
 "tp:46.34773,10.61743",pr. PONTE SUL RIO DI VEGAIA,46.3477316,10.617431,1968,junction;named point,Peio
 "tp:46.34777,10.92261",BAITA REGAZZINI,46.3477719,10.9226103,764,junction;named point,Malé
 "tp:46.34797,10.61710",,46.3479743,10.6171007,,junction,Peio
@@ -1869,6 +1923,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.35245,11.48616",pr. MALGA VARENA - parcheggio,46.3524454,11.4861621,1827,named point,Ville di Fiemme
 "tp:46.35248,10.88270",,46.3524779,10.882701,,junction,Malé
 "tp:46.35308,11.74581",SFORCELA DI BOCCHE - BOCE,46.3530795,11.7458101,2540,junction;named point,Moena
+"tp:46.35355,11.74395",,46.353551,11.7439489,,junction;named point,Moena
 "tp:46.35373,10.68841",COGOLO,46.3537286,10.6884087,1162,named point,Peio
 "tp:46.35414,10.80088",ALTA VAL DEL PORÉ,46.3541428,10.8008752,2411,junction;named point,Mezzana
 "tp:46.35422,11.75271",CIMA DI BOCCHE - BOCE,46.3542156,11.7527077,2744,junction;named point,Moena
@@ -1896,10 +1951,12 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.36181,10.63846",QUOTA 2036,46.3618077,10.638459,2036,junction;named point,Pellizzano
 "tp:46.36330,10.92079",ARNAGO - chiesa di San Romedio,46.3632961,10.920791,842,named point,Malé
 "tp:46.36348,10.67412",PEIO,46.3634755,10.6741175,1565,named point,Peio
+"tp:46.36409,11.19691",,46.3640869,11.1969149,,named point,
 "tp:46.36447,11.11057",DOSS CANESTRINI - Val Verdès,46.3644687,11.1105686,764,junction;named point,Predaia
 "tp:46.36471,11.07269",SANZENO,46.3647076,11.0726859,645,named point,Sanzeno
 "tp:46.36476,10.84300",pr. MALGA SALÉCI BASSA,46.3647633,10.8430039,1738,junction;named point,Rabbi
 "tp:46.36506,11.63338",PENÌA - Via l'Ega,46.3650606,11.6333787,1461,junction;named point,Moena
+"tp:46.36508,11.19383",,46.365082,11.1938255,,named point,Amblar-Don
 "tp:46.36509,10.64912",COVEL - Rio Vioz,46.3650922,10.6491238,1828,junction;named point,Peio
 "tp:46.36605,11.69484","I RONC - Ronchi - km 3,8 SS 346",46.366051,11.6948361,1422,named point,Moena
 "tp:46.36658,11.18940",QUOTA 1973,46.3665831,11.1893958,1973,junction;named point,Amblar-Don
@@ -2055,6 +2112,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.41679,11.71606",PÈNT DEI SERAI,46.4167892,11.7160552,1499,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.41717,11.69788",pr. CIASTEL DE SOT,46.4171673,11.6978845,1778,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.41727,10.77638",PARCHEGGIO FONTANIN AL CÒLER,46.4172677,10.7763788,1366,named point,Rabbi
+"tp:46.41756,11.62266",,46.4175634,11.6226598,,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.41771,11.77927",PRÉ DE CIAMP,46.4177063,11.7792749,1958,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.41773,11.20608",,46.4177299,11.2060815,,junction,Ruffré-Mendola
 "tp:46.41844,10.69418","CRESTA ""LE LAME""",46.4184383,10.6941755,2425,junction;named point,Peio
@@ -2067,13 +2125,19 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.42030,11.76738",CIAMPIÉ - MICELIN,46.4203008,11.7673793,1861,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42034,11.67333",VIGO DE FASSA/VICH,46.4203407,11.6733299,1394,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42054,11.68153",SAN GIOVANNI DI FASSA - SEN JAN,46.4205434,11.6815296,1323,named point,San Giovanni di Fassa - Sèn Jan
+"tp:46.42064,11.62272",,46.4206446,11.6227152,,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42066,11.70417",VAL DE SEN NICOLÒ - Pènt de Garnetè,46.4206635,11.7041727,1407,named point,San Giovanni di Fassa - Sèn Jan
+"tp:46.42151,11.62385",,46.421507,11.62385,,named point,San Giovanni di Fassa - Sèn Jan
+"tp:46.42158,11.62412",,46.4215844,11.6241183,,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42215,11.67125",VIGO DE FASSA/VICH strada de Sènt'Uliana,46.4221506,11.6712458,1431,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42231,11.79185",,46.4223112,11.7918518,,junction,San Giovanni di Fassa - Sèn Jan
 "tp:46.42255,11.15759","RONZONE - piscina, campo sportivo",46.4225531,11.1575893,1166,named point,Ronzone
 "tp:46.42260,10.68104",PIAN VENEZIA,46.4226002,10.6810395,2275,junction;named point,Peio
 "tp:46.42271,11.79132",PAS DE SEN NICOLÒ,46.4227107,11.7913197,2340,junction;named point,San Giovanni di Fassa - Sèn Jan
+"tp:46.42297,11.62205",,46.4229736,11.6220469,,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42329,11.17713",CENTRO SCI FONDO REGOLE,46.4232883,11.1771277,1275,named point,Sarnonico
+"tp:46.42334,11.62102",,46.4233386,11.6210226,,named point,San Giovanni di Fassa - Sèn Jan
+"tp:46.42432,11.73055",,46.4243157,11.7305526,,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42438,10.90395",MALGA PREGHÉNA DI SOTTO,46.4243793,10.9039454,1920,junction;named point,Bresimo
 "tp:46.42452,10.90314",,46.4245189,10.9031434,,junction,Bresimo
 "tp:46.42465,11.74553",SAUCH - Val de Sen Nicolò,46.4246466,11.7455297,1721,junction;named point,San Giovanni di Fassa - Sèn Jan
@@ -2088,6 +2152,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.42697,11.17830",,46.4269709,11.1783007,,junction,Sarnonico
 "tp:46.42748,11.68292",POZZA DI FASSA/POZA,46.4274796,11.6829167,1305,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42782,11.78363",BASE SE SAS BIANCH,46.4278191,11.7836255,2377,junction;named point,San Giovanni di Fassa - Sèn Jan
+"tp:46.42786,11.73185",,46.4278551,11.7318492,,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42821,11.62400",PAEL,46.4282115,11.6239981,2333,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42833,11.69722",MEIDA - parcheggio telecabina Bufaure,46.4283303,11.6972191,1340,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.42851,11.67049",PRA SALORN,46.4285075,11.6704878,1682,junction;named point,San Giovanni di Fassa - Sèn Jan
@@ -2116,6 +2181,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.43619,10.95606",BAIT DEI VACIARI - ruderi,46.4361924,10.9560567,2292,junction;named point,Bresimo
 "tp:46.43626,11.14756",MALÓSCO,46.4362581,11.1475571,1089,named point,Borgo d'Anaunia
 "tp:46.43647,10.82498",pr. RIFUGIO STELLA ALPINA AL LAGO CORVO,46.4364659,10.8249798,2373,junction;named point,Rabbi
+"tp:46.43668,11.85230",,46.4366842,11.8523007,,named point,Canazei
 "tp:46.43674,11.76191",,46.4367391,11.7619063,,junction,Canazei
 "tp:46.43683,10.66602",,46.436827,10.6660158,,junction,Peio
 "tp:46.43685,10.66587","RIFUGIO CEVEDALE ""GUIDO LARCHER""",46.4368524,10.6658654,2607,junction;named point,Peio
@@ -2124,12 +2190,14 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.43705,11.75932",,46.4370478,11.7593172,,junction,San Giovanni di Fassa - Sèn Jan
 "tp:46.43716,11.75940",SELA BRUNECH,46.4371643,11.7593963,2420,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.43724,11.69153",PERA DE SOT,46.4372405,11.6915327,1316,named point,San Giovanni di Fassa - Sèn Jan
+"tp:46.43736,11.85164",,46.4373595,11.8516437,,named point,Canazei
 "tp:46.43740,11.69165",PERA - Pènt de Piciocaa,46.4373995,11.6916492,1320,named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.43769,10.76617",DOS DE LA CROS,46.4376896,10.7661682,1800,junction;named point,Rabbi
 "tp:46.43866,11.71777",PÈNT DE CHIUSEL,46.4386582,11.7177709,1857,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.43889,11.68397",PRA REPE,46.4388918,11.6839718,1563,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.43934,10.96592",,46.4393375,10.9659214,,junction,Rumo
 "tp:46.43946,11.21659",MONTE PENEGAL,46.4394638,11.2165947,1725,junction;named point,Sarnonico
+"tp:46.43961,11.88307",,46.4396136,11.8830718,,named point,
 "tp:46.43963,11.03175",CORTE INFERIORE - frazione di Rumo,46.4396287,11.0317451,1026,named point,Rumo
 "tp:46.43976,11.13465",FONDO,46.4397584,11.1346525,987,named point,Borgo d'Anaunia
 "tp:46.43984,11.61934",PAS DA LE CORONELE,46.4398384,11.6193393,2636,named point,San Giovanni di Fassa - Sèn Jan
@@ -2144,8 +2212,10 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.44265,10.98793",MALGA STABLÈI,46.4426469,10.9879294,1768,junction;named point,Rumo
 "tp:46.44297,11.79610",VAL DE CONTRIN,46.4429722,11.7961004,1771,junction;named point,Canazei
 "tp:46.44327,10.71134",PASSERELLA SUL RIO CÀRESER,46.4432738,10.7113376,2865,junction;named point,Rabbi
+"tp:46.44382,11.78079",,46.4438183,11.7807943,,named point,Canazei
 "tp:46.44386,11.14129",FONDO - Lago Smeraldo,46.4438585,11.1412854,1012,junction;named point,Borgo d'Anaunia
 "tp:46.44448,11.62247",,46.4444783,11.6224743,,junction,San Giovanni di Fassa - Sèn Jan
+"tp:46.44502,11.88973",,46.4450186,11.889729,,named point,Canazei
 "tp:46.44523,10.89281",PASSO DI VAL CLAPA - bivio 16-AVS,46.4452339,10.8928149,2293,named point,
 "tp:46.44525,11.64042",L COULER,46.4452544,11.6404175,1955,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.44542,11.77176",CIAMPAC - funivia,46.445422,11.7717554,2140,junction;named point,Canazei
@@ -2161,7 +2231,10 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.45126,11.00696",BAGNI DI MOCENIGO - Rumo,46.4512642,11.0069556,1055,junction;named point,Rumo
 "tp:46.45155,11.85956",SFORCELA COL DE BOUSC,46.4515506,11.8595555,2434,junction;named point,Canazei
 "tp:46.45224,10.99486",FONTANE - ponte sul Torrente Lavazzè,46.4522401,10.9948572,1103,junction;named point,Rumo
+"tp:46.45301,11.76377",,46.4530072,11.7637735,,named point,Mazzin
 "tp:46.45329,11.16606",EL RAM,46.4532909,11.1660649,1097,junction;named point,Borgo d'Anaunia
+"tp:46.45356,11.76407",,46.4535561,11.7640697,,named point,Mazzin
+"tp:46.45387,11.76432",,46.4538669,11.764324,,junction;named point,Canazei
 "tp:46.45409,11.84896",COL DAI BARANCHIE,46.454091,11.8489574,2214,junction;named point,Canazei
 "tp:46.45421,11.10820",SALOBBI,46.4542088,11.1082004,997,named point,Novella
 "tp:46.45425,11.13054",DOVENA,46.4542483,11.1305355,1022,junction;named point,Borgo d'Anaunia
@@ -2170,6 +2243,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.45530,11.78865",OUTES DE CONTRIN,46.4553043,11.7886464,1524,junction;named point,Canazei
 "tp:46.45537,11.14399",CRONACIA,46.4553676,11.1439928,1079,junction;named point,Borgo d'Anaunia
 "tp:46.45575,10.96163",,46.4557453,10.9616285,,junction,Rumo
+"tp:46.45626,11.76221",,46.4562598,11.7622066,,named point,Mazzin
 "tp:46.45631,10.96251",,46.4563133,10.9625094,,junction,Rumo
 "tp:46.45631,11.61872",PASSO SANTNER,46.456312,11.6187225,2734,named point,
 "tp:46.45635,11.79241",PIAN DE LA STELES,46.4563488,11.7924076,1493,junction;named point,Canazei
@@ -2221,6 +2295,7 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.47245,10.72903",PASSO SAÈNT,46.472447,10.7290299,2965,named point,Rabbi
 "tp:46.47256,11.86847",PORTA VESCOVO,46.472556,11.8684732,2493,junction;named point,Canazei
 "tp:46.47283,11.13134",VALLE DEL NOVELLA,46.4728325,11.1313352,1008,junction;named point,Borgo d'Anaunia
+"tp:46.47294,11.87367",,46.4729409,11.873668,,named point,Canazei
 "tp:46.47405,11.64825",QUOTA 2620,46.4740462,11.648249,2620,junction;named point,Mazzin
 "tp:46.47410,11.63915",PASSO PRINCIPE-Rifugio,46.4741032,11.6391532,2600,junction;named point,San Giovanni di Fassa - Sèn Jan
 "tp:46.47442,11.14192",MAS DAL TOPA,46.4744233,11.1419206,1144,junction;named point,Borgo d'Anaunia
@@ -2250,6 +2325,8 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.49364,11.75661",PEDONEL AUT,46.4936404,11.7566082,2226,junction;named point,Campitello di Fassa
 "tp:46.49397,11.68500",ZOPEI,46.4939661,11.6849991,1892,junction;named point,Campitello di Fassa
 "tp:46.49506,11.16255",LAGO DI TRET - o di Santa Maria,46.4950579,11.1625452,1605,junction;named point,
+"tp:46.49525,11.74831",,46.495248,11.7483099,,named point,Campitello di Fassa
+"tp:46.49528,11.75050",,46.4952754,11.7504994,,named point,Campitello di Fassa
 "tp:46.49653,11.17291",QUOTA 1668,46.4965325,11.172915,1664,junction;named point,Borgo d'Anaunia
 "tp:46.49664,11.75123",RIFUGIO DES ALPES,46.4966407,11.7512254,2395,junction;named point,Campitello di Fassa
 "tp:46.49716,11.63317",RIFUGIO ALPE DI TIRES,46.4971627,11.6331711,2442,named point,
@@ -2272,14 +2349,19 @@ placeId,name,latitude,longitude,elevation,kind,locatedIn
 "tp:46.50868,11.80194",PIAN DE SIELA,46.5086815,11.8019425,2284,junction;named point,Canazei
 "tp:46.51000,11.05190",PRA DEL SIGNOR,46.510005,11.051901,1783,junction;named point,Borgo d'Anaunia
 "tp:46.51215,11.04920",PRATI pr. PASSO CASTRIN - b.24-AVS,46.5121548,11.0492005,1783,junction;named point,Borgo d'Anaunia
+"tp:46.51303,11.72100",,46.513029,11.7209956,,named point,
+"tp:46.51310,11.71639",,46.5130978,11.7163883,,named point,Campitello di Fassa
 "tp:46.51353,11.82421",,46.5135311,11.8242077,,junction,Canazei
 "tp:46.51439,11.82364",,46.5143875,11.8236383,,junction,Canazei
 "tp:46.51452,11.82363",RIFUGIO BOÈ,46.5145162,11.8236286,2869,junction;named point,Canazei
-"tp:46.51493,11.79088",PIZ SELVA,46.514931,11.7908787,2940,named point,Canazei
+"tp:46.51466,11.78840",,46.5146642,11.7884041,,named point,
+"tp:46.51493,11.79088",PIZ SELVA,46.514931,11.7908787,2940,junction;named point,Canazei
 "tp:46.51700,11.82420",VERSANTE S DE L'ANTERSAS,46.5169967,11.8241993,2854,junction;named point,Canazei
 "tp:46.52101,11.82263",,46.5210128,11.8226318,,junction,Canazei
 "tp:46.52150,11.82175",SFORCELA DE L'ANTERSAS,46.5214956,11.8217531,2838,junction;named point,Canazei
 "tp:46.52281,11.08508",DORSALE S DEL MONTE LUCO - b.10A-AVS,46.5228055,11.0850844,2142,junction;named point,Borgo d'Anaunia
 "tp:46.52398,11.81923",QUOTA 2872,46.5239757,11.8192335,2878,junction;named point,Canazei
 "tp:46.52746,11.81946",CRESTA DEL SAS DE MESDÌ,46.5274645,11.8194644,2955,named point,Canazei
+"tp:46.52909,11.81194",,46.529093,11.8119449,,named point,Canazei
+"tp:46.52929,11.81203",,46.5292944,11.8120347,,named point,Canazei
 "tp:46.52993,11.11213",DORSALE S DEL MONTE LUCO - b.10A-AVS,46.5299321,11.1121347,2142,named point,

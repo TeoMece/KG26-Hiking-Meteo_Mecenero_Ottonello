@@ -12,6 +12,9 @@ The weather code alone comes from the Historical Forecast API (raw/openmeteo_wea
 the Weather Points near a via ferrata: the archive (reanalysis) never returns thunderstorm codes (95-99),
 which CQ8 needs (decision of 02/12). It runs after the archive download and takes less than a day.
 
+Car Journeys (CQ9) come from the public OSRM server: driving time and distance from every municipality to
+the parkings near a via ferrata (raw/osrm_car_journeys.json, about 60 requests, a few minutes).
+
 Run:  python3 download_data.py        (Python >= 3.9, standard library only)
       python3 download_data.py --summary   (only print what is in raw/)
 """
@@ -39,6 +42,10 @@ T = '[out:json][timeout:300];area["ref:ISTAT"="022"]["admin_level"="6"]->.t;'  #
 OVERPASS = {
     # "out center" keeps the relation members, needed to know which trails a route is made of
     "osm_hiking_routes.json": T + 'rel(area.t)["route"="hiking"];out center;',
+    # the shape of the routes (network rwn/nwn/iwn) and of their stages (child relations): geometry, start,
+    # end of a Route; a separate file, because with the geometry of all the 1658 relations it would be huge
+    "osm_route_geometry.json": T + 'rel(area.t)["route"="hiking"]["network"~"^(rwn|nwn|iwn)$"]->.r;'
+                                   '(.r;rel(r.r););out geom;',
     "osm_restaurants_huts.json": T + '(nwr(area.t)["amenity"="restaurant"];'
                                      'nwr(area.t)["tourism"~"^(alpine_hut|wilderness_hut)$"];'
                                      'nwr(area.t)["amenity"="shelter"]["shelter_type"="basic_hut"];);out tags center;',
@@ -49,7 +56,10 @@ OVERPASS = {
                                  'node(area.t)["mountain_pass"="yes"];);out;',
     "osm_via_ferrata.json": T + '(way(area.t)["highway"="via_ferrata"];'
                                 'rel(area.t)["route"~"^(ferrata|via_ferrata)$"];);out geom;',
-    "osm_lakes_viewpoints.json": T + '(nwr(area.t)["natural"="water"]["water"="lake"];'
+    # water bodies tagged lake or reservoir, and those with no water=* tag (854 on 02/12, among them many
+    # named lakes, but also fountains and basins): Phase 2 decides which are lakes
+    "osm_lakes_viewpoints.json": T + '(nwr(area.t)["natural"="water"]["water"~"^(lake|reservoir)$"];'
+                                     'nwr(area.t)["natural"="water"][!"water"];'
                                      'nwr(area.t)["tourism"="viewpoint"];);out tags center;',
     "osm_parking.json": T + 'nwr(area.t)["amenity"="parking"];out tags center;',
     "osm_transport.json": T + '(nwr(area.t)["railway"~"^(station|halt)$"];'
@@ -317,6 +327,78 @@ def open_meteo(name, url, variables, batch=20, pause=400, only=None):
     partial.unlink(missing_ok=True)
 
 
+OSRM = "https://router.project-osrm.org/table/v1/driving/"  # public demo server: one request per second at most
+CAR_JOURNEYS = "osrm_car_journeys.json"
+CAR_RADIUS_M = 1000  # parkings within this distance of a via ferrata; Phase 4 keeps those near its start
+
+
+def municipality_centres():
+    """Name, osmId and position of the 166 municipalities: the admin_centre node, else the label node,
+    else the middle of the bounding box."""
+    out = []
+    for e in json.loads((RAW / "osm_municipality_boundaries.json").read_bytes())["elements"]:
+        nodes = {m.get("role"): m for m in e["members"] if m["type"] == "node" and "lat" in m}
+        c, b = nodes.get("admin_centre") or nodes.get("label"), e["bounds"]
+        lat, lon = (c["lat"], c["lon"]) if c else ((b["minlat"] + b["maxlat"]) / 2, (b["minlon"] + b["maxlon"]) / 2)
+        out.append({"name": e["tags"]["name"], "osmId": f"relation/{e['id']}", "lat": lat, "lon": lon})
+    return out
+
+
+def parkings_near_via_ferratas(radius=CAR_RADIUS_M):
+    """The OSM parkings within `radius` metres of a via ferrata vertex (OSM + SAT EEA)."""
+    kx, ky = 111320 * math.cos(math.radians(46.0)), 111320
+    grid = {}
+    for lon, lat in via_ferrata_vertices():
+        grid.setdefault((int(lon * kx // radius), int(lat * ky // radius)), []).append((lon * kx, lat * ky))
+    keep = []
+    for e in json.loads((RAW / "osm_parking.json").read_bytes())["elements"]:
+        lat, lon = (e["lat"], e["lon"]) if "lat" in e else (e["center"]["lat"], e["center"]["lon"])
+        x, y = lon * kx, lat * ky
+        cx, cy = int(x // radius), int(y // radius)
+        if any(math.hypot(x - a, y - b) <= radius for dx in (-1, 0, 1) for dy in (-1, 0, 1)
+               for a, b in grid.get((cx + dx, cy + dy), ())):
+            keep.append({"osmId": f"{e['type']}/{e['id']}", "lat": lat, "lon": lon})
+    return keep
+
+
+def car_journeys(name, sources=20, destinations=180):
+    """Car Journeys for CQ9 ("which via ferratas can I reach in less than X minutes by car from municipality
+    Y?"): driving time (s) and distance (m) from the centre of every municipality to every parking within
+    CAR_RADIUS_M of a via ferrata, from the OSRM demo server (OpenStreetMap roads). The matrix is asked in
+    blocks of `sources` x `destinations`, one request per second as the server's usage policy asks."""
+    origins, dests = municipality_centres(), parkings_near_via_ferratas()
+    print(f"  {len(origins)} municipalities x {len(dests)} parkings within {CAR_RADIUS_M} m of a via ferrata")
+    durations = [[None] * len(dests) for _ in origins]
+    distances = [[None] * len(dests) for _ in origins]
+    for i in range(0, len(origins), sources):
+        for j in range(0, len(dests), destinations):
+            src, dst = origins[i:i + sources], dests[j:j + destinations]
+            url = (OSRM + ";".join(f"{p['lon']:.6f},{p['lat']:.6f}" for p in src + dst)
+                   + "?sources=" + ";".join(map(str, range(len(src))))
+                   + "&destinations=" + ";".join(map(str, range(len(src), len(src) + len(dst))))
+                   + "&annotations=duration,distance")
+            for attempt in range(3):
+                try:
+                    r = json.loads(get(url, timeout=120))
+                    break
+                except OSError as err:
+                    print(f"  OSRM failed ({err}), retrying in 30 s")
+                    time.sleep(30)
+            else:
+                return print(f"  SKIPPED {name}: run the script again later")
+            assert r["code"] == "Ok", r.get("message")
+            for a, (drow, lrow) in enumerate(zip(r["durations"], r["distances"])):
+                durations[i + a][j:j + len(dst)] = drow
+                distances[i + a][j:j + len(dst)] = lrow
+            # how far OSRM had to move each point to reach a road open to cars (metres)
+            for p, w in zip(src + dst, r["sources"] + r["destinations"]):
+                p["snapDistance"] = w["distance"]
+            time.sleep(1)
+    save(name, json.dumps({"source": OSRM + " (profile driving, OpenStreetMap roads)", "radius_m": CAR_RADIUS_M,
+                           "units": {"durations": "s", "distances": "m", "snapDistance": "m"}, "origins": origins,
+                           "destinations": dests, "durations": durations, "distances": distances}).encode())
+
+
 def summary():
     """Count what is in raw/ (used for the numbers in information_gathering.md)."""
     for p in sorted(RAW.iterdir()):
@@ -328,6 +410,10 @@ def summary():
         elif p.name.startswith("openmeteo_"):
             d = json.loads(p.read_bytes())
             n = f"{len(d)} locations x {len(d[0]['daily']['time'])} days" if d else "empty"
+        elif p.name == CAR_JOURNEYS:
+            d = json.loads(p.read_bytes())
+            empty = sum(v is None for row in d["durations"] for v in row)
+            n = f"{len(d['origins'])} municipalities x {len(d['destinations'])} parkings, {empty} without a route"
         elif p.name == WEATHER_POINTS:
             d = json.loads(p.read_bytes())
             n = ", ".join(f"{sum(1 for x in d if x['kind'] == k)} {k}s" for k in ("model point", "snow field"))
@@ -353,6 +439,9 @@ def main():
     for name, query in OVERPASS.items():
         if todo(name):
             overpass(name, query)
+    needs = ["osm_municipality_boundaries.json", "osm_parking.json", "osm_via_ferrata.json", "sat_sentieri.kml.zip"]
+    if all((RAW / n).exists() for n in needs) and todo(CAR_JOURNEYS):
+        car_journeys(CAR_JOURNEYS)
     if todo(WEATHER_POINTS):  # needs the municipality boundaries and the snow fields
         weather_points(WEATHER_POINTS)
     if todo(OPEN_METEO[0]):  # it takes about three days, resumed at every run
@@ -360,8 +449,8 @@ def main():
     if (RAW / OPEN_METEO[0]).exists() and todo(WEATHER_CODES[0]):  # after the archive: same daily limit
         open_meteo(*WEATHER_CODES, only=near_via_ferratas)
     summary()
-    missing = [n for n in [*OVERPASS, *FILES, "meteotrentino_snow_history.csv", WEATHER_POINTS, OPEN_METEO[0],
-                           WEATHER_CODES[0]]
+    missing = [n for n in [*OVERPASS, *FILES, "meteotrentino_snow_history.csv", CAR_JOURNEYS, WEATHER_POINTS,
+                           OPEN_METEO[0], WEATHER_CODES[0]]
                if not (RAW / n).exists()]
     if missing:
         raise SystemExit(f"missing: {missing}")

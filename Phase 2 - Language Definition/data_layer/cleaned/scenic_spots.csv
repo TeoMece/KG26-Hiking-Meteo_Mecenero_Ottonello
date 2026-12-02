@@ -68,8 +68,7 @@ osm:node/540304142,node/540304142,,46.0735244,11.2913605,,viewpoint,Frassilongo 
 osm:node/540307090,node/540307090,,46.0749902,11.3021076,,viewpoint,Frassilongo - Garait
 osm:node/540590402,node/540590402,,45.9400643,10.69531,,viewpoint,Ledro
 osm:node/548728508,node/548728508,,46.0697946,11.2781989,,viewpoint,Vignola Falesina
-osm:node/552915580,node/552915580,,46.1766869,11.2672094,,viewpoint,Segonzano
-osm:node/552915633,node/552915633,,46.1752287,11.2702202,,viewpoint,Segonzano
+osm:node/552915633,node/552915633,,46.1753855,11.2701848,,viewpoint,Segonzano
 osm:node/552923065,node/552923065,,46.1745959,11.2693631,,viewpoint,Segonzano
 osm:node/558628542,node/558628542,,46.0730528,11.1135171,,viewpoint,Trento
 osm:node/559245410,node/559245410,Busa dei Orsi,46.0651427,11.1025212,,viewpoint,Trento
@@ -932,6 +931,7 @@ osm:node/14316313484,node/14316313484,,46.1136918,10.8834854,,viewpoint,San Lore
 osm:node/14316313486,node/14316313486,,46.1079553,10.885749,,viewpoint,San Lorenzo Dorsino
 osm:node/14318483172,node/14318483172,,45.7788354,11.1443312,,viewpoint,Vallarsa
 osm:node/14338618506,node/14338618506,,45.9943883,11.3336956,,viewpoint,Levico Terme
+osm:node/14410469895,node/14410469895,,46.1767875,11.2673371,,viewpoint,Segonzano
 osm:way/17667218,way/17667218,Lago di Caldonazzo,46.0199665,11.2477297,,lake,Pergine Valsugana
 osm:way/17669165,way/17669165,Lago di Levico,46.0177362,11.2759785,,lake,Levico Terme
 osm:way/22990975,way/22990975,Lago di Canzolino,46.0831371,11.226701,,lake,Pergine Valsugana
