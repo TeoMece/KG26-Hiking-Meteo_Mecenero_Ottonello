@@ -333,12 +333,13 @@ def clean_trails(municipality_by_key):
     write("trail_points.csv", sorted(tp, key=lambda r: r["placeId"]), ["placeId", "name", "latitude", "longitude", "elevation"])
     groups = sorted({t["isInMountainGroup"] for t in trails if t["isInMountainGroup"]})
     write("mountain_groups.csv", [{"name": g} for g in groups], ["name"])
-    return rels, {t["satCode"]: t["osmId"] for t in trails}
+    return rels, {t["satCode"]: t["osmId"] for t in trails}, {t["satCode"]: t["maxAltitude"] for t in trails}
 
 
 # ---------------------------------------------------------------- OSM routes
-def clean_routes(rels, trail_rels):
-    """trail_rels: satCode -> the OSM relations matched to that SAT trail ('relation/1;relation/2')."""
+def clean_routes(rels, trail_rels, trail_max_alt):
+    """trail_rels: satCode -> the OSM relations matched to that SAT trail ('relation/1;relation/2').
+    trail_max_alt: satCode -> maxAltitude of the SAT trail (maxAltitude of a route = the highest of its trails)."""
     log("\n== Routes (OSM route=hiking, network rwn/nwn/iwn)")
     by_id = {r["id"]: r for r in rels}
 
@@ -370,15 +371,19 @@ def clean_routes(rels, trail_rels):
         rows.append({"pathId": f"osm:relation/{r['id']}", "osmId": f"relation/{r['id']}", "name": text(t.get("name")),
                      "length": length, "totalDuration": hhmm_to_min(t.get("duration")),
                      "elevationGain": round(number(t["ascent"])) if number(t.get("ascent")) is not None else None,
+                     # no DEM (decision of 02/12): the highest maxAltitude of the SAT trails the route is made of
+                     "maxAltitude": max((trail_max_alt[c] for c in parts if trail_max_alt.get(c) is not None), default=None),
                      "composedOf": ";".join(f"sat:{code}" for code in parts)})
     log("  relations not kept as Route:", dict(dropped))
     long = [(r["name"], r["length"]) for r in rows if r["length"] and r["length"] > 300000]
     log(f"  routes with length > 300 km (OSM 'distance' of the whole long-distance path, kept): {long}")
     log(f"  with length: {sum(1 for r in rows if r['length'])}, totalDuration: {sum(1 for r in rows if r['totalDuration'])}, "
         f"elevationGain: {sum(1 for r in rows if r['elevationGain'] is not None)}, "
+        f"maxAltitude (from the trails): {sum(1 for r in rows if r['maxAltitude'] is not None)}, "
         f"composedOf (SAT trails with >= half of their OSM ways in the route): {sum(1 for r in rows if r['composedOf'])}, "
         f"{sum(len(r['composedOf'].split(';')) for r in rows if r['composedOf'])} links")
-    write("routes.csv", rows, ["pathId", "osmId", "name", "length", "totalDuration", "elevationGain", "composedOf"])
+    write("routes.csv", rows, ["pathId", "osmId", "name", "length", "totalDuration", "elevationGain", "maxAltitude",
+                               "composedOf"])
 
 
 # ---------------------------------------------------------------- via ferratas
@@ -704,8 +709,8 @@ def clean_openmeteo(path, id_field, out_name):
 
 def main():
     municipality_by_key = clean_areas()
-    rels, trail_rels = clean_trails(municipality_by_key)
-    clean_routes(rels, trail_rels)
+    rels, trail_rels, trail_max_alt = clean_trails(municipality_by_key)
+    clean_routes(rels, trail_rels, trail_max_alt)
     clean_via_ferratas()
     clean_pois()
     clean_transport()

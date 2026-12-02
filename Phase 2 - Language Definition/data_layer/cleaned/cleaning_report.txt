@@ -23,7 +23,7 @@
 == Routes (OSM route=hiking, network rwn/nwn/iwn)
   relations not kept as Route: {'trail-level relation matched to SAT': 1076, 'network=lwn, not matched to a SAT trail': 404, 'network=local, not matched to a SAT trail': 2, 'network=None, not matched to a SAT trail': 30}
   routes with length > 300 km (OSM 'distance' of the whole long-distance path, kept): [('Traumpfad München-Venedig', 550000), ('Sentiero della Pace', 520000)]
-  with length: 21, totalDuration: 1, elevationGain: 14, composedOf (SAT trails with >= half of their OSM ways in the route): 91, 224 links
+  with length: 21, totalDuration: 1, elevationGain: 14, maxAltitude (from the trails): 91, composedOf (SAT trails with >= half of their OSM ways in the route): 91, 224 links
   -> routes.csv: 146 rows
 
 == Via ferratas (SAT EEA segments as main source + OSM via ferratas not in SAT; team decision 27/11)

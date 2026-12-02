@@ -69,10 +69,10 @@ The numbers come from `cleaned/cleaning_report.txt` (run of 2 Dec 2026).
 ### Routes – `routes.csv` (146)
 **Source:** `osm_hiking_routes.json`. **Function:** `clean_routes`.
 
-Routes are the relations with `network` rwn, nwn or iwn, including the 30 without `ref`. Terms: `pathId` (`osm:relation/<id>`, key), `osmId`, `name`, `length` (OSM `distance`, km → m), `totalDuration` (OSM `duration`, minutes), `elevationGain` (OSM `ascent`, m), `composedOf` (`pathId` of the SAT trails, see below). The OSM tags `ref` and `network` are not terms and are not kept.
+Routes are the relations with `network` rwn, nwn or iwn, including the 30 without `ref`. Terms: `pathId` (`osm:relation/<id>`, key), `osmId`, `name`, `length` (OSM `distance`, km → m), `totalDuration` (OSM `duration`, minutes), `elevationGain` (OSM `ascent`, m), `maxAltitude` (the highest `maxAltitude` of the SAT trails in `composedOf`, m: no DEM, decision of 02/12), `composedOf` (`pathId` of the SAT trails, see below). The OSM tags `ref` and `network` are not terms and are not kept.
 
-- Only 21 routes have `distance`, 1 `duration`, 14 `ascent`.
-- **`composedOf`:** OSM lists the ways of a route (or the relations of its stages, whose ways are used), not the SAT trails. A SAT trail is part of a route when at least half of the ways of its OSM relation are also ways of the route. 91 routes have at least one trail (224 links). The rule is approximate: routes that leave Trentino or use paths outside the SAT catalogue are only partly covered. For example, Sentiero di San Vili (64.5 km) → O300 (64.4 km); Alta Via n. 2 (185 km) → 16 trails, 78 km in all. *To be confirmed with Matteo.*
+- Only 21 routes have `distance`, 1 `duration`, 14 `ascent`; 91 have `maxAltitude` (those with `composedOf`).
+- **`composedOf`:** OSM lists the ways of a route (or the relations of its stages, whose ways are used), not the SAT trails. A SAT trail is part of a route when at least half of the ways of its OSM relation are also ways of the route. 91 routes have at least one trail (224 links). The rule is approximate: routes that leave Trentino or use paths outside the SAT catalogue are only partly covered. For example, Sentiero di San Vili (64.5 km) → O300 (64.4 km); Alta Via n. 2 (185 km) → 16 trails, 78 km in all. Rule confirmed on 02/12: the weather CQs on routes (CQ16, CQ27, CQ28) and CQ21 (maximum altitude) are answered for these 91 routes.
 - Two long-distance paths have the length of the whole path, not of the part in Trentino: Traumpfad München-Venedig (550 km) and Sentiero della Pace (520 km).
 - **Filtered out:** 1076 relations that are SAT trails, 436 local relations that match no SAT trail (lwn 404, none 30, local 2).
 
@@ -94,7 +94,7 @@ Team decision of 27/11: the SAT EEA segments are the main source (71 named via f
 
 `satCode` is used only to build `pathId`; `minAltitude`, `durationOutbound` and `source` are not in the teleology and are removed.
 
-- **Open point:** the 72 SAT rows are the 72 EEA trails of `trails.csv` (same track, length and name). With `sat:<numero>` they get the same `pathId` as their trail. Trail and ViaFerrata are disjoint in the teleology, and `pathId` is their key, so a reasoner would find the data inconsistent. Matteo has to decide, for example a different prefix for the via ferratas.
+- **Same entity as the EEA trails (decision of 02/12):** the 72 SAT rows are the 72 EEA trails of `trails.csv` (same track, length and name) and keep the same `pathId` (`sat:<numero>`): each is one entity that is both a Trail and a Via Ferrata, as the 6 summits that are both Landform and ScenicSpot. Trail and ViaFerrata are therefore no longer disjoint in the teleontology and the teleology (Route stays disjoint from both). No change to the data: the entity has the trail columns in `trails.csv` and the via ferrata columns in `via_ferratas.csv`.
 
 - **OSM pieces:** a via ferrata is split into several OSM ways. The 11 relations keep their ways; the 129 ways outside a relation are grouped by name, or, when unnamed, by shared end points: 114 OSM via ferratas in all, every piece kept (team decision of 27/11).
 - **Same via ferrata in both:** an OSM via ferrata with a vertex within 100 m of a SAT EEA track is the same via ferrata. 69 OSM via ferratas match one of 50 SAT segments: they are not added, and their ids go into `osmId` of the SAT row. 45 are only in OSM (34 named) and are added.

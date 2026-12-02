@@ -131,12 +131,6 @@
         <DataProperty IRI="#date"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#demAscent"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#demDescent"/>
-    </Declaration>
-    <Declaration>
         <DataProperty IRI="#difficulty"/>
     </Declaration>
     <Declaration>
@@ -744,36 +738,6 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#osmAscent</IRI>
         <Literal xml:lang="en">osmAscent</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#demAscent</IRI>
-        <Literal>HMKG-17</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#demAscent</IRI>
-        <Literal xml:lang="en">the total vertical distance climbed along a trail, computed from its geometry over a digital elevation model</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#demAscent</IRI>
-        <Literal xml:lang="en">demAscent</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#demDescent</IRI>
-        <Literal>HMKG-18</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#demDescent</IRI>
-        <Literal xml:lang="en">the total vertical distance descended along a trail, computed from its geometry over a digital elevation model</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#demDescent</IRI>
-        <Literal xml:lang="en">demDescent</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>

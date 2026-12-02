@@ -122,12 +122,6 @@
         <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_date"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demAscent"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demDescent"/>
-    </Declaration>
-    <Declaration>
         <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_difficulty"/>
     </Declaration>
     <Declaration>
@@ -228,6 +222,17 @@
     </Declaration>
     <DisjointClasses>
         <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Route"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Municipality"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#Valley"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#MountainGroup"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#CarJourney"/>
+        <Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/>
+        <ObjectUnionOf><Class IRI="http://knowdive.disi.unitn.it/etype#Parking"/><Class IRI="http://knowdive.disi.unitn.it/etype#TrailPoint"/><Class IRI="http://knowdive.disi.unitn.it/etype#Landform"/><Class IRI="http://knowdive.disi.unitn.it/etype#ScenicSpot"/><Class IRI="http://knowdive.disi.unitn.it/etype#Shelter"/><Class IRI="http://knowdive.disi.unitn.it/etype#FoodPlace"/><Class IRI="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/></ObjectUnionOf>
+    </DisjointClasses>
+    <DisjointClasses>
         <Class IRI="http://knowdive.disi.unitn.it/etype#Route"/>
         <Class IRI="http://knowdive.disi.unitn.it/etype#ViaFerrata"/>
         <Class IRI="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
@@ -505,28 +510,6 @@
     </DataPropertyRange>
     <FunctionalDataProperty>
         <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_osmAscent"/>
-    </FunctionalDataProperty>
-    <DataPropertyDomain>
-        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demAscent"/>
-        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
-    </DataPropertyDomain>
-    <DataPropertyRange>
-        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demAscent"/>
-        <Datatype abbreviatedIRI="xsd:integer"/>
-    </DataPropertyRange>
-    <FunctionalDataProperty>
-        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demAscent"/>
-    </FunctionalDataProperty>
-    <DataPropertyDomain>
-        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demDescent"/>
-        <Class IRI="http://knowdive.disi.unitn.it/etype#Trail"/>
-    </DataPropertyDomain>
-    <DataPropertyRange>
-        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demDescent"/>
-        <Datatype abbreviatedIRI="xsd:integer"/>
-    </DataPropertyRange>
-    <FunctionalDataProperty>
-        <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_demDescent"/>
     </FunctionalDataProperty>
     <DataPropertyDomain>
         <DataProperty IRI="http://knowdive.disi.unitn.it/etype#has_minAltitude"/>
@@ -873,6 +856,11 @@
         <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#footway</IRI>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#Trail</IRI>
+        <Literal xml:lang="en">Modelling note: The trails graded EEA (72) are also via ferratas: the same entity is a ViaFerrata too.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
         <IRI>http://knowdive.disi.unitn.it/etype#Route</IRI>
         <Literal>UKC-45485</Literal>
@@ -931,6 +919,11 @@
         <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
         <IRI>http://knowdive.disi.unitn.it/etype#ViaFerrata</IRI>
         <IRI>http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#footway</IRI>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://knowdive.disi.unitn.it/etype#ViaFerrata</IRI>
+        <Literal xml:lang="en">Modelling note: The 72 via ferratas of the SAT catalogue are the SAT trails graded EEA: each is one entity that is both a Trail and a ViaFerrata, with the same pathId (sat:&lt;SAT code&gt;). The via ferratas found only in OSM are ViaFerrata only.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
@@ -1614,46 +1607,6 @@
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
-        <IRI>http://knowdive.disi.unitn.it/etype#has_demAscent</IRI>
-        <Literal>HMKG-17</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>http://knowdive.disi.unitn.it/etype#has_demAscent</IRI>
-        <Literal xml:lang="en">the total vertical distance climbed along a trail, computed from its geometry over a digital elevation model</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>http://knowdive.disi.unitn.it/etype#has_demAscent</IRI>
-        <Literal xml:lang="en">demAscent</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>http://knowdive.disi.unitn.it/etype#has_demAscent</IRI>
-        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
-        <IRI>http://knowdive.disi.unitn.it/etype#has_demDescent</IRI>
-        <Literal>HMKG-18</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>http://knowdive.disi.unitn.it/etype#has_demDescent</IRI>
-        <Literal xml:lang="en">the total vertical distance descended along a trail, computed from its geometry over a digital elevation model</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>http://knowdive.disi.unitn.it/etype#has_demDescent</IRI>
-        <Literal xml:lang="en">demDescent</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>http://knowdive.disi.unitn.it/etype#has_demDescent</IRI>
-        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
         <IRI>http://knowdive.disi.unitn.it/etype#has_minAltitude</IRI>
         <Literal>HMKG-19</Literal>
     </AnnotationAssertion>
@@ -1690,7 +1643,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>http://knowdive.disi.unitn.it/etype#has_maxAltitude</IRI>
-        <Literal xml:lang="en">Modelling note: Value in metres above sea level.</Literal>
+        <Literal xml:lang="en">Modelling note: Value in metres above sea level. For a route: the highest maxAltitude of the trails it is composed of (no DEM).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>

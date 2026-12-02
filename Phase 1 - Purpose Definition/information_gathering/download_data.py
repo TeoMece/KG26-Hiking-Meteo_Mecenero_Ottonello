@@ -8,18 +8,23 @@ The weather is attached to Weather Points (decision of 22/11): weather_points.js
 (a regular grid over the province + the Meteotrentino snow fields) and Open-Meteo is downloaded at
 those points. That download takes about three days on the free tier: progress is saved after every
 batch in raw/openmeteo_weather_points.json.partial, so just run the script again the next day.
+The weather code alone comes from the Historical Forecast API (raw/openmeteo_weather_codes.json), only for
+the Weather Points near a via ferrata: the archive (reanalysis) never returns thunderstorm codes (95-99),
+which CQ8 needs (decision of 02/12). It runs after the archive download and takes less than a day.
 
 Run:  python3 download_data.py        (Python >= 3.9, standard library only)
       python3 download_data.py --summary   (only print what is in raw/)
 """
 import json
 import math
+import re
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+import zipfile
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -61,9 +66,6 @@ FILES = {
     "meteotrentino_snow_fields.xml": "https://dati.meteotrentino.it/service.asmx/listaCampiNeve",
     "gtfs_extraurbano.zip": "https://www.trentinotrasporti.it/opendata/google_transit_extraurbano_tte.zip",
     "gtfs_urbano.zip": "https://www.trentinotrasporti.it/opendata/google_transit_urbano_tte.zip",
-    # Area: PAT geocatalogue "Ambiti turistici" (CC0): 20 tourism districts of the APT and of the Pro Loco
-    # consortia, built by merging cadastral municipalities. ESRI shapefile, ETRS89 / UTM 32N.
-    "pat_ambiti_turistici.zip": "https://siatservices.provincia.tn.it/idt/vector/p_TN_c740fbd5-62a0-4b3b-82c5-7a005f049378.zip",
     # Agriturismo: Open Data Trentino "Agritur attivi in Provincia di Trento" (CC BY 4.0, Servizio Agricoltura,
     # p_TN:05beb0f2-6ace-4991-838f-5fa344cfeb80). Its resource, version of 26/03/2024, was hosted on
     # trentinoagricoltura.it, which now answers 410: this is the Internet Archive copy of 15/05/2024.
@@ -79,10 +81,16 @@ WEATHER_POINTS = "weather_points.json"
 GRID_STEP_M = 2500
 ELEVATION_API = "https://api.open-meteo.com/v1/elevation"  # up to 100 coordinates per request
 # Daily observed weather (reanalysis) at every Weather Point. The forecasts were dropped on 22/11.
-# 10 variables: one more would make every request count ~10% more against the daily limit.
+# 9 variables: up to 10 a request counts once against the daily limit.
 OPEN_METEO = ("openmeteo_weather_points.json", "https://archive-api.open-meteo.com/v1/archive",
-              "precipitation_sum,rain_sum,snowfall_sum,snow_depth_max,weather_code,cloud_cover_mean,"
+              "precipitation_sum,rain_sum,snowfall_sum,snow_depth_max,cloud_cover_mean,"
               "wind_speed_10m_max,wind_gusts_10m_max,temperature_2m_max,temperature_2m_min")
+# Weather code (WMO) from the Historical Forecast API: the archive never gives thunderstorms (codes 95-99),
+# here they appear. Only CQ8 uses it (via ferratas), so only the Weather Points within VF_RADIUS_M of a
+# via ferrata (OSM via ferratas + SAT EEA segments) are downloaded.
+WEATHER_CODES = ("openmeteo_weather_codes.json", "https://historical-forecast-api.open-meteo.com/v1/forecast",
+                 "weather_code")
+VF_RADIUS_M = 2000  # > half the grid diagonal (1768 m): the nearest node of every vertex is kept
 
 
 def get(url, data=None, timeout=300):
@@ -222,7 +230,45 @@ def weather_points(name):
     save(name, json.dumps(grid + fields, ensure_ascii=False, indent=1).encode())
 
 
-def open_meteo(name, url, variables, batch=20, pause=400):
+def via_ferrata_vertices():
+    """(lon, lat) of every vertex of the via ferratas: OSM ways and relations ("out geom") and the SAT
+    segments graded EEA."""
+    pts = []
+    for e in json.loads((RAW / "osm_via_ferrata.json").read_bytes())["elements"]:
+        for g in e.get("geometry") or []:
+            pts.append((g["lon"], g["lat"]))
+        for m in e.get("members") or []:
+            for g in m.get("geometry") or []:
+                pts.append((g["lon"], g["lat"]))
+    with zipfile.ZipFile(RAW / "sat_sentieri.kml.zip") as z:
+        kml = z.read(z.namelist()[0]).decode("utf-8", "ignore")
+    for pm in kml.split("<Placemark")[1:]:
+        grade = re.search(r'name="difficolta">([^<]*)<', pm)
+        if grade and grade.group(1).startswith("EEA"):
+            for coords in re.findall(r"<coordinates>([^<]*)</coordinates>", pm):
+                for xyz in coords.split():
+                    lon, lat = xyz.split(",")[:2]
+                    pts.append((float(lon), float(lat)))
+    return pts
+
+
+def near_via_ferratas(points, radius=VF_RADIUS_M):
+    """The Weather Points within `radius` metres of a via ferrata vertex (the grid step is 2.5 km, so this
+    radius > 1768 m always keeps the node nearest to the start and to the highest point of every via ferrata)."""
+    vertices = via_ferrata_vertices()
+    keep = []
+    for p in points:
+        cy = math.cos(math.radians(p["latitude"])) * 111320
+        for lon, lat in vertices:
+            dx, dy = (lon - p["longitude"]) * cy, (lat - p["latitude"]) * 111320
+            if dx * dx + dy * dy <= radius * radius:
+                keep.append(p)
+                break
+    print(f"  {len(keep)} of {len(points)} Weather Points within {radius} m of a via ferrata")
+    return keep
+
+
+def open_meteo(name, url, variables, batch=20, pause=400, only=None):
     """Open-Meteo free tier: 600 weighted calls/minute, 5000/hour, 10000/day; one year at one point
     costs ~26, so a batch of 20 points costs ~520. `pause` keeps under the hourly limit (9 batches/hour);
     the daily limit allows ~19 batches, so ~1060 points take three days. Progress is saved after every
@@ -230,6 +276,8 @@ def open_meteo(name, url, variables, batch=20, pause=400):
     if not (RAW / WEATHER_POINTS).exists():
         return print(f"  SKIPPED {name}: needs {WEATHER_POINTS}")
     points = json.loads((RAW / WEATHER_POINTS).read_bytes())
+    if only:
+        points = only(points)
     partial = RAW / (name + ".partial")
     out = json.loads(partial.read_bytes()) if partial.exists() else []
     done = {r["point_id"] for r in out}
@@ -307,10 +355,13 @@ def main():
             overpass(name, query)
     if todo(WEATHER_POINTS):  # needs the municipality boundaries and the snow fields
         weather_points(WEATHER_POINTS)
-    if todo(OPEN_METEO[0]):  # last: it takes about three days, resumed at every run
+    if todo(OPEN_METEO[0]):  # it takes about three days, resumed at every run
         open_meteo(*OPEN_METEO)
+    if (RAW / OPEN_METEO[0]).exists() and todo(WEATHER_CODES[0]):  # after the archive: same daily limit
+        open_meteo(*WEATHER_CODES, only=near_via_ferratas)
     summary()
-    missing = [n for n in [*OVERPASS, *FILES, "meteotrentino_snow_history.csv", WEATHER_POINTS, OPEN_METEO[0]]
+    missing = [n for n in [*OVERPASS, *FILES, "meteotrentino_snow_history.csv", WEATHER_POINTS, OPEN_METEO[0],
+                           WEATHER_CODES[0]]
                if not (RAW / n).exists()]
     if missing:
         raise SystemExit(f"missing: {missing}")

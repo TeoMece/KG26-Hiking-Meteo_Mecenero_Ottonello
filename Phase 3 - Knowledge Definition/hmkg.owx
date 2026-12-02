@@ -131,12 +131,6 @@
         <DataProperty IRI="#has_date"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#has_demAscent"/>
-    </Declaration>
-    <Declaration>
-        <DataProperty IRI="#has_demDescent"/>
-    </Declaration>
-    <Declaration>
         <DataProperty IRI="#has_difficulty"/>
     </Declaration>
     <Declaration>
@@ -292,6 +286,9 @@
     </DisjointClasses>
     <DisjointClasses>
         <Class IRI="#Trail"/>
+        <Class IRI="#Route"/>
+    </DisjointClasses>
+    <DisjointClasses>
         <Class IRI="#Route"/>
         <Class IRI="#ViaFerrata"/>
     </DisjointClasses>
@@ -565,28 +562,6 @@
     </DataPropertyRange>
     <FunctionalDataProperty>
         <DataProperty IRI="#has_osmAscent"/>
-    </FunctionalDataProperty>
-    <DataPropertyDomain>
-        <DataProperty IRI="#has_demAscent"/>
-        <Class IRI="#Trail"/>
-    </DataPropertyDomain>
-    <DataPropertyRange>
-        <DataProperty IRI="#has_demAscent"/>
-        <Datatype abbreviatedIRI="xsd:integer"/>
-    </DataPropertyRange>
-    <FunctionalDataProperty>
-        <DataProperty IRI="#has_demAscent"/>
-    </FunctionalDataProperty>
-    <DataPropertyDomain>
-        <DataProperty IRI="#has_demDescent"/>
-        <Class IRI="#Trail"/>
-    </DataPropertyDomain>
-    <DataPropertyRange>
-        <DataProperty IRI="#has_demDescent"/>
-        <Datatype abbreviatedIRI="xsd:integer"/>
-    </DataPropertyRange>
-    <FunctionalDataProperty>
-        <DataProperty IRI="#has_demDescent"/>
     </FunctionalDataProperty>
     <DataPropertyDomain>
         <DataProperty IRI="#has_minAltitude"/>
@@ -1335,6 +1310,11 @@
         <Literal xml:lang="en">Trail</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Trail</IRI>
+        <Literal xml:lang="en">Modelling note: The trails graded EEA (72) are also via ferratas: the same entity is a ViaFerrata too.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
         <IRI>#Route</IRI>
         <Literal>UKC-45485</Literal>
@@ -1363,6 +1343,11 @@
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#ViaFerrata</IRI>
         <Literal xml:lang="en">Via Ferrata</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ViaFerrata</IRI>
+        <Literal xml:lang="en">Modelling note: The 72 via ferratas of the SAT catalogue are the SAT trails graded EEA: each is one entity that is both a Trail and a ViaFerrata, with the same pathId (sat:&lt;SAT code&gt;). The via ferratas found only in OSM are ViaFerrata only.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
@@ -1911,46 +1896,6 @@
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#has_demAscent</IRI>
-        <Literal>HMKG-17</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#has_demAscent</IRI>
-        <Literal xml:lang="en">the total vertical distance climbed along a trail, computed from its geometry over a digital elevation model</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#has_demAscent</IRI>
-        <Literal xml:lang="en">demAscent</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#has_demAscent</IRI>
-        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
-        <IRI>#has_demDescent</IRI>
-        <Literal>HMKG-18</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#has_demDescent</IRI>
-        <Literal xml:lang="en">the total vertical distance descended along a trail, computed from its geometry over a digital elevation model</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#has_demDescent</IRI>
-        <Literal xml:lang="en">demDescent</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#has_demDescent</IRI>
-        <Literal xml:lang="en">Modelling note: Value in metres.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty IRI="#conceptId"/>
         <IRI>#has_minAltitude</IRI>
         <Literal>HMKG-19</Literal>
     </AnnotationAssertion>
@@ -1987,7 +1932,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#has_maxAltitude</IRI>
-        <Literal xml:lang="en">Modelling note: Value in metres above sea level.</Literal>
+        <Literal xml:lang="en">Modelling note: Value in metres above sea level. For a route: the highest maxAltitude of the trails it is composed of (no DEM).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="#conceptId"/>
