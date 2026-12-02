@@ -13,7 +13,7 @@ The column names are the terms of `Phase 2 - Language Definition/Terms alignment
 
 **Dataset alignment (Phase 3, L19 slide 29):** there is one file per entity type of the teleology (`Phase 3 - Knowledge Definition/hmkg_teleology.owx`), and every column is a property of that entity type, without the `has_` prefix of the OWL IRIs. The subtype goes in `kind` (`landforms.csv`: peak / mountain pass, and so on). The fields that are not in the teleology are removed. `cable_car_journeys.csv` is the only exception, see below.
 
-**Not done here** (Entity Definition, Phase 4): links that need a computation between datasets, such as `passesNear`, `hasWeatherPoint`, `locatedIn`, `isInValley`, `connectsTo`, junctions between trails, car and public transport journeys (`from`, `to`), and merging the same place found in two sources (for example a GTFS rail stop and the OSM station). The only exception is the via ferratas, where the team chose one main source: OSM via ferratas already in SAT are filtered out (see below).
+**Not done here** (Entity Definition, Phase 4): links that need a computation between datasets, such as `passesNear`, `hasWeatherPoint`, `locatedIn`, `isInValley`, `connectsTo`, car and public transport journeys (`from`, `to`), and merging the same place found in two sources (for example a GTFS rail stop and the OSM station). The only exception is the via ferratas, where the team chose one main source: OSM via ferratas already in SAT are filtered out (see below).
 
 ## Units
 
@@ -42,7 +42,7 @@ How the units were checked (numbers in `cleaned/cleaning_report.txt`):
 
 The numbers come from `cleaned/cleaning_report.txt` (run of 2 Dec 2026).
 
-### Trails – `trails.csv` (1080), `trail_points.csv` (1927), `mountain_groups.csv` (95)
+### Trails – `trails.csv` (1080), `trail_points.csv` (2284), `mountain_groups.csv` (95)
 **Source:** `sat_sentieri.kml.zip`, `osm_hiking_routes.json`, `osm_municipality_boundaries.json`. **Function:** `clean_trails`.
 
 | Raw field | Term | Cleaning |
@@ -58,12 +58,20 @@ The numbers come from `cleaned/cleaning_report.txt` (run of 2 Dec 2026).
 | `quota_min`, `quota_max` | `minAltitude`, `maxAltitude` | metres |
 | `gr_mont` | `isInMountainGroup` | unchanged (name of the mountain group) |
 | `comuni_toc` | `crosses` | one name per municipality, written as in OSM (`;`-separated); see below |
-| track start / end, `loc_inizio` / `loc_fine`, `quota_iniz` / `quota_fine` | `startsAt`, `endsAt` → `trail_points.csv` | a trail point per position (same position within ~1 m = same point); name and elevation from SAT |
+| track start / end, `loc_inizio` / `loc_fine`, `quota_iniz` / `quota_fine` | `startsAt`, `endsAt` → `trail_points.csv` | a trail point per position (start / end points closer than 5 m are one point); name and elevation from SAT |
+| tracks | `passesThrough` → `trail_points.csv` | the trail points on the track (within 5 m), start and end excluded, in track order; see below |
 | track | `geometry` | WKT `LINESTRING` |
 
 - **Duplicates:** E731 appears twice with identical data, one copy kept; E396 appears with two different tracks (3110 m and 4230 m), the one closest to the OSM distance (3250 m) is kept.
 - **Municipality names:** SAT and OSM write them differently (`MALÈ` / `Malé`, `VIGNOLA-FALESINA` / `Vignola Falesina`, `CANAZEI-CIANACEI` / `Canazei`, `LUSERNA-LUSÉRN` / `Lusérn - Luserna`). They are compared without accents, with `-` equal to a space, on `name`, `name:it` and each part of a bilingual name. `FAEDO` (8 trails) became part of San Michele all'Adige in 2020; the village node of Faedo lies inside the San Michele boundary. All names match.
-- **Trail points:** 3 positions have different names in different trails; the most frequent is kept. The names are not yet split into huts, passes, parkings… (Phase 4, decision of 26/11).
+- **Trail points and junctions** (`trail_network`; rule of Identifying attributes: SAT track contacts, 5 m snap):
+  - **Contacts:** two tracks touch where two of their segments are closer than 5 m. 1607 pairs of tracks touch: 1486 times at a point (a crossing, or a trail starting or ending on another) and 225 times along a shared stretch (up to about 1.2 km, for example O306 / O380). A shared stretch gives two contacts: where the tracks join and where they part.
+  - **Trail points:** the start / end points and the contacts closer than 5 m are one trail point, with the position of the start / end point used by most trails, otherwise the mean of the contacts (the widest group is 5.7 m). The id is `tp:<latitude>,<longitude>` with 5 decimals of the written coordinates. 2284 trail points: 1909 start / end points and 375 junctions in the middle of the tracks.
+  - **`kind`:** `named point` for the start / end of a trail, `junction` where two or more tracks meet, both when both hold: `named point` 603 (start / end of one trail that touches no other track), `junction;named point` 1306, `junction` 375.
+  - **Merged start / end points:** the 2160 track ends give 1926 positions (same position within ~1 m). 17 pairs of them are closer than 5 m and are merged into one point (the one used by more trails), which leaves 1909. 16 of the 17 pairs have the same SAT name and elevation. At Storo (O444 / O467) the same position has two SAT names, "STORO - Piane" (388 m) and "STORO - ponte della scaletta" (404 m).
+  - **Names and elevations:** when SAT gives a point different names in different trails (4 points) the most frequent is kept, and the elevation is the median of the SAT elevations (396 m at Storo). The junctions in the middle of the tracks have no name and no elevation, because the SAT tracks have no elevation and no DEM is used.
+  - **`passesThrough`:** 1959 links in 659 of 1080 trails, every trail point within 5 m of the track (at most 4.9 m). It lists trail points only. The places of other types along a track, such as a mountain pass or a hut, are linked in Phase 4, when the trail points are matched to the points of interest (decision of 26/11).
+  - **Checks:** a separate brute-force script finds 1606 pairs of tracks closer than 4.9 m, and every pair shares a trail point. The distances computed with haversine on the tracks densified every metre confirm the 5 m limit. A second run of the cleaning gives the same files.
 - **Filtered out:** `competenza`, `lun_inclin`.
 
 ### Routes – `routes.csv` (146)

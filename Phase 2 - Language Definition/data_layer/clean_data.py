@@ -8,7 +8,9 @@ Table in this folder). For every source it:
   - handles missing values (empty cell = unknown),
   - filters out the elements and fields that no concept covers.
 Linking entities to each other (spatial joins, weather point of a trail, journeys, ...) is NOT done
-here: that is Entity Definition (Phase 4).
+here: that is Entity Definition (Phase 4). The exceptions are the links read from the sources
+themselves: trail points and junctions of the SAT tracks (startsAt, endsAt, passesThrough) and the
+trails of an OSM route (composedOf).
 
 Run:  python3 clean_data.py        (Python >= 3.9, standard library only)
 """
@@ -118,6 +120,33 @@ def line_length(points):
     return sum(haversine(a, b) for a, b in zip(points, points[1:]))
 
 
+def point_seg(p, a, b):
+    """Distance and nearest point from p to the segment a-b (planar coordinates in metres)."""
+    dx, dy = b[0] - a[0], b[1] - a[1]
+    length2 = dx * dx + dy * dy
+    t = 0.0 if length2 == 0 else max(0.0, min(1.0, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / length2))
+    q = (a[0] + t * dx, a[1] + t * dy)
+    return math.hypot(p[0] - q[0], p[1] - q[1]), q
+
+
+def seg_seg(p1, p2, q1, q2):
+    """Distance between the segments p1-p2 and q1-q2 and the contact point: the crossing point, or the
+    middle of the two nearest points."""
+    d1, d2 = (p2[0] - p1[0], p2[1] - p1[1]), (q2[0] - q1[0], q2[1] - q1[1])
+    den = d1[0] * d2[1] - d1[1] * d2[0]
+    if den:
+        t = ((q1[0] - p1[0]) * d2[1] - (q1[1] - p1[1]) * d2[0]) / den
+        u = ((q1[0] - p1[0]) * d1[1] - (q1[1] - p1[1]) * d1[0]) / den
+        if 0 <= t <= 1 and 0 <= u <= 1:
+            return 0.0, (p1[0] + t * d1[0], p1[1] + t * d1[1])
+    best = None
+    for p, a, b in ((p1, q1, q2), (p2, q1, q2), (q1, p1, p2), (q2, p1, p2)):
+        d, q = point_seg(p, a, b)
+        if best is None or d < best[0]:
+            best = (d, ((p[0] + q[0]) / 2, (p[1] + q[1]) / 2))
+    return best
+
+
 def wkt_line(lines):
     """lines = list of [(lat, lon), ...]; WKT uses 'lon lat'."""
     parts = ["(" + ", ".join(f"{lon} {lat}" for lat, lon in pts) + ")" for pts in lines]
@@ -219,6 +248,163 @@ def read_sat():
     return recs
 
 
+# ---------------------------------------------------------------- trail network: trail points, junctions
+SNAP_M = 5  # two SAT tracks (or a track and a point) closer than this touch (Identifying attributes: 5 m snap)
+
+
+def trail_network(trails, tracks, points, names_at):
+    """Trail points of the SAT network, kind and passesThrough.
+
+    trails: the rows of trails.csv (startsAt / endsAt are changed, passesThrough is added);
+    tracks: satCode -> [(lat, lon), ...]; points: placeId -> start / end point with its SAT elevations;
+    names_at: placeId -> Counter of the SAT names of that point.
+    - Contacts: the segments of two different tracks closer than SNAP_M. Consecutive contacts along a
+      track are one contact; if they are spread over more than 2 * SNAP_M the two tracks share a stretch,
+      and its two ends (where they join and where they part) are the contacts.
+    - The start / end points and the contacts closer than SNAP_M are one trail point: the start / end
+      point used by most trails gives the position, otherwise the mean of the contacts.
+    - kind: "named point" for the start / end of a trail, "junction" where two or more tracks meet.
+    - passesThrough: the trail points on a track (within SNAP_M), start and end excluded, in track order.
+    Returns the rows of trail_points.csv."""
+    kx, ky = 111320 * math.cos(math.radians(46.0)), 110574.0  # metres per degree around Trentino
+    xy = {code: [(lon * kx, lat * ky) for lat, lon in pts] for code, pts in tracks.items()}
+    cell = 25.0
+    grid = defaultdict(list)  # cell -> (satCode, segment index), each segment in every cell its box + SNAP_M touches
+    for code, pts in xy.items():
+        for i, (a, b) in enumerate(zip(pts, pts[1:])):
+            for gx in range(int((min(a[0], b[0]) - SNAP_M) // cell), int((max(a[0], b[0]) + SNAP_M) // cell) + 1):
+                for gy in range(int((min(a[1], b[1]) - SNAP_M) // cell), int((max(a[1], b[1]) + SNAP_M) // cell) + 1):
+                    grid[(gx, gy)].append((code, i))
+
+    # contacts between two tracks
+    seen, contacts = set(), defaultdict(list)  # (A, B) -> [(segment of A, segment of B, distance, point)]
+    for entries in grid.values():
+        for n, (a, i) in enumerate(entries):
+            for b, j in entries[n + 1:]:
+                if a == b:
+                    continue
+                key = (a, i, b, j) if a < b else (b, j, a, i)
+                if key not in seen:
+                    seen.add(key)
+                    a2, i2, b2, j2 = key
+                    d, p = seg_seg(xy[a2][i2], xy[a2][i2 + 1], xy[b2][j2], xy[b2][j2 + 1])
+                    if d <= SNAP_M:
+                        contacts[(a2, b2)].append((i2, j2, d, p))
+    cands, kinds = [], Counter()  # (x, y, A, B)
+    for (a, b), cs in sorted(contacts.items()):
+        cs.sort()
+        runs = [[cs[0]]]
+        for c in cs[1:]:
+            if c[0] - runs[-1][-1][0] <= 2:  # a gap of up to two segments of A is still the same contact
+                runs[-1].append(c)
+            else:
+                runs.append([c])
+        for r in runs:
+            first, last = r[0][3], r[-1][3]
+            if math.dist(first, last) <= 2 * SNAP_M:
+                p = min(r, key=lambda c: c[2])[3]
+                cands.append((*p, a, b))
+                kinds["point contacts"] += 1
+            else:
+                cands += [(*first, a, b), (*last, a, b)]
+                kinds["shared stretches"] += 1
+    log(f"  junctions: {len(contacts)} pairs of SAT tracks touch (within {SNAP_M} m): {dict(kinds)}")
+
+    # start / end points and contacts within SNAP_M -> one trail point
+    items = [(p["longitude"] * kx, p["latitude"] * ky, pid) for pid, p in points.items()]
+    items += [(x, y, None) for x, y, _, _ in cands]  # item len(points) + n is the contact cands[n]
+    parent = list(range(len(items)))
+
+    def root(k):
+        while parent[k] != k:
+            parent[k] = parent[parent[k]]
+            k = parent[k]
+        return k
+    near = defaultdict(list)
+    for k, (x, y, _) in enumerate(items):
+        near[(int(x // SNAP_M), int(y // SNAP_M))].append(k)
+    for k, (x, y, _) in enumerate(items):
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                for m in near[(int(x // SNAP_M) + dx, int(y // SNAP_M) + dy)]:
+                    if m > k and math.dist(items[m][:2], (x, y)) <= SNAP_M:
+                        parent[root(m)] = root(k)
+    groups = defaultdict(list)
+    for k in range(len(items)):
+        groups[root(k)].append(k)
+
+    uses = Counter(p for t in trails for p in (t["startsAt"], t["endsAt"]))
+    owners = defaultdict(set)
+    for t in trails:
+        owners[t["startsAt"]].add(t["satCode"])
+        owners[t["endsAt"]].add(t["satCode"])
+    rows, new_id, widest, merged, conflicts = [], {}, 0.0, [], 0
+    for ks in groups.values():
+        widest = max(widest, max(math.dist(items[k][:2], items[m][:2]) for k in ks for m in ks))
+        ends = sorted((items[k][2] for k in ks if items[k][2]), key=lambda pid: (-uses[pid], pid))
+        touch = {s for k in ks if items[k][2] is None for s in cands[k - len(points)][2:]}
+        touch |= {s for pid in ends for s in owners[pid]}
+        if ends:
+            pid = ends[0]
+            row = {"placeId": pid, "latitude": points[pid]["latitude"], "longitude": points[pid]["longitude"]}
+            names = sum((names_at[e] for e in ends), Counter()).most_common()
+            row["name"] = names[0][0] if names else ""
+            conflicts += len(names) > 1
+            row["elevation"] = round(statistics.median([v for e in ends for v in points[e]["elevations"]]))
+            if len(ends) > 1:
+                merged.append(ends)
+        else:  # a junction in the middle of the tracks: no name, and no elevation (the SAT tracks have none)
+            x = statistics.fmean(items[k][0] for k in ks)
+            y = statistics.fmean(items[k][1] for k in ks)
+            lat, lon = round(y / ky, 7), round(x / kx, 7)
+            pid = f"tp:{lat:.5f},{lon:.5f}"
+            assert pid not in points, f"junction id {pid} is also a start / end point"
+            row = {"placeId": pid, "latitude": lat, "longitude": lon, "name": "", "elevation": None}
+        pxy = (row["longitude"] * kx, row["latitude"] * ky)
+        gc = (int(pxy[0] // cell), int(pxy[1] // cell))
+        touch |= {code for code, i in grid[gc] if point_seg(pxy, xy[code][i], xy[code][i + 1])[0] <= SNAP_M}
+        row["kind"] = ";".join(k for k, ok in (("junction", len(touch) >= 2), ("named point", bool(ends))) if ok)
+        row["touch"] = touch
+        for e in ends:
+            new_id[e] = pid
+        rows.append(row)
+    assert widest <= 2 * SNAP_M, f"a trail point groups positions {widest:.1f} m apart"
+    assert len({r["placeId"] for r in rows}) == len(rows), "duplicate trail point ids"
+
+    # start / end of the trails after merging, and the trail points along each track
+    links, farthest = 0, 0.0
+    through = defaultdict(list)
+    for r in rows:
+        for code in r["touch"]:
+            through[code].append(r)
+    for t in trails:
+        t["startsAt"], t["endsAt"] = new_id[t["startsAt"]], new_id[t["endsAt"]]
+        pts, on = xy[t["satCode"]], []
+        for r in through[t["satCode"]]:
+            if r["placeId"] in (t["startsAt"], t["endsAt"]):
+                continue
+            pxy = (r["longitude"] * kx, r["latitude"] * ky)
+            best = None  # nearest segment of the track: its index and the distance along it give the order
+            for i, (a, b) in enumerate(zip(pts, pts[1:])):
+                d, q = point_seg(pxy, a, b)
+                if best is None or d < best[0]:
+                    best = (d, i, q)
+            d, i, q = best
+            farthest = max(farthest, d)
+            on.append((i, math.dist(pts[i], q), r["placeId"]))
+        t["passesThrough"] = ";".join(pid for _, _, pid in sorted(on))
+        links += len(on)
+    assert farthest <= 2 * SNAP_M, f"a trail point of passesThrough is {farthest:.1f} m from the track"
+    kc = Counter(r["kind"] for r in rows)
+    log(f"  start / end points closer than {SNAP_M} m merged: {len(merged)} groups {merged}")
+    log(f"  trail points: {len(rows)} = {len(points) - sum(len(m) - 1 for m in merged)} start / end points + "
+        f"{sum(1 for r in rows if r['placeId'] not in points)} junctions in the middle of the tracks; kind: {dict(kc)}; "
+        f"widest group {widest:.1f} m; points with different SAT names: {conflicts} (most frequent name kept)")
+    log(f"  passesThrough: {links} links in {sum(1 for t in trails if t['passesThrough'])} of {len(trails)} trails; "
+        f"farthest trail point from its track {farthest:.1f} m")
+    return rows
+
+
 def clean_trails(municipality_by_key):
     log("\n== Trails (SAT catalogue + OSM route=hiking matched on reg_ref)")
     sat = read_sat()
@@ -258,7 +444,7 @@ def clean_trails(municipality_by_key):
     log(f"  unit check, SAT lun_planim (m) vs length of the track: {len(kept) - len(off)} of {len(kept)} agree (within 15% or 200 m)")
     assert len(off) <= 0.01 * len(kept), f"lun_planim does not match the tracks: {off}"
 
-    trails, points, names_at = [], {}, defaultdict(Counter)
+    trails, points, names_at, tracks = [], {}, defaultdict(Counter), {}
     unmatched_mun, merged_used, ascent_conflicts, ret_missing = Counter(), Counter(), [], []
     ratio_len, ratio_asc = [], []
     for d in sorted(kept, key=lambda x: x["numero"]):
@@ -289,14 +475,16 @@ def clean_trails(municipality_by_key):
         ends = []
         for (lat, lon), name, ele in ((d["points"][0], d["loc_inizio"], d["quota_iniz"]),
                                       (d["points"][-1], d["loc_fine"], d["quota_fine"])):
-            pid = f"tp:{lat:.5f},{lon:.5f}"  # same position (within ~1 m) = same trail point
-            points.setdefault(pid, {"placeId": pid, "latitude": round(lat, 7), "longitude": round(lon, 7), "elevations": []})
+            lat, lon = round(lat, 7), round(lon, 7)  # the id is built from the coordinates written in the file
+            pid = f"tp:{lat:.5f},{lon:.5f}"  # same position (within ~1 m) = same id; trail_network merges up to SNAP_M
+            points.setdefault(pid, {"placeId": pid, "latitude": lat, "longitude": lon, "elevations": []})
             points[pid]["elevations"].append(int(ele))
             if text(name):
                 names_at[pid][text(name)] += 1
             ends.append(pid)
         if hhmm_to_min(d["t_ritorno"]) is None:
             ret_missing.append(code)
+        tracks[code] = d["points"]
         trails.append({
             "pathId": f"sat:{code}", "satCode": code, "osmId": ";".join(f"relation/{r['id']}" for r in matches), "name": text(d["denominaz"]),
             "difficulty": d["difficolta"], "durationOutbound": hhmm_to_min(d["t_andata"]),
@@ -318,19 +506,12 @@ def clean_trails(municipality_by_key):
     log(f"  empty name: {sum(1 for t in trails if not t['name'])}")
     log(f"  municipality names not found in OSM (kept as written): {dict(unmatched_mun) or 'none'}")
     log(f"  old names of merged municipalities replaced: {dict(merged_used) or 'none'} -> {MERGED}")
+    tp = trail_network(trails, tracks, points, names_at)
     write("trails.csv", trails, ["pathId", "satCode", "osmId", "name", "difficulty", "durationOutbound", "durationReturn",
                                  "length", "osmAscent", "minAltitude", "maxAltitude", "isInMountainGroup", "crosses",
-                                 "startsAt", "endsAt", "geometry"])
-    tp = []
-    conflicts = 0
-    for pid, p in points.items():
-        names = names_at[pid].most_common()
-        conflicts += len(names) > 1
-        p["name"] = names[0][0] if names else ""
-        p["elevation"] = round(statistics.median(p.pop("elevations")))
-        tp.append(p)
-    log(f"  trail points: {len(tp)} (start/end of {len(trails)} trails); points with different names in different trails: {conflicts} (most frequent name kept)")
-    write("trail_points.csv", sorted(tp, key=lambda r: r["placeId"]), ["placeId", "name", "latitude", "longitude", "elevation"])
+                                 "startsAt", "endsAt", "passesThrough", "geometry"])
+    write("trail_points.csv", sorted(tp, key=lambda r: r["placeId"]),
+          ["placeId", "name", "latitude", "longitude", "elevation", "kind"])
     groups = sorted({t["isInMountainGroup"] for t in trails if t["isInMountainGroup"]})
     write("mountain_groups.csv", [{"name": g} for g in groups], ["name"])
     return rels, {t["satCode"]: t["osmId"] for t in trails}, {t["satCode"]: t["maxAltitude"] for t in trails}

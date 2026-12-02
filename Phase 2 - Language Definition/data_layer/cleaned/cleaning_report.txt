@@ -15,9 +15,12 @@
   empty name: 689
   municipality names not found in OSM (kept as written): none
   old names of merged municipalities replaced: {'FAEDO': 8} -> {'FAEDO': "San Michele all'Adige"}
+  junctions: 1607 pairs of SAT tracks touch (within 5 m): {'point contacts': 1486, 'shared stretches': 225}
+  start / end points closer than 5 m merged: 17 groups [['tp:45.78388,11.18596', 'tp:45.78391,11.18597'], ['tp:46.01120,11.30243', 'tp:46.01120,11.30245'], ['tp:46.04137,11.30926', 'tp:46.04135,11.30922'], ['tp:46.16175,11.52943', 'tp:46.16177,11.52940'], ['tp:46.16832,11.78466', 'tp:46.16833,11.78463'], ['tp:46.17319,11.59896', 'tp:46.17321,11.59901'], ['tp:46.13686,11.32230', 'tp:46.13687,11.32230'], ['tp:46.03030,11.18531', 'tp:46.03034,11.18535'], ['tp:46.44693,11.63996', 'tp:46.44692,11.63996'], ['tp:46.39281,11.70959', 'tp:46.39282,11.70958'], ['tp:46.20250,10.57134', 'tp:46.20249,10.57137'], ['tp:46.19203,10.88232', 'tp:46.19200,10.88230'], ['tp:46.19995,10.85834', 'tp:46.19999,10.85829'], ['tp:45.84231,10.58429', 'tp:45.84231,10.58430'], ['tp:46.18706,11.07456', 'tp:46.18708,11.07454'], ['tp:45.98906,11.03088', 'tp:45.98906,11.03086'], ['tp:45.78325,10.90691', 'tp:45.78328,10.90690']]
+  trail points: 2284 = 1909 start / end points + 375 junctions in the middle of the tracks; kind: {'named point': 603, 'junction;named point': 1306, 'junction': 375}; widest group 5.7 m; points with different SAT names: 4 (most frequent name kept)
+  passesThrough: 1959 links in 659 of 1080 trails; farthest trail point from its track 4.9 m
   -> trails.csv: 1080 rows
-  trail points: 1927 (start/end of 1080 trails); points with different names in different trails: 3 (most frequent name kept)
-  -> trail_points.csv: 1927 rows
+  -> trail_points.csv: 2284 rows
   -> mountain_groups.csv: 95 rows
 
 == Routes (OSM route=hiking, network rwn/nwn/iwn)
