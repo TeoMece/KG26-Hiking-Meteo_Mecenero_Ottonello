@@ -42,7 +42,7 @@ How the units were checked (numbers in `cleaned/cleaning_report.txt`):
 
 The numbers come from `cleaned/cleaning_report.txt` (run of 2 Dec 2026).
 
-### Trails – `trails.csv` (1080), `trail_points.csv` (2366), `mountain_groups.csv` (95)
+### Trails – `trails.csv` (1080), `trail_points.csv` (2428), `mountain_groups.csv` (95)
 **Source:** `sat_sentieri.kml.zip`, `osm_hiking_routes.json`, `osm_municipality_boundaries.json`. **Function:** `clean_trails`.
 
 | Raw field | Term | Cleaning |
@@ -66,23 +66,26 @@ The numbers come from `cleaned/cleaning_report.txt` (run of 2 Dec 2026).
 - **Municipality names:** SAT and OSM write them differently (`MALÈ` / `Malé`, `VIGNOLA-FALESINA` / `Vignola Falesina`, `CANAZEI-CIANACEI` / `Canazei`, `LUSERNA-LUSÉRN` / `Lusérn - Luserna`). They are compared without accents, with `-` equal to a space, on `name`, `name:it` and each part of a bilingual name. `FAEDO` (8 trails) became part of San Michele all'Adige in 2020; the village node of Faedo lies inside the San Michele boundary. All names match.
 - **Trail points and junctions** (`trail_network`; rule of Identifying attributes: SAT track contacts, 5 m snap):
   - **Contacts:** two tracks touch where two of their segments are closer than 5 m. 1607 pairs of tracks touch: 1486 times at a point (a crossing, or a trail starting or ending on another) and 225 times along a shared stretch (up to about 1.2 km, for example O306 / O380). A shared stretch gives two contacts: where the tracks join and where they part.
-  - **Trail points:** the start / end points and the contacts closer than 5 m are one trail point, with the position of the start / end point used by most trails, otherwise the mean of the contacts (the widest group is 5.7 m). The id is `tp:<latitude>,<longitude>` with 5 decimals of the written coordinates. 2366 trail points: 1909 start / end points of the SAT trails, 375 junctions in the middle of the SAT tracks, and 82 start / end points of the OSM-only via ferratas (see Via ferratas).
-  - **`kind`:** `named point` for the start / end of a trail or via ferrata, `junction` where two or more paths meet, both when both hold: `named point` 671, `junction;named point` 1320, `junction` 375. An OSM via ferrata that passes within 5 m of a trail point also counts as a path that meets there (for example the "Variante prima" of the Crepa Neigra, which starts on the main via ferrata).
+  - **Trail points:** the start / end points and the contacts closer than 5 m are one trail point, with the position of the start / end point used by most trails, otherwise the mean of the contacts (the widest group is 5.7 m). The id is `tp:<latitude>,<longitude>` with 5 decimals of the written coordinates. 2428 trail points: 1909 start / end points of the SAT trails, 375 junctions in the middle of the SAT tracks, 82 start / end points of the OSM-only via ferratas and 62 of the routes (see Via ferratas and Routes).
+  - **`kind`:** `named point` for the start / end of a trail, via ferrata or route, `junction` where two or more trails or via ferratas meet, both when both hold: `named point` 732, `junction;named point` 1327, `junction` 369. A route is made of trails, so it adds no path of its own. An OSM via ferrata that passes within 5 m of a trail point also counts as a path that meets there (for example the "Variante prima" of the Crepa Neigra, which starts on the main via ferrata).
   - **Merged start / end points:** the 2160 track ends give 1926 positions (same position within ~1 m). 17 pairs of them are closer than 5 m and are merged into one point (the one used by more trails), which leaves 1909. 16 of the 17 pairs have the same SAT name and elevation. At Storo (O444 / O467) the same position has two SAT names, "STORO - Piane" (388 m) and "STORO - ponte della scaletta" (404 m).
   - **Names and elevations:** when SAT gives a point different names in different trails (4 points) the most frequent is kept, and the elevation is the median of the SAT elevations (396 m at Storo). The junctions in the middle of the tracks have no name and no elevation, because the SAT tracks have no elevation and no DEM is used.
-  - **`passesThrough`:** 1969 links in 661 of 1080 trails, every trail point within 5 m of the track (at most 4.9 m); 10 of them are via ferrata ends on a SAT track. It lists trail points only. The places of other types along a track, such as a mountain pass or a hut, are linked in Phase 4, when the trail points are matched to the points of interest (decision of 26/11).
+  - **`passesThrough`:** 1992 links in 661 of 1080 trails, every trail point within 5 m of the track (at most 4.9 m); 33 of them are ends of a via ferrata (10) or of a route (23) on a SAT track. It lists trail points only. The places of other types along a track, such as a mountain pass or a hut, are linked in Phase 4, when the trail points are matched to the points of interest (decision of 26/11).
   - **Checks:** a separate brute-force script finds 1606 pairs of tracks closer than 4.9 m, and every pair shares a trail point. The distances computed with haversine on the tracks densified every metre confirm the 5 m limit. A second run of the cleaning gives the same files.
 - **Filtered out:** `competenza`, `lun_inclin`.
 
 ### Routes – `routes.csv` (146)
-**Source:** `osm_hiking_routes.json`. **Function:** `clean_routes`.
+**Source:** `osm_hiking_routes.json`, `osm_route_geometry.json`. **Function:** `clean_routes`, `path_ends`.
 
-Routes are the relations with `network` rwn, nwn or iwn, including the 30 without `ref`. Terms: `pathId` (`osm:relation/<id>`, key), `osmId`, `name`, `length` (OSM `distance`, km → m), `totalDuration` (OSM `duration`, minutes), `elevationGain` (OSM `ascent`, m), `maxAltitude` (the highest `maxAltitude` of the SAT trails in `composedOf`, m: no DEM, decision of 02/12), `composedOf` (`pathId` of the SAT trails, see below). The OSM tags `ref` and `network` are not terms and are not kept.
+Routes are the relations with `network` rwn, nwn or iwn, including the 30 without `ref`. Terms: `pathId` (`osm:relation/<id>`, key), `osmId`, `name`, `length` (OSM `distance`, km → m), `totalDuration` (OSM `duration`, minutes), `elevationGain` (OSM `ascent`, m), `maxAltitude` (the highest `maxAltitude` of the SAT trails in `composedOf`, m: no DEM, decision of 02/12), `composedOf` (`pathId` of the SAT trails, see below), `startsAt`, `endsAt` and `geometry` (see below). The OSM tags `ref` and `network` are not terms and are not kept.
 
 - Only 21 routes have `distance`, 1 `duration`, 14 `ascent`; 91 have `maxAltitude` (those with `composedOf`).
 - **`composedOf`:** OSM lists the ways of a route (or the relations of its stages, whose ways are used), not the SAT trails. A SAT trail is part of a route when at least half of the ways of its OSM relation are also ways of the route. 91 routes have at least one trail (224 links). The rule is approximate: routes that leave Trentino or use paths outside the SAT catalogue are only partly covered. For example, Sentiero di San Vili (64.5 km) → O300 (64.4 km); Alta Via n. 2 (185 km) → 16 trails, 78 km in all. Rule confirmed on 02/12: the weather CQs on routes (CQ16, CQ27, CQ28) and CQ21 (maximum altitude) are answered for these 91 routes.
 - Two long-distance paths have the length of the whole path, not of the part in Trentino: Traumpfad München-Venedig (550 km) and Sentiero della Pace (520 km).
 - **Filtered out:** 1076 relations that are SAT trails, 436 local relations that match no SAT trail (lwn 404, none 30, local 2).
+- **`geometry`:** the member ways of the relation that are the route itself (role empty, `main`, `forward`, `backward`; also those of its stages, which are child relations), joined in member order. The alternatives and the excursions are left out. The whole route is kept, also outside Trentino: about 301,000 points. Its length is the length of those ways (checked to 0.01%), and for the 21 routes with an OSM `distance` it is 0.75–1.18 times that distance (median 1.00).
+- **`startsAt` / `endsAt`:** 121 routes are one line with two free ends. A route relation lists its ways from the start, so `startsAt` is the free end that comes first and `endsAt` the other one. 25 routes have more than two free ends (branches or gaps) and get only `startsAt`. Two stages of the Itinerario Garda Brenta list their ways from the arrival: their OSM `from` tag names the end point ("Riva del Garda" = trail point RIVA DEL GARDA), so start and end are swapped. An end outside the province is not a place of the data and stays empty (39 starts, 22 ends, for example Alta Via n. 2 from Bressanone to Feltre). An end within 5 m of a trail point is that trail point (144). Otherwise it is a new trail point without name and elevation (62), and a SAT track within 5 m passes through it. In all, 107 routes have `startsAt`, 99 `endsAt`, 87 both.
+- **Direction check:** for the 25 routes whose OSM `from` and `to` tags name places of our data, the start is on the `from` side for all 25.
 
 ### Via ferratas – `via_ferratas.csv` (117)
 **Source:** `sat_sentieri.kml.zip` (main), `osm_via_ferrata.json`. **Function:** `clean_via_ferratas`.
@@ -127,11 +130,12 @@ Terms of every file: `placeId` (`osm:<type>/<id>`, key), `osmId`, `name`, `latit
 | | | `bivouac` (157) | `tourism=wilderness_hut` or `amenity=shelter` + `shelter_type=basic_hut` |
 | `landforms.csv` | 2713 | `peak` (1981) | `natural=peak` |
 | | | `mountain pass` (732) | `natural=saddle` or `mountain_pass=yes` |
-| `scenic_spots.csv` | 1193 | `lake` (254) | `natural=water` + `water=lake` |
+| `scenic_spots.csv` | 1343 | `lake` (404) | `natural=water` + `water=lake` (254); `water=reservoir` (22), `water=pond` (12) or no `water=*` tag (116) with a lake name, see below |
 | | | `viewpoint` (939) | `tourism=viewpoint` |
 | `parkings.csv` | 10857 | – | `amenity=parking`, all (team decision of 27/11) |
 
 - Food places and shelters are exclusive: each element goes to one kind only, in the order Malga, mountain hut, bivouac, agriturismo, restaurant. Peaks and viewpoints are not: 6 summits are tagged in OSM as both (for example Piz Galin, Cima Celva). They are in `landforms.csv` and in `scenic_spots.csv` with the same `placeId`, which is allowed, because the place entity types are not disjoint in the teleology. No element is both lake and viewpoint; such an element would get `kind` = `lake;viewpoint`.
+- **Lakes:** every `water=lake` (254). A reservoir, a pond or a water body with no `water=*` tag is a lake when a part of its name starts with a word for lake: Lago, Laghetto, Laghetti, Laghi, Laghet, Trentino dialect Laghestel(lo), Ladin Lac, Lach, Lech, Lagusel, Lagostèl, Mocheno Sea ("Sea va Hardimbl - Lago di Erdemolo"). That gives 22 reservoirs (for example Lago di Stramentizzo, Lago di Fedaia), 12 ponds (Lago di Ledro, which OSM tags as a pond, Lago del Palù, Laghestello) and 116 water bodies without the tag (for example Lago del Careser, Laghetto dei Poiani). Left out: 72 with other names (Bacino …, Vasca …, Acquedotto …, Pozza …, Biotopo, Alveo del Lago Presena) and 1148 without a name, because a pond cannot be told from a tank. Some names belong to groups of lakes (Tre Laghi, Laghetti d'Albiolo), and each water body is kept. A lake mapped twice is merged in Phase 4, like the other places.
 - **Parkings:** public, private (1927) and customer (1757) parkings stay together, without an `access` term (team decision of 28/11).
 - **Filtered out:** 947 elements named "Malga" that are buildings (520), place names (253), tourism objects such as signposts (92), others (82); 45 farm shops not named "Malga". `opening_hours`, `capacity`, `fee` and `cuisine` are not in the teleology (no CQ uses them).
 
@@ -178,9 +182,9 @@ Terms: `name` (key, as in OSM), `osmId`, `latitude`/`longitude` of the centre (t
 
 | File | Inside a municipality | On the province border (≤ 5 m) | Outside (empty) |
 |---|---|---|---|
-| `trail_points.csv` | 2304 | 12 | 50: SAT trails and via ferratas that leave the province, up to 2.2 km beyond the border |
+| `trail_points.csv` | 2364 | 14 | 50: SAT trails and via ferratas that leave the province, up to 2.2 km beyond the border |
 | `landforms.csv` | 2708 | 5: Passo di Campogrosso, Monte Serauta, Sas Becè, Forcella a Vu, Passo di Ombrettola (0 m) | 0 |
-| `scenic_spots.csv` | 1191 | 0 | 2: Lago di Garda, Lago d'Idro (the centre of the lake is outside the province) |
+| `scenic_spots.csv` | 1340 | 0 | 3: Lago di Garda, Lago d'Idro, Lago di Stramentizzo (the centre of the lake is outside the province) |
 | `shelters.csv` | 340 | 1: Capanna Lagoscuro (4.9 m) | 1: Rifugio Flora Alpina (16 m) |
 | `food_places.csv` | 1578 | 0 | 0 |
 | `parkings.csv` | 10855 | 1 | 1 |
@@ -188,7 +192,6 @@ Terms: `name` (key, as in OSM), `osmId`, `latitude`/`longitude` of the centre (t
 
 - **Points on the line between two municipalities:** a point exactly on the boundary between two municipalities belongs to both. These are often peaks and passes, because the boundary runs along the ridge. The ray casting gives one of the two. The check found 45 such points where another method picks the other municipality.
 - **Checks:** a separate script rebuilds the closed rings from the OSM ways and runs the point in polygon with matplotlib. Every place inside one municipality gets the same municipality; for the points on a boundary line the written municipality touches the point; the 5 m rule is confirmed with haversine distances. 300 random points inside each municipality fall in its written valley (100%). 16 known municipalities, one per valley, have the right valley (for example Trento → Territorio Val d'Adige, Cles → Val di Non, Canazei → Comun General de Fascia). Known places are in their municipality: the train stations of Trento, Rovereto, Pergine Valsugana, Mezzocorona, Malé and Ala, and the lakes of Molveno, Levico, Tovel and Cei. The other columns of the files are unchanged, and a second run gives the same files.
-- **Lakes:** since 02/12 the raw file also has 291 `water=reservoir` and 854 water bodies without a `water=*` tag (named lakes, but also fountains and basins). The cleaning still keeps `water=lake` only (254). *Open point:* which of the others are lakes. Lago di Ledro is in none of them, so in OSM it is mapped another way (to check).
 
 ### Open-Meteo – not cleaned yet
 `clean_openmeteo()` is ready but not run: it waits for the Weather Points. It writes the same shape as the snow observations, with the variables used by the CQs as `observationType`: `precipitation` (mm), `rain` (mm), `snowfall` (cm), `snow depth` (m → cm), `weather code` (WMO code), `cloud cover` (%), `maximum wind gust` (km/h). Temperature and mean wind are dropped. Tested on the provisional station file: 288,715 rows (113 stations × 365 days × 7 variables), snow depth 0–166 cm, gusts 7–110 km/h.

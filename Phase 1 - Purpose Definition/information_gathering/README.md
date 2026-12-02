@@ -22,7 +22,7 @@ What each file contains, which CQs it serves, and what we noticed in the data ar
 | `osm_malghe_agriturismi.json` | OpenStreetMap | features named "Malga …", farm shops, agriturismi | ODbL |
 | `osm_peaks_passes.json` | OpenStreetMap | peaks, saddles, mountain passes | ODbL |
 | `osm_via_ferrata.json` | OpenStreetMap | via ferrata ways and relations, with geometry | ODbL |
-| `osm_lakes_viewpoints.json` | OpenStreetMap | water bodies tagged `water=lake` or `reservoir` or with no `water=*` tag, viewpoints | ODbL |
+| `osm_lakes_viewpoints.json` | OpenStreetMap | water bodies tagged `water=lake`, `reservoir` or `pond` or with no `water=*` tag, viewpoints | ODbL |
 | `osm_parking.json` | OpenStreetMap | parking areas | ODbL |
 | `osm_transport.json` | OpenStreetMap | railway stations, aerialway stations and lines | ODbL |
 | `osm_municipality_boundaries.json` | OpenStreetMap | municipality boundaries (admin_level 8), with geometry | ODbL |
@@ -40,7 +40,7 @@ What each file contains, which CQs it serves, and what we noticed in the data ar
 
 - **Added `osm_route_geometry.json`:** `osm_hiking_routes.json` has only the ids of the member ways (`out center`), so the shape, start and end of a Route were missing. This file holds the 146 routes and their stages with `out geom`; the old file stays for `composedOf` and the trails.
 - **Added `osrm_car_journeys.json`** for CQ9 ("which via ferratas can I reach in less than X minutes by car from municipality Y?"): from every municipality to the parkings within 1 km of a via ferrata (OSM + SAT EEA vertices). The distance that counts as "near the start" (`isNear`) is fixed in Phase 4 and is at most 1 km, so the file holds all the journeys it can need. Downloaded in blocks of 20 × 180, one request per second, as the demo server asks.
-- **Changed `osm_lakes_viewpoints.json`:** the query took only `water=lake`, so lakes tagged otherwise were missing, for example "Lac de l'Ivano" and "Laghetti di Lastè", which have no `water=*` tag. It now also takes `water=reservoir` and the water bodies with no `water=*` tag: 254 `lake`, 291 `reservoir`, 854 without the tag, 939 viewpoints. Phase 2 decides which of them are lakes. Lago di Ledro is still missing, so in OSM it is mapped another way (to check).
+- **Changed `osm_lakes_viewpoints.json`:** the query took only `water=lake`, so lakes tagged otherwise were missing, for example "Lac de l'Ivano" and "Laghetti di Lastè", which have no `water=*` tag. It now also takes `water=reservoir`, `water=pond` and the water bodies with no `water=*` tag: 254 `lake`, 291 `reservoir`, 225 `pond`, 854 without the tag, 939 viewpoints. Phase 2 decides which of them are lakes. `pond` is there for Lago di Ledro, which OSM tags `natural=water` + `water=pond` (relation 1400447, checked on the OSM API on 02/12): a lake of more than 2 km² tagged as a pond.
 
 ## Changes after the team decisions of 22 and 26 November
 

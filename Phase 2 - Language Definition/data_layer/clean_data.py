@@ -666,23 +666,31 @@ def clean_via_ferratas():
                                     "isInMountainGroup", "geometry"])
 
 
-# ---------------------------------------------------------------- via ferrata start / end
+# ---------------------------------------------------------------- start / end of via ferratas and routes
 def read_csv(name):
     with open(OUT / name, encoding="utf-8") as f:
         reader = csv.DictReader(f)
         return reader.fieldnames, list(reader)
 
 
-def via_ferrata_ends():
-    """startsAt / endsAt of the via ferratas, as trail points.
+ROUTE_ROLES = ("", "main", "forward", "backward")  # members of a route relation that are the route itself
+
+
+def path_ends():
+    """startsAt / endsAt of the via ferratas and of the routes, as trail points, and the geometry of the routes.
     - SAT via ferratas: those of the same entity in trails.csv.
     - OSM-only via ferratas: the free ends of the OSM geometry (the ends that are not shared by two pieces).
       OSM gives no direction: startsAt is the free end that comes first in the geometry (it can be the top),
       endsAt the other one; endsAt is empty when the pieces have more than two free ends (no single line).
+    - Routes (osm_route_geometry.json): the member ways with role ROUTE_ROLES, also those of the stages,
+      joined in member order. A route relation lists its ways from the start, so startsAt is the free end
+      that comes first and endsAt the other one (empty with more than two free ends). An end outside the
+      province is not a place of the data: empty.
     A point within SNAP_M of a trail point is that trail point; otherwise it is a new trail point, without
-    name and elevation. kind follows trail_network ("named point" at the start / end of a path, "junction"
-    where two or more paths meet), and a SAT track within SNAP_M of a new point passes through it."""
-    log("\n== Via ferratas: startsAt / endsAt")
+    name and elevation, and a SAT track within SNAP_M of it passes through it. kind follows trail_network:
+    "named point" at the start / end of a trail, via ferrata or route, "junction" where two or more trails
+    or via ferratas meet (a route is made of trails, so it adds no path)."""
+    log("\n== Via ferratas and routes: startsAt / endsAt; geometry of the routes")
     trail_fields, trails = read_csv("trails.csv")
     tp_fields, tps = read_csv("trail_points.csv")
     vf_fields, vfs = read_csv("via_ferratas.csv")
@@ -712,7 +720,7 @@ def via_ferrata_ends():
 
     how, through = Counter(), Counter()
 
-    def trail_point(lat, lon, path):
+    def trail_point(lat, lon, path, label="via ferrata", meets=True):
         p = xy(lat, lon)
         d, pid = min((math.dist(p, xy(float(r["latitude"]), float(r["longitude"]))), r["placeId"]) for r in tps)
         if d > SNAP_M:
@@ -728,10 +736,11 @@ def via_ferrata_ends():
                     t["passesThrough"] = ";".join(sorted(on, key=lambda x: position(code, coords[x])[1:]))
                     paths[pid].add(code)
                     through[code] += 1
-            how["new trail point"] += 1
+            how[f"{label}: new trail point"] += 1
         else:
-            how["existing trail point"] += 1
-        paths[pid].add(path)
+            how[f"{label}: existing trail point"] += 1
+        if meets:
+            paths[pid].add(path)
         ends[pid].add(path)
         return pid
 
@@ -763,21 +772,96 @@ def via_ferrata_ends():
                     if x0 <= p[0] <= x1 and y0 <= p[1] <= y1 and \
                             any(point_seg(p, a, b)[0] <= SNAP_M for a, b in zip(pts, pts[1:])):
                         paths[r["placeId"]].add(v["pathId"])
+
+    # routes
+    rels = {e["id"]: e for e in osm("osm_route_geometry.json") if e["type"] == "relation"}
+    valley, _ = area_index("osm_valley_boundaries.json")
+
+    def main_ways(rel, seen):
+        """the ways of a route relation and of its stages (child relations), in member order"""
+        seen.add(rel["id"])
+        out = []
+        for m in rel["members"]:
+            if m.get("role", "") in ROUTE_ROLES:
+                if m["type"] == "way":
+                    out.append([(p["lat"], p["lon"]) for p in m["geometry"]])
+                elif m["type"] == "relation" and m["ref"] in rels and m["ref"] not in seen:
+                    out += main_ways(rels[m["ref"]], seen)
+        return out
+
+    route_fields, routes = read_csv("routes.csv")
+    rshape, outside = Counter(), Counter()
+    for r in routes:
+        ways = main_ways(rels[int(r["osmId"].split("/")[1])], set())
+        parts, fresh = [], False  # consecutive ways that touch form one line; fresh: a single way, can be reversed
+        for w in ways:
+            if parts:
+                last = parts[-1]
+                if fresh and last[0] in (w[0], w[-1]) and last[-1] not in (w[0], w[-1]):
+                    last.reverse()
+                if last[-1] in (w[0], w[-1]):
+                    last += (w if last[-1] == w[0] else w[::-1])[1:]
+                    fresh = False
+                    continue
+            parts.append(list(w))
+            fresh = True
+        degree = Counter(q for w in ways for q in (w[0], w[-1]))
+        free = list(dict.fromkeys(q for part in parts for q in (part[0], part[-1]) if degree[q] == 1))
+        if not free:  # a loop
+            free = [parts[0][0]] * 2
+        rshape["one line (2 free ends)" if len(free) == 2 else "more than 2 free ends: endsAt empty"] += 1
+        r["geometry"] = wkt_line(parts)
+        for c, q in (("startsAt", free[0]), ("endsAt", free[1] if len(free) == 2 else None)):
+            if q is None:
+                r[c] = ""
+            elif valley(*q)[1] in ("inside", "border"):
+                r[c] = trail_point(*q, r["pathId"], "route", meets=False)
+            else:
+                r[c] = ""
+                outside[c] += 1
+        # some relations list their ways from the arrival: when the 'from' tag names the end point, or the
+        # 'to' tag the start point (SAT names), and not the other way round, start and end are swapped
+        tags = rels[int(r["osmId"].split("/")[1])]["tags"]
+        if r["startsAt"] and r["endsAt"] and tags.get("from") and tags.get("to"):
+            name = {p["placeId"]: norm_name(p["name"]) for p in tps if p["placeId"] in (r["startsAt"], r["endsAt"])}
+            same = lambda tag, pid: bool(name[pid]) and (norm_name(tag) in name[pid] or name[pid] in norm_name(tag))
+            if (same(tags["from"], r["endsAt"]) or same(tags["to"], r["startsAt"])) and \
+                    not (same(tags["from"], r["startsAt"]) or same(tags["to"], r["endsAt"])):
+                r["startsAt"], r["endsAt"] = r["endsAt"], r["startsAt"]
+                rshape["start and end swapped (from / to tags)"] += 1
+
     for r in tps:
         r["kind"] = ";".join(k for k, ok in (("junction", len(paths[r["placeId"]]) >= 2),
                                             ("named point", bool(ends[r["placeId"]]))) if ok)
-    log(f"  via ferratas: {dict(shape)}; ends of the OSM via ferratas: {dict(how)}; "
-        f"SAT trails that now pass through a new trail point: {dict(through)}")
+    log(f"  via ferratas: {dict(shape)}")
+    log(f"  routes: {dict(rshape)}; ends outside the province (empty): {dict(outside)}; "
+        f"vertices of the route geometries: {sum(len(re.findall(r'-?[0-9.]+ -?[0-9.]+', r['geometry'])) for r in routes)}")
+    log(f"  ends: {dict(how)}; SAT trails that now pass through a new trail point: {len(through)} trails, "
+        f"{sum(through.values())} links")
     log(f"  trail points: {len(tps)}; kind: {dict(Counter(r['kind'] for r in tps))}")
     write("trail_points.csv", sorted(tps, key=lambda r: r["placeId"]), tp_fields)
     write("trails.csv", trails, trail_fields)
     fields = [f for f in vf_fields if f != "geometry"] + ["startsAt", "endsAt", "geometry"]
     write("via_ferratas.csv", vfs, fields)
+    write("routes.csv", routes, [*route_fields, "startsAt", "endsAt", "geometry"])
 
 
 # ---------------------------------------------------------------- OSM points of interest
 KIND = {"MountainHut": "mountain hut", "Bivouac": "bivouac", "Restaurant": "restaurant", "Malga": "malga",
         "Agriturismo": "agriturismo"}
+# words for "lake" at the start of a name: Italian, Trentino dialect (laghestel), Ladin (lac, lach, lech,
+# lagusel, lagostèl), Mocheno (sea)
+LAKE_WORDS = {"lago", "laghetto", "laghetti", "laghi", "laghet", "laghestel", "laghestello", "lac", "lach", "lech",
+              "lagusel", "lagostèl", "sea"}
+
+
+def lake_name(name):
+    """A reservoir, a pond or a water body with no water=* tag is a lake if a part of its name ('A - B') starts
+    with a word for lake: 'Lago di Stramentizzo', 'Lago di Ledro' (tagged pond in OSM), 'Sea va Hardimbl -
+    Lago di Erdemolo'. Unnamed ones and names like 'Bacino ...', 'Vasca ...', 'Acquedotto ...', 'Alveo del
+    Lago ...' are not lakes."""
+    parts = [p.strip().lower() for p in text(name).split(" - ") if p.strip()]
+    return any(re.split(r"[\s'’]+", p)[0] in LAKE_WORDS for p in parts)
 
 
 def clean_pois():
@@ -822,12 +906,18 @@ def clean_pois():
 
     write("landforms.csv", [{**place_row(e), "kind": "peak" if e["tags"].get("natural") == "peak" else "mountain pass"}
                             for e in osm("osm_peaks_passes.json")], PLACE + ["kind"])
-    scenic = []
+    scenic, water = [], Counter()
     for e in osm("osm_lakes_viewpoints.json"):
-        kinds = [k for k, ok in (("lake", e["tags"].get("water") == "lake"),
-                                 ("viewpoint", e["tags"].get("tourism") == "viewpoint")) if ok]
+        t = e["tags"]
+        w = t.get("water") or "no water tag"
+        lake = w == "lake" or (t.get("natural") == "water" and w in ("reservoir", "pond", "no water tag")
+                               and lake_name(t.get("name")))
+        if t.get("natural") == "water":
+            water[f"{w}: {'lake' if lake else 'not a lake (no name)' if not t.get('name') else 'not a lake (name)'}"] += 1
+        kinds = [k for k, ok in (("lake", lake), ("viewpoint", t.get("tourism") == "viewpoint")) if ok]
         if kinds:
             scenic.append({**place_row(e), "kind": ";".join(kinds)})
+    log("  water bodies:", dict(sorted(water.items())))
     write("scenic_spots.csv", scenic, PLACE + ["kind"])
 
     # all parkings are kept (team decision 27/11)
@@ -1139,7 +1229,7 @@ def main():
     rels, trail_rels, trail_max_alt = clean_trails(municipality_by_key)
     clean_routes(rels, trail_rels, trail_max_alt)
     clean_via_ferratas()
-    via_ferrata_ends()
+    path_ends()
     clean_pois()
     clean_transport()
     clean_snow()

@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-02T12:26:27Z",
-    "timestamp_areas_base": "2026-12-02T10:42:18Z",
+    "timestamp_osm_base": "2026-12-02T16:35:42Z",
+    "timestamp_areas_base": "2026-12-02T14:55:19Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -9373,6 +9373,19 @@
 },
 {
   "type": "way",
+  "id": 25484936,
+  "center": {
+    "lat": 46.0878941,
+    "lon": 11.2058532
+  },
+  "tags": {
+    "fishing": "yes",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 25668155,
   "center": {
     "lat": 46.3334264,
@@ -9659,6 +9672,21 @@
   "tags": {
     "name": "Bacino irriguo",
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 27496557,
+  "center": {
+    "lat": 45.9823607,
+    "lon": 10.9219318
+  },
+  "tags": {
+    "alt_name": "Lago Bagatol",
+    "leisure": "fishing",
+    "name": "Lago Bagattoli",
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -10645,6 +10673,18 @@
 },
 {
   "type": "way",
+  "id": 59475045,
+  "center": {
+    "lat": 45.8319776,
+    "lon": 11.2047343
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 59608063,
   "center": {
     "lat": 45.8631005,
@@ -11046,6 +11086,19 @@
 },
 {
   "type": "way",
+  "id": 62751969,
+  "center": {
+    "lat": 45.9513726,
+    "lon": 11.1560440
+  },
+  "tags": {
+    "drinking_water": "no",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 62830607,
   "center": {
     "lat": 46.0853058,
@@ -11068,6 +11121,18 @@
     "natural": "water",
     "wikidata": "Q3747323",
     "wikipedia": "it:Fontana Rosmini"
+  }
+},
+{
+  "type": "way",
+  "id": 64183446,
+  "center": {
+    "lat": 46.0159700,
+    "lon": 11.6264096
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -11610,6 +11675,18 @@
 },
 {
   "type": "way",
+  "id": 67215391,
+  "center": {
+    "lat": 45.8093542,
+    "lon": 10.9086473
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 67299983,
   "center": {
     "lat": 46.1842049,
@@ -11841,6 +11918,20 @@
 },
 {
   "type": "way",
+  "id": 72351356,
+  "center": {
+    "lat": 45.6986993,
+    "lon": 10.9958968
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 72593444,
   "center": {
     "lat": 45.9578160,
@@ -12027,6 +12118,18 @@
     "landuse": "reservoir",
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 77354035,
+  "center": {
+    "lat": 45.7373069,
+    "lon": 10.8679808
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -13979,6 +14082,18 @@
 },
 {
   "type": "way",
+  "id": 97228163,
+  "center": {
+    "lat": 45.9283977,
+    "lon": 11.0300742
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 97542790,
   "center": {
     "lat": 46.2279816,
@@ -14547,6 +14662,18 @@
 },
 {
   "type": "way",
+  "id": 115013549,
+  "center": {
+    "lat": 45.8633698,
+    "lon": 11.2303263
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 115182104,
   "center": {
     "lat": 46.2328282,
@@ -14728,6 +14855,62 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 121202990,
+  "center": {
+    "lat": 45.7118470,
+    "lon": 11.0258569
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 121203054,
+  "center": {
+    "lat": 45.7088831,
+    "lon": 11.0330019
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 121203056,
+  "center": {
+    "lat": 45.7113708,
+    "lon": 11.0164481
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 121203066,
+  "center": {
+    "lat": 45.7105961,
+    "lon": 11.0310796
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
   }
 },
 {
@@ -15008,6 +15191,31 @@
 },
 {
   "type": "way",
+  "id": 130310780,
+  "center": {
+    "lat": 45.8494327,
+    "lon": 11.1630347
+  },
+  "tags": {
+    "name": "Pozza del Perin",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 131034749,
+  "center": {
+    "lat": 45.9024682,
+    "lon": 11.1301690
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 131589247,
   "center": {
     "lat": 45.8388421,
@@ -15029,6 +15237,34 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 140264845,
+  "center": {
+    "lat": 45.6843280,
+    "lon": 10.9737764
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 140264852,
+  "center": {
+    "lat": 45.6897076,
+    "lon": 10.9837260
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
   }
 },
 {
@@ -15159,6 +15395,19 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 165085661,
+  "center": {
+    "lat": 46.0293352,
+    "lon": 11.2555488
+  },
+  "tags": {
+    "name": "Biotopo",
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -15678,6 +15927,20 @@
 },
 {
   "type": "way",
+  "id": 185262372,
+  "center": {
+    "lat": 45.7125543,
+    "lon": 11.0460659
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 189412271,
   "center": {
     "lat": 46.2705234,
@@ -15687,6 +15950,23 @@
     "intermittent": "yes",
     "natural": "water",
     "note": "doesn't have a drain on the surface"
+  }
+},
+{
+  "type": "way",
+  "id": 194178806,
+  "center": {
+    "lat": 45.9554769,
+    "lon": 10.8154770
+  },
+  "tags": {
+    "alt_name": "Langhissoi",
+    "name": "Laghisoi",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond",
+    "wikidata": "Q10640527",
+    "wikipedia": "it:Laghi Soi"
   }
 },
 {
@@ -15758,6 +16038,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 203393547,
+  "center": {
+    "lat": 45.9559440,
+    "lon": 11.3441874
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -16356,6 +16648,19 @@
 },
 {
   "type": "way",
+  "id": 235341389,
+  "center": {
+    "lat": 45.9342992,
+    "lon": 11.2757723
+  },
+  "tags": {
+    "name": "Lago del Palù",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 235625037,
   "center": {
     "lat": 45.9109869,
@@ -16622,6 +16927,18 @@
 },
 {
   "type": "way",
+  "id": 240777081,
+  "center": {
+    "lat": 46.0655342,
+    "lon": 11.4960165
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 240800274,
   "center": {
     "lat": 46.3852873,
@@ -16690,6 +17007,18 @@
   "tags": {
     "name": "Lago Mago",
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 244945660,
+  "center": {
+    "lat": 45.7154704,
+    "lon": 11.0115383
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -16959,6 +17288,18 @@
 },
 {
   "type": "way",
+  "id": 268932809,
+  "center": {
+    "lat": 45.9701788,
+    "lon": 10.9848309
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 274456974,
   "center": {
     "lat": 46.2205458,
@@ -16994,6 +17335,62 @@
 },
 {
   "type": "way",
+  "id": 293952245,
+  "center": {
+    "lat": 45.6856090,
+    "lon": 10.9535943
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 293952246,
+  "center": {
+    "lat": 45.6870810,
+    "lon": 10.9566870
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 293952962,
+  "center": {
+    "lat": 45.6988110,
+    "lon": 10.9811260
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 293952965,
+  "center": {
+    "lat": 45.6989507,
+    "lon": 10.9823914
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 300805545,
   "center": {
     "lat": 46.2244307,
@@ -17004,6 +17401,31 @@
     "natural": "water",
     "water": "lake",
     "wikidata": "Q130407424"
+  }
+},
+{
+  "type": "way",
+  "id": 302660555,
+  "center": {
+    "lat": 46.2052944,
+    "lon": 10.9385576
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond",
+    "wikidata": "Q130485224"
+  }
+},
+{
+  "type": "way",
+  "id": 303475367,
+  "center": {
+    "lat": 45.7437055,
+    "lon": 11.1372857
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -17030,6 +17452,34 @@
     "landuse": "basin",
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 303769179,
+  "center": {
+    "lat": 45.7075766,
+    "lon": 11.0404120
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 303769181,
+  "center": {
+    "lat": 45.7102887,
+    "lon": 11.0414151
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
   }
 },
 {
@@ -17146,6 +17596,46 @@
     "name": "Bacino Antincendio \"Tizzon\"",
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 316774222,
+  "center": {
+    "lat": 45.7154091,
+    "lon": 11.0493654
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 316774223,
+  "center": {
+    "lat": 45.7150645,
+    "lon": 11.0248099
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 316774224,
+  "center": {
+    "lat": 45.7162163,
+    "lon": 11.0449799
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -17318,6 +17808,30 @@
 },
 {
   "type": "way",
+  "id": 321331833,
+  "center": {
+    "lat": 46.0174327,
+    "lon": 11.3723024
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 321331844,
+  "center": {
+    "lat": 46.0085028,
+    "lon": 11.3775424
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 321712913,
   "center": {
     "lat": 46.1415569,
@@ -17386,6 +17900,18 @@
     "name": "El Vascon",
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 334728815,
+  "center": {
+    "lat": 46.3022956,
+    "lon": 11.1342530
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -17514,6 +18040,47 @@
 },
 {
   "type": "way",
+  "id": 360411695,
+  "center": {
+    "lat": 45.9681184,
+    "lon": 11.3497795
+  },
+  "tags": {
+    "ele": "1630",
+    "name": "Pozza Gioconda",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 360411696,
+  "center": {
+    "lat": 45.9725618,
+    "lon": 11.3501054
+  },
+  "tags": {
+    "name": "Pozza dello Spiz",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 360411697,
+  "center": {
+    "lat": 45.9727491,
+    "lon": 11.3536660
+  },
+  "tags": {
+    "ele": "1745",
+    "name": "Pozza del Camin",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 361271320,
   "center": {
     "lat": 46.2106586,
@@ -17561,6 +18128,21 @@
 },
 {
   "type": "way",
+  "id": 363785015,
+  "center": {
+    "lat": 45.9665260,
+    "lon": 11.3539066
+  },
+  "tags": {
+    "ele": "1635",
+    "intermittent": "yes",
+    "name": "Pozza del Prato",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 367843599,
   "center": {
     "lat": 45.9720980,
@@ -17593,6 +18175,18 @@
     "natural": "water",
     "water": "lake",
     "wikidata": "Q130315987"
+  }
+},
+{
+  "type": "way",
+  "id": 368516479,
+  "center": {
+    "lat": 46.4106078,
+    "lon": 11.7918574
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -17716,6 +18310,60 @@
 },
 {
   "type": "way",
+  "id": 377483659,
+  "center": {
+    "lat": 45.6975231,
+    "lon": 10.9918223
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 377484388,
+  "center": {
+    "lat": 45.7097800,
+    "lon": 10.9794693
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 377484657,
+  "center": {
+    "lat": 45.7083858,
+    "lon": 10.9908354
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 378573498,
+  "center": {
+    "lat": 46.1906565,
+    "lon": 11.0961749
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 378573516,
   "center": {
     "lat": 46.1890132,
@@ -17734,6 +18382,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 386917174,
+  "center": {
+    "lat": 46.0356085,
+    "lon": 10.9831026
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -18144,6 +18804,19 @@
 },
 {
   "type": "way",
+  "id": 425851918,
+  "center": {
+    "lat": 46.2177178,
+    "lon": 10.9375804
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond",
+    "wikidata": "Q130485220"
+  }
+},
+{
+  "type": "way",
   "id": 425907799,
   "center": {
     "lat": 46.2103578,
@@ -18225,6 +18898,18 @@
 },
 {
   "type": "way",
+  "id": 427775297,
+  "center": {
+    "lat": 45.7391669,
+    "lon": 10.8797607
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 427797798,
   "center": {
     "lat": 45.7715559,
@@ -18247,6 +18932,34 @@
 },
 {
   "type": "way",
+  "id": 427804471,
+  "center": {
+    "lat": 45.7113535,
+    "lon": 11.0450457
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 427804482,
+  "center": {
+    "lat": 45.7056549,
+    "lon": 11.0229296
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 427804485,
   "center": {
     "lat": 45.7060013,
@@ -18254,6 +18967,34 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 427804490,
+  "center": {
+    "lat": 45.7064266,
+    "lon": 11.0292635
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 427804491,
+  "center": {
+    "lat": 45.7153459,
+    "lon": 11.0489375
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
   }
 },
 {
@@ -18287,6 +19028,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 430381704,
+  "center": {
+    "lat": 46.0280025,
+    "lon": 10.9757270
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -18685,6 +19438,30 @@
 },
 {
   "type": "way",
+  "id": 446381918,
+  "center": {
+    "lat": 46.0061760,
+    "lon": 11.3897347
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 446402927,
+  "center": {
+    "lat": 46.0009369,
+    "lon": 11.3684074
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 449082118,
   "center": {
     "lat": 45.9762017,
@@ -18912,6 +19689,20 @@
 },
 {
   "type": "way",
+  "id": 457464301,
+  "center": {
+    "lat": 45.7047230,
+    "lon": 10.9602944
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 459122472,
   "center": {
     "lat": 46.1524676,
@@ -18937,6 +19728,18 @@
     "name": "Laghetto delle Tavarade",
     "natural": "water",
     "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 460386765,
+  "center": {
+    "lat": 46.1031784,
+    "lon": 11.2324590
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -19303,6 +20106,19 @@
 },
 {
   "type": "way",
+  "id": 503936235,
+  "center": {
+    "lat": 46.0342410,
+    "lon": 10.7945261
+  },
+  "tags": {
+    "name": "Lago dele Caiane",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 506398428,
   "center": {
     "lat": 45.9885970,
@@ -19469,6 +20285,18 @@
 },
 {
   "type": "way",
+  "id": 507626192,
+  "center": {
+    "lat": 46.1439465,
+    "lon": 11.2530191
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 507983569,
   "center": {
     "lat": 46.0633966,
@@ -19498,6 +20326,21 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 508088987,
+  "center": {
+    "lat": 46.4583666,
+    "lon": 11.6594416
+  },
+  "tags": {
+    "ele": "2360",
+    "name": "Lago Secco",
+    "natural": "water",
+    "water": "pond",
+    "wikidata": "Q130356635"
   }
 },
 {
@@ -19553,6 +20396,66 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 511857618,
+  "center": {
+    "lat": 46.1624250,
+    "lon": 11.3738343
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 511857619,
+  "center": {
+    "lat": 46.1625567,
+    "lon": 11.3740058
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 511857620,
+  "center": {
+    "lat": 46.1625317,
+    "lon": 11.3736209
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 511857622,
+  "center": {
+    "lat": 46.1626588,
+    "lon": 11.3738708
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 511857623,
+  "center": {
+    "lat": 46.1626159,
+    "lon": 11.3735737
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -19649,6 +20552,19 @@
 },
 {
   "type": "way",
+  "id": 532762759,
+  "center": {
+    "lat": 45.9216565,
+    "lon": 11.3428514
+  },
+  "tags": {
+    "name:lt": "Laghetto di Malga Campo",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 533455943,
   "center": {
     "lat": 46.1522914,
@@ -19674,6 +20590,18 @@
 },
 {
   "type": "way",
+  "id": 551937175,
+  "center": {
+    "lat": 46.0213998,
+    "lon": 11.1413266
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 553063920,
   "center": {
     "lat": 45.8504466,
@@ -19693,6 +20621,18 @@
   "tags": {
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 558572132,
+  "center": {
+    "lat": 46.1894842,
+    "lon": 11.2872055
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -19865,6 +20805,18 @@
   "tags": {
     "natural": "water",
     "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 570523252,
+  "center": {
+    "lat": 46.1350816,
+    "lon": 11.2091725
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -20046,6 +20998,18 @@
 },
 {
   "type": "way",
+  "id": 605921423,
+  "center": {
+    "lat": 46.1131140,
+    "lon": 11.2433375
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 607721703,
   "center": {
     "lat": 46.3543572,
@@ -20133,6 +21097,32 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 610160929,
+  "center": {
+    "lat": 45.9940742,
+    "lon": 10.8295486
+  },
+  "tags": {
+    "fixme": "Is Pond or reed bed?",
+    "name": "Palu",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 610161264,
+  "center": {
+    "lat": 45.9913550,
+    "lon": 10.8344955
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -20262,6 +21252,18 @@
 },
 {
   "type": "way",
+  "id": 611840564,
+  "center": {
+    "lat": 46.2484818,
+    "lon": 11.6970038
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 611853323,
   "center": {
     "lat": 46.3281455,
@@ -20302,6 +21304,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 614069492,
+  "center": {
+    "lat": 46.2392509,
+    "lon": 10.8391426
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -20442,6 +21456,18 @@
 },
 {
   "type": "way",
+  "id": 623200028,
+  "center": {
+    "lat": 46.3988296,
+    "lon": 11.7230982
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 624418335,
   "center": {
     "lat": 46.3996126,
@@ -20518,6 +21544,22 @@
   "tags": {
     "natural": "water",
     "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 639704346,
+  "center": {
+    "lat": 45.9219368,
+    "lon": 10.8824877
+  },
+  "tags": {
+    "boat": "no",
+    "canoe": "no",
+    "motorboat": "no",
+    "natural": "water",
+    "ship": "no",
+    "water": "pond"
   }
 },
 {
@@ -20739,6 +21781,18 @@
 },
 {
   "type": "way",
+  "id": 654288567,
+  "center": {
+    "lat": 46.4192936,
+    "lon": 11.6674688
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 656067465,
   "center": {
     "lat": 46.0770203,
@@ -20814,6 +21868,42 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 662324519,
+  "center": {
+    "lat": 46.2839941,
+    "lon": 10.8357878
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 662731784,
+  "center": {
+    "lat": 46.0077604,
+    "lon": 11.1305349
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 662732422,
+  "center": {
+    "lat": 46.1736532,
+    "lon": 10.7972458
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -20900,6 +21990,18 @@
 },
 {
   "type": "way",
+  "id": 677204194,
+  "center": {
+    "lat": 46.2397150,
+    "lon": 11.3743375
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 681808229,
   "center": {
     "lat": 46.3036841,
@@ -20935,6 +22037,32 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 688725044,
+  "center": {
+    "lat": 45.8804072,
+    "lon": 10.8509120
+  },
+  "tags": {
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 688725045,
+  "center": {
+    "lat": 45.8814589,
+    "lon": 10.8526012
+  },
+  "tags": {
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
   }
 },
 {
@@ -21205,6 +22333,148 @@
 },
 {
   "type": "way",
+  "id": 706332927,
+  "center": {
+    "lat": 45.6917059,
+    "lon": 10.9634327
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706332936,
+  "center": {
+    "lat": 45.7020004,
+    "lon": 10.9600223
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706332942,
+  "center": {
+    "lat": 45.7151178,
+    "lon": 11.0074746
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706332943,
+  "center": {
+    "lat": 45.7049327,
+    "lon": 10.9926944
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706332944,
+  "center": {
+    "lat": 45.6986068,
+    "lon": 10.9870081
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706332988,
+  "center": {
+    "lat": 45.7045089,
+    "lon": 10.9650113
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706332989,
+  "center": {
+    "lat": 45.7039803,
+    "lon": 10.9658119
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706332990,
+  "center": {
+    "lat": 45.7052451,
+    "lon": 10.9696005
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706333000,
+  "center": {
+    "lat": 45.7124560,
+    "lon": 10.9963007
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706333001,
+  "center": {
+    "lat": 45.7121644,
+    "lon": 10.9947396
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 706333014,
+  "center": {
+    "lat": 45.7091596,
+    "lon": 10.9870367
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 713185847,
   "center": {
     "lat": 46.2720963,
@@ -21285,6 +22555,18 @@
   "tags": {
     "natural": "water",
     "wikidata": "Q130485204"
+  }
+},
+{
+  "type": "way",
+  "id": 729980862,
+  "center": {
+    "lat": 46.4063257,
+    "lon": 11.6079314
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -21455,6 +22737,18 @@
 },
 {
   "type": "way",
+  "id": 795557197,
+  "center": {
+    "lat": 45.7024099,
+    "lon": 10.9355613
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 795673892,
   "center": {
     "lat": 45.7068382,
@@ -21463,6 +22757,18 @@
   "tags": {
     "intermittent": "yes",
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 798916672,
+  "center": {
+    "lat": 45.6918277,
+    "lon": 10.9885745
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -21547,6 +22853,20 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 812833181,
+  "center": {
+    "lat": 46.1390435,
+    "lon": 11.2112192
+  },
+  "tags": {
+    "ele": "1025",
+    "name": "Laghestel Monte Gorsa",
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -21636,6 +22956,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 825371863,
+  "center": {
+    "lat": 46.0512055,
+    "lon": 10.6580188
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -21842,6 +23174,30 @@
 },
 {
   "type": "way",
+  "id": 837116665,
+  "center": {
+    "lat": 46.0574053,
+    "lon": 10.5475887
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 837116666,
+  "center": {
+    "lat": 46.0577430,
+    "lon": 10.5461530
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 837122340,
   "center": {
     "lat": 46.0364793,
@@ -22019,6 +23375,30 @@
 },
 {
   "type": "way",
+  "id": 852055597,
+  "center": {
+    "lat": 45.9913805,
+    "lon": 10.8354147
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 852055598,
+  "center": {
+    "lat": 45.9909946,
+    "lon": 10.8345981
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 852055599,
   "center": {
     "lat": 45.9907961,
@@ -22037,6 +23417,30 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 852055607,
+  "center": {
+    "lat": 45.9921411,
+    "lon": 10.8289565
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 852670842,
+  "center": {
+    "lat": 46.0035925,
+    "lon": 10.8126124
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -22138,6 +23542,30 @@
 },
 {
   "type": "way",
+  "id": 854067830,
+  "center": {
+    "lat": 45.8586110,
+    "lon": 10.9206145
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 854072806,
+  "center": {
+    "lat": 45.8591902,
+    "lon": 10.9199948
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 855527388,
   "center": {
     "lat": 45.9143150,
@@ -22181,6 +23609,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 862096179,
+  "center": {
+    "lat": 45.9211606,
+    "lon": 10.8697807
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -22344,6 +23784,20 @@
 },
 {
   "type": "way",
+  "id": 877305767,
+  "center": {
+    "lat": 46.3535828,
+    "lon": 11.0270839
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 878976080,
   "center": {
     "lat": 45.7660505,
@@ -22411,6 +23865,19 @@
   "tags": {
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 888670409,
+  "center": {
+    "lat": 46.2709281,
+    "lon": 11.0903683
+  },
+  "tags": {
+    "name": "Lac dale done",
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -22573,6 +24040,30 @@
 },
 {
   "type": "way",
+  "id": 911604451,
+  "center": {
+    "lat": 46.1866151,
+    "lon": 11.0955262
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 911629320,
+  "center": {
+    "lat": 46.1455673,
+    "lon": 11.0790092
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 915494489,
   "center": {
     "lat": 46.0742554,
@@ -22596,6 +24087,18 @@
 },
 {
   "type": "way",
+  "id": 922832815,
+  "center": {
+    "lat": 46.1194021,
+    "lon": 11.2488933
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 924706133,
   "center": {
     "lat": 46.1314539,
@@ -22603,6 +24106,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 932193747,
+  "center": {
+    "lat": 46.1912219,
+    "lon": 11.0969626
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -22695,6 +24210,18 @@
 },
 {
   "type": "way",
+  "id": 941119794,
+  "center": {
+    "lat": 45.7070877,
+    "lon": 10.9648705
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 957450938,
   "center": {
     "lat": 46.0517365,
@@ -22778,6 +24305,18 @@
 },
 {
   "type": "way",
+  "id": 967622829,
+  "center": {
+    "lat": 46.3064447,
+    "lon": 11.7429914
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 970312185,
   "center": {
     "lat": 45.9309222,
@@ -22847,6 +24386,18 @@
 },
 {
   "type": "way",
+  "id": 982085117,
+  "center": {
+    "lat": 45.8681388,
+    "lon": 10.9611747
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 986628200,
   "center": {
     "lat": 46.2738575,
@@ -22854,6 +24405,103 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 988103244,
+  "center": {
+    "lat": 46.0669716,
+    "lon": 10.6658327
+  },
+  "tags": {
+    "name": "Laghetto della Ceca",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989756243,
+  "center": {
+    "lat": 46.0635659,
+    "lon": 10.6165369
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989756244,
+  "center": {
+    "lat": 46.0635434,
+    "lon": 10.6172441
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989756246,
+  "center": {
+    "lat": 46.0674548,
+    "lon": 10.6151343
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989756247,
+  "center": {
+    "lat": 46.0676792,
+    "lon": 10.6160765
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989756248,
+  "center": {
+    "lat": 46.0697735,
+    "lon": 10.6184092
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989756249,
+  "center": {
+    "lat": 46.0712970,
+    "lon": 10.6205040
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989756250,
+  "center": {
+    "lat": 46.0709351,
+    "lon": 10.6184089
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -22890,6 +24538,150 @@
   "tags": {
     "natural": "water",
     "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 989757115,
+  "center": {
+    "lat": 46.2009936,
+    "lon": 10.5661513
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989757116,
+  "center": {
+    "lat": 46.2009255,
+    "lon": 10.5706064
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989757117,
+  "center": {
+    "lat": 46.2012170,
+    "lon": 10.5702295
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989757118,
+  "center": {
+    "lat": 46.2014565,
+    "lon": 10.5697453
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989757119,
+  "center": {
+    "lat": 46.2017628,
+    "lon": 10.5701316
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989757120,
+  "center": {
+    "lat": 46.2007668,
+    "lon": 10.5712085
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989757121,
+  "center": {
+    "lat": 46.2009803,
+    "lon": 10.5709510
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989757123,
+  "center": {
+    "lat": 46.2015594,
+    "lon": 10.5710492
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989757124,
+  "center": {
+    "lat": 46.2013821,
+    "lon": 10.5713039
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 989757125,
+  "center": {
+    "lat": 46.2012001,
+    "lon": 10.5714032
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 990148811,
+  "center": {
+    "lat": 46.2012252,
+    "lon": 10.5693338
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 990148812,
+  "center": {
+    "lat": 46.2010183,
+    "lon": 10.5690719
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -22979,6 +24771,18 @@
 },
 {
   "type": "way",
+  "id": 990161373,
+  "center": {
+    "lat": 46.1131269,
+    "lon": 10.6396414
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 991854049,
   "center": {
     "lat": 46.1083716,
@@ -22987,6 +24791,58 @@
   "tags": {
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 992311144,
+  "center": {
+    "lat": 45.8119759,
+    "lon": 10.9112082
+  },
+  "tags": {
+    "boat": "no",
+    "canoe": "no",
+    "motorboat": "no",
+    "natural": "water",
+    "ship": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 993267130,
+  "center": {
+    "lat": 46.1531253,
+    "lon": 10.8177537
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 993267131,
+  "center": {
+    "lat": 46.1533104,
+    "lon": 10.8168971
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 993267132,
+  "center": {
+    "lat": 46.1523010,
+    "lon": 10.8175646
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -23009,6 +24865,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1028529124,
+  "center": {
+    "lat": 46.0228845,
+    "lon": 10.6930426
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -23070,6 +24938,18 @@
 },
 {
   "type": "way",
+  "id": 1082076972,
+  "center": {
+    "lat": 45.7325682,
+    "lon": 11.1114723
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1082874875,
   "center": {
     "lat": 46.3382179,
@@ -23106,6 +24986,18 @@
 },
 {
   "type": "way",
+  "id": 1086439943,
+  "center": {
+    "lat": 45.8702223,
+    "lon": 10.7737648
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1091683238,
   "center": {
     "lat": 46.4434648,
@@ -23114,6 +25006,18 @@
   "tags": {
     "intermittent": "yes",
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1092024938,
+  "center": {
+    "lat": 45.7015196,
+    "lon": 10.9810267
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -23210,6 +25114,18 @@
 },
 {
   "type": "way",
+  "id": 1110576796,
+  "center": {
+    "lat": 46.1316081,
+    "lon": 11.7811157
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1123609932,
   "center": {
     "lat": 46.0668122,
@@ -23275,6 +25191,30 @@
 },
 {
   "type": "way",
+  "id": 1128417268,
+  "center": {
+    "lat": 45.9486330,
+    "lon": 10.5323214
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1128417321,
+  "center": {
+    "lat": 45.9540654,
+    "lon": 10.5579324
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1143880716,
   "center": {
     "lat": 45.8219996,
@@ -23307,6 +25247,20 @@
     "salt": "no",
     "water": "lake",
     "wikidata": "Q129641232"
+  }
+},
+{
+  "type": "way",
+  "id": 1157069378,
+  "center": {
+    "lat": 46.2278522,
+    "lon": 11.0862150
+  },
+  "tags": {
+    "name": "Laghetto del Sole",
+    "natural": "water",
+    "water": "pond",
+    "wikidata": "Q123138007"
   }
 },
 {
@@ -23525,6 +25479,21 @@
 },
 {
   "type": "way",
+  "id": 1184796147,
+  "center": {
+    "lat": 45.8620493,
+    "lon": 10.7472860
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Biolago",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1191299640,
   "center": {
     "lat": 46.1627311,
@@ -23537,6 +25506,56 @@
 },
 {
   "type": "way",
+  "id": 1191865502,
+  "center": {
+    "lat": 46.5035280,
+    "lon": 11.7514740
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1192123405,
+  "center": {
+    "lat": 46.4317765,
+    "lon": 11.6875155
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1193510437,
+  "center": {
+    "lat": 46.4463135,
+    "lon": 10.9459180
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1193511097,
+  "center": {
+    "lat": 46.4714654,
+    "lon": 10.9651101
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1200816235,
   "center": {
     "lat": 46.2175816,
@@ -23545,6 +25564,18 @@
   "tags": {
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1202107871,
+  "center": {
+    "lat": 46.0976589,
+    "lon": 10.8532600
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -23605,6 +25636,43 @@
 },
 {
   "type": "way",
+  "id": 1212735612,
+  "center": {
+    "lat": 45.8693217,
+    "lon": 11.2342487
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1212810351,
+  "center": {
+    "lat": 46.0571871,
+    "lon": 10.6801229
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1212810352,
+  "center": {
+    "lat": 46.0570935,
+    "lon": 10.6804380
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1214019865,
   "center": {
     "lat": 46.0727552,
@@ -23612,6 +25680,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1215924320,
+  "center": {
+    "lat": 46.0879835,
+    "lon": 11.2052004
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -23653,6 +25733,18 @@
 },
 {
   "type": "way",
+  "id": 1232883887,
+  "center": {
+    "lat": 46.5129720,
+    "lon": 11.0558219
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1232883892,
   "center": {
     "lat": 45.9498697,
@@ -23660,6 +25752,331 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1232883894,
+  "center": {
+    "lat": 45.9248185,
+    "lon": 11.0790137
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1232883895,
+  "center": {
+    "lat": 45.9252739,
+    "lon": 11.0781635
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1232883896,
+  "center": {
+    "lat": 45.9254096,
+    "lon": 11.0791458
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1232883897,
+  "center": {
+    "lat": 45.7894215,
+    "lon": 10.9367487
+  },
+  "tags": {
+    "name": "Laghetto della Polsa",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1232883898,
+  "center": {
+    "lat": 45.9502581,
+    "lon": 11.2439226
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1232883900,
+  "center": {
+    "lat": 46.0089950,
+    "lon": 11.6327710
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1232883901,
+  "center": {
+    "lat": 46.0095032,
+    "lon": 11.6316949
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1232883902,
+  "center": {
+    "lat": 46.0099067,
+    "lon": 11.6309520
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083296,
+  "center": {
+    "lat": 46.0551292,
+    "lon": 11.6011416
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083304,
+  "center": {
+    "lat": 46.1659989,
+    "lon": 11.8404592
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083311,
+  "center": {
+    "lat": 46.2377341,
+    "lon": 11.7406491
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083313,
+  "center": {
+    "lat": 46.2391090,
+    "lon": 11.7382430
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083314,
+  "center": {
+    "lat": 46.2388198,
+    "lon": 11.7434939
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083315,
+  "center": {
+    "lat": 46.2486216,
+    "lon": 11.7489370
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083316,
+  "center": {
+    "lat": 46.2487449,
+    "lon": 11.7494870
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083319,
+  "center": {
+    "lat": 46.2492919,
+    "lon": 11.7490619
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083320,
+  "center": {
+    "lat": 46.2491990,
+    "lon": 11.7496703
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083326,
+  "center": {
+    "lat": 46.2513944,
+    "lon": 11.7417781
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083333,
+  "center": {
+    "lat": 46.2980668,
+    "lon": 11.7810277
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083335,
+  "center": {
+    "lat": 46.3866737,
+    "lon": 11.8304956
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083336,
+  "center": {
+    "lat": 46.3865830,
+    "lon": 11.8309552
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083340,
+  "center": {
+    "lat": 46.1567492,
+    "lon": 11.3332471
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233083341,
+  "center": {
+    "lat": 46.1572386,
+    "lon": 11.3287123
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233090527,
+  "center": {
+    "lat": 46.2681603,
+    "lon": 11.3221234
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1233542583,
+  "center": {
+    "lat": 46.4116856,
+    "lon": 10.7443862
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1234148211,
+  "center": {
+    "lat": 46.2185547,
+    "lon": 11.2511928
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1234442295,
+  "center": {
+    "lat": 46.0177414,
+    "lon": 11.6043265
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -23688,6 +26105,18 @@
 },
 {
   "type": "way",
+  "id": 1235227747,
+  "center": {
+    "lat": 46.0984794,
+    "lon": 11.2482964
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1237090040,
   "center": {
     "lat": 46.3553510,
@@ -23696,6 +26125,18 @@
   "tags": {
     "intermittent": "yes",
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1237333777,
+  "center": {
+    "lat": 46.4760176,
+    "lon": 11.1090462
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -23714,6 +26155,66 @@
 },
 {
   "type": "way",
+  "id": 1239347104,
+  "center": {
+    "lat": 46.0427602,
+    "lon": 11.1304305
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1239347108,
+  "center": {
+    "lat": 46.0438203,
+    "lon": 11.1301009
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1239347109,
+  "center": {
+    "lat": 46.0438194,
+    "lon": 11.1296995
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1239347110,
+  "center": {
+    "lat": 46.0438155,
+    "lon": 11.1292872
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1243242309,
+  "center": {
+    "lat": 46.0949739,
+    "lon": 11.2444032
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1256233325,
   "center": {
     "lat": 46.4528364,
@@ -23725,6 +26226,30 @@
     "natural": "water",
     "water": "lake",
     "wikidata": "Q130479968"
+  }
+},
+{
+  "type": "way",
+  "id": 1270809973,
+  "center": {
+    "lat": 45.7558442,
+    "lon": 10.9286097
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1270809974,
+  "center": {
+    "lat": 45.7567422,
+    "lon": 10.9302908
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -23769,6 +26294,19 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1290148431,
+  "center": {
+    "lat": 46.0801577,
+    "lon": 11.0244089
+  },
+  "tags": {
+    "name": "Laghestello",
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -23822,6 +26360,31 @@
 },
 {
   "type": "way",
+  "id": 1302458290,
+  "center": {
+    "lat": 46.4571524,
+    "lon": 11.8646986
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1306503365,
+  "center": {
+    "lat": 45.8082036,
+    "lon": 11.1737039
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1307839715,
   "center": {
     "lat": 45.8998937,
@@ -23869,6 +26432,19 @@
 },
 {
   "type": "way",
+  "id": 1312689115,
+  "center": {
+    "lat": 45.9235614,
+    "lon": 11.2244793
+  },
+  "tags": {
+    "intermittent": "yes",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1313015529,
   "center": {
     "lat": 45.8493521,
@@ -23904,6 +26480,20 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1319921000,
+  "center": {
+    "lat": 46.0626130,
+    "lon": 11.1134622
+  },
+  "tags": {
+    "intermittent": "no",
+    "natural": "water",
+    "salt": "no",
+    "water": "pond"
   }
 },
 {
@@ -23958,6 +26548,18 @@
 },
 {
   "type": "way",
+  "id": 1354708326,
+  "center": {
+    "lat": 45.8249914,
+    "lon": 10.8996668
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1355243761,
   "center": {
     "lat": 45.8146240,
@@ -23965,6 +26567,42 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1361436445,
+  "center": {
+    "lat": 45.7124903,
+    "lon": 11.0340915
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1361436446,
+  "center": {
+    "lat": 45.7148201,
+    "lon": 11.0280150
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1385790517,
+  "center": {
+    "lat": 45.7702321,
+    "lon": 10.9349001
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -24031,6 +26669,54 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1393414231,
+  "center": {
+    "lat": 45.8229719,
+    "lon": 10.5528761
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1393414232,
+  "center": {
+    "lat": 45.8222595,
+    "lon": 10.5523983
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1393414233,
+  "center": {
+    "lat": 45.8215247,
+    "lon": 10.5519879
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1394137072,
+  "center": {
+    "lat": 45.7703051,
+    "lon": 10.9625302
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -24319,6 +27005,18 @@
   "tags": {
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1416690874,
+  "center": {
+    "lat": 45.8098241,
+    "lon": 10.5384606
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -24693,6 +27391,18 @@
 },
 {
   "type": "way",
+  "id": 1509890622,
+  "center": {
+    "lat": 45.7967488,
+    "lon": 10.8841910
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1510178653,
   "center": {
     "lat": 45.9829257,
@@ -24825,6 +27535,18 @@
 },
 {
   "type": "way",
+  "id": 1526031042,
+  "center": {
+    "lat": 45.7862246,
+    "lon": 10.8861070
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1526749311,
   "center": {
     "lat": 46.0775179,
@@ -24869,6 +27591,30 @@
   "tags": {
     "natural": "water",
     "water": "reservoir"
+  }
+},
+{
+  "type": "way",
+  "id": 1539995927,
+  "center": {
+    "lat": 45.9031092,
+    "lon": 11.0407830
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1547439323,
+  "center": {
+    "lat": 46.1733253,
+    "lon": 11.5028309
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -24921,6 +27667,30 @@
 },
 {
   "type": "way",
+  "id": 1572020095,
+  "center": {
+    "lat": 46.1362061,
+    "lon": 10.7622789
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 1572020096,
+  "center": {
+    "lat": 46.1377501,
+    "lon": 10.7636930
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
   "id": 1573755221,
   "center": {
     "lat": 46.1617349,
@@ -24928,6 +27698,18 @@
   },
   "tags": {
     "natural": "water"
+  }
+},
+{
+  "type": "way",
+  "id": 1574201847,
+  "center": {
+    "lat": 45.9928771,
+    "lon": 11.3381736
+  },
+  "tags": {
+    "natural": "water",
+    "water": "pond"
   }
 },
 {
@@ -25103,6 +27885,26 @@
     "type": "multipolygon",
     "water": "reservoir",
     "wikidata": "Q18022857"
+  }
+},
+{
+  "type": "relation",
+  "id": 1400447,
+  "center": {
+    "lat": 45.8777002,
+    "lon": 10.7498278
+  },
+  "tags": {
+    "ele": "655",
+    "name": "Lago di Ledro",
+    "name:de": "Ledrosee",
+    "name:it": "Lago di Ledro",
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "pond",
+    "wikidata": "Q1407745",
+    "wikimedia_commons": "File:Lago_di_Ledro_02.jpg",
+    "wikipedia": "it:Lago di Ledro"
   }
 },
 {
@@ -25998,6 +28800,19 @@
 },
 {
   "type": "relation",
+  "id": 12371856,
+  "center": {
+    "lat": 46.0782913,
+    "lon": 10.6664991
+  },
+  "tags": {
+    "natural": "water",
+    "type": "multipolygon",
+    "water": "pond"
+  }
+},
+{
+  "type": "relation",
   "id": 13721517,
   "center": {
     "lat": 46.0010661,
@@ -26157,6 +28972,22 @@
     "water": "reservoir",
     "wikidata": "Q18785482",
     "wikipedia": "it:Lago di Soraga"
+  }
+},
+{
+  "type": "relation",
+  "id": 20285467,
+  "center": {
+    "lat": 46.0706169,
+    "lon": 11.1205761
+  },
+  "tags": {
+    "fishing": "no",
+    "name": "Laghetto dei cigni",
+    "natural": "water",
+    "salt": "no",
+    "type": "multipolygon",
+    "water": "pond"
   }
 },
 {

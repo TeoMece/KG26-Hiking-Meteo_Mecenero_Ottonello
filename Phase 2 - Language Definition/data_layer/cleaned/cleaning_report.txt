@@ -36,12 +36,15 @@
   via ferratas: 117; length min/median/max: 7/1640/50930 m
   -> via_ferratas.csv: 117 rows
 
-== Via ferratas: startsAt / endsAt
-  via ferratas: {'SAT, from trails.csv': 72, 'OSM, 4 free ends: endsAt empty': 5, 'OSM, one line': 39, 'OSM, 8 free ends: endsAt empty': 1}; ends of the OSM via ferratas: {'new trail point': 82, 'existing trail point': 2}; SAT trails that now pass through a new trail point: {'sat:E343B': 1, 'sat:E324': 1, 'sat:E109': 1, 'sat:E108': 1, 'sat:E105': 1, 'sat:E120': 1, 'sat:E634A': 1, 'sat:O110': 1, 'sat:O111': 2}
-  trail points: 2366; kind: {'named point': 671, 'junction;named point': 1320, 'junction': 375}
-  -> trail_points.csv: 2366 rows
+== Via ferratas and routes: startsAt / endsAt; geometry of the routes
+  via ferratas: {'SAT, from trails.csv': 72, 'OSM, 4 free ends: endsAt empty': 5, 'OSM, one line': 39, 'OSM, 8 free ends: endsAt empty': 1}
+  routes: {'more than 2 free ends: endsAt empty': 25, 'one line (2 free ends)': 121, 'start and end swapped (from / to tags)': 2}; ends outside the province (empty): {'startsAt': 39, 'endsAt': 22}; vertices of the route geometries: 301293
+  ends: {'via ferrata: new trail point': 82, 'via ferrata: existing trail point': 2, 'route: existing trail point': 144, 'route: new trail point': 62}; SAT trails that now pass through a new trail point: 27 trails, 33 links
+  trail points: 2428; kind: {'named point': 732, 'junction;named point': 1327, 'junction': 369}
+  -> trail_points.csv: 2428 rows
   -> trails.csv: 1080 rows
   -> via_ferratas.csv: 117 rows
+  -> routes.csv: 146 rows
 
 == Points of interest (OSM)
   kept: {'Restaurant': 1378, 'Malga': 159, 'MountainHut': 185, 'Bivouac': 157, 'Agriturismo': 41}
@@ -49,7 +52,8 @@
   -> shelters.csv: 342 rows
   -> food_places.csv: 1578 rows
   -> landforms.csv: 2713 rows
-  -> scenic_spots.csv: 1193 rows
+  water bodies: {'lake: lake': 254, 'no water tag: lake': 116, 'no water tag: not a lake (name)': 33, 'no water tag: not a lake (no name)': 705, 'pond: lake': 12, 'pond: not a lake (name)': 9, 'pond: not a lake (no name)': 204, 'reservoir: lake': 22, 'reservoir: not a lake (name)': 30, 'reservoir: not a lake (no name)': 239}
+  -> scenic_spots.csv: 1343 rows
   -> parkings.csv: 10857 rows
 
 == Public transport stops (GTFS + OSM) and journeys (cable cars)
@@ -79,12 +83,12 @@
   -> municipalities.csv: 166 rows
   -> weather_points.csv: 55 rows
     isInValley: {'outside': 2, 'inside': 53}; not inside: ['PAMPEAGO - MONSORNO (outside)', 'PASSO VALLES (outside)']
-  -> trail_points.csv: 2366 rows
-    locatedIn: {'outside': 50, 'inside': 2304, 'border': 12}
+  -> trail_points.csv: 2428 rows
+    locatedIn: {'outside': 50, 'inside': 2364, 'border': 14}
   -> landforms.csv: 2713 rows
     locatedIn: {'inside': 2708, 'border': 5}; not inside: ['Passo di Campogrosso (border)', 'Sas Becè - Sasso Beccé (border)', 'Monte Serauta (border)', 'Forcella a Vu (border)', 'Passo di Ombrettola (border)']
-  -> scenic_spots.csv: 1193 rows
-    locatedIn: {'inside': 1191, 'outside': 2}; not inside: ['Lago di Garda (outside)', "Lago d'Idro (outside)"]
+  -> scenic_spots.csv: 1343 rows
+    locatedIn: {'inside': 1340, 'outside': 3}; not inside: ['Lago di Stramentizzo (outside)', 'Lago di Garda (outside)', "Lago d'Idro (outside)"]
   -> shelters.csv: 342 rows
     locatedIn: {'inside': 340, 'outside': 1, 'border': 1}; not inside: ['Rifugio Flora Alpina (outside)', 'Capanna Lagoscuro (border)']
   -> food_places.csv: 1578 rows

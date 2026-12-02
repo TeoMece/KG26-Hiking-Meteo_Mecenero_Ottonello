@@ -56,9 +56,10 @@ OVERPASS = {
                                  'node(area.t)["mountain_pass"="yes"];);out;',
     "osm_via_ferrata.json": T + '(way(area.t)["highway"="via_ferrata"];'
                                 'rel(area.t)["route"~"^(ferrata|via_ferrata)$"];);out geom;',
-    # water bodies tagged lake or reservoir, and those with no water=* tag (854 on 02/12, among them many
-    # named lakes, but also fountains and basins): Phase 2 decides which are lakes
-    "osm_lakes_viewpoints.json": T + '(nwr(area.t)["natural"="water"]["water"~"^(lake|reservoir)$"];'
+    # water bodies tagged lake, reservoir or pond, and those with no water=* tag (854 on 02/12, among them
+    # many named lakes, but also fountains and basins; Lago di Ledro is tagged pond): Phase 2 decides which
+    # are lakes
+    "osm_lakes_viewpoints.json": T + '(nwr(area.t)["natural"="water"]["water"~"^(lake|reservoir|pond)$"];'
                                      'nwr(area.t)["natural"="water"][!"water"];'
                                      'nwr(area.t)["tourism"="viewpoint"];);out tags center;',
     "osm_parking.json": T + 'nwr(area.t)["amenity"="parking"];out tags center;',

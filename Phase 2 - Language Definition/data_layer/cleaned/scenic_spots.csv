@@ -932,48 +932,95 @@ osm:node/14316313486,node/14316313486,,46.1079553,10.885749,,viewpoint,San Loren
 osm:node/14318483172,node/14318483172,,45.7788354,11.1443312,,viewpoint,Vallarsa
 osm:node/14338618506,node/14338618506,,45.9943883,11.3336956,,viewpoint,Levico Terme
 osm:node/14410469895,node/14410469895,,46.1767875,11.2673371,,viewpoint,Segonzano
+osm:way/15452009,way/15452009,Lago di Fedaia - Lech de Fedaa,46.4590204,11.8717383,,lake,Canazei
 osm:way/17667218,way/17667218,Lago di Caldonazzo,46.0199665,11.2477297,,lake,Pergine Valsugana
 osm:way/17669165,way/17669165,Lago di Levico,46.0177362,11.2759785,,lake,Levico Terme
+osm:way/22933404,way/22933404,Lago di Paneveggio,46.3014615,11.7173093,,lake,Predazzo
 osm:way/22990975,way/22990975,Lago di Canzolino,46.0831371,11.226701,,lake,Pergine Valsugana
+osm:way/23052783,way/23052783,Lago di Andalo,46.1748362,11.0065698,,lake,Andalo
 osm:way/23052852,way/23052852,Lago Santo,46.1242809,11.0578561,,lake,Vallelaghi
+osm:way/23070051,way/23070051,Lago di Stramentizzo,46.2634899,11.3876893,,lake,
 osm:way/23411064,way/23411064,Lago delle Stellune,46.1961383,11.4987272,,lake,Castello-Molina di Fiemme
 osm:way/24869892,way/24869892,Lago di Lagolo,46.0405727,11.0059686,,lake,Madruzzo
 osm:way/24914735,way/24914735,Lago di Madrano,46.0855631,11.2189213,,lake,Pergine Valsugana
+osm:way/24914736,way/24914736,Lago Pudro,46.0783149,11.2218637,,lake,Pergine Valsugana
+osm:way/25151904,way/25151904,Lago della Costa,46.0751157,11.2368813,,lake,Pergine Valsugana
+osm:way/25293403,way/25293403,Sea va Hardimbl - Lago di Erdemolo,46.1105495,11.3771371,1994,lake,Palù del Fersina - Palai en Bersntol
+osm:way/25331918,way/25331918,Lago di Piazze,46.1533817,11.2803103,,lake,Bedollo
 osm:way/25343865,way/25343865,Laghestel,46.1147488,11.2255059,,lake,Baselga di Piné
+osm:way/25668155,way/25668155,Lago di Pian Palù,46.3334264,10.6037473,,lake,Peio
+osm:way/25740719,way/25740719,Lago del Careser,46.4263225,10.7012965,2603,lake,Peio
+osm:way/25766174,way/25766174,Laghi del Malghetto di Mezzana,46.2791938,10.810352,,lake,Mezzana
 osm:way/25777338,way/25777338,Laghetto di Lagorai maggiore,46.2094171,11.5254796,2268,lake,Tesero
 osm:way/25777422,way/25777422,Laghi di Bombasel,46.2268068,11.5097207,2268,lake,Cavalese
+osm:way/25805702,way/25805702,Laghetto dei Poiani,45.7682249,11.1367955,,lake,Vallarsa
 osm:way/25827380,way/25827380,Lago Lagorai,46.233801,11.5289616,1870,lake,Tesero
 osm:way/26204436,way/26204436,Lago Primo,46.1104797,11.56259,,lake,Bieno
 osm:way/26204440,way/26204440,Laghetto di forcella Magna,46.1646184,11.5782531,,lake,Cinte Tesino
+osm:way/26264589,way/26264589,Lago Brutto,46.2599886,11.6332633,2207,lake,Predazzo
 osm:way/26264590,way/26264590,Lago delle Trote,46.2621753,11.6259752,2103,lake,Predazzo
 osm:way/26278380,way/26278380,Lago di Lavarone,45.9365533,11.2529922,,lake,Lavarone
 osm:way/26451249,way/26451249,Lago Grande,46.0843916,11.4107374,1800,lake,Ronchi Valsugana
 osm:way/27109382,way/27109382,Lago delle Malghette,46.2667961,10.8193899,,lake,Pinzolo
 osm:way/27109383,way/27109383,Lago di Cornisello Superiore,46.2217218,10.726275,,lake,Carisolo
 osm:way/27109385,way/27109385,Lago Nero,46.2164942,10.7305811,2233,lake,Carisolo
+osm:way/27496557,way/27496557,Lago Bagattoli,45.9823607,10.9219318,,lake,Dro
+osm:way/27559959,way/27559959,Lago di Antermoia - Lech de Antermoa,46.4778528,11.660202,,lake,Mazzin
+osm:way/27658373,way/27658373,Lago Germenega,46.1368138,10.6950683,1871,lake,Spiazzo
+osm:way/31303376,way/31303376,Lago Speccheri,45.7653681,11.1425801,,lake,Vallarsa
+osm:way/32462964,way/32462964,Laghetto Lupo Bianco,46.4910729,11.7821532,,lake,Canazei
 osm:way/34245441,way/34245441,Lago di Coredo,46.3554841,11.1063556,,lake,Predaia
 osm:way/34245442,way/34245442,Lago di Tavon,46.3601956,11.107615,,lake,Predaia
+osm:way/35327494,way/35327494,Lago di Vallumbrina,46.3536953,10.5546131,2785,lake,Peio
+osm:way/35327496,way/35327496,Lagostèl,46.3493295,10.5804909,2454,lake,Peio
+osm:way/35327503,way/35327503,Lago delle Marmotte,46.4385349,10.6744279,2710,lake,Peio
+osm:way/35327504,way/35327504,Lago Lungo,46.4299408,10.6844029,2550,lake,Peio
+osm:way/35327506,way/35327506,Lago Nero,46.4272829,10.6933738,,lake,Peio
 osm:way/35327510,way/35327510,Lago Sternai,46.4665597,10.7544701,,lake,Rabbi
 osm:way/35327513,way/35327513,,46.4720144,10.7474635,,lake,Rabbi
 osm:way/35921955,way/35921955,Lago di Lusia (inferiore),46.3466128,11.7344438,,lake,Moena
+osm:way/37017979,way/37017979,Lago delle Cannelle,46.0185223,11.137367,,lake,Trento
+osm:way/37229631,way/37229631,Lago Nero - Schwarzsee,46.283552,11.315352,,lake,Capriana
 osm:way/37583022,way/37583022,Lago Santo,46.1958409,11.2080219,1210,lake,Cembra Lisignago
 osm:way/37631422,way/37631422,Lago di Terlago,46.0988125,11.0556183,,lake,Vallelaghi
 osm:way/38211722,way/38211722,Lago d'Ampola,45.8704105,10.651889,,lake,Ledro
 osm:way/38322027,way/38322027,Lago delle Buse,46.1784432,11.454564,,lake,Castello-Molina di Fiemme
 osm:way/38383893,way/38383893,Laghetto Agnelezza,46.1374794,11.4300147,,lake,Telve
+osm:way/38387341,way/38387341,Lago Spinale,46.2201474,10.8656491,,lake,Tre Ville
 osm:way/39232748,way/39232748,Laghetto Canezza,46.0770533,11.2781924,,lake,Pergine Valsugana
+osm:way/39895544,way/39895544,Laghetto del Restèl,46.0887312,11.2443376,,lake,Pergine Valsugana
 osm:way/40607307,way/40607307,Lago Valle,46.123521,11.2159462,,lake,Fornace
+osm:way/44150690,way/44150690,Laghetto Conca Verde,46.2269751,10.8275995,,lake,Pinzolo
 osm:way/48162900,way/48162900,Lago di Pozze,46.3810519,11.8037273,,lake,Soraga di Fassa
 osm:way/48413952,way/48413952,Laghet grant,45.8547496,11.0145355,,lake,Rovereto
+osm:way/53356119,way/53356119,Lago Solo,45.9773568,10.9315607,,lake,Dro
+osm:way/55528957,way/55528957,Lago dello Schenèr,46.1162778,11.7732703,,lake,Canal San Bovo
+osm:way/55528958,way/55528958,Lago di Calaita,46.2032345,11.7934832,1620,lake,Primiero San Martino di Castrozza
+osm:way/58519469,way/58519469,Lago di Casinei,45.9460344,10.5108185,2059,lake,Valdaone
 osm:way/58519470,way/58519470,Lago Nero,45.9546093,10.4951486,2150,lake,Valdaone
+osm:way/58795561,way/58795561,Lago delle Maresse,45.92939,10.5519217,,lake,Castel Condino
+osm:way/58883089,way/58883089,Lago di Campo,46.0397588,10.496549,1944,lake,Valdaone
+osm:way/58883090,way/58883090,Lago d'Avolo,46.0524415,10.4844473,2392,lake,Valdaone
+osm:way/58883095,way/58883095,Lago di Mare,46.0597133,10.4973264,2233,lake,Valdaone
 osm:way/58883098,way/58883098,Laghisol,46.0573959,10.6320239,2143,lake,Sella Giudicarie
+osm:way/58883101,way/58883101,Lago di Valsorda,46.0621262,10.6511431,,lake,Porte di Rendena
+osm:way/58883679,way/58883679,Lago di Copidello,46.0398613,10.5242795,1968,lake,Valdaone
 osm:way/59100291,way/59100291,lago di Roncone,45.9862256,10.6777641,,lake,Sella Giudicarie
 osm:way/60097641,way/60097641,Terrazza delle Stelle,46.0190114,11.0402849,,viewpoint,Trento
+osm:way/60145455,way/60145455,Lago Ner,46.0364248,10.5753075,2568,lake,Sella Giudicarie
+osm:way/60145456,way/60145456,Lago della Vallina Superiore,46.0664272,10.6155942,,lake,Porte di Rendena
+osm:way/60145460,way/60145460,Lago della Vallina Inferiore,46.0693347,10.6174706,,lake,Porte di Rendena
+osm:way/60145772,way/60145772,Lago della Valletta Alta,46.0771624,10.6035837,,lake,Porte di Rendena
 osm:way/60733811,way/60733811,,46.2288452,11.5120597,,lake,Cavalese
 osm:way/60733812,way/60733812,,46.227921,11.5116451,,lake,Cavalese
 osm:way/60748449,way/60748449,Lago Montalon,46.1800212,11.4865996,,lake,Telve
+osm:way/61543893,way/61543893,Laghetto delle Prese,46.0738766,11.3777782,,lake,Roncegno Terme
+osm:way/61837070,way/61837070,Lago Lamola,46.1468459,10.7152701,2037,lake,Caderzone Terme
+osm:way/61851634,way/61851634,Lago di Vacarsa,46.1356305,10.723501,1910,lake,Caderzone Terme
 osm:way/61852742,way/61852742,Lago di Nambino,46.2421974,10.8001099,,lake,Pinzolo
+osm:way/61853473,way/61853473,Lago Serodoli Minore,46.2467306,10.7753933,,lake,Pinzolo
 osm:way/61853724,way/61853724,Lago Nambrone,46.2472426,10.7564363,2440,lake,Pinzolo
+osm:way/61883457,way/61883457,Lago di Pradalago,46.2489152,10.8131059,,lake,Pinzolo
 osm:way/62023750,way/62023750,Lago di Valagola,46.1657552,10.8205825,1600,lake,Stenico
 osm:way/62029124,way/62029124,Lago Scuro,46.2554959,10.8024322,,lake,Pinzolo
 osm:way/62029125,way/62029125,Tre Laghi,46.2589455,10.7975275,,lake,Pinzolo
@@ -984,6 +1031,7 @@ osm:way/64974354,way/64974354,Laghetto di Primalunetta,46.1219073,11.539218,,lak
 osm:way/64975153,way/64975153,Lago Grande,46.1220932,11.5608758,,lake,Bieno
 osm:way/64975811,way/64975811,Lago di mezzo,46.1140202,11.5632662,,lake,Bieno
 osm:way/65017547,way/65017547,,46.1128736,11.53658,,lake,Castel Ivano
+osm:way/66050335,way/66050335,Lago Mara,46.0186966,11.0389745,,lake,Trento
 osm:way/66296761,way/66296761,Lago Mandrone,46.2007335,10.5650824,2403,lake,Spiazzo
 osm:way/66296766,way/66296766,,46.20084,10.5677239,,lake,Spiazzo
 osm:way/66297926,way/66297926,Lago Scuro,46.2122663,10.5709656,2668,lake,Spiazzo
@@ -994,65 +1042,127 @@ osm:way/66307412,way/66307412,Lago Ghiacciato,46.2017377,10.5567717,,lake,Spiazz
 osm:way/66307416,way/66307416,Lago Rotondo,46.2030214,10.5614143,2527,lake,Spiazzo
 osm:way/66315765,way/66315765,Lago delle Buse Basse sup.,46.1923826,11.5159124,2193,lake,Pieve Tesino
 osm:way/66315771,way/66315771,Lago delle Buse Basse inf.,46.1919419,11.519773,2135,lake,Pieve Tesino
+osm:way/66324635,way/66324635,Laghetti delle Aie,46.2408875,11.5687738,2177,lake,Panchià
 osm:way/66324638,way/66324638,Laghetto di Lagorai minore,46.2109035,11.5244409,2268,lake,Tesero
+osm:way/66324641,way/66324641,Laghetto Pieroni,46.216778,11.5417525,2449,lake,Tesero
 osm:way/66474021,way/66474021,Lago Roversella,45.8274492,10.5536798,,lake,Storo
 osm:way/66942004,way/66942004,Lago Fontana,46.2912442,11.0259083,,lake,Contà
 osm:way/67075615,way/67075615,,45.9152732,11.1983238,,lake,Folgaria
 osm:way/67299983,way/67299983,Lago del Bus,46.1842049,11.6032989,,lake,Castello Tesino
+osm:way/69720469,way/69720469,Lac dal Laras,45.9313581,10.5354287,,lake,Valdaone
 osm:way/71335882,way/71335882,Laghetto di Nembia,46.0982999,10.9334075,,lake,San Lorenzo Dorsino
+osm:way/71463645,way/71463645,Lago di Mollaro,46.2999652,11.0629313,,lake,Ville d'Anaunia
+osm:way/72215554,way/72215554,Lago della Lama,46.4153111,10.6927298,2275,lake,Peio
 osm:way/73882703,way/73882703,,45.8822815,11.2332043,,lake,Folgaria
+osm:way/73903486,way/73903486,Lago Corvo,46.4410316,10.8144107,2464,lake,Rabbi
 osm:way/74198159,way/74198159,Lago Sette Laghi II,46.0999586,11.376893,,lake,Torcegno
 osm:way/74198160,way/74198160,,46.0992968,11.3763708,,lake,Torcegno
 osm:way/74198161,way/74198161,,46.0976182,11.3762052,,lake,Torcegno
 osm:way/74198162,way/74198162,,46.0982832,11.3753395,,lake,Torcegno
 osm:way/76836810,way/76836810,,46.1712476,11.6043044,,lake,Pieve Tesino
+osm:way/79500233,way/79500233,Lago delle rane,46.1467971,11.2395604,,lake,Baselga di Piné
+osm:way/80307295,way/80307295,Lago Durigal,46.3190584,10.9545876,,lake,Ville d'Anaunia
 osm:way/80307300,way/80307300,Lago Dorigat,46.3192262,10.9608772,,lake,Ville d'Anaunia
 osm:way/82970398,way/82970398,lago di Nudole,46.0341359,10.5134476,,lake,Valdaone
 osm:way/85404901,way/85404901,Laghet dele Buse dei Zenti,46.1750703,11.1505555,,lake,Giovo
 osm:way/88523870,way/88523870,Lago della Busa,45.7783323,11.1140949,,lake,Vallarsa
+osm:way/94755253,way/94755253,Lago Alto,46.2658778,10.8015806,,lake,Pinzolo
 osm:way/94755263,way/94755263,Lago dei Caprioli,46.2911586,10.767243,,lake,Pellizzano
 osm:way/94816241,way/94816241,Lago di Passo Maroccaro,46.2161594,10.5725204,,lake,Spiazzo
 osm:way/94816272,way/94816272,,46.297232,10.7426062,,lake,Ossana
+osm:way/94816276,way/94816276,Lago del Monticello,46.2362267,10.5817068,2599,lake,Vermiglio
 osm:way/94816286,way/94816286,Lago di Cima Zigolon,46.2150391,10.5830884,,lake,Spiazzo
 osm:way/94830208,way/94830208,Lago Nuovo,46.1935627,10.5691969,,lake,Spiazzo
+osm:way/94835510,way/94835510,Lago dei Pozzoni,46.1250639,10.6132564,,lake,Pelugo
+osm:way/94835532,way/94835532,Laghetto di Banco,46.1267005,10.6828337,,lake,Spiazzo
 osm:way/95032419,way/95032419,Laghetto Valle di Campisol,46.4358459,10.7484216,,lake,Rabbi
 osm:way/95122520,way/95122520,Lago di Saleci,46.359298,10.8246334,,lake,Rabbi
+osm:way/95122522,way/95122522,Laghetto di Cima Lac,46.39305,10.9194948,,lake,Bresimo
+osm:way/95122558,way/95122558,Lago di Caldes,46.4339775,10.8452309,,lake,Rabbi
+osm:way/95166067,way/95166067,Laghetto di Ortisè,46.3619371,10.7914886,,lake,Mezzana
+osm:way/95166136,way/95166136,Laghetto Vedretta Marmotta 2°,46.4460903,10.6693354,,lake,Peio
 osm:way/95212856,way/95212856,Lago Cemiglio,46.4723793,10.9637299,2168,lake,Rumo
 osm:way/95282481,way/95282481,,46.4549143,11.8841643,,lake,Canazei
+osm:way/95540924,way/95540924,Lago Alto,46.3631714,10.8078412,2575,lake,Rabbi
+osm:way/95591459,way/95591459,Laghetti d'Albiolo,46.304727,10.5843042,,lake,Peio
+osm:way/95591495,way/95591495,Laghetto Vedretta di Cavaion 1°,46.4266958,10.7176463,2808,lake,Peio
+osm:way/95591504,way/95591504,Laghetto Vedretta di Cavaion 2°,46.4281071,10.7136717,2823,lake,Peio
+osm:way/95591691,way/95591691,Laghetti d'Albiolo,46.3026049,10.5830168,,lake,Peio
+osm:way/95591744,way/95591744,Lago Covel,46.3696547,10.650117,,lake,Peio
+osm:way/95591865,way/95591865,Laghetti d'Albiolo,46.3040592,10.5825518,,lake,Peio
+osm:way/95592109,way/95592109,Laghetto Vedretta di Cavaion 3°,46.4230218,10.7172495,2875,lake,Peio
+osm:way/95738729,way/95738729,Lago di Soprasasso,46.3769512,10.8257824,,lake,Rabbi
+osm:way/95738755,way/95738755,Lago di Serro,46.3782062,10.8087232,,lake,Rabbi
+osm:way/95738778,way/95738778,Lago Terzo,46.3712565,10.8094674,,lake,Rabbi
+osm:way/95877240,way/95877240,Laghetto di Val Baselga Superiore,46.259033,10.7642084,,lake,Pellizzano
+osm:way/95877470,way/95877470,laghetto Val San Giacomo,46.2388576,10.6263296,,lake,Vermiglio
 osm:way/95877650,way/95877650,Laghetto di Bon,46.2365804,10.7141599,2584,lake,Carisolo
 osm:way/95877680,way/95877680,Tre Laghi,46.2606323,10.797782,,lake,Pinzolo
 osm:way/95877855,way/95877855,Lago Denza (o Lago Presanella),46.2424877,10.6528392,2314,lake,Vermiglio
+osm:way/95878068,way/95878068,Lago Scarpaco,46.2377538,10.7215726,2462,lake,Carisolo
+osm:way/95878144,way/95878144,Laghetto di Cima Laghetto,46.2217531,10.7075045,,lake,Carisolo
+osm:way/95878323,way/95878323,Laghetto Val Gelada,46.2563287,10.7745433,,lake,Pellizzano
+osm:way/95878445,way/95878445,Lago del Bus,46.2663894,10.7846139,,lake,Pellizzano
+osm:way/96247973,way/96247973,Laghetto Cima Bassetta,46.3633486,10.7848661,,lake,Pellizzano
+osm:way/97542790,way/97542790,Laghetto di Ischia,46.2279816,11.094938,,lake,Mezzocorona
 osm:way/98290166,way/98290166,Lago di Cadinel,46.1743438,11.4398835,,lake,Castello-Molina di Fiemme
 osm:way/103589570,way/103589570,,46.1664271,11.557426,,lake,Scurelle
 osm:way/103589590,way/103589590,,46.164642,11.5634779,,lake,Cinte Tesino
 osm:way/103589637,way/103589637,Laghi dei Lasteati,46.1683057,11.560961,,lake,Cinte Tesino
 osm:way/103589659,way/103589659,,46.1640999,11.5627363,,lake,Cinte Tesino
 osm:way/104198185,way/104198185,Lago Reganel Alto,46.1684149,11.6490986,2100,lake,Castello Tesino
+osm:way/104198189,way/104198189,Laghetti di Lastè,46.1527101,11.6465497,,lake,Castello Tesino
+osm:way/104198195,way/104198195,Laghetto dell'Aia Tonda,46.1553619,11.6507264,,lake,Castello Tesino
+osm:way/104198220,way/104198220,Laghetto degli Asini,46.1508515,11.6353152,1931,lake,Castello Tesino
+osm:way/104198222,way/104198222,Lago Reganel di sotto,46.1758956,11.6527257,1879,lake,Canal San Bovo
+osm:way/104198223,way/104198223,Laghetti di Lastè,46.1539017,11.6472343,,lake,Castello Tesino
 osm:way/104198237,way/104198237,,46.1592423,11.5638738,,lake,Scurelle
 osm:way/104198239,way/104198239,Lago Nassere (Busa del Lago),46.1475652,11.5490927,,lake,Scurelle
 osm:way/104307240,way/104307240,Porta Bozze,46.1384056,11.6381813,1985,lake,Castello Tesino
+osm:way/106610839,way/106610839,Laghetto Giarine,46.1966646,11.7600009,2125,lake,Mezzano
 osm:way/106610842,way/106610842,Lago Pisorno,46.2074072,11.7618723,2227,lake,Canal San Bovo
+osm:way/107041411,way/107041411,Lago di Lavazè,46.3557854,11.4921343,,lake,Ville di Fiemme
+osm:way/114305914,way/114305914,Lago Voltolin,46.3422671,11.0775488,,lake,Predaia
 osm:way/118602363,way/118602363,Lago di Molveno,46.1252954,10.9561364,,lake,Molveno
 osm:way/119746063,way/119746063,,46.4855527,11.8002336,,lake,Canazei
+osm:way/122374768,way/122374768,Lach de le Sele,46.3963746,11.7492978,2232,lake,San Giovanni di Fassa - Sèn Jan
+osm:way/122374771,way/122374771,Lagusel,46.4120097,11.751025,2103,lake,San Giovanni di Fassa - Sèn Jan
+osm:way/124105023,way/124105023,Lago Corona,46.2866112,11.0242182,,lake,Contà
+osm:way/126992303,way/126992303,Lago d'Ezze,46.1268967,11.4056208,2101,lake,Telve di Sopra
+osm:way/127623496,way/127623496,Lago di Cece,46.280772,11.6697125,1879,lake,Predazzo
 osm:way/129475940,way/129475940,Lago di San Pellegrino,46.3765278,11.7846415,,lake,Moena
 osm:way/140389937,way/140389937,Lago degli Zingari,46.3765874,11.8213061,,lake,Soraga di Fassa
+osm:way/155639613,way/155639613,Lago di Asbelz,46.1051915,10.8528416,,lake,San Lorenzo Dorsino
 osm:way/170790546,way/170790546,Laghetto del Cengello,46.1583598,11.5576296,,lake,Scurelle
 osm:way/170790548,way/170790548,,46.1458392,11.5555747,,lake,Scurelle
 osm:way/170790551,way/170790551,,46.1460079,11.5620617,,lake,Scurelle
 osm:way/170790561,way/170790561,,46.1428896,11.5545472,,lake,Scurelle
 osm:way/170790565,way/170790565,,46.1459,11.5612935,,lake,Scurelle
 osm:way/170790572,way/170790572,,46.1456614,11.561565,,lake,Scurelle
+osm:way/174160599,way/174160599,Laghetto di Sternozzena,46.1318354,11.667127,,lake,Castello Tesino
+osm:way/179150264,way/179150264,Lago di Val Noana,46.1400849,11.8463092,,lake,Mezzano
+osm:way/179154337,way/179154337,Lago di Manna,46.2689991,11.8648483,2678,lake,Primiero San Martino di Castrozza
 osm:way/179155457,way/179155457,Laghetto Caladora,46.3311529,11.8131994,,lake,Primiero San Martino di Castrozza
 osm:way/179367533,way/179367533,Lago Juribrutto,46.3432073,11.7693941,,lake,Primiero San Martino di Castrozza
+osm:way/179367664,way/179367664,Lago di Manna,46.2648921,11.8718668,,lake,Primiero San Martino di Castrozza
+osm:way/179368076,way/179368076,Laghetto Welsperg,46.1926975,11.8665741,1030,lake,Primiero San Martino di Castrozza
 osm:way/179368868,way/179368868,Laghetto Caserina,46.2737891,11.6799413,2087,lake,Predazzo
+osm:way/179368975,way/179368975,Lago Ghiacciato / Lach de Col Giacià,46.264915,11.6994986,,lake,Predazzo
+osm:way/179372161,way/179372161,Laghetto Plank,46.2605016,11.7960853,,lake,Primiero San Martino di Castrozza
 osm:way/179373153,way/179373153,,46.2652511,11.7476029,,lake,Primiero San Martino di Castrozza
 osm:way/179373303,way/179373303,Lago Bocche,46.3415623,11.7513589,,lake,Primiero San Martino di Castrozza
 osm:way/182933776,way/182933776,Lago di Cavallazza,46.2818186,11.7788909,,lake,Primiero San Martino di Castrozza
+osm:way/195437425,way/195437425,Lago Carera,45.9909747,10.8316284,,lake,Fiavé
 osm:way/195437457,way/195437457,Lago Carera,45.9985028,10.8287921,,lake,Fiavé
+osm:way/203658534,way/203658534,Lago delle Salare,46.3076182,10.9283224,2003,lake,Cles
 osm:way/225908936,way/225908936,Laghetto Altar,46.1228798,10.6526843,,lake,Spiazzo
 osm:way/228240936,way/228240936,,46.0143382,11.607657,,lake,Grigno
 osm:way/231869485,way/231869485,,46.0607824,10.5466679,,lake,Valdaone
+osm:way/233822873,way/233822873,Laghetto di Daiano,46.3042388,11.4386246,,lake,Ville di Fiemme
+osm:way/235341389,way/235341389,Lago del Palù,45.9342992,11.2757723,,lake,Lavarone
+osm:way/240336453,way/240336453,Laghetto della Mite,46.3897666,10.6365699,,lake,Peio
 osm:way/240800274,way/240800274,Lech de la Campagnola,46.3852873,11.7752122,,lake,Moena
+osm:way/243913504,way/243913504,Lago Mago,46.1395619,10.7632566,,lake,Caderzone Terme
 osm:way/248114075,way/248114075,Lago Turchino,46.0247666,11.1377322,,lake,Trento
 osm:way/259559405,way/259559405,,46.1477849,11.5660128,,lake,Scurelle
 osm:way/259559406,way/259559406,,46.1488742,11.5640662,,lake,Scurelle
@@ -1076,7 +1186,9 @@ osm:way/320282375,way/320282375,,46.0658771,11.6574637,,lake,Castello Tesino
 osm:way/321712913,way/321712913,,46.1415569,11.2630294,,lake,Baselga di Piné
 osm:way/340618798,way/340618798,Pozza Bonomo,46.1367805,11.5247072,,lake,Scurelle
 osm:way/363012267,way/363012267,,46.0996116,11.4026312,,lake,Torcegno
+osm:way/363192467,way/363192467,Laghetto Sette Selle,46.1127932,11.4211263,,lake,Torcegno
 osm:way/368504275,way/368504275,Laghetto della Fradusta,46.256281,11.8754395,,lake,Primiero San Martino di Castrozza
+osm:way/370161844,way/370161844,Lago Montagnoli,46.232848,10.8414472,,lake,Tre Ville
 osm:way/402612141,way/402612141,Laghetto Lastei del Col del Vento,46.1892141,11.6127636,2315,lake,Castello Tesino
 osm:way/402612248,way/402612248,Lago Negro,46.1868697,11.619883,2275,lake,Castello Tesino
 osm:way/402613356,way/402613356,,46.1912807,11.6186307,2323,lake,Castello Tesino
@@ -1117,23 +1229,40 @@ osm:way/478492913,way/478492913,,46.1701327,11.4264989,,lake,Telve
 osm:way/487130819,way/487130819,,46.1602326,11.5626182,,lake,Scurelle
 osm:way/496498924,way/496498924,,46.1830923,11.4723818,,lake,Castello-Molina di Fiemme
 osm:way/496499043,way/496499043,,46.1829961,11.4862923,,lake,Castello-Molina di Fiemme
+osm:way/503936235,way/503936235,Lago dele Caiane,46.034241,10.7945261,,lake,Bleggio Superiore
+osm:way/508088987,way/508088987,Lago Secco,46.4583666,11.6594416,2360,lake,San Giovanni di Fassa - Sèn Jan
+osm:way/512631175,way/512631175,Laghetti Effimeri,46.2913353,10.9763624,,lake,Ville d'Anaunia
+osm:way/512631178,way/512631178,Laghetti Effimeri,46.2876382,10.9729117,,lake,Ville d'Anaunia
 osm:way/542934076,way/542934076,Pozza nella roccia,46.1110944,11.242923,,lake,Baselga di Piné
 osm:way/570523251,way/570523251,,46.1308422,11.2111299,,lake,Fornace
 osm:way/577572247,way/577572247,,46.1123587,11.2399707,,lake,Baselga di Piné
 osm:way/587910547,way/587910547,,46.1261902,11.747357,,viewpoint,Canal San Bovo
+osm:way/607721754,way/607721754,Laghetto Cima Termenesca,46.3751539,10.7930964,,lake,Rabbi
 osm:way/610308452,way/610308452,,46.2488491,10.6538415,,lake,Vermiglio
 osm:way/616271739,way/616271739,,46.1765789,11.3826173,,lake,Baselga di Piné
 osm:way/616271740,way/616271740,,46.1765515,11.3825321,,lake,Baselga di Piné
+osm:way/617634400,way/617634400,Laghetto di Agh,46.2708718,11.6793183,2305,lake,Predazzo
 osm:way/636376961,way/636376961,,45.9111778,11.2038445,,lake,Folgaria
+osm:way/648538364,way/648538364,Laghetto di Valsorda,46.1986259,11.7455431,,lake,Mezzano
+osm:way/648540307,way/648540307,Laghetto dell'Agnelessa,46.2096313,11.7740007,,lake,Canal San Bovo
+osm:way/650770875,way/650770875,Laghetto dell'Avè 1943 m.,46.1400099,11.6543777,,lake,Castello Tesino
+osm:way/656099795,way/656099795,Laghetto Altar Alto,46.1307555,10.6494802,,lake,Spiazzo
+osm:way/664650360,way/664650360,Laghet,46.2659237,11.6605336,,lake,Predazzo
 osm:way/681808229,way/681808229,Laghetto Piaie,46.3036841,11.6118678,,lake,Predazzo
 osm:way/681892042,way/681892042,Laghetto del Piron,46.4423013,10.9590232,,lake,Rumo
 osm:way/769759911,way/769759911,Biolago Pinzolo,46.1560707,10.7584694,,lake,Pinzolo
+osm:way/795162012,way/795162012,Lac de l'Ivano,46.1697798,11.1946813,,lake,Cembra Lisignago
 osm:way/801839749,way/801839749,Laghetto Cima Ponte Vecchio,46.4235526,10.7328582,2955,lake,Rabbi
+osm:way/804460563,way/804460563,Lago di Folgorida,46.1558076,10.5975795,,lake,Strembo
+osm:way/812833181,way/812833181,Laghestel Monte Gorsa,46.1390435,11.2112192,1025,lake,Fornace
 osm:way/828198224,way/828198224,Laghetto Lavazzè,46.4446217,10.9599137,,lake,Rumo
+osm:way/881925277,way/881925277,Laghetto della Marchesa,46.2725466,11.0491294,,lake,Denno
 osm:way/887608757,way/887608757,,45.9289156,10.5457717,,lake,Valdaone
+osm:way/888670409,way/888670409,Lac dale done,46.2709281,11.0903683,,lake,Ton
 osm:way/961310834,way/961310834,,46.2291961,10.6847939,,lake,Carisolo
 osm:way/961310835,way/961310835,,46.229466,10.6834869,,lake,Carisolo
 osm:way/961310836,way/961310836,,46.2332979,10.6850401,,lake,Carisolo
+osm:way/988103244,way/988103244,Laghetto della Ceca,46.0669716,10.6658327,,lake,Porte di Rendena
 osm:way/989757112,way/989757112,,46.2008076,10.5698593,,lake,Spiazzo
 osm:way/989757113,way/989757113,,46.2009803,10.5693155,,lake,Spiazzo
 osm:way/989757114,way/989757114,,46.2010836,10.5685017,,lake,Spiazzo
@@ -1145,10 +1274,14 @@ osm:way/990161351,way/990161351,,46.1246776,10.6073236,,lake,Massimeno
 osm:way/990161352,way/990161352,,46.123575,10.6082697,,lake,Pelugo
 osm:way/990161353,way/990161353,,46.1237639,10.6081812,,lake,Pelugo
 osm:way/1147204231,way/1147204231,,46.2948358,10.5788846,,lake,Vermiglio
+osm:way/1157069378,way/1157069378,Laghetto del Sole,46.2278522,11.086215,,lake,Mezzocorona
 osm:way/1172471558,way/1172471558,Laghetto Catena Rossa inferiore,46.424424,10.6510782,,lake,Peio
 osm:way/1191299640,way/1191299640,,46.1627311,11.4732528,,lake,Telve
+osm:way/1232883897,way/1232883897,Laghetto della Polsa,45.7894215,10.9367487,,lake,Brentonico
+osm:way/1238613884,way/1238613884,Lago Pian Da Mur,46.4891276,11.7944595,,lake,Canazei
 osm:way/1256233325,way/1256233325,Laghetto Cima Careser,46.4528364,10.7287097,3003,lake,Rabbi
 osm:way/1280895573,way/1280895573,,45.9251331,11.3200107,,viewpoint,Lusérn - Luserna
+osm:way/1290148431,way/1290148431,Laghestello,46.0801577,11.0244089,,lake,Vallelaghi
 osm:way/1331426475,way/1331426475,Laghetto Bigonda,46.0193331,11.5809949,,lake,Ospedaletto
 osm:way/1416690896,way/1416690896,,45.8045913,10.5302613,,lake,Bondone
 osm:way/1471611801,way/1471611801,Lago Poinella,46.45713,10.9414451,2180,lake,Rumo
@@ -1157,6 +1290,9 @@ osm:way/1560897369,way/1560897369,Laghet picol,45.8556161,11.0183494,,lake,Rover
 osm:way/1564989903,way/1564989903,,45.9139677,10.8455605,,viewpoint,Tenno
 osm:relation/8569,relation/8569,Lago di Garda,45.6625709,10.6939039,65,lake,
 osm:relation/193134,relation/193134,Lago di Tenno,45.9384741,10.8164009,570,lake,Tenno
+osm:relation/1358472,relation/1358472,Lago di Prà della Stua,45.7734698,10.898644,,lake,Avio
+osm:relation/1400447,relation/1400447,Lago di Ledro,45.8777002,10.7498278,655,lake,Ledro
+osm:relation/1417363,relation/1417363,Lago di San Colombano,45.8674461,11.067672,,lake,Trambileno
 osm:relation/1429826,relation/1429826,Lago d'Idro,45.7726505,10.4969615,368,lake,
 osm:relation/1470036,relation/1470036,Lago di Cavedine,46.000268,10.9481093,,lake,Cavedine
 osm:relation/1558709,relation/1558709,Lago di Toblino,46.0523723,10.9682041,,lake,Madruzzo
@@ -1164,15 +1300,23 @@ osm:relation/1989834,relation/1989834,Lago di Santa Massenza,46.06313,10.9818264
 osm:relation/2293192,relation/2293192,Lago di Cei,45.9509688,11.0191713,,lake,Villa Lagarina
 osm:relation/2435554,relation/2435554,Laghi di Colbricon,46.2816837,11.7653056,,lake,Primiero San Martino di Castrozza
 osm:relation/2435555,relation/2435555,,46.2838261,11.7655643,,lake,Primiero San Martino di Castrozza
+osm:relation/2442126,relation/2442126,Laghetto Baita Segantini,46.2982534,11.8040198,,lake,Primiero San Martino di Castrozza
+osm:relation/2583482,relation/2583482,Laghetti di San Leonardo,46.2894267,10.6808377,,lake,Vermiglio
 osm:relation/2705400,relation/2705400,,46.2956514,11.3679797,,lake,Ville di Fiemme
 osm:relation/2934208,relation/2934208,Lago della Serraia,46.1375882,11.2561136,,lake,Baselga di Piné
+osm:relation/3518778,relation/3518778,Lago delle Buse,46.1792616,11.324062,,lake,Bedollo
+osm:relation/3953956,relation/3953956,Lago di Malga Boazzo,46.0026642,10.5175546,,lake,Valdaone
+osm:relation/4557684,relation/4557684,Lago di Malga Bissina,46.0618225,10.5274019,1800,lake,Valdaone
 osm:relation/5965884,relation/5965884,Lago di Santa Colomba,46.1242239,11.1809499,,lake,Civezzano
 osm:relation/6422525,relation/6422525,Lago di Tovel,46.2602151,10.9503671,1180,lake,Ville d'Anaunia
+osm:relation/6436112,relation/6436112,Lago di Moregna,46.2664422,11.6382612,2058,lake,Predazzo
 osm:relation/6444258,relation/6444258,Lago di Lases,46.1392008,11.2210205,,lake,Lona-Lases
 osm:relation/7097004,relation/7097004,,46.1418186,11.5532123,,lake,Scurelle
 osm:relation/7376227,relation/7376227,Lago di Lamar,46.1304322,11.0632909,,lake,Vallelaghi
 osm:relation/7403080,relation/7403080,Lago di Garzoné,46.1418003,10.7043415,1942,lake,Caderzone Terme
 osm:relation/8315676,relation/8315676,Lago di Cima d'Asta,46.1723384,11.605075,2451,lake,Pieve Tesino
+osm:relation/8446559,relation/8446559,Lago Rotondo,46.36711,10.8127486,2427,lake,Rabbi
+osm:relation/9064139,relation/9064139,Lago di Costa Brunella,46.1320044,11.5813577,2021,lake,Pieve Tesino
 osm:relation/9123036,relation/9123036,Lago di San Giuliano,46.1468577,10.7023007,1938,lake,Caderzone Terme
 osm:relation/9185397,relation/9185397,Laghi di Valbona,46.0571992,10.6455152,2138,lake,Tione di Trento
 osm:relation/11105167,relation/11105167,,46.1393073,10.616709,,lake,Massimeno
@@ -1180,6 +1324,7 @@ osm:relation/11116389,relation/11116389,Lago di Barco,46.2736452,10.7069559,1903
 osm:relation/11124466,relation/11124466,Lago Piccolo,46.2640066,10.7093599,2316,lake,Vermiglio
 osm:relation/11153772,relation/11153772,Lago Lambin,46.2364053,10.7791938,,lake,Pinzolo
 osm:relation/11153796,relation/11153796,Lago di Cornisello Inferiore,46.220953,10.7329023,,lake,Carisolo
+osm:relation/11154492,relation/11154492,Laghi del Malghetto di Mezzana,46.2761375,10.8089137,,lake,Mezzana
 osm:relation/11155752,relation/11155752,Lago Nero,46.2445236,10.7824076,,lake,Pinzolo
 osm:relation/11155756,relation/11155756,Lago Serodoli,46.2482316,10.7782064,2368,lake,Pinzolo
 osm:relation/11155761,relation/11155761,Lago Gelato,46.2472606,10.7712877,2387,lake,Pinzolo
@@ -1187,8 +1332,13 @@ osm:relation/11183760,relation/11183760,Lago Ritort,46.2275976,10.7869158,,lake,
 osm:relation/11183943,relation/11183943,Lago Vedretta,46.2297094,10.7049922,,lake,Carisolo
 osm:relation/11184590,relation/11184590,,46.474809,10.7522633,,lake,Rabbi
 osm:relation/11906689,relation/11906689,Lago di Bior,46.1431408,10.9703127,,lake,Molveno
+osm:relation/13876095,relation/13876095,Laghetto del Dosson,46.0836023,10.607334,,lake,Porte di Rendena
 osm:relation/14300177,relation/14300177,Lago di Lusia (superiore),46.3497466,11.74018,,lake,Moena
+osm:relation/14300181,relation/14300181,Laghetto del Grontòn,46.3557865,11.737696,2287,lake,Moena
+osm:relation/15647848,relation/15647848,Lago di Santa Giustina,46.3701884,11.0427305,,lake,Cles
 osm:relation/15692861,relation/15692861,Lago di Terlago,46.0926796,11.0530687,,lake,Vallelaghi
 osm:relation/15866441,relation/15866441,,45.9637036,10.9095324,,lake,Dro
 osm:relation/15866442,relation/15866442,,45.9636615,10.9109836,,lake,Dro
+osm:relation/17706384,relation/17706384,Lach de Soraga - Lago di Soraga,46.3867834,11.6656961,,lake,Soraga di Fassa
+osm:relation/20285467,relation/20285467,Laghetto dei cigni,46.0706169,11.1205761,,lake,Trento
 osm:relation/21393756,relation/21393756,Laghetti delle Sute,46.2128883,11.5512119,,lake,Pieve Tesino
