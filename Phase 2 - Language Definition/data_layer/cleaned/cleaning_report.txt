@@ -23,7 +23,7 @@
 == Routes (OSM route=hiking, network rwn/nwn/iwn)
   relations not kept as Route: {'trail-level relation matched to SAT': 1076, 'network=lwn, not matched to a SAT trail': 404, 'network=local, not matched to a SAT trail': 2, 'network=None, not matched to a SAT trail': 30}
   routes with length > 300 km (OSM 'distance' of the whole long-distance path, kept): [('Traumpfad München-Venedig', 550000), ('Sentiero della Pace', 520000)]
-  with length: 21, totalDuration: 1, elevationGain: 14, with member relations: 2
+  with length: 21, totalDuration: 1, elevationGain: 14, composedOf (SAT trails with >= half of their OSM ways in the route): 91, 224 links
   -> routes.csv: 146 rows
 
 == Via ferratas (SAT EEA segments as main source + OSM via ferratas not in SAT; team decision 27/11)
@@ -36,15 +36,10 @@
 == Points of interest (OSM)
   kept: {'Restaurant': 1378, 'Malga': 159, 'MountainHut': 185, 'Bivouac': 157, 'Agriturismo': 41}
   filtered out: {"named 'Malga', tagged as place (not a food place)": 253, "named 'Malga', tagged as other tags (not a food place)": 64, "named 'Malga', tagged as tourism (not a food place)": 92, "named 'Malga', tagged as amenity (not a food place)": 14, "shop=farm not named 'Malga' (farm shop, not a malga)": 45, "named 'Malga', tagged as building (not a food place)": 520, "named 'Malga', tagged as landuse (not a food place)": 4}
-  -> mountain_huts.csv: 185 rows
-  -> bivouacs.csv: 157 rows
-  -> restaurants.csv: 1378 rows
-  -> malghe.csv: 159 rows
-  -> agriturismi.csv: 41 rows
-  -> peaks.csv: 1981 rows
-  -> mountain_passes.csv: 732 rows
-  -> lakes.csv: 254 rows
-  -> viewpoints.csv: 939 rows
+  -> shelters.csv: 342 rows
+  -> food_places.csv: 1578 rows
+  -> landforms.csv: 2713 rows
+  -> scenic_spots.csv: 1193 rows
   -> parkings.csv: 10857 rows
 
 == Public transport stops (GTFS + OSM) and cable car journeys

@@ -11,7 +11,9 @@ python3 clean_data.py   # Python >= 3.9, standard library only; rewrites cleaned
 
 The column names are the terms of `Phase 2 - Language Definition/Terms alignment.xlsx` (Language Resource Table of 27/11). Every column of every file is one of those terms. A relation is written with its term (`crosses`, `startsAt`, `isInMountainGroup`, `observedAt`, `composedOf`) and holds the key of the linked entity.
 
-**Not done here** (Entity Definition, Phase 4): links that need a computation between datasets, such as `passesNear`, `hasWeatherPoint`, `locatedIn`, `isInValley`, `connectsTo`, junctions between trails, the trails a route is made of when OSM lists only ways, car and public transport journeys, and merging the same place found in two sources (for example a GTFS rail stop and the OSM station). The only exception is the via ferratas, where the team chose one main source: OSM via ferratas already in SAT are filtered out (see below).
+**Dataset alignment (Phase 3, L19 slide 29):** there is one file per entity type of the teleology (`Phase 3 - Knowledge Definition/hmkg_teleology.owx`), and every column is a property of that entity type, without the `has_` prefix of the OWL IRIs. The subtype goes in `kind` (`landforms.csv`: peak / mountain pass, and so on). The fields that are not in the teleology are removed. `cable_car_journeys.csv` is the only exception, see below.
+
+**Not done here** (Entity Definition, Phase 4): links that need a computation between datasets, such as `passesNear`, `hasWeatherPoint`, `locatedIn`, `isInValley`, `connectsTo`, junctions between trails, car and public transport journeys (`from`, `to`), and merging the same place found in two sources (for example a GTFS rail stop and the OSM station). The only exception is the via ferratas, where the team chose one main source: OSM via ferratas already in SAT are filtered out (see below).
 
 ## Units
 
@@ -23,7 +25,7 @@ The column names are the terms of `Phase 2 - Language Definition/Terms alignment
 | weather observations | written in the `unit` column of each row: snow in `cm`, precipitation in `mm`, wind in `km/h` | `value`, `unit` |
 | coordinates | WGS84 degrees | `latitude`, `longitude`; geometries are WKT with `lon lat` order |
 
-An empty cell means the value is unknown. Booleans are `True`/`False`.
+An empty cell means the value is unknown.
 
 How the units were checked (numbers in `cleaned/cleaning_report.txt`):
 
@@ -38,14 +40,15 @@ How the units were checked (numbers in `cleaned/cleaning_report.txt`):
 
 ## Datasets
 
-The numbers come from `cleaned/cleaning_report.txt` (run of 28 Nov 2026).
+The numbers come from `cleaned/cleaning_report.txt` (run of 2 Dec 2026).
 
 ### Trails – `trails.csv` (1080), `trail_points.csv` (1927), `mountain_groups.csv` (95)
 **Source:** `sat_sentieri.kml.zip`, `osm_hiking_routes.json`, `osm_municipality_boundaries.json`. **Function:** `clean_trails`.
 
 | Raw field | Term | Cleaning |
 |---|---|---|
-| `numero` | `satCode` | unchanged (key) |
+| `numero` | `pathId` | `sat:<numero>` (key, as in Identifying attributes) |
+| `numero` | `satCode` | unchanged |
 | OSM relation with `reg_ref` = `numero` | `osmId` | all matching relations, `;`-separated (1078 of 1080 trails) |
 | `denominaz` | `name` | HTML entities decoded; empty for 689 trails (unknown) |
 | `difficolta` | `difficulty` | unchanged (T, E, EE, EEA-F/PD/D/MD) |
@@ -66,9 +69,10 @@ The numbers come from `cleaned/cleaning_report.txt` (run of 28 Nov 2026).
 ### Routes – `routes.csv` (146)
 **Source:** `osm_hiking_routes.json`. **Function:** `clean_routes`.
 
-Routes are the relations with `network` rwn, nwn or iwn, including the 30 without `ref`. Terms: `osmId`, `name`, `length` (OSM `distance`, km → m), `totalDuration` (OSM `duration`, minutes), `elevationGain` (OSM `ascent`, m), `composedOf` (member relations). The OSM tags `ref` and `network` are not terms and are not kept.
+Routes are the relations with `network` rwn, nwn or iwn, including the 30 without `ref`. Terms: `pathId` (`osm:relation/<id>`, key), `osmId`, `name`, `length` (OSM `distance`, km → m), `totalDuration` (OSM `duration`, minutes), `elevationGain` (OSM `ascent`, m), `composedOf` (`pathId` of the SAT trails, see below). The OSM tags `ref` and `network` are not terms and are not kept.
 
-- Only 21 routes have `distance`, 1 `duration`, 14 `ascent`; most routes list ways, not trail relations, so `composedOf` is filled for 2. The trails of a route are found in Phase 4 from the ways.
+- Only 21 routes have `distance`, 1 `duration`, 14 `ascent`.
+- **`composedOf`:** OSM lists the ways of a route (or the relations of its stages, whose ways are used), not the SAT trails. A SAT trail is part of a route when at least half of the ways of its OSM relation are also ways of the route. 91 routes have at least one trail (224 links). The rule is approximate: routes that leave Trentino or use paths outside the SAT catalogue are only partly covered. For example, Sentiero di San Vili (64.5 km) → O300 (64.4 km); Alta Via n. 2 (185 km) → 16 trails, 78 km in all. *To be confirmed with Matteo.*
 - Two long-distance paths have the length of the whole path, not of the part in Trentino: Traumpfad München-Venedig (550 km) and Sentiero della Pace (520 km).
 - **Filtered out:** 1076 relations that are SAT trails, 436 local relations that match no SAT trail (lwn 404, none 30, local 2).
 
@@ -79,17 +83,18 @@ Team decision of 27/11: the SAT EEA segments are the main source (71 named via f
 
 | Term | SAT rows (72) | OSM-only rows (45) |
 |---|---|---|
-| `satCode` | `numero` (key) | empty |
-| `osmId` | OSM via ferratas within 100 m (`;`-separated) | relation, otherwise the first way (key) |
+| `pathId` (key) | `sat:<numero>` | `osm:<osmId>` |
+| `osmId` | OSM via ferratas within 100 m (`;`-separated) | relation, otherwise the first way |
 | `name` | `denominaz` | OSM `name` (11 unnamed) |
 | `viaFerrataScale` | SAT grade F, PD, D or MD (`difficolta` without `EEA-`) | OSM `via_ferrata_scale` converted to the SAT grade, see below |
 | `length` | `lun_planim` (m) | computed on the geometry (m) |
-| `minAltitude`, `maxAltitude` | `quota_min`, `quota_max` (m) | empty (not in OSM) |
+| `maxAltitude` | `quota_max` (m) | empty (not in OSM) |
 | `isInMountainGroup` | `gr_mont` | empty (spatial join in Phase 4) |
-| `durationOutbound` | `t_andata` (minutes) | empty |
-| `source`, `geometry` | `SAT`, track | `OSM`, ways |
+| `geometry` | track | ways |
 
-The key is `satCode` for the SAT rows and `osmId` for the OSM-only rows (as Agriturismo uses `odtId`, otherwise the OSM id).
+`satCode` is used only to build `pathId`; `minAltitude`, `durationOutbound` and `source` are not in the teleology and are removed.
+
+- **Open point:** the 72 SAT rows are the 72 EEA trails of `trails.csv` (same track, length and name). With `sat:<numero>` they get the same `pathId` as their trail. Trail and ViaFerrata are disjoint in the teleology, and `pathId` is their key, so a reasoner would find the data inconsistent. Matteo has to decide, for example a different prefix for the via ferratas.
 
 - **OSM pieces:** a via ferrata is split into several OSM ways. The 11 relations keep their ways; the 129 ways outside a relation are grouped by name, or, when unnamed, by shared end points: 114 OSM via ferratas in all, every piece kept (team decision of 27/11).
 - **Same via ferrata in both:** an OSM via ferrata with a vertex within 100 m of a SAT EEA track is the same via ferrata. 69 OSM via ferratas match one of 50 SAT segments: they are not added, and their ids go into `osmId` of the SAT row. 45 are only in OSM (34 named) and are added.
@@ -97,38 +102,38 @@ The key is `satCode` for the SAT rows and `osmId` for the OSM-only rows (as Agri
 - **Long SAT segments:** some EEA segments are long equipped alpine paths rather than classic via ferratas, for example O500 "Sentiero alpinistico attrezzato delle Cime" (50.9 km, 22 h 15 min) and O336 "Via ferrata alpinistica Claudio Costanzi" (18 km). The lengths are right (they match the tracks), but they matter for CQ10 ("longest via ferrata").
 - The SAT EEA segments stay also in `trails.csv`, because they are trails of the SAT catalogue.
 
-### Points of interest – one file per class
+### Points of interest – one file per entity type
 **Source:** `osm_restaurants_huts.json`, `osm_malghe_agriturismi.json`, `osm_peaks_passes.json`, `osm_lakes_viewpoints.json`, `osm_parking.json`. **Function:** `clean_pois`.
 
-Common terms: `placeId` (`osm:<type>/<id>`), `osmId`, `name`, `latitude`, `longitude`, `elevation` (OSM `ele`, m).
+Terms of every file: `placeId` (`osm:<type>/<id>`, key), `osmId`, `name`, `latitude`, `longitude`, `elevation` (OSM `ele`, m; `ele=0`, 1 restaurant, → empty), plus `kind` except for parkings.
 
-| File | Rows | Rule | Extra terms |
+| File | Rows | `kind` (rows) | Rule |
 |---|---|---|---|
-| `malghe.csv` | 159 | name starts with "Malga" and it is a restaurant, café, hut, bivouac or farm shop | `openingHours` |
-| `mountain_huts.csv` | 185 | `tourism=alpine_hut` (also when it has `amenity=restaurant`) | `openingHours` |
-| `bivouacs.csv` | 157 | `tourism=wilderness_hut` or `amenity=shelter` + `shelter_type=basic_hut` | `capacity`, `isFreeAccess` (from `fee`) |
-| `agriturismi.csv` | 41 | `guest_house=agritourism` or `agritourism` | `openingHours` |
-| `restaurants.csv` | 1378 | `amenity=restaurant`, not one of the above | `cuisine`, `openingHours` |
-| `peaks.csv` | 1981 | `natural=peak` | |
-| `mountain_passes.csv` | 732 | `natural=saddle` or `mountain_pass=yes` | |
-| `lakes.csv` | 254 | `natural=water` + `water=lake` | |
-| `viewpoints.csv` | 939 | `tourism=viewpoint` | |
-| `parkings.csv` | 10857 | `amenity=parking`, all (team decision of 27/11) | `capacity`, `fee` |
+| `food_places.csv` | 1578 | `malga` (159) | name starts with "Malga" and it is a restaurant, café, hut, bivouac or farm shop |
+| | | `agriturismo` (41) | `guest_house=agritourism` or `agritourism` |
+| | | `restaurant` (1378) | `amenity=restaurant`, not one of the above |
+| `shelters.csv` | 342 | `mountain hut` (185) | `tourism=alpine_hut` (also when it has `amenity=restaurant`) |
+| | | `bivouac` (157) | `tourism=wilderness_hut` or `amenity=shelter` + `shelter_type=basic_hut` |
+| `landforms.csv` | 2713 | `peak` (1981) | `natural=peak` |
+| | | `mountain pass` (732) | `natural=saddle` or `mountain_pass=yes` |
+| `scenic_spots.csv` | 1193 | `lake` (254) | `natural=water` + `water=lake` |
+| | | `viewpoint` (939) | `tourism=viewpoint` |
+| `parkings.csv` | 10857 | – | `amenity=parking`, all (team decision of 27/11) |
 
-- The food and shelter classes are exclusive: each element goes to one of them only, in the order of the table (Malga first). Peaks and viewpoints are not: 6 summits are tagged in OSM as both (for example Piz Galin, Cima Celva) and appear in both files with the same `placeId`.
+- Food places and shelters are exclusive: each element goes to one kind only, in the order Malga, mountain hut, bivouac, agriturismo, restaurant. Peaks and viewpoints are not: 6 summits are tagged in OSM as both (for example Piz Galin, Cima Celva). They are in `landforms.csv` and in `scenic_spots.csv` with the same `placeId`, which is allowed, because the place entity types are not disjoint in the teleology. No element is both lake and viewpoint; such an element would get `kind` = `lake;viewpoint`.
 - **Parkings:** public, private (1927) and customer (1757) parkings stay together, without an `access` term (team decision of 28/11).
-- **Filtered out:** 947 elements named "Malga" that are buildings (520), place names (253), tourism objects such as signposts (92), others (82); 45 farm shops not named "Malga". Text capacities ("ca. 20") → empty.
+- **Filtered out:** 947 elements named "Malga" that are buildings (520), place names (253), tourism objects such as signposts (92), others (82); 45 farm shops not named "Malga". `opening_hours`, `capacity`, `fee` and `cuisine` are not in the teleology (no CQ uses them).
 
 ### Public transport – `public_transport_stops.csv` (4027), `cable_car_journeys.csv` (71)
 **Source:** `gtfs_extraurbano.zip`, `gtfs_urbano.zip`, `osm_transport.json`. **Function:** `clean_transport`.
 
-Terms: `placeId`, `stopId` (GTFS), `osmId`, `name`, `latitude`, `longitude`, `elevation`, `stopType` (bus stop / train station / cable car station), `operator`, `lines` (GTFS lines stopping there), `openingPeriod`.
+Terms: `placeId` (`gtfs:<feed>:<stop_id>` or `osm:<type>/<id>`, key), `osmId`, `name`, `latitude`, `longitude`, `elevation`, `kind` (bus stop / train station / cable car station). The operator, the GTFS lines and the opening period are not in the teleology and are removed.
 
 - **Bus stops:** 2719 (extraurbano) + 1114 (urbano) GTFS stops served by at least one bus. The 38 stops served only by train or cable car are taken from OSM instead.
 - **Filtered out:** 102 extraurbano stops outside the Provincia di Trento (for example Salorno and Egna in South Tyrol, Falcade and Primolano in Veneto), because all the other sources are limited to the province. The test is point-in-polygon on the 16 Comunità di Valle boundaries.
 - **Train stations:** 71 OSM `railway=station`/`halt`.
 - **Cable car stations:** for each end of the 71 gondola and cable car lines, the nearest OSM `aerialway=station` within 50 m: 123 stations (13 ends have none). The other 459 aerialway stations serve ski lifts and are filtered out.
-- **Cable car journeys:** one per line, with `osmId`, `name`, `travelTime` (OSM `aerialway:duration`, minutes: `7.5`, `6:10` = 6 min 10 s; 50 of 71), `length` (m, from the geometry), `openingPeriod`. `from` and `to` (the stations at the two ends) are linked in Phase 4 from the line geometry in `raw/`.
+- **Cable car journeys:** one per line, with `osmId`, `name`, `travelTime` (OSM `aerialway:duration`, minutes: `7.5`, `6:10` = 6 min 10 s; 50 of 71). `from` and `to` (the stations at the two ends) are linked in Phase 4 from the line geometry in `raw/`. In the teleology a Public Transport Journey has only `travelTime`, `transfers`, `from`, `to`. `osmId` and `name` stay until `from`/`to` are added, because without them a ride could not be linked to its line. The length and opening period of the line are removed.
 
 ### Municipalities and valleys – `municipalities.csv` (166), `valleys.csv` (16)
 **Source:** `osm_municipality_boundaries.json`, `osm_valley_boundaries.json`, `osm_places.json`. **Function:** `clean_areas`.
@@ -139,7 +144,7 @@ Terms: `name` (key, as in OSM), `osmId`, `latitude`/`longitude` of the centre (t
 **Source:** `meteotrentino_snow_fields.xml`, `meteotrentino_snow_history.csv` (and `meteotrentino_stations.xml` for the UTM test). **Function:** `clean_snow`.
 
 - **Weather points:** the 55 snow fields, with `pointId` (= `snowFieldCode`), `latitude`/`longitude` converted from UTM 32N (the labels `utmlat`/`utmlon` are swapped in the source), `elevation`, `kind` = "snow field", `snowFieldName`. The 1007 model points are still missing.
-- **Snow observations:** one row per field, day and variable, with the terms of the table: `observedAt` (the `pointId` of the snow field), `date` (ISO), `observationType`, `value`, `unit`, `source`. Two variables: `snow depth` (from `HSnum`, cm; 3594 rows) and `new snow` (from `HNnum`, cm; 2591 rows). When `HN` is `///` or empty (1003 field-days) fresh snow was not observed and there is no `new snow` row. Where `HN` is `999` (65 rows) Meteotrentino publishes `HNnum` = 1; the published `HNnum` is kept.
+- **Snow observations:** one row per field, day and variable, with the terms of the table: `observedAt` (the `pointId` of the snow field), `date` (xsd:dateTime, `2025-11-30T00:00:00`), `observationType`, `value`, `unit`, `source`. Two variables: `snow depth` (from `HSnum`, cm; 3594 rows) and `new snow` (from `HNnum`, cm; 2591 rows). When `HN` is `///` or empty (1003 field-days) fresh snow was not observed and there is no `new snow` row. Where `HN` is `999` (65 rows) Meteotrentino publishes `HNnum` = 1; the published `HNnum` is kept.
 - **Filtered out:** 95 rows of field 10AG, which is not in the field list and has no coordinates. On 19 field-days with more than one observation the latest of the day is kept.
 - Shape: one row per point, day and variable, as Weather Observation is defined in the terms table (`observationType`, `value`, `unit`; key = point + date + type, as in Identifying attributes). Team decision of 29/11, replacing the one-row-per-day shape of 27/11.
 

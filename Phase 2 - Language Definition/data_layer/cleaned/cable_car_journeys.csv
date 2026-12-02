@@ -1,72 +1,72 @@
-osmId,name,travelTime,length,openingPeriod
-way/4702278,Pozza - Buffaure,7.5,1888,
-way/4702282,Canazei - Pecol,5.0,1274,
-way/4702284,Sass Pordoi,2.7,1303,
-way/23121768,Spinale Express,6.2,1525,
-way/23450262,Tognola,,2214,
-way/24310196,Pian Frataces - Gherdecia,7.2,1928,
-way/25389158,Mezzocorona - Monte,3.0,694,
-way/25426300,Fondovalle - Doss dei Laresi,7.0,2143,
-way/25706901,5 Laghi,6.2,1949,
-way/25870996,Doss dei Laresi - Cermis,9.0,2329,
-way/25916964,Stalimen - Gardonè,,2309,08:30-17:45
-way/26724330,Pejo Fonti - Tarlenta,5.9,1566,
-way/27175778,Pradalago,6.8,1763,
-way/27175791,Fortini Express,8.9,2418,
-way/27176128,Grostè 1 express,12.0,3290,
-way/27242879,Pinzolo - Prà Rodont,6.5,1612,
-way/27242892,Prà Rodont - Doss del Sabion,4.5,1612,
-way/28177975,Andalo - Doss Pelà,,2341,
-way/28461142,Pradel - Rodella,9.0,2454,
-way/28461150,Toè,4.5,1197,
-way/28461152,Lezuo,3.6,1263,
-way/29415727,Col de Valvacin,4.0,969,
-way/29496041,Latemar,4.0,1056,
-way/30286590,Panciana,7.2,1895,
-way/30791793,Vigo - Catinaccio,2.7,1409,Mo-Su 08:30-16:00; PH closed
-way/31749384,Hubertus,,1225,
-way/32212412,Pecol - Col dei Rossi,2.3,1235,
-way/32548267,Serauta - Punta Rocca,3.2,1370,
-way/32873521,Ghiacciaio Presena,3.0,969,
-way/36662975,Funivie Molveno Pradel,,831,
-way/39275726,Cabinovia Colverde,,1510,
-way/39275727,Funivia Rosetta,,1158,
-way/39823167,Folgarida,5.8,1527,
-way/43975853,Funivia Trento Sardagna,4.0,1085,Mo-Su 07:00-22:30
-way/45791956,Nube d'Argento,3.7,866,
-way/49357314,Alba – Ciampac,5.8,1787,
-way/50840884,Belvedere,5.7,1482,
-way/52057887,Valbiolo,6.5,2115,
-way/52302204,Ghiacciaio Presena,4.0,1141,
-way/52302205,Paradiso,5.0,2087,
-way/58178097,Colbricon Express,,1967,
-way/58178110,Valcigolera,,1229,
-way/90835840,Laghet - Prati di Gaggia,,1100,
-way/94364355,Daolasa 1,5.7,1795,
-way/94364358,Albaré,1.2,252,
-way/106305159,Col Margherita,3.0,1256,
-way/145007899,Fassane - Morea,,1076,
-way/151422774,Funifor Arabba - Portavescovo,4.2,2543,
-way/181081515,Funifor Pejo 3000,5.7,2658,
-way/199275485,Ronchi - Valbona,6.0,1159,Mo-Su 08:30-16:00
-way/199518475,Castelir - Fassane,,1457,
-way/199518476,Valbona - Le Cune,,1467,
-way/223679392,Pinzolo Campiglio express III,3.5,1159,
-way/223679396,Pinzolo Campiglio express II,7.2,2346,
-way/241114324,Funivia Boazzo,,5074,
-way/242496883,Pinzolo Campiglio express I,3.7,1133,
-way/243640141,Tulot - Malga Cioca,9.0,2290,
-way/317776329,Cavalese - Fondovalle,,572,
-way/327015525,Grostè 2 express,8.3,2272,
-way/347990818,,,1237,
-way/366561435,FUF Alba - Col dei Rossi,3.5,2102,
-way/702183347,Daolasa 2,7.8,2507,
-way/767889369,Pian Dosson - Selletta,,1548,
-way/908011728,Marilleva 900,5.5,1424,
-way/1054631063,Fedaia-Pian dei Fiacconi,15.0,1430,
-way/1061407840,Funivia ENEL Lago Cavia,,1212,
-way/1252971902,Baby Express,2.0,422,
-way/1421484785,Funivia delle mele,,834,
-way/1464345944,Col Rodella,,2402,Jun 01-Sep 30 08:30-17:30
-way/1478606378,Francolini - Sommo Alto,8.0,2703,
-way/1479343518,Moena-Valbona,,2715,
+osmId,name,travelTime
+way/4702278,Pozza - Buffaure,7.5
+way/4702282,Canazei - Pecol,5.0
+way/4702284,Sass Pordoi,2.7
+way/23121768,Spinale Express,6.2
+way/23450262,Tognola,
+way/24310196,Pian Frataces - Gherdecia,7.2
+way/25389158,Mezzocorona - Monte,3.0
+way/25426300,Fondovalle - Doss dei Laresi,7.0
+way/25706901,5 Laghi,6.2
+way/25870996,Doss dei Laresi - Cermis,9.0
+way/25916964,Stalimen - Gardonè,
+way/26724330,Pejo Fonti - Tarlenta,5.9
+way/27175778,Pradalago,6.8
+way/27175791,Fortini Express,8.9
+way/27176128,Grostè 1 express,12.0
+way/27242879,Pinzolo - Prà Rodont,6.5
+way/27242892,Prà Rodont - Doss del Sabion,4.5
+way/28177975,Andalo - Doss Pelà,
+way/28461142,Pradel - Rodella,9.0
+way/28461150,Toè,4.5
+way/28461152,Lezuo,3.6
+way/29415727,Col de Valvacin,4.0
+way/29496041,Latemar,4.0
+way/30286590,Panciana,7.2
+way/30791793,Vigo - Catinaccio,2.7
+way/31749384,Hubertus,
+way/32212412,Pecol - Col dei Rossi,2.3
+way/32548267,Serauta - Punta Rocca,3.2
+way/32873521,Ghiacciaio Presena,3.0
+way/36662975,Funivie Molveno Pradel,
+way/39275726,Cabinovia Colverde,
+way/39275727,Funivia Rosetta,
+way/39823167,Folgarida,5.8
+way/43975853,Funivia Trento Sardagna,4.0
+way/45791956,Nube d'Argento,3.7
+way/49357314,Alba – Ciampac,5.8
+way/50840884,Belvedere,5.7
+way/52057887,Valbiolo,6.5
+way/52302204,Ghiacciaio Presena,4.0
+way/52302205,Paradiso,5.0
+way/58178097,Colbricon Express,
+way/58178110,Valcigolera,
+way/90835840,Laghet - Prati di Gaggia,
+way/94364355,Daolasa 1,5.7
+way/94364358,Albaré,1.2
+way/106305159,Col Margherita,3.0
+way/145007899,Fassane - Morea,
+way/151422774,Funifor Arabba - Portavescovo,4.2
+way/181081515,Funifor Pejo 3000,5.7
+way/199275485,Ronchi - Valbona,6.0
+way/199518475,Castelir - Fassane,
+way/199518476,Valbona - Le Cune,
+way/223679392,Pinzolo Campiglio express III,3.5
+way/223679396,Pinzolo Campiglio express II,7.2
+way/241114324,Funivia Boazzo,
+way/242496883,Pinzolo Campiglio express I,3.7
+way/243640141,Tulot - Malga Cioca,9.0
+way/317776329,Cavalese - Fondovalle,
+way/327015525,Grostè 2 express,8.3
+way/347990818,,
+way/366561435,FUF Alba - Col dei Rossi,3.5
+way/702183347,Daolasa 2,7.8
+way/767889369,Pian Dosson - Selletta,
+way/908011728,Marilleva 900,5.5
+way/1054631063,Fedaia-Pian dei Fiacconi,15.0
+way/1061407840,Funivia ENEL Lago Cavia,
+way/1252971902,Baby Express,2.0
+way/1421484785,Funivia delle mele,
+way/1464345944,Col Rodella,
+way/1478606378,Francolini - Sommo Alto,8.0
+way/1479343518,Moena-Valbona,

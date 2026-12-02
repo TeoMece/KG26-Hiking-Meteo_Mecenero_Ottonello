@@ -1,0 +1,1579 @@
+placeId,osmId,name,latitude,longitude,elevation,kind
+osm:node/247887464,node/247887464,Dal Boccia,46.0718261,11.1404686,,restaurant
+osm:node/258441546,node/258441546,Ristorante Pizzeria Alle Palme,45.9171651,11.0531014,,restaurant
+osm:node/259973562,node/259973562,Il bosco incantato,46.1096102,11.1402622,,restaurant
+osm:node/261081683,node/261081683,Agritur,46.2789911,11.4354671,,restaurant
+osm:node/261086637,node/261086637,Pizzeria La Ruota,46.2712502,11.417343,,restaurant
+osm:node/267649391,node/267649391,Crown,46.2148653,11.1168418,,restaurant
+osm:node/268421250,node/268421250,Ristorante Argentino ¨Sapori di Patagonia¨,46.0856765,11.2153436,,restaurant
+osm:node/268430904,node/268430904,Dalla Sora Giovanna,46.0674055,11.1243864,,restaurant
+osm:node/268432521,node/268432521,Trattoria Al Tino,46.066267,11.1229923,,restaurant
+osm:node/268435080,node/268435080,Trattoria Al Mercato,46.0659754,11.1238802,,restaurant
+osm:node/268435081,node/268435081,Borgo Nuovo Trento,46.0658302,11.1236344,,restaurant
+osm:node/268803099,node/268803099,Agritur Maso Sorte,46.2779665,11.4452067,,restaurant
+osm:node/269145543,node/269145543,Alla Grotta,45.8949163,10.8702292,,restaurant
+osm:node/269193687,node/269193687,Al Vesuvio,46.0752383,11.1251318,,restaurant
+osm:node/269193730,node/269193730,Birreria Pizzeria Pedavena,46.0647702,11.123413,,restaurant
+osm:node/269193732,node/269193732,Trattoria al Volt,46.0644782,11.1232307,,restaurant
+osm:node/269348445,node/269348445,Albergo Dolomiti,46.1601698,11.2345535,,restaurant
+osm:node/269356399,node/269356399,Pizzeria Anna,46.0683757,11.2539178,,restaurant
+osm:node/269358770,node/269358770,Pizzeria 4 Venti,46.2620421,11.3546478,,restaurant
+osm:node/269512908,node/269512908,Pizzeria Primavera,46.0707264,11.1246538,,restaurant
+osm:node/271009437,node/271009437,Ristorante alle Foci da Rita,45.9120449,10.8365826,,restaurant
+osm:node/276923561,node/276923561,New Lido - Ristorante Pinseria,46.1339585,11.2571178,,restaurant
+osm:node/277697218,node/277697218,Dia Luna cafè pizzeria,46.0848853,11.2100564,,restaurant
+osm:node/288938675,node/288938675,Pizzeria OroStube,46.0647594,11.1504525,,restaurant
+osm:node/289225782,node/289225782,La Botte,46.0661234,11.1548195,,restaurant
+osm:node/290998952,node/290998952,Agriturismo Ai molini,46.1929312,11.1566275,,restaurant
+osm:node/292021580,node/292021580,Pizzeria Quattro Stagioni,46.0753126,11.1378543,,restaurant
+osm:node/292258759,node/292258759,Victor,46.3381184,11.0633214,,restaurant
+osm:node/293866039,node/293866039,Turismo,46.060124,11.237059,,restaurant
+osm:node/298086066,node/298086066,Ristorante Ai Canopi,46.0939699,11.1305891,,restaurant
+osm:node/302730973,node/302730973,Cadino,46.2178798,11.1531916,,restaurant
+osm:node/303826370,node/303826370,Pizzeria Millenium,46.3093023,11.6013606,,restaurant
+osm:node/303828168,node/303828168,Pizzeria L'arcade,46.3109049,11.6028261,,restaurant
+osm:node/303832096,node/303832096,Majestic,46.3065591,11.5985512,,restaurant
+osm:node/304632628,node/304632628,Pizzeria Ristorante Belvedere,46.2320688,10.8274323,,restaurant
+osm:node/304632837,node/304632837,Ristorante Pizzeria Le Roi,46.2325953,10.8254299,,restaurant
+osm:node/317526677,node/317526677,Paoli Hotel - Antica Trattoria alla Vedova,45.9886994,11.3006401,,restaurant
+osm:node/319917018,node/319917018,Agritur Le Vallene,46.1121336,11.0470198,,restaurant
+osm:node/322895287,node/322895287,La Trattoria,46.2825141,11.5229928,,restaurant
+osm:node/333783337,node/333783337,Al cervo,46.3149326,10.8125093,,restaurant
+osm:node/333791569,node/333791569,La Cantina di Suisse,46.230922,10.8265841,,restaurant
+osm:node/335596730,node/335596730,Tana del Barba,46.3525109,10.912659,,restaurant
+osm:node/341091742,node/341091742,Osteria Al Travaion,46.2155184,11.0870302,,restaurant
+osm:node/355968440,node/355968440,Capriccio,46.1891991,11.1287253,,restaurant
+osm:node/363578299,node/363578299,Pizzeria Credai,46.3426856,11.1276835,,restaurant
+osm:node/363579455,node/363579455,Agritur Agostini,46.364743,11.1000197,,restaurant
+osm:node/365499674,node/365499674,NoFormat,46.0882875,11.1211946,,restaurant
+osm:node/369568235,node/369568235,Agritur Calvola,45.9256591,10.8322504,,restaurant
+osm:node/388930801,node/388930801,La Lanterna,46.3001554,11.4475121,,restaurant
+osm:node/388981198,node/388981198,Agritur Zanon,46.2965692,11.4994485,,restaurant
+osm:node/415504641,node/415504641,Dolomiti,46.3256919,10.8611651,,restaurant
+osm:node/416983481,node/416983481,Al Mas,46.1231693,11.2595873,,restaurant
+osm:node/417409269,node/417409269,,45.8903566,11.043829,,restaurant
+osm:node/417675381,node/417675381,Angi,46.0471016,11.2333835,,restaurant
+osm:node/417856704,node/417856704,Pizzeria Botti,45.8751426,11.0335673,,restaurant
+osm:node/428639276,node/428639276,Niky's,46.0475076,11.1261306,,restaurant
+osm:node/428644278,node/428644278,Loto 1997,46.0559897,11.1314758,,restaurant
+osm:node/428817942,node/428817942,Speckstube,45.9742277,11.2446893,,restaurant
+osm:node/430531035,node/430531035,Blue Sax,46.0563197,11.1287617,,restaurant
+osm:node/430673959,node/430673959,Sapori d'Asia,46.0690767,11.118671,,restaurant
+osm:node/431475183,node/431475183,La Terrazza,46.0406051,11.1329032,,restaurant
+osm:node/431648975,node/431648975,Sapori Mediterranei,46.064995,11.1141049,,restaurant
+osm:node/431658690,node/431658690,Pizzeria da Albert,46.0665817,11.1171679,,restaurant
+osm:node/431658693,node/431658693,Burger Fucktory,46.0651062,11.1174849,,restaurant
+osm:node/431658709,node/431658709,Pizzeria Tetley's,46.0657418,11.121244,,restaurant
+osm:node/431658713,node/431658713,Orso Grigio,46.0655854,11.1222669,,restaurant
+osm:node/432473109,node/432473109,Ristorante Pizzeria Doc,46.0635732,11.1310495,,restaurant
+osm:node/432987066,node/432987066,Pizzeria da Mimmo,46.0377468,11.1053814,,restaurant
+osm:node/439723633,node/439723633,Pizzeria Tre novembre,45.9693135,11.2326193,,restaurant
+osm:node/439912351,node/439912351,Assaje,46.0684346,11.1246215,,restaurant
+osm:node/440503597,node/440503597,Happy Ranch,46.1976615,11.2032566,,restaurant
+osm:node/441414833,node/441414833,Ristorante Bar Pizzeria J&J,46.0475169,11.1451508,,restaurant
+osm:node/441880019,node/441880019,La Terrazza,45.8690229,10.874958,,restaurant
+osm:node/442218340,node/442218340,"Trattoria ""Al Parol""",46.0668061,11.1405959,,restaurant
+osm:node/442928069,node/442928069,La Botte,45.8545873,10.9463595,,restaurant
+osm:node/445562136,node/445562136,Pizzeria Okay,45.8748472,11.033247,,restaurant
+osm:node/456830729,node/456830729,Osteria storica Morelli,46.0780116,11.2780202,,restaurant
+osm:node/457521149,node/457521149,La Svolta,45.7949703,11.0960875,,restaurant
+osm:node/457551203,node/457551203,Pizzeria Bavaria,45.8803073,10.8556849,,restaurant
+osm:node/459656419,node/459656419,Taverna La Botte,46.1431234,10.9660326,,restaurant
+osm:node/459656425,node/459656425,Al Caminetto,46.1406246,10.9619447,,restaurant
+osm:node/462127221,node/462127221,Baite di Prà,46.0992927,10.6953547,,restaurant
+osm:node/463189395,node/463189395,Ai Vicoli,46.0675785,11.1202669,,restaurant
+osm:node/468069349,node/468069349,Ristorante Pizzeria Nuova Castelli,46.0760979,11.1240728,,restaurant
+osm:node/471114151,node/471114151,Aquila Nera,46.0736674,11.3016006,,restaurant
+osm:node/471114173,node/471114173,Albergo ristorante Kamauz,46.0747699,11.3027031,,restaurant
+osm:node/478522448,node/478522448,Pizzeria Comparsa - Al Baracca,46.0943119,11.2334908,,restaurant
+osm:node/478534965,node/478534965,Ristorante pizzeria La Corte,46.0788379,11.2037412,,restaurant
+osm:node/478679524,node/478679524,Break Point SS47 - Hotel e ristorante,46.0764157,11.2075404,,restaurant
+osm:node/482018936,node/482018936,La scardola,46.1291452,11.2447454,,restaurant
+osm:node/482531366,node/482531366,Osteria Al Moro,46.0613829,11.2428217,,restaurant
+osm:node/482716381,node/482716381,Alla Rotonda,46.0587504,11.2373901,,restaurant
+osm:node/482849666,node/482849666,Cristallo,46.0618088,11.2417648,,restaurant
+osm:node/484919953,node/484919953,Agritur Malga Stramaiolo,46.1589433,11.3282197,,restaurant
+osm:node/489680926,node/489680926,Pizzeria Baitella,46.0503024,11.2568822,,restaurant
+osm:node/489869145,node/489869145,Casa Beust,45.8687443,10.8755678,,restaurant
+osm:node/491426469,node/491426469,Ristorante Pizzeria NAZIONALE,45.8838758,10.8387996,,restaurant
+osm:node/497059302,node/497059302,Agritur Tinglerhof,46.0676326,11.31628,,restaurant
+osm:node/497065140,node/497065140,Al Sole,46.0056784,11.2726206,,restaurant
+osm:node/497092919,node/497092919,Ristorante Valcanover,46.0270136,11.2296822,,restaurant
+osm:node/497092958,node/497092958,Giropizza VIP,46.0319673,11.2297645,,restaurant
+osm:node/497095123,node/497095123,La Darsena,46.0383649,11.2370537,,restaurant
+osm:node/498751319,node/498751319,Baita Van Spitz,46.0839607,11.316434,,restaurant
+osm:node/506781537,node/506781537,Restel de Fer,45.8825265,10.8567684,,restaurant
+osm:node/510963459,node/510963459,Trattoria Sant'Alessandro,45.8903019,10.8624376,,restaurant
+osm:node/511197998,node/511197998,Ristorante Castello,45.9168932,10.832553,,restaurant
+osm:node/511198005,node/511198005,Hotel ristorante Antica Croce,45.9174613,10.8328756,,restaurant
+osm:node/537513269,node/537513269,La Vecchia Segheria,46.1335973,11.2474976,,restaurant
+osm:node/546185076,node/546185076,Agriturismo Simoni,46.1582629,11.1405538,,restaurant
+osm:node/556679612,node/556679612,Milli Eat & drink,46.071873,11.1249148,,restaurant
+osm:node/556679636,node/556679636,Ristorante Pizzeria Green Tower,46.0719552,11.1244405,,restaurant
+osm:node/557149998,node/557149998,Ristorante Pizzeria Chistè,46.0688418,11.1215699,,restaurant
+osm:node/557150278,node/557150278,Rosa d'Oro,46.0683452,11.1198902,,restaurant
+osm:node/557197347,node/557197347,Orient,46.0674557,11.117882,,restaurant
+osm:node/557197352,node/557197352,Al Duomo,46.0669201,11.120637,,restaurant
+osm:node/558628481,node/558628481,Antica Trattoria Due Mori,46.0701955,11.1250694,,restaurant
+osm:node/562715340,node/562715340,Pizzeria Corona,46.1385343,11.1139574,,restaurant
+osm:node/562715344,node/562715344,Pizzeria Dolomiti,46.1400657,11.1114152,,restaurant
+osm:node/563754421,node/563754421,Il posto di Ste,46.0685089,11.1234058,,restaurant
+osm:node/563754485,node/563754485,Alla Grotta,46.0697703,11.1254356,,restaurant
+osm:node/563754506,node/563754506,Alla Mostra,46.0710994,11.1258433,,restaurant
+osm:node/564884219,node/564884219,Wald,46.0127302,11.2985019,,restaurant
+osm:node/568433875,node/568433875,Agritur Maso Rosso,46.0174296,11.3344358,,restaurant
+osm:node/570699433,node/570699433,Meridiana,46.0396592,11.2424562,,restaurant
+osm:node/570818625,node/570818625,Ca' dei Gobj - Ristorante Birreria,46.0685346,11.123725,,restaurant
+osm:node/583378546,node/583378546,Pizzeria Ristorante Centrale,45.9200846,10.8701365,,restaurant
+osm:node/606228615,node/606228615,Carlone,46.006716,10.6979423,,restaurant
+osm:node/608058937,node/608058937,Restaurant PanoramaHotel Penegal,46.4376758,11.2163572,,restaurant
+osm:node/609130800,node/609130800,Hotel Waldheim,46.417282,11.1663497,,restaurant
+osm:node/614841366,node/614841366,La Segosta,46.354057,10.9135918,,restaurant
+osm:node/616524561,node/616524561,Ristorante Pizzeria 800,46.4007023,10.8471823,,restaurant
+osm:node/616524688,node/616524688,Al Molin,46.4084443,10.797753,,restaurant
+osm:node/616524794,node/616524794,Al Cervo,46.4084995,10.8247999,,restaurant
+osm:node/622616549,node/622616549,La Locanda De Mauris,46.3436876,10.9018118,,restaurant
+osm:node/623890479,node/623890479,Ristorante La Soldanella,46.4206832,11.7059765,,restaurant
+osm:node/651743048,node/651743048,La Lanterna,46.169092,11.0116136,,restaurant
+osm:node/660602729,node/660602729,Clesio,46.0710082,11.1223206,,restaurant
+osm:node/665088011,node/665088011,La Canopa,46.1024279,11.1929655,,restaurant
+osm:node/667341321,node/667341321,Sushi Koi,46.1385894,11.1043856,,restaurant
+osm:node/671569115,node/671569115,Ristorante-Bar -Pizzeria alle Bocce,45.9580679,10.9071515,,restaurant
+osm:node/697859347,node/697859347,Albergo Ristorante Miralago,46.2014537,11.7928516,1620,restaurant
+osm:node/702251265,node/702251265,,45.7680598,11.001381,,restaurant
+osm:node/702858982,node/702858982,Saionara,46.0316103,10.8691315,,restaurant
+osm:node/702859043,node/702859043,Don Pedro,46.0364928,10.8755266,,restaurant
+osm:node/702859059,node/702859059,Posta,46.0349105,10.8719622,,restaurant
+osm:node/722739712,node/722739712,Dismoni,46.2169468,11.8076764,,restaurant
+osm:node/725564126,node/725564126,Bellavita,45.8694719,10.8756162,,restaurant
+osm:node/734201620,node/734201620,Pizzeria Valmaria,45.8699429,10.7453614,,restaurant
+osm:node/739687306,node/739687306,Le Vale,46.1543646,11.8482203,,restaurant
+osm:node/748752268,node/748752268,Ristorante Pizzeria Passo Gobbera,46.1475426,11.7582162,,restaurant
+osm:node/748789582,node/748789582,Le Strie,45.9121093,11.023236,,restaurant
+osm:node/758777435,node/758777435,Sass Maor,46.2604516,11.8014262,,restaurant
+osm:node/764073298,node/764073298,Osteria San Rocco,46.0642247,11.0963426,,restaurant
+osm:node/771959022,node/771959022,Chalet Tovel,46.2638861,10.952735,,restaurant
+osm:node/777284830,node/777284830,Pizzeria Brione,45.9041738,11.0432585,,restaurant
+osm:node/790404928,node/790404928,Ca'Rossa,46.0278025,11.2456279,,restaurant
+osm:node/799244306,node/799244306,Ristorante Boivin,46.0112745,11.3003904,,restaurant
+osm:node/799244380,node/799244380,La Stua,46.0092258,11.2998717,,restaurant
+osm:node/799244416,node/799244416,Pizzeria Ristorante Millennium,46.0166373,11.2947388,,restaurant
+osm:node/802269764,node/802269764,Sushi Sakura - alla Roza,45.8887242,11.0431131,,restaurant
+osm:node/803487776,node/803487776,Leon D'Oro,45.8857342,10.839254,,restaurant
+osm:node/803634498,node/803634498,Bella Napoli,45.886038,10.8396464,,restaurant
+osm:node/811086967,node/811086967,Ristorante al Vò,46.0707584,11.1240341,,restaurant
+osm:node/811087041,node/811087041,Le due spade,46.0669357,11.1202703,,restaurant
+osm:node/811268615,node/811268615,Monti Lessini,45.6942819,10.9755218,,restaurant
+osm:node/828706615,node/828706615,Osteria Le Servite,45.8998773,10.8656722,,restaurant
+osm:node/828742974,node/828742974,Albergo Ristorante Casa Moresc,46.1001891,10.7392088,,restaurant
+osm:node/837195066,node/837195066,,46.1557866,11.5271978,,restaurant
+osm:node/846628179,node/846628179,Ristorante Dal Pez,46.2750219,11.0483338,,restaurant
+osm:node/850250435,node/850250435,Trattoria al Lago,46.2395872,11.0621191,,restaurant
+osm:node/853802748,node/853802748,Casa Lia,46.0655401,11.1229622,,restaurant
+osm:node/853824031,node/853824031,Bar Dologno,46.0540744,10.8733126,,restaurant
+osm:node/859538691,node/859538691,Astoria,45.9406668,11.2511743,,restaurant
+osm:node/859538693,node/859538693,Bertoldi,45.9408451,11.2508268,,restaurant
+osm:node/859538698,node/859538698,Esperia,45.9415462,11.251462,,restaurant
+osm:node/861050488,node/861050488,Ristorante Pizzeria Mana,46.2081112,11.0940885,,restaurant
+osm:node/861317503,node/861317503,Tinka Bar & Bistrot,45.8712645,10.8756672,,restaurant
+osm:node/862967050,node/862967050,,46.0048643,11.285328,,restaurant
+osm:node/863822467,node/863822467,,46.050102,11.3187461,,restaurant
+osm:node/865298453,node/865298453,Scrigno Del Duomo,46.0673691,11.1208671,,restaurant
+osm:node/866739433,node/866739433,Goofy Pub-Ristorante-Pizzeria,46.3956967,11.6653218,,restaurant
+osm:node/867439213,node/867439213,Fujiyama,46.0614959,11.1246535,,restaurant
+osm:node/870463323,node/870463323,Hua Xing,46.210974,11.0906551,,restaurant
+osm:node/877075854,node/877075854,Hosteria Toblino,46.0452626,10.9522386,,restaurant
+osm:node/877075855,node/877075855,Al convento,46.0482585,10.9540783,,restaurant
+osm:node/877620656,node/877620656,Ristorante Patelli,46.06542,11.1231685,,restaurant
+osm:node/877621024,node/877621024,Bouganville,46.0732669,11.1243103,,restaurant
+osm:node/883476784,node/883476784,Agritur Martinelli,45.9620739,11.2313769,,restaurant
+osm:node/885669886,node/885669886,Osteria il Cappello,46.0694744,11.1252167,,restaurant
+osm:node/885669909,node/885669909,Antico Pozzo,46.0704721,11.1231435,,restaurant
+osm:node/885670117,node/885670117,Ristorante Pizzeria Anfiteatro,46.0692243,11.1255339,,restaurant
+osm:node/888671469,node/888671469,Trittico,46.0864895,11.1198778,,restaurant
+osm:node/888671476,node/888671476,Sushi otto,46.0863136,11.1187275,,restaurant
+osm:node/890516959,node/890516959,Il ritrovo,46.0601411,11.1205091,,restaurant
+osm:node/892578912,node/892578912,Tre Portoni,46.0637857,11.1231255,,restaurant
+osm:node/892579043,node/892579043,Pizzeria Passù,46.0655008,11.1246474,,restaurant
+osm:node/895945447,node/895945447,Tartufo,46.0941956,11.1187455,,restaurant
+osm:node/903941484,node/903941484,La Brace,45.8644376,11.0285258,,restaurant
+osm:node/904600325,node/904600325,Pizzeria Ristorante Antica Corte,45.9207689,10.8912342,,restaurant
+osm:node/906969026,node/906969026,Poke sun-rice,46.0679917,11.1231389,,restaurant
+osm:node/909818124,node/909818124,Korallo,46.069728,11.1363013,,restaurant
+osm:node/915652265,node/915652265,Ristorante alla Staffa,45.8725589,11.0243076,,restaurant
+osm:node/918957461,node/918957461,Hotel Ristorante Alla Nave,46.1649408,11.112481,,restaurant
+osm:node/926736174,node/926736174,Hotel Centrale,45.8849541,10.8397732,,restaurant
+osm:node/937687311,node/937687311,Santuario Madonna dell'Aiuto,46.2015591,11.2801381,,restaurant
+osm:node/937699739,node/937699739,Durer,46.1683241,11.2472358,,restaurant
+osm:node/937732242,node/937732242,Baita Monte Pat,46.2208602,11.3451241,,restaurant
+osm:node/939588720,node/939588720,Giardino,46.3645572,11.0331226,,restaurant
+osm:node/939588781,node/939588781,Flamingo,46.364303,11.0361891,,restaurant
+osm:node/943285753,node/943285753,Pizza Granda,46.3652479,11.0334435,,restaurant
+osm:node/943372500,node/943372500,Caprice,46.3604479,11.028687,,restaurant
+osm:node/943767056,node/943767056,Meridiana,46.366486,11.0355416,,restaurant
+osm:node/943890849,node/943890849,Nazionale,46.3622706,11.036373,,restaurant
+osm:node/945021956,node/945021956,Cacio & Pepe,46.0736462,11.1486234,,restaurant
+osm:node/945470814,node/945470814,Antica Trattoria,46.3651365,11.033377,,restaurant
+osm:node/945470837,node/945470837,El Magic,46.3642113,11.0356357,,restaurant
+osm:node/945470842,node/945470842,Il Glicine,46.3664036,11.0324192,,restaurant
+osm:node/945470857,node/945470857,Piadineria Picasso,46.3668066,11.0317157,,restaurant
+osm:node/946581637,node/946581637,Ristorante El Filò,46.4282785,11.6839431,,restaurant
+osm:node/950577478,node/950577478,Ristorante Pizzeria Da Germana,46.2529542,11.1670783,,restaurant
+osm:node/955304924,node/955304924,Ristorante pizzeria Torrefranca,46.014365,11.1325434,,restaurant
+osm:node/955954349,node/955954349,Trattoria Belvedere,45.9193215,10.8605169,,restaurant
+osm:node/959238760,node/959238760,Baita Alpina,46.1719028,11.2995682,,restaurant
+osm:node/959239616,node/959239616,Fior Di Bosco,46.1773539,11.167517,,restaurant
+osm:node/963380711,node/963380711,Sushi Chen,46.357031,11.028998,,restaurant
+osm:node/963839415,node/963839415,Passaparola,46.0126798,11.2979721,,restaurant
+osm:node/963849190,node/963849190,Papillon,46.0090104,11.3118736,,restaurant
+osm:node/963850107,node/963850107,La Vecchia Fontana,46.0108537,11.3017623,,restaurant
+osm:node/963850608,node/963850608,El Filò,46.006842,11.3047925,,restaurant
+osm:node/963860070,node/963860070,La Cantina,46.0081373,11.2908003,,restaurant
+osm:node/964709886,node/964709886,Al Casello,46.1169072,11.0933813,,restaurant
+osm:node/965088970,node/965088970,Pizzeria Jolly,45.9340044,11.0950623,,restaurant
+osm:node/973022382,node/973022382,Borghetto,46.2161069,11.0883302,,restaurant
+osm:node/976794325,node/976794325,Poke go,46.0665159,11.1224587,,restaurant
+osm:node/991704085,node/991704085,Ibris Pizzeria e Drink,46.0680377,11.1205662,,restaurant
+osm:node/1062772452,node/1062772452,Essenza,46.0671251,11.124586,,restaurant
+osm:node/1068398323,node/1068398323,Per Bacco,46.2164386,11.0907132,,restaurant
+osm:node/1068411472,node/1068411472,Roma,46.2157989,11.0880396,,restaurant
+osm:node/1071586787,node/1071586787,Baldanzini,46.1711111,11.1211109,,restaurant
+osm:node/1071586827,node/1071586827,La Vecchia Sorni,46.1721299,11.1250013,,restaurant
+osm:node/1072504536,node/1072504536,La Cantinota,46.0113099,11.3013451,,restaurant
+osm:node/1100568256,node/1100568256,Antica Osteria,46.3070829,10.7372721,,restaurant
+osm:node/1101757937,node/1101757937,Pizzeria Centrale,46.1085481,11.3027904,,restaurant
+osm:node/1103418479,node/1103418479,Kaserbisn Hitt,46.1027884,11.3396713,,restaurant
+osm:node/1104479488,node/1104479488,Le Migole,46.2832098,11.5249909,,restaurant
+osm:node/1108425608,node/1108425608,Maso Vecchio Vetriolo,46.0420421,11.3171368,,restaurant
+osm:node/1110591774,node/1110591774,Ai Conti,45.9189291,10.8861067,,restaurant
+osm:node/1112898194,node/1112898194,Ciao,46.0902962,11.11696,,restaurant
+osm:node/1126515130,node/1126515130,Ristorante Pizzeria Fiore Blu,46.185274,11.0305043,,restaurant
+osm:node/1127041223,node/1127041223,,46.1695893,11.0038261,,restaurant
+osm:node/1138738197,node/1138738197,Welcome India,46.0721641,11.117452,,restaurant
+osm:node/1147756663,node/1147756663,Forsterbräu Trento,46.0687513,11.1224948,,restaurant
+osm:node/1154395707,node/1154395707,Ristorante S.Ilario Pizzeria,45.9084352,11.0404587,,restaurant
+osm:node/1156368143,node/1156368143,Perbene - Pizza o quasi,46.0682596,11.1232081,,restaurant
+osm:node/1167979632,node/1167979632,Duà Pizza & Drink,46.0638082,11.1217157,,restaurant
+osm:node/1211136673,node/1211136673,Tàstiko,46.0684053,11.1188143,,restaurant
+osm:node/1212207472,node/1212207472,La Vecchia Zambana,46.1560805,11.0803946,,restaurant
+osm:node/1227194701,node/1227194701,Ristorante Nardelli,46.2379438,11.0300918,,restaurant
+osm:node/1227195165,node/1227195165,Agritur Sandro,46.2380978,11.0306302,,restaurant
+osm:node/1228464461,node/1228464461,,46.4294616,11.6854527,,restaurant
+osm:node/1229166759,node/1229166759,Pizza Asporto,46.4300746,11.6887936,,restaurant
+osm:node/1230287511,node/1230287511,Pizzeria Da Salin,46.435889,11.69011,,restaurant
+osm:node/1246694600,node/1246694600,Il Magnete,46.0896734,11.1154352,,restaurant
+osm:node/1246694623,node/1246694623,Nord Cafè,46.0900502,11.115548,,restaurant
+osm:node/1256745268,node/1256745268,Do Vea,46.4273725,11.686742,,restaurant
+osm:node/1257221199,node/1257221199,Hotel La Stua,46.2925262,11.4587886,,restaurant
+osm:node/1260048060,node/1260048060,Castel Toblino,46.0548292,10.9671465,,restaurant
+osm:node/1264896565,node/1264896565,Al Gusto,46.0611277,11.1284655,,restaurant
+osm:node/1271576468,node/1271576468,Centrale,46.2992282,11.0308909,,restaurant
+osm:node/1277721801,node/1277721801,La Parra,46.2989358,11.0690985,,restaurant
+osm:node/1293801967,node/1293801967,Ristorante Pizzeria Il Barone,45.9287295,11.0716901,,restaurant
+osm:node/1302018429,node/1302018429,Pizzeria La Leonessa,45.8852002,10.8397078,,restaurant
+osm:node/1308041322,node/1308041322,"Ristorante Birreria ""Al Giardino""",45.8771102,10.9338068,,restaurant
+osm:node/1312818573,node/1312818573,Tre garofani,46.0657958,11.1230007,,restaurant
+osm:node/1326291299,node/1326291299,ristorante Malga valpiana,46.2866322,10.739933,,restaurant
+osm:node/1331577082,node/1331577082,Ristorante Pizzeria Rosalpina,46.0213467,11.1498623,,restaurant
+osm:node/1336725512,node/1336725512,Fogajard,46.2058725,10.8186606,,restaurant
+osm:node/1350658039,node/1350658039,Officina Gambrinus,46.1278938,11.1094114,,restaurant
+osm:node/1350658043,node/1350658043,Ristorante lounge bar Indovino,45.8574232,11.0014772,,restaurant
+osm:node/1357187709,node/1357187709,Asterix,46.0560137,10.883583,,restaurant
+osm:node/1362647005,node/1362647005,Agritur Alpino,46.1846342,11.0297118,,restaurant
+osm:node/1362647037,node/1362647037,Ristorante Viola,46.1862383,11.0311268,,restaurant
+osm:node/1364971578,node/1364971578,Bond One,46.0392766,11.0570246,,restaurant
+osm:node/1366734642,node/1366734642,La Ciacera,45.8898086,11.039705,,restaurant
+osm:node/1366801089,node/1366801089,Bella 'mbriana,46.0695117,11.1266406,,restaurant
+osm:node/1366801107,node/1366801107,La Cantinota,46.0700878,11.1249374,,restaurant
+osm:node/1369533422,node/1369533422,Tipico,46.0670225,11.1245191,,restaurant
+osm:node/1371177750,node/1371177750,Le tre cime del Bondone,46.0690501,11.0566646,,restaurant
+osm:node/1381612274,node/1381612274,,46.1771822,11.0530255,,restaurant
+osm:node/1381612345,node/1381612345,Ristorante Pizzeria Agostini,46.1793365,11.0704343,,restaurant
+osm:node/1400537508,node/1400537508,Giardino di giada,46.0598074,11.2395195,,restaurant
+osm:node/1402541403,node/1402541403,Trattoria da Pierino,45.8964439,11.0408045,,restaurant
+osm:node/1404359364,node/1404359364,Bar Pizzeria Cucina San Francesco,46.3674649,10.9578153,,restaurant
+osm:node/1415471354,node/1415471354,Pizzeria Bon Ton,46.0902216,11.1812668,,restaurant
+osm:node/1431628407,node/1431628407,Pizzeria Ristorante Pace,45.919716,10.8841607,,restaurant
+osm:node/1444891925,node/1444891925,Al Volt,45.8863128,10.8397092,,restaurant
+osm:node/1449166720,node/1449166720,Panorama,46.3171673,11.0687412,,restaurant
+osm:node/1462796976,node/1462796976,Sushi Zen,46.0688102,11.1231582,,restaurant
+osm:node/1468552659,node/1468552659,"Ristorante ""Le Càore""",46.3195952,11.5027384,,restaurant
+osm:node/1477270680,node/1477270680,Aroma,46.0560464,11.1202614,,restaurant
+osm:node/1487741040,node/1487741040,Agritur Bagolin,46.2656194,11.0895174,,restaurant
+osm:node/1488553673,node/1488553673,Villa Aranci,45.8834251,10.8524966,,restaurant
+osm:node/1493571353,node/1493571353,Saporoso,46.0629892,11.1275774,,restaurant
+osm:node/1503398796,node/1503398796,Pizzeria Chef,46.0683972,11.1248674,,restaurant
+osm:node/1511958499,node/1511958499,Bar Ciao,46.1441243,10.9651517,,restaurant
+osm:node/1512648046,node/1512648046,El Filò,46.1426074,10.9646752,,restaurant
+osm:node/1521449447,node/1521449447,Veg. Point,46.0135215,11.2666729,,restaurant
+osm:node/1523162587,node/1523162587,Al Diciassette,46.0686754,11.1247628,,restaurant
+osm:node/1523162612,node/1523162612,Chef Pizzeria,46.0685548,11.1247781,,restaurant
+osm:node/1523289665,node/1523289665,L'Osteria del Maso,46.141513,10.9656808,,restaurant
+osm:node/1524975600,node/1524975600,Antica Bosnia,46.1425997,10.967,,restaurant
+osm:node/1525442359,node/1525442359,Bucaneve,46.1433344,10.9667864,,restaurant
+osm:node/1526314493,node/1526314493,La Salera,46.2917338,11.4624067,,restaurant
+osm:node/1532731021,node/1532731021,Ristorante Pizzeria Centrale,46.0534021,11.4579954,,restaurant
+osm:node/1552327070,node/1552327070,Alpino,46.0727197,11.0585684,,restaurant
+osm:node/1562362389,node/1562362389,,45.8306375,10.5394219,,restaurant
+osm:node/1583728920,node/1583728920,Pizzeria Ristorante Bar I Volti,46.2835809,11.4857534,,restaurant
+osm:node/1585221252,node/1585221252,Ja Vito,46.3944645,11.666888,,restaurant
+osm:node/1585221511,node/1585221511,Ristorante Pizzeria Sas da Rocia,46.3957595,11.6666167,,restaurant
+osm:node/1605643365,node/1605643365,Mosegot,46.1303376,11.2038207,,restaurant
+osm:node/1608971475,node/1608971475,Trattoria Pizzeria Smorza,46.0176482,11.107122,,restaurant
+osm:node/1633007183,node/1633007183,La Maison de Filip,46.0711211,11.1247229,,restaurant
+osm:node/1633007340,node/1633007340,Para Todos,46.0715283,11.1246427,,restaurant
+osm:node/1638473456,node/1638473456,Bosco Dei Pini Neri,45.8657184,11.0800039,,restaurant
+osm:node/1651682414,node/1651682414,Bottega Moderna,46.0667451,11.1224412,,restaurant
+osm:node/1657651946,node/1657651946,La Casa del Vino,45.8849033,11.0093981,,restaurant
+osm:node/1660847434,node/1660847434,Bar Ristorante Pizzeria Da Romano,46.3371156,11.1151363,,restaurant
+osm:node/1668977193,node/1668977193,Taverna da Giovanni,45.9162514,11.0298545,,restaurant
+osm:node/1668978967,node/1668978967,To New York,45.8958902,11.015234,,restaurant
+osm:node/1706749989,node/1706749989,Agritur Galeno,45.9198423,11.3284843,,restaurant
+osm:node/1706915650,node/1706915650,Ristorante Pizzeria Corsaro,45.8853148,10.8435768,,restaurant
+osm:node/1717104002,node/1717104002,Pizza Granda,46.3926085,11.1178255,,restaurant
+osm:node/1728872277,node/1728872277,Pizzeria Al Porto,45.8694247,10.8764618,,restaurant
+osm:node/1738020431,node/1738020431,Giardino,45.8782766,10.890251,,restaurant
+osm:node/1769563648,node/1769563648,Pizzeria Acquaviva,45.981009,11.1164811,,restaurant
+osm:node/1772818754,node/1772818754,Al Pian ristorante - pizzeria,45.9791938,11.2374956,,restaurant
+osm:node/1776026284,node/1776026284,Bar Ristorante Baita al Verle,45.9579397,11.3273153,,restaurant
+osm:node/1777801949,node/1777801949,Baita Montesel,46.0450875,11.0658997,,restaurant
+osm:node/1780453075,node/1780453075,La miniera dei sapori mocheni,46.0828194,11.2304885,,restaurant
+osm:node/1782401360,node/1782401360,3 Cime,46.2659931,11.0606022,,restaurant
+osm:node/1791527806,node/1791527806,Roma,45.9776691,11.0913978,,restaurant
+osm:node/1794791095,node/1794791095,,46.3280563,10.8709878,,restaurant
+osm:node/1806514148,node/1806514148,La Sgeva,45.9168784,11.168811,,restaurant
+osm:node/1815133390,node/1815133390,Osteria dei Magasì,45.8656358,10.8054919,,restaurant
+osm:node/1821220620,node/1821220620,Osteria Palazan,46.3651749,11.0355005,,restaurant
+osm:node/1838686233,node/1838686233,4 Stagioni,45.8427434,11.0075746,,restaurant
+osm:node/1872610698,node/1872610698,Agritur Bellaria,45.9575341,11.033134,,restaurant
+osm:node/1886935426,node/1886935426,Rifugio Viote,46.0232713,11.0377754,,restaurant
+osm:node/1889561976,node/1889561976,Sushoku,45.8876603,10.8439069,,restaurant
+osm:node/1889564709,node/1889564709,PizzaExpress,45.8909775,10.8456847,,restaurant
+osm:node/1889566663,node/1889566663,Restorante i Memento,45.8869684,10.8399072,,restaurant
+osm:node/1889567042,node/1889567042,Osteria la Contrada,45.8866025,10.839592,,restaurant
+osm:node/1889573421,node/1889573421,Osteria il Gallo,45.8848892,10.8384724,,restaurant
+osm:node/1889573422,node/1889573422,Ristorante Bellavista,45.8841383,10.8406604,,restaurant
+osm:node/1889573423,node/1889573423,Ristorante Sole,45.8842388,10.839989,,restaurant
+osm:node/1889737945,node/1889737945,,46.0393256,11.0580197,,restaurant
+osm:node/1904436954,node/1904436954,Ristorante Maffei,45.8850994,10.8408412,,restaurant
+osm:node/1904668666,node/1904668666,Al Vaticano,45.8857996,10.8415205,,restaurant
+osm:node/1904668687,node/1904668687,Pizzeria Trieste,45.8855793,10.839077,,restaurant
+osm:node/1905543727,node/1905543727,Antica Stella,46.0054795,11.1267956,,restaurant
+osm:node/1915825371,node/1915825371,La Grotta,46.4210171,11.6737903,,restaurant
+osm:node/1916510766,node/1916510766,La Botte,46.1524755,10.7666085,,restaurant
+osm:node/1934722400,node/1934722400,Il Cantuccio del gusto,46.3551647,10.6618079,,restaurant
+osm:node/1952320243,node/1952320243,Agriturismo Broch,46.1934559,11.9068262,,restaurant
+osm:node/1977210081,node/1977210081,Alla Stella,46.0695816,11.2062878,,restaurant
+osm:node/1979796467,node/1979796467,Terminal Ro.La.,46.1032926,11.0970986,,restaurant
+osm:node/1984418523,node/1984418523,L'Alpe,45.91755,11.1913987,,restaurant
+osm:node/1998966136,node/1998966136,Il Libertino,46.0708858,11.112497,,restaurant
+osm:node/1998966141,node/1998966141,Trattoria Piedicastello,46.0710211,11.1128044,,restaurant
+osm:node/2056798304,node/2056798304,,46.301825,10.8118044,,restaurant
+osm:node/2078208282,node/2078208282,B&B Pizzeria La Pineta,45.8236297,10.9606639,,restaurant
+osm:node/2084835952,node/2084835952,Trattoria La Sosta,46.080953,11.0432709,,restaurant
+osm:node/2094237771,node/2094237771,Ristorante La Madia,46.0049343,11.1968545,,restaurant
+osm:node/2109610107,node/2109610107,,45.7815762,10.9412777,,restaurant
+osm:node/2109610111,node/2109610111,Etrusca,45.7807794,10.9411865,,restaurant
+osm:node/2109649874,node/2109649874,Snow thrill,46.379184,11.7856185,,restaurant
+osm:node/2113094106,node/2113094106,Pizzeria Ristorante Al Ponte,46.0692978,11.2246489,,restaurant
+osm:node/2119128327,node/2119128327,Mensa Risto 3,46.0017362,11.1244117,,restaurant
+osm:node/2131943740,node/2131943740,Tre3,46.1755074,11.0525108,,restaurant
+osm:node/2133570092,node/2133570092,Al Centro,46.419847,11.1397232,,restaurant
+osm:node/2151026707,node/2151026707,OV.ER pizzeria,45.8886264,11.0443884,,restaurant
+osm:node/2159341029,node/2159341029,Trattoria Girarrosto,45.882988,11.011319,,restaurant
+osm:node/2159359633,node/2159359633,Trattoria Bar Christian,45.8905542,11.0438802,,restaurant
+osm:node/2159362024,node/2159362024,Osteria del Pettirosso,45.8915814,11.0437522,,restaurant
+osm:node/2178895823,node/2178895823,Locanda delle tre chiavi,45.8862121,11.0089243,,restaurant
+osm:node/2204578470,node/2204578470,GolfHotel,46.404006,11.6095668,,restaurant
+osm:node/2251294134,node/2251294134,La Sidreria,46.3192719,11.0960193,,restaurant
+osm:node/2263411770,node/2263411770,Prada Sport,46.0385754,11.0581013,,restaurant
+osm:node/2285641140,node/2285641140,"Albergo - Ristorante ""Capanna Durmont""",46.0779527,10.7455007,,restaurant
+osm:node/2297463811,node/2297463811,Speck Stube,45.8857387,10.732532,,restaurant
+osm:node/2298680695,node/2298680695,Locanda Ampola,45.8643066,10.646186,,restaurant
+osm:node/2305973682,node/2305973682,,45.8808276,10.7505919,,restaurant
+osm:node/2335415593,node/2335415593,Ristorante Alla Lega,45.9195856,10.8851655,,restaurant
+osm:node/2343770839,node/2343770839,Osteria Cà dei Giosi,46.0980034,11.0178121,,restaurant
+osm:node/2348266717,node/2348266717,Ristorante Villetta Annessa,45.8865189,10.8382431,,restaurant
+osm:node/2351214881,node/2351214881,Da Bruno,46.1065587,11.1085604,,restaurant
+osm:node/2364540524,node/2364540524,Bistrot Dolomieu,46.1645327,11.0028361,,restaurant
+osm:node/2367677548,node/2367677548,Pizzeria Romantica,46.1631238,11.0029148,,restaurant
+osm:node/2375738975,node/2375738975,Locanda Borgo Antico,45.8661179,10.5761265,,restaurant
+osm:node/2378438981,node/2378438981,Ristorante Pizzeria Pellegrini,46.028979,10.7239332,,restaurant
+osm:node/2378439248,node/2378439248,Pizzeria Pub Fermata 97,46.0288449,10.7238527,,restaurant
+osm:node/2381700948,node/2381700948,Ristorante Pizzeria Antico Focolare,46.2262578,10.8258867,,restaurant
+osm:node/2394661692,node/2394661692,La terrazza,46.1745705,11.8270018,,restaurant
+osm:node/2394661695,node/2394661695,L'antica rosa,46.17637,11.8289012,,restaurant
+osm:node/2397156968,node/2397156968,La Talpa 3.0,46.062255,11.1147785,,restaurant
+osm:node/2405762103,node/2405762103,Cipriano,46.0449613,10.9833362,,restaurant
+osm:node/2412844972,node/2412844972,Bar ristorante pizzeria Kristall,46.3140417,10.810332,,restaurant
+osm:node/2412844973,node/2412844973,Ristorante Pizzeria Lago Rotondo,46.3147161,10.8141622,,restaurant
+osm:node/2416095112,node/2416095112,,45.8547529,10.5707095,,restaurant
+osm:node/2422074148,node/2422074148,Pizzeria Al Cardo,46.1586363,10.7627012,,restaurant
+osm:node/2425758524,node/2425758524,Daniel pub & pizza,46.303221,10.808986,,restaurant
+osm:node/2425758525,node/2425758525,dai Angioi,46.3034875,10.8097078,,restaurant
+osm:node/2430536739,node/2430536739,Agritur Maso alle Rose,46.0135665,10.8212288,,restaurant
+osm:node/2437416069,node/2437416069,Palla di Neve,46.2624241,10.5895788,,restaurant
+osm:node/2437695832,node/2437695832,Agritur Malga Secine,46.3992816,11.6097006,,restaurant
+osm:node/2443359624,node/2443359624,Albergo Ristorante Aurora,45.7768117,11.1233211,,restaurant
+osm:node/2458634962,node/2458634962,,45.8063956,10.5507276,,restaurant
+osm:node/2468231682,node/2468231682,La Vecchia Signora 2.0,46.1570726,11.1529912,,restaurant
+osm:node/2484983368,node/2484983368,Il Castello,45.920144,10.8835177,,restaurant
+osm:node/2486092346,node/2486092346,Ristorante Novecento,45.8907625,11.0378818,,restaurant
+osm:node/2487115306,node/2487115306,Ristorante & Pizzeria,45.9307602,10.8229856,,restaurant
+osm:node/2498881438,node/2498881438,Pizzeria al Porto,45.8791785,10.8732371,,restaurant
+osm:node/2517263790,node/2517263790,Al Ghiottone,45.7589705,11.0019383,,restaurant
+osm:node/2517370193,node/2517370193,Boss Pizzeria Ristorante,45.7593844,11.0028032,,restaurant
+osm:node/2556500415,node/2556500415,Twist - Pizza 'n More,46.0561137,11.1209065,,restaurant
+osm:node/2556841544,node/2556841544,Maso Finisterre,46.0838336,11.0987207,,restaurant
+osm:node/2573595819,node/2573595819,Pizzeria Ristorante Marosi,45.9147346,10.9050362,,restaurant
+osm:node/2578549614,node/2578549614,Hi Poke,46.0622349,11.1150025,,restaurant
+osm:node/2589666378,node/2589666378,Wok For You,46.0885229,11.1175801,,restaurant
+osm:node/2598641850,node/2598641850,Ski Bar,46.1602069,11.0013525,,restaurant
+osm:node/2621304850,node/2621304850,Agritur alle Gorghe,46.1317785,11.1394211,,restaurant
+osm:node/2637298757,node/2637298757,Zushi,46.075184,11.1249367,,restaurant
+osm:node/2638148201,node/2638148201,Biang Biang Ramen,45.9077164,11.0409848,,restaurant
+osm:node/2638148558,node/2638148558,SushyAmo,45.8890493,11.0335328,,restaurant
+osm:node/2647941985,node/2647941985,Biergarten Mönchshof,46.0695811,11.2200064,,restaurant
+osm:node/2673313358,node/2673313358,Locanda Le Due Travi,46.0715635,11.1248756,,restaurant
+osm:node/2673313362,node/2673313362,Caracolito,46.0714373,11.1248609,,restaurant
+osm:node/2683658998,node/2683658998,Ristorante da Pierino,46.0458592,10.5119776,,restaurant
+osm:node/2706066321,node/2706066321,Thai Break,46.0688235,11.1287824,,restaurant
+osm:node/2717008013,node/2717008013,Ristorante Pizzeria All'Antica Segheria,46.1701203,10.7647325,,restaurant
+osm:node/2836548425,node/2836548425,Và Pensiero,46.0340651,11.5761963,,restaurant
+osm:node/2874104631,node/2874104631,Alpino,45.8856506,10.8403278,,restaurant
+osm:node/2874104632,node/2874104632,Kapuziner am See,45.8864142,10.8415494,,restaurant
+osm:node/2875736484,node/2875736484,Pizzeria Vecchia Mori,45.851972,10.9782596,,restaurant
+osm:node/2881985266,node/2881985266,Da Demetrio,46.21664,11.1192053,,restaurant
+osm:node/2882931677,node/2882931677,Borgo Antico,45.8553973,10.986391,,restaurant
+osm:node/2887068927,node/2887068927,Al Forte Alto,45.8778864,10.8868958,,restaurant
+osm:node/2887488211,node/2887488211,San Marco cafè,45.8867333,10.8422942,,restaurant
+osm:node/2888545663,node/2888545663,,45.782778,11.1183157,,restaurant
+osm:node/2889159347,node/2889159347,Alla Lanterna,45.790427,11.1121017,,restaurant
+osm:node/2896975084,node/2896975084,BarTrattoria Alla Stazione,45.7341645,10.9576676,,restaurant
+osm:node/2929049984,node/2929049984,Pizzico,46.1405816,10.9634598,,restaurant
+osm:node/2929049985,node/2929049985,Bar L'Aquilone,46.1406058,10.9639212,,restaurant
+osm:node/2929050449,node/2929050449,,46.1382338,10.9587549,,restaurant
+osm:node/2932894308,node/2932894308,Da Neni,45.8540687,10.9680409,,restaurant
+osm:node/2946662243,node/2946662243,La Pintadera,45.8880018,11.0446311,,restaurant
+osm:node/2946662248,node/2946662248,Locanda al Castello,45.8877772,11.0445568,,restaurant
+osm:node/2967327998,node/2967327998,Agriturismo la Stropaia,46.1283409,11.2585894,,restaurant
+osm:node/2967453836,node/2967453836,Pizzeria da Sergio,46.135143,11.249319,,restaurant
+osm:node/2967472283,node/2967472283,Alpino,46.1320162,11.2435173,,restaurant
+osm:node/2991891922,node/2991891922,Osteria Heidi,46.4762847,11.7418012,,restaurant
+osm:node/2997327159,node/2997327159,Ristorante La Scarpetta,45.8789219,10.8735935,,restaurant
+osm:node/3002405385,node/3002405385,Lo Scoglio,45.8170422,10.9543924,,restaurant
+osm:node/3009148942,node/3009148942,Al Mattino,46.0377752,11.0028633,,restaurant
+osm:node/3046567181,node/3046567181,Ristorante Bar Da Meto,46.2648612,11.8047844,,restaurant
+osm:node/3076630067,node/3076630067,Pizzeria Marco,45.8918317,11.0421243,,restaurant
+osm:node/3079108426,node/3079108426,,46.1516175,11.5161569,,restaurant
+osm:node/3090950106,node/3090950106,Ciccia & birra,46.0121323,11.1394703,,restaurant
+osm:node/3096744952,node/3096744952,Ristorante Rifugio Predaia «ai Todes ci»,46.3151402,11.1522616,1400,restaurant
+osm:node/3101758142,node/3101758142,Al Casello,46.0353128,11.1262638,,restaurant
+osm:node/3103277271,node/3103277271,Filippone,46.0506544,11.1249388,,restaurant
+osm:node/3123664691,node/3123664691,L'Ora,45.878627,10.8578006,,restaurant
+osm:node/3124738891,node/3124738891,Acqua Blu,46.040627,11.1115919,,restaurant
+osm:node/3125868985,node/3125868985,Anna,46.3332772,10.8882376,,restaurant
+osm:node/3127526120,node/3127526120,Ristorante Pizzeria La Spleuza,46.3317876,10.8856668,,restaurant
+osm:node/3147990362,node/3147990362,Vecchia Torbole Lunch & Dinner,45.8687205,10.877307,,restaurant
+osm:node/3147990364,node/3147990364,Al Pescatore,45.8689986,10.8770286,,restaurant
+osm:node/3186767417,node/3186767417,Locanda Ridevert,46.0344296,10.7504333,,restaurant
+osm:node/3234670872,node/3234670872,,46.0693022,11.6230108,,restaurant
+osm:node/3244177632,node/3244177632,La Pieve,46.2886055,11.461516,,restaurant
+osm:node/3245914891,node/3245914891,Des Alpes,46.2902152,11.4781974,,restaurant
+osm:node/3284937023,node/3284937023,Ristorante Pizzeria Picola Majon,46.4403484,11.6925633,,restaurant
+osm:node/3302466499,node/3302466499,Te Cevena,46.4760902,11.7714905,,restaurant
+osm:node/3302466500,node/3302466500,Scoiattolo,46.4768734,11.7716989,,restaurant
+osm:node/3302466501,node/3302466501,Stua dei Ladins,46.4771416,11.7648283,,restaurant
+osm:node/3318400861,node/3318400861,Pizza Planet,46.0533723,11.1319896,,restaurant
+osm:node/3356952305,node/3356952305,Baita Paradiso,46.3879595,11.7872559,,restaurant
+osm:node/3385214815,node/3385214815,Aqua,45.8687661,10.8766934,,restaurant
+osm:node/3396099194,node/3396099194,Bar Bistrò Maloja,45.9196912,10.8880421,,restaurant
+osm:node/3430680534,node/3430680534,Rifugio Paion del Cermis,46.2421998,11.5039658,,restaurant
+osm:node/3439191624,node/3439191624,Orso Grigio,46.427403,11.1583444,,restaurant
+osm:node/3457477484,node/3457477484,Viel dal Pan,46.4731949,11.8680019,,restaurant
+osm:node/3475056739,node/3475056739,Galloway,46.0205691,11.1270403,,restaurant
+osm:node/3488750202,node/3488750202,Contro Break,46.0445702,11.1208798,,restaurant
+osm:node/3580612001,node/3580612001,Nuovo 900,45.884776,10.8406478,,restaurant
+osm:node/3607707620,node/3607707620,Ristorante San Giorgio,46.0531114,11.457961,,restaurant
+osm:node/3625778965,node/3625778965,Chalet da Gino,46.1674768,10.7083345,,restaurant
+osm:node/3629224175,node/3629224175,Pizzeria,45.8249203,10.5317305,,restaurant
+osm:node/3659274572,node/3659274572,Osteria Via dell'uncino,45.94078,11.2505319,,restaurant
+osm:node/3674418127,node/3674418127,Rezia,46.4202833,11.6733784,,restaurant
+osm:node/3699585392,node/3699585392,Drago d'Oro,45.8878133,11.0447676,,restaurant
+osm:node/3714819729,node/3714819729,Risto3 Ristorante Self,46.1180697,11.0971911,,restaurant
+osm:node/3718861628,node/3718861628,Le Rose - Ristorante Bed & Breakfast,46.071251,11.4921408,,restaurant
+osm:node/3730996108,node/3730996108,Aurora al l'isteiat,46.039492,11.3000494,,restaurant
+osm:node/3734579885,node/3734579885,Stube Valzurg,46.0438957,11.2788817,,restaurant
+osm:node/3737813836,node/3737813836,Old Wild West,46.0600953,11.1148284,,restaurant
+osm:node/3741391076,node/3741391076,Agritur Malga Bassa,46.295029,10.7647844,,restaurant
+osm:node/3752066674,node/3752066674,Dall'Ersilia,46.0028797,11.3690372,,restaurant
+osm:node/3753296635,node/3753296635,Piccola Stube - Ristorante Pizzeria,46.1789039,11.0695364,,restaurant
+osm:node/3755956939,node/3755956939,Sopra la Panca,46.0890341,11.1208851,,restaurant
+osm:node/3755958317,node/3755958317,Ristorante bar Campregheri,45.9842775,11.2384385,,restaurant
+osm:node/3779740709,node/3779740709,Stube del Galletto,46.0881953,11.0654843,,restaurant
+osm:node/3787700764,node/3787700764,Lo Sfizio Caffè Pizzeria Bar,46.3762151,11.6619454,,restaurant
+osm:node/3802448596,node/3802448596,Ristorante Pizzeria Albergo Dolomiti,46.0429825,10.7682521,,restaurant
+osm:node/3803736242,node/3803736242,Villa Bertagnolli,46.0115326,11.1395582,,restaurant
+osm:node/3815857590,node/3815857590,Margherita,45.895549,11.0371343,,restaurant
+osm:node/3833840613,node/3833840613,Mister Pizza Caffè,46.0598499,11.1198522,,restaurant
+osm:node/3849792216,node/3849792216,Golden India,46.0776269,11.1162394,,restaurant
+osm:node/3907919130,node/3907919130,Albergo Lago Santo,46.1971425,11.2055669,,restaurant
+osm:node/3910683995,node/3910683995,Ristorante Pizzeria Al Torchio,46.0668107,11.5219365,,restaurant
+osm:node/3922184631,node/3922184631,Agriturismo Ai Castioni,46.1469764,10.9743769,975,restaurant
+osm:node/3922201250,node/3922201250,Rifugio Dosson,46.1535033,11.0159703,,restaurant
+osm:node/3922251347,node/3922251347,Rifugio Meriz,46.1638058,11.0506327,,restaurant
+osm:node/3927432374,node/3927432374,La Taverna,46.0150478,11.2865162,,restaurant
+osm:node/3932910252,node/3932910252,Pizzeria Ristorante Vulcano,46.0518391,11.4566525,,restaurant
+osm:node/3952806157,node/3952806157,Al Volt,46.0603942,11.2408092,,restaurant
+osm:node/3980658683,node/3980658683,Cane' in Fiore,46.1197556,11.2609673,,restaurant
+osm:node/4003293513,node/4003293513,Pizzeria Fenice,45.8945598,10.8489494,,restaurant
+osm:node/4005395601,node/4005395601,Ristorante Da Richetto,45.8403927,10.6861084,,restaurant
+osm:node/4005468650,node/4005468650,Ristorante Pizzeria Pieve,45.8881376,10.7317127,,restaurant
+osm:node/4013446318,node/4013446318,Terrazza sul Leno,45.8869115,11.0435634,,restaurant
+osm:node/4013904561,node/4013904561,Magna Rimini,46.354775,10.6625851,,restaurant
+osm:node/4017508294,node/4017508294,Terra Nera,45.8501583,10.9803668,,restaurant
+osm:node/4018493313,node/4018493313,Pizzeria Luisa,45.7963243,11.0246946,,restaurant
+osm:node/4020650514,node/4020650514,Risotteria Rustichel,45.8967549,10.7171638,,restaurant
+osm:node/4057342002,node/4057342002,,45.8156563,11.0786105,,restaurant
+osm:node/4065650341,node/4065650341,,46.1133851,11.619594,,restaurant
+osm:node/4106086316,node/4106086316,Carnera,45.7568328,11.006691,,restaurant
+osm:node/4123999073,node/4123999073,al Sole,46.3159952,10.8019185,,restaurant
+osm:node/4127975942,node/4127975942,Pizzeria Taverna Roma,46.0541241,11.4565866,,restaurant
+osm:node/4135182348,node/4135182348,Ristorante Pizzeria Dolomiti,46.0556181,11.4635318,,restaurant
+osm:node/4147661851,node/4147661851,Pizzeria Crosara,46.0650309,11.6334656,,restaurant
+osm:node/4165217023,node/4165217023,Panem,45.8867104,10.8420347,,restaurant
+osm:node/4185694012,node/4185694012,Sottovento,45.8687266,10.8776327,,restaurant
+osm:node/4185984948,node/4185984948,Al Volto,46.0509082,11.4109013,,restaurant
+osm:node/4187766091,node/4187766091,Madonna delle Vittorie,45.8801723,10.8749659,,restaurant
+osm:node/4198929699,node/4198929699,Centrale,45.8693364,10.8766261,,restaurant
+osm:node/4202838209,node/4202838209,,46.06252,11.5155508,,restaurant
+osm:node/4202862135,node/4202862135,Chardonnay,46.0648051,11.5066355,,restaurant
+osm:node/4202862139,node/4202862139,Sefri pizza&more,46.0652977,11.5059896,,restaurant
+osm:node/4214487426,node/4214487426,Risto 3 Ristorante Self Le Valli,46.0559298,11.473996,,restaurant
+osm:node/4233956344,node/4233956344,Vecchia Scuola,46.1418666,11.7159505,,restaurant
+osm:node/4234147906,node/4234147906,Andiamo,46.3288004,11.0234208,,restaurant
+osm:node/4265067225,node/4265067225,Pizza Doc,46.2174477,11.1257522,,restaurant
+osm:node/4286651810,node/4286651810,Pata Pata,46.0045133,11.2612059,,restaurant
+osm:node/4315381290,node/4315381290,Lago d'oro,45.8858877,10.8393563,,restaurant
+osm:node/4315863098,node/4315863098,Alla Veccia Macina,46.3163649,10.7744696,,restaurant
+osm:node/4318695290,node/4318695290,Ristorante Pizzeria Daniel Zen,46.4216236,11.6717039,,restaurant
+osm:node/4331363662,node/4331363662,Albergo Ristorante Conca d'Oro,46.0171931,11.63573,,restaurant
+osm:node/4332875765,node/4332875765,La Passeggiata - BOTTEGA della PIZZA,45.8729177,10.7675527,,restaurant
+osm:node/4336800368,node/4336800368,La Primoteca,46.3155825,11.5972855,,restaurant
+osm:node/4336804632,node/4336804632,Pizzeria La Vecchia fornace,46.2630641,11.8009592,,restaurant
+osm:node/4340348765,node/4340348765,Albergo ai Laghi,46.1115246,11.0458218,,restaurant
+osm:node/4356605691,node/4356605691,Vecchia Canonica,46.351222,10.9123086,,restaurant
+osm:node/4379398022,node/4379398022,L'Anfora,46.0982231,11.1161873,,restaurant
+osm:node/4390451735,node/4390451735,Agriturismo Bontempelli,46.3131199,10.7846341,,restaurant
+osm:node/4394168358,node/4394168358,Caminetto,46.3517077,10.911614,,restaurant
+osm:node/4401061892,node/4401061892,Baita Cianci,46.4349984,11.8062459,,restaurant
+osm:node/4401791570,node/4401791570,Ristorante pizzeria Al Lago,45.8737157,10.7648135,,restaurant
+osm:node/4414912268,node/4414912268,Osteria La Torre,45.8889884,10.73265,,restaurant
+osm:node/4415028860,node/4415028860,Ristorante al Molin,46.4165336,11.0845204,,restaurant
+osm:node/4455036997,node/4455036997,Valsugana,46.063117,11.2337298,,restaurant
+osm:node/4456498581,node/4456498581,Pizzeria Bar Ristorante Al Lago,45.883536,10.7315854,,restaurant
+osm:node/4510120958,node/4510120958,Bar Pizzeria Niagara,46.309876,10.7466287,,restaurant
+osm:node/4545112893,node/4545112893,Hotel Margherita,46.0299117,11.2567626,,restaurant
+osm:node/4545112894,node/4545112894,Pizzeria Hotel Margherita,46.0300741,11.2559492,,restaurant
+osm:node/4582441585,node/4582441585,Bar Pizzeria Excelsior,46.2917532,11.4595574,,restaurant
+osm:node/4582692759,node/4582692759,El Molin,46.2920844,11.4595289,,restaurant
+osm:node/4586898946,node/4586898946,Angelo D'Oro,46.2906381,11.4600157,,restaurant
+osm:node/4657167767,node/4657167767,Trattoria Dolce Spina,46.2150199,11.1194014,,restaurant
+osm:node/4695403491,node/4695403491,Pizzeria Cantuccio,46.1944253,11.1329064,,restaurant
+osm:node/4707362017,node/4707362017,Pizzeria La Civetta,46.1413407,10.7733153,,restaurant
+osm:node/4746320522,node/4746320522,Sushiko,45.8827933,10.8535154,,restaurant
+osm:node/4751825049,node/4751825049,Negritella,46.2601663,10.5865754,,restaurant
+osm:node/4751825063,node/4751825063,Edelweiss,46.2596997,10.5851429,,restaurant
+osm:node/4776882840,node/4776882840,Bar Sirio,46.0920081,11.1039735,,restaurant
+osm:node/4776882851,node/4776882851,Bar Spazio Prada,46.0909844,11.1066342,,restaurant
+osm:node/4839944366,node/4839944366,Trattoria Vecchio Porto,45.6984751,10.9271374,,restaurant
+osm:node/4859636763,node/4859636763,38 Trentootto,46.0872912,11.1075455,,restaurant
+osm:node/4874793589,node/4874793589,Dogali Burgers,45.8901846,11.0406029,,restaurant
+osm:node/4941972580,node/4941972580,Restaurant camping val di sole,46.3588604,10.6812185,,restaurant
+osm:node/4942392724,node/4942392724,Pizzeria Lanterna - Brew and Pub,46.0953085,11.2336528,,restaurant
+osm:node/4945613322,node/4945613322,Ristorante Lago d'oro,45.8859215,10.839305,,restaurant
+osm:node/4949207822,node/4949207822,La Montanara,46.4766901,11.7735042,,restaurant
+osm:node/4952166591,node/4952166591,Ichiban Ramen,46.0631109,11.123549,,restaurant
+osm:node/4986953954,node/4986953954,Trento Alta,46.0653954,11.1020722,,restaurant
+osm:node/5000794683,node/5000794683,Ristorante Da Bianca,45.972831,10.5601534,,restaurant
+osm:node/5001243075,node/5001243075,Ristorante Boazzo,46.005518,10.5176426,,restaurant
+osm:node/5004880452,node/5004880452,Trattoria Castelbarco,45.740081,10.9527518,,restaurant
+osm:node/5013934509,node/5013934509,Agritur el Mas,46.3829421,11.6622268,,restaurant
+osm:node/5017837055,node/5017837055,Al Portico,46.098221,11.0453847,,restaurant
+osm:node/5026846255,node/5026846255,Locanda Margon,46.0245772,11.1087943,,restaurant
+osm:node/5069371904,node/5069371904,Il Doge,45.8875765,11.0450566,,restaurant
+osm:node/5083826693,node/5083826693,Maranza,46.0275545,11.1656365,,restaurant
+osm:node/5115929421,node/5115929421,Benacense,45.8851749,10.8393578,,restaurant
+osm:node/5194931273,node/5194931273,Ristorante Pizzeria Cima d'Oro,45.8745199,10.7663421,,restaurant
+osm:node/5216237021,node/5216237021,Fabbrica di Pedavena,46.008438,11.291992,,restaurant
+osm:node/5239187880,node/5239187880,Sushiland,46.0858544,11.1170965,,restaurant
+osm:node/5243991946,node/5243991946,IL Catenaccio,46.0187145,10.8111218,,restaurant
+osm:node/5277775867,node/5277775867,Top di gamma,45.899568,10.8550389,,restaurant
+osm:node/5282499545,node/5282499545,Agritur Mirella,46.4352737,11.0300039,,restaurant
+osm:node/5300784172,node/5300784172,Osteria del tempo perso,46.0104028,11.3013112,,restaurant
+osm:node/5306526859,node/5306526859,Bioessere,45.9124687,10.8756088,,restaurant
+osm:node/5306731417,node/5306731417,Salsamenteria Capolini,45.8849165,10.8405329,,restaurant
+osm:node/5325769522,node/5325769522,Lume17,46.2319335,10.8277169,,restaurant
+osm:node/5330541921,node/5330541921,Bucaneve,46.3202338,10.8358557,,restaurant
+osm:node/5330542021,node/5330542021,Rifugio Alpe Daolasa 2045,46.2807686,10.832525,,restaurant
+osm:node/5352766113,node/5352766113,Pizzeria Ristorante La Cantinetta,46.3029796,11.4544453,,restaurant
+osm:node/5376806032,node/5376806032,Agritur La Dasa,45.8978114,10.7080598,,restaurant
+osm:node/5377859075,node/5377859075,Peter Brunel,45.8873217,10.8789638,,restaurant
+osm:node/5377859209,node/5377859209,Garda Stube,45.8994402,10.8362678,,restaurant
+osm:node/5377870215,node/5377870215,Al Fortino,45.878252,10.8865031,,restaurant
+osm:node/5378205766,node/5378205766,Ristorante Pizzeria La Villa,45.8780831,10.8887228,,restaurant
+osm:node/5396534652,node/5396534652,Al Castel,45.9401668,11.1098939,,restaurant
+osm:node/5398730625,node/5398730625,Ristorante Bellavista,46.0466414,10.8879882,,restaurant
+osm:node/5411852730,node/5411852730,El Pael,46.476819,11.7685177,,restaurant
+osm:node/5446414999,node/5446414999,C'era una volta,46.0362246,10.728761,,restaurant
+osm:node/5506653050,node/5506653050,,46.4124615,11.1854836,,restaurant
+osm:node/5525429531,node/5525429531,Ca dei Veli,45.9851348,11.0722336,,restaurant
+osm:node/5624428609,node/5624428609,La Roda,46.1590439,10.7639145,,restaurant
+osm:node/5625483108,node/5625483108,,46.457565,11.700638,,restaurant
+osm:node/5658295404,node/5658295404,Rifugio al Faggio,45.9440777,10.7428628,,restaurant
+osm:node/5662788361,node/5662788361,,45.9919842,11.2619734,,restaurant
+osm:node/5724991017,node/5724991017,Gilda Ristorante Pizzeria,45.9955902,11.2673839,,restaurant
+osm:node/5731330243,node/5731330243,"Agriturismo ""Le Mandre""",46.1685851,11.298157,,restaurant
+osm:node/5754402154,node/5754402154,Trattoria del Montanaro Esigente,46.4387009,11.1385321,,restaurant
+osm:node/5763039553,node/5763039553,Doria,45.8779734,10.8913483,,restaurant
+osm:node/5768217118,node/5768217118,Albergo Alpino,45.7371773,10.8818648,,restaurant
+osm:node/5769878552,node/5769878552,,45.7357398,10.8819616,,restaurant
+osm:node/5788019253,node/5788019253,El Tobia,46.4201298,11.6736526,,restaurant
+osm:node/5798934353,node/5798934353,Dolomiti,46.4167972,11.2076991,,restaurant
+osm:node/5801785340,node/5801785340,Pizzeria Nuova Garda,45.8724292,10.8743173,,restaurant
+osm:node/5803734180,node/5803734180,La Cantinota,46.4387062,11.1372541,,restaurant
+osm:node/5817248052,node/5817248052,Arciduca Beer Garden e Ristorante,45.9198532,10.8831319,,restaurant
+osm:node/5844386198,node/5844386198,Ristorante Fontanino,46.339548,10.6180434,,restaurant
+osm:node/5852010719,node/5852010719,Ristorante pizzeria Commercio,45.8851738,10.841491,,restaurant
+osm:node/5852016632,node/5852016632,Ristorante pizzeria Mediterraneo,45.8851755,10.8415945,,restaurant
+osm:node/5852942369,node/5852942369,SúYoshì,45.8671589,11.0128128,,restaurant
+osm:node/5873350364,node/5873350364,Pizzeria Cavazzani,45.7354761,10.9403574,,restaurant
+osm:node/5905821608,node/5905821608,Hotel Compet,46.0390815,11.2996182,,restaurant
+osm:node/5905898090,node/5905898090,Ristorante Al Cacciatore,46.031636,11.3417425,,restaurant
+osm:node/5911749189,node/5911749189,Residence Alaska,45.9134147,11.1796445,,restaurant
+osm:node/5926208990,node/5926208990,Pizzeria Vignola,45.734643,10.9417713,,restaurant
+osm:node/5939189358,node/5939189358,Ristorante da Anita,46.2631786,11.7973971,,restaurant
+osm:node/5939650514,node/5939650514,Rododendro,46.3107356,10.7561227,,restaurant
+osm:node/5942552135,node/5942552135,Albergo Cascata di Nardis,46.1677492,10.7137996,,restaurant
+osm:node/6031965474,node/6031965474,BaldoStube,45.817544,10.9569491,,restaurant
+osm:node/6038788911,node/6038788911,Hotel Pace 1954,45.9198022,10.8837856,,restaurant
+osm:node/6040757885,node/6040757885,Il Bosc del Meneghì,45.8628032,10.7476248,,restaurant
+osm:node/6044816338,node/6044816338,"Ristorante-pizzeria ""La Presef""",46.3512594,10.6934714,,restaurant
+osm:node/6044973868,node/6044973868,Hotel Sport,45.889375,10.7311652,,restaurant
+osm:node/6096089813,node/6096089813,Spaghetteria moderna,45.9196749,10.8875809,,restaurant
+osm:node/6110547754,node/6110547754,La Botte,46.260362,10.5848062,,restaurant
+osm:node/6110585344,node/6110585344,Il Focolare,46.2599996,10.5849951,,restaurant
+osm:node/6184192658,node/6184192658,La Tana dell'Orso Yoghi,46.3734939,11.0681516,,restaurant
+osm:node/6203284000,node/6203284000,La stalla del nonno,46.4774961,11.7408017,,restaurant
+osm:node/6256572712,node/6256572712,L'Ostaria da Besic,46.477307,11.7702986,,restaurant
+osm:node/6285603913,node/6285603913,Agritur Calcaiol,46.0834468,11.144134,,restaurant
+osm:node/6341344169,node/6341344169,L'Olimpo,46.3485537,10.9095281,,restaurant
+osm:node/6341426156,node/6341426156,,46.236962,10.8360842,,restaurant
+osm:node/6419411186,node/6419411186,Pronto Pizza,45.8518049,10.9794142,,restaurant
+osm:node/6438863499,node/6438863499,Terramia,46.0698645,11.126524,,restaurant
+osm:node/6525469986,node/6525469986,Il Re della Busa,45.8829458,10.8464717,,restaurant
+osm:node/6525475785,node/6525475785,Antiche Mura,45.8870079,10.8385742,,restaurant
+osm:node/6536659765,node/6536659765,Bella Rovereto,45.8921243,11.0414851,,restaurant
+osm:node/6551131062,node/6551131062,"Albergo ""Al Cacciatore""",46.1976868,11.8649048,,restaurant
+osm:node/6574523149,node/6574523149,Aquila D'oro,45.9918138,11.2631157,,restaurant
+osm:node/6610752260,node/6610752260,Pizzeria Vittoria,46.0046644,11.1991056,,restaurant
+osm:node/6641621398,node/6641621398,Bar Ristorante Alessia,46.1110005,11.3186955,,restaurant
+osm:node/6651403540,node/6651403540,Pizzeria Rustica,46.4191165,11.1408879,,restaurant
+osm:node/6651459720,node/6651459720,Osteria Casa de Gentili,46.3657251,11.0746363,,restaurant
+osm:node/6657331381,node/6657331381,Pioppeto,46.1090357,11.1073045,,restaurant
+osm:node/6681761404,node/6681761404,Hope Valley,46.0059869,11.6572243,,restaurant
+osm:node/6704376087,node/6704376087,Bar Ristorante La Mirandola,46.2674099,10.5907318,,restaurant
+osm:node/6709617864,node/6709617864,Ristorante Valbiolo,46.2812353,10.5797399,,restaurant
+osm:node/6710263604,node/6710263604,,46.2571886,10.582732,,restaurant
+osm:node/6712688795,node/6712688795,Maso la Betulla,46.1623407,11.0879262,,restaurant
+osm:node/6735435456,node/6735435456,Ristorante Maso Limarò,46.0607411,10.9267235,,restaurant
+osm:node/6736161992,node/6736161992,,46.2589513,10.5836776,,restaurant
+osm:node/6739988301,node/6739988301,tobià,46.4765359,11.7406188,,restaurant
+osm:node/6769686080,node/6769686080,Baita Zeni,46.1811024,11.8185459,,restaurant
+osm:node/6771742809,node/6771742809,Taverna Clara,45.9207916,11.2589288,,restaurant
+osm:node/6778892588,node/6778892588,Maso Naranch,45.8863838,10.917537,,restaurant
+osm:node/6818200786,node/6818200786,Ristorante Sud Cucina e Pizza Napoletana,45.8846751,10.8404197,,restaurant
+osm:node/6856716373,node/6856716373,La Scala Bistrò /=\,45.883007,10.8542315,,restaurant
+osm:node/6895631721,node/6895631721,La Pineta,45.9833467,11.2662987,,restaurant
+osm:node/6953660212,node/6953660212,Tentazioni,46.0365209,11.1295141,,restaurant
+osm:node/7054924421,node/7054924421,Hotel Rech-Hof Sayonara,45.9174562,11.1869697,,restaurant
+osm:node/7060626210,node/7060626210,,46.5080846,11.7675862,,restaurant
+osm:node/7240881786,node/7240881786,Baita Ischia,46.4760027,11.7475985,,restaurant
+osm:node/7240893487,node/7240893487,Kaiserstube,46.4770408,11.769553,,restaurant
+osm:node/7248487285,node/7248487285,Restaurant Pizzeria Kamerloy,46.4740465,11.7385407,,restaurant
+osm:node/7271768687,node/7271768687,Fienile,46.5035138,11.7496342,,restaurant
+osm:node/7379484858,node/7379484858,Locanda 2 Camini,46.1260759,11.244012,,restaurant
+osm:node/7527311775,node/7527311775,Carpe Diem,46.1276902,11.1166853,,restaurant
+osm:node/7546079259,node/7546079259,Miramonti Pizzeria Cucina B&B,45.8209859,10.9670439,,restaurant
+osm:node/7638616724,node/7638616724,Magnabò,46.1663598,10.7500372,,restaurant
+osm:node/7661120689,node/7661120689,Mensa scolastica,46.0064861,11.1292222,,restaurant
+osm:node/7711722633,node/7711722633,Ristorante al Laghetto,46.0946413,11.4797349,,restaurant
+osm:node/7770051030,node/7770051030,,46.4638248,11.8613635,,restaurant
+osm:node/7818078744,node/7818078744,Da Luca,46.3263208,11.0226379,,restaurant
+osm:node/7818079599,node/7818079599,De Eccher,46.3535903,11.043767,,restaurant
+osm:node/7827513245,node/7827513245,Osti,45.8710038,10.8754346,,restaurant
+osm:node/7881055585,node/7881055585,Rifugio Scoiattolo,46.3703543,10.6610788,,restaurant
+osm:node/7928997808,node/7928997808,Hong Kong,45.8828506,11.0366781,,restaurant
+osm:node/7944379443,node/7944379443,Hotel Genzianella,46.3193129,10.8430204,,restaurant
+osm:node/7944379453,node/7944379453,Bio Hotel Benny,46.319537,10.8422533,,restaurant
+osm:node/7960116936,node/7960116936,Al Randagio Pub Pizza,46.0860989,11.2024281,,restaurant
+osm:node/7995383157,node/7995383157,Castel Corona,46.2864106,11.0349273,,restaurant
+osm:node/8197332146,node/8197332146,Putipù,45.8882496,11.0422691,,restaurant
+osm:node/8232536591,node/8232536591,Waikiki Poké Trento,46.0666112,11.1178943,,restaurant
+osm:node/8238391290,node/8238391290,La Casina,45.9614584,10.9516415,,restaurant
+osm:node/8490586246,node/8490586246,Sciabola,45.8704689,10.8762222,,restaurant
+osm:node/8506320843,node/8506320843,Pizzeria Diana,45.9848783,10.6707847,,restaurant
+osm:node/8506544449,node/8506544449,Borel,45.9360056,10.6387674,,restaurant
+osm:node/8567856108,node/8567856108,Europa,46.4182559,11.2063529,,restaurant
+osm:node/8635123571,node/8635123571,Da Elda Natural Retreat Hotel Ristorante Bar,45.9135211,10.7279552,,restaurant
+osm:node/8699463843,node/8699463843,Chalet Fiat,46.2225599,10.8483382,,restaurant
+osm:node/8701286579,node/8701286579,Un tempo per Te,45.9622358,10.9116349,,restaurant
+osm:node/8751118089,node/8751118089,Le Marmotte,46.456952,11.7957741,,restaurant
+osm:node/8756602282,node/8756602282,Baita Pradel,46.4915504,11.7800141,,restaurant
+osm:node/8804706648,node/8804706648,Pizzeria Capriccio,45.914196,11.0320522,,restaurant
+osm:node/8806886940,node/8806886940,Zuin,45.8869488,10.8454345,,restaurant
+osm:node/8875762282,node/8875762282,Biergarten Parco Masere,46.0860448,10.7294,,restaurant
+osm:node/8879333875,node/8879333875,Sapore di Stelle Bistrò,46.0943192,11.1198788,,restaurant
+osm:node/8983031820,node/8983031820,BlackSheep,46.0682179,11.1212414,,restaurant
+osm:node/8986484117,node/8986484117,Orologeria M. Groppa,46.0686162,11.1247684,,restaurant
+osm:node/8998454403,node/8998454403,Pizzeria Miravalli,46.205505,11.9274965,,restaurant
+osm:node/8998586414,node/8998586414,Bike Farm Linfano,45.8863145,10.8829486,,restaurant
+osm:node/9019234103,node/9019234103,Taproom Riva del Garda,45.8875668,10.8406894,,restaurant
+osm:node/9024229317,node/9024229317,Agriturismo Verdecrudo,45.9927438,11.2490468,,restaurant
+osm:node/9025170168,node/9025170168,Lanterna Verde,46.1807047,11.8417486,,restaurant
+osm:node/9025816144,node/9025816144,Dolce Pizza,45.8877794,10.84576,,restaurant
+osm:node/9032802946,node/9032802946,Bar Sport,45.9180727,11.0196282,,restaurant
+osm:node/9050248496,node/9050248496,Locanda dei Castellani,45.9142938,10.6031509,,restaurant
+osm:node/9050734119,node/9050734119,Detto Fatto,46.0921511,11.1199143,,restaurant
+osm:node/9052752671,node/9052752671,Bella Vita (Ex Gigajoy e Jollyblue),45.9475097,10.9042911,,restaurant
+osm:node/9062169440,node/9062169440,Officina Verde,45.8948791,10.836111,,restaurant
+osm:node/9062283283,node/9062283283,La Buca,46.3039679,10.8604306,,restaurant
+osm:node/9065351177,node/9065351177,Porca Vacca,45.9595403,10.9136915,,restaurant
+osm:node/9069496632,node/9069496632,Ristorante Alfio,45.9604728,10.9138168,,restaurant
+osm:node/9110805217,node/9110805217,Le Busatte,45.865082,10.8820856,,restaurant
+osm:node/9140041709,node/9140041709,Ristaurante Pizzeria Agnello,46.4768608,11.7408864,,restaurant
+osm:node/9144412337,node/9144412337,Ristaurante della Villa,46.4758698,11.7398147,,restaurant
+osm:node/9144688122,node/9144688122,Stua De Macoch,46.4762426,11.7420769,,restaurant
+osm:node/9144797518,node/9144797518,Ristorante Crepes De Sela,46.4746063,11.7394068,,restaurant
+osm:node/9145165083,node/9145165083,Pizzeria Speckstube,46.4769693,11.7386041,,restaurant
+osm:node/9155382632,node/9155382632,il Dogèt,45.8876171,11.0449203,,restaurant
+osm:node/9160519840,node/9160519840,La Filanda,46.273677,11.0496145,,restaurant
+osm:node/9176581959,node/9176581959,Sud,45.8827621,10.8536023,,restaurant
+osm:node/9176581960,node/9176581960,Taste of India,45.8830095,10.8532375,,restaurant
+osm:node/9178364617,node/9178364617,Amaranta Bio Bistrot,45.8894932,11.0448232,,restaurant
+osm:node/9226767572,node/9226767572,Locale tipico Al Volt,45.9836634,11.0748906,,restaurant
+osm:node/9385990539,node/9385990539,Bar Pizzeria Doghen,45.9014974,10.7246471,,restaurant
+osm:node/9466639676,node/9466639676,Pizze & Delizie,45.9169563,10.8810111,,restaurant
+osm:node/9524677473,node/9524677473,Doss del Sabion,46.1670939,10.806392,,restaurant
+osm:node/9549341386,node/9549341386,Maso dello speck,45.8553891,10.9298548,,restaurant
+osm:node/9623571497,node/9623571497,Il Sommelier,46.0663592,11.1236857,,restaurant
+osm:node/9631294315,node/9631294315,Acquaefarina,46.0734334,11.1265392,,restaurant
+osm:node/9691333484,node/9691333484,Krügel,46.1382777,11.1092959,,restaurant
+osm:node/9721163017,node/9721163017,Alla Torre Ristornate Pizzeria,45.8851655,10.8403812,,restaurant
+osm:node/9770089608,node/9770089608,Restaurant l'onda / hotel baia azurro,45.8770256,10.8653662,,restaurant
+osm:node/9770121345,node/9770121345,Maroadi restaurant,45.8756602,10.8686321,,restaurant
+osm:node/9801514695,node/9801514695,Al Faro,46.0369176,11.2436962,,restaurant
+osm:node/9802480737,node/9802480737,Pizzeria Zalejada,46.3776704,11.658191,,restaurant
+osm:node/9814512433,node/9814512433,Pizzikotto,46.0597682,11.1151719,,restaurant
+osm:node/9815615681,node/9815615681,Col de Cuk,46.4637971,11.8613941,,restaurant
+osm:node/9824742516,node/9824742516,Casa Liu,45.910092,10.8614299,,restaurant
+osm:node/9828604459,node/9828604459,Ristorante Gotì,45.8735172,10.8741238,,restaurant
+osm:node/9843593399,node/9843593399,Ristorante al Lupo,45.8785707,11.0323062,,restaurant
+osm:node/9845773846,node/9845773846,Bistrò Linfano,45.8789981,10.8731986,,restaurant
+osm:node/9850542877,node/9850542877,Alt Spaur,46.2200372,11.0491288,,restaurant
+osm:node/9851307739,node/9851307739,Pizzeria Dossi,46.2933613,10.6830878,,restaurant
+osm:node/9863836497,node/9863836497,La Lanterna,45.9387703,10.89723,,restaurant
+osm:node/9863836498,node/9863836498,Ristorante Alla Pergola,45.9426716,10.9014521,,restaurant
+osm:node/9873982869,node/9873982869,Bar Pizzeria Barcollo,46.3129193,11.6648099,,restaurant
+osm:node/9874153782,node/9874153782,Le Rais,46.2929962,11.4561919,,restaurant
+osm:node/9874335862,node/9874335862,La Colombera,45.8869359,10.8611567,,restaurant
+osm:node/9876021177,node/9876021177,La Cantinetta - Canazei,46.4744788,11.7745213,,restaurant
+osm:node/9904112933,node/9904112933,Pizzeria Ristorante la Svolta,45.9957417,11.2546813,,restaurant
+osm:node/9907639517,node/9907639517,Pizzeria Bar Alpi,46.2585178,10.5844272,,restaurant
+osm:node/9922008858,node/9922008858,Friggitoria al Porto,45.8834965,10.8388499,,restaurant
+osm:node/9922032794,node/9922032794,La Montanara,45.886245,10.8403661,,restaurant
+osm:node/9922032805,node/9922032805,Osteria PaneSalame,45.8861916,10.8406089,,restaurant
+osm:node/9922353183,node/9922353183,Capannina Pizza & Grill,45.8807975,10.8513154,,restaurant
+osm:node/9961282550,node/9961282550,Pizza Pazza E Tanto Altro,45.8980374,10.843871,,restaurant
+osm:node/9963209189,node/9963209189,Ristorante al Soldino dell'Imperatore- Pizzeria,46.2989742,10.8672058,,restaurant
+osm:node/9967136053,node/9967136053,Le tre oche,45.8714048,10.7729813,,restaurant
+osm:node/9969540118,node/9969540118,El Volt,46.232392,10.8266011,,restaurant
+osm:node/9971658084,node/9971658084,Ristorante al faggio,46.1665217,11.0051766,,restaurant
+osm:node/9980361650,node/9980361650,Zanolini,46.2248532,10.8268103,,restaurant
+osm:node/9987697350,node/9987697350,Il Ritratto,45.9191706,10.8870676,,restaurant
+osm:node/10011056020,node/10011056020,Piccadilly,45.8856313,10.8395041,,restaurant
+osm:node/10028966946,node/10028966946,La Cort,45.8858823,10.8424349,,restaurant
+osm:node/10069502130,node/10069502130,Pizza da asporto BORGO VECCHIO,45.8778656,10.8903338,,restaurant
+osm:node/10168639260,node/10168639260,L'osteria,46.0521277,10.8537779,,restaurant
+osm:node/10178544320,node/10178544320,La vecchia signora,46.0901056,11.1152053,,restaurant
+osm:node/10188849601,node/10188849601,Racer Cafè,46.0886586,11.1091244,,restaurant
+osm:node/10266184675,node/10266184675,Baita La Zondra,46.4332676,11.6645517,,restaurant
+osm:node/10309002131,node/10309002131,San Rocco,46.3621759,10.6713951,,restaurant
+osm:node/10608991532,node/10608991532,Sushiko,46.0606119,11.1257192,,restaurant
+osm:node/10629580829,node/10629580829,Old Wild West,46.0879907,11.1184295,,restaurant
+osm:node/10700372429,node/10700372429,Pizza al Taglio Le Ghinghe,46.0341031,10.7257074,,restaurant
+osm:node/10719030750,node/10719030750,Rainbow Sushi 2.0,45.8905371,11.0407686,,restaurant
+osm:node/10728537269,node/10728537269,Ristorante Domu Mea,46.4392544,11.1381163,,restaurant
+osm:node/10731125552,node/10731125552,Hotel Villa Argentina Ronzone,46.4278996,11.1546058,,restaurant
+osm:node/10797343370,node/10797343370,Ai Frati,46.0737575,11.1290321,,restaurant
+osm:node/10798039263,node/10798039263,Il Gusto,46.0715262,11.1248642,,restaurant
+osm:node/10813258870,node/10813258870,Locanda al Minatore,46.1925265,11.1615168,,restaurant
+osm:node/10821582738,node/10821582738,Il Dopolavoro,46.1082746,11.1102602,,restaurant
+osm:node/10957767205,node/10957767205,,46.477002,11.774145,,restaurant
+osm:node/11012394634,node/11012394634,Bar Maggio,45.919535,10.8871374,,restaurant
+osm:node/11025869857,node/11025869857,Piccola Osteria Bianchin,45.9196754,10.8868309,,restaurant
+osm:node/11093980622,node/11093980622,L'Aia,46.3176053,10.8028324,,restaurant
+osm:node/11102621312,node/11102621312,Il Quadrifoglio,46.1709639,11.2202286,,restaurant
+osm:node/11135053922,node/11135053922,Villino Beach,45.8819468,10.8491579,,restaurant
+osm:node/11135058509,node/11135058509,Le Magnolie,45.8852083,10.8423994,,restaurant
+osm:node/11229808325,node/11229808325,Ristorante Cinzia,45.9954865,11.2163269,,restaurant
+osm:node/11255001930,node/11255001930,Ristorante Rifugio Colverde,46.2719859,11.8214329,,restaurant
+osm:node/11271500964,node/11271500964,RiPizziCo,45.8846274,11.0424516,,restaurant
+osm:node/11309279590,node/11309279590,Frosch,46.3020522,11.4564618,,restaurant
+osm:node/11457441163,node/11457441163,Schiri Sushi,46.2895538,11.5088725,,restaurant
+osm:node/11462289615,node/11462289615,Central bar,46.376924,11.6594861,,restaurant
+osm:node/11475955208,node/11475955208,Trattoria dei Borghi,46.0489755,10.8768072,,restaurant
+osm:node/11519094669,node/11519094669,La Moa,46.2833187,11.5168966,,restaurant
+osm:node/11584174993,node/11584174993,Dolomites Geyser,46.4256681,11.7006914,,restaurant
+osm:node/11587597353,node/11587597353,La Lanterna,45.9224663,11.191043,,restaurant
+osm:node/11587597354,node/11587597354,Le Giare,45.9223669,11.1909941,,restaurant
+osm:node/11593039880,node/11593039880,La Caneva,45.9194142,11.1923694,,restaurant
+osm:node/11608730673,node/11608730673,In.Treska,46.3315082,11.5580709,,restaurant
+osm:node/11612632395,node/11612632395,Pizzeria Ristorante Gams di Giuseppe Redolf,46.3137576,11.5997549,,restaurant
+osm:node/11618747081,node/11618747081,Carlo Valentini,46.5059435,11.7573844,,restaurant
+osm:node/11619340137,node/11619340137,Al Fiume Ristorante Pizzeria,45.9202962,10.8905058,,restaurant
+osm:node/11638533064,node/11638533064,Ristorante Dolomiti,46.0710228,11.1170025,,restaurant
+osm:node/11660303312,node/11660303312,Home stube,46.2273078,10.8258789,,restaurant
+osm:node/11821945029,node/11821945029,Sawadee,45.9242188,10.8974795,,restaurant
+osm:node/11837595751,node/11837595751,L'Angolo della Pizza,45.9793221,10.6668274,,restaurant
+osm:node/11881082969,node/11881082969,Albergo Ristorante alla Costa,45.8964593,10.7164933,,restaurant
+osm:node/11926025731,node/11926025731,Bar Ristorante Pizzeria Passione,46.4002239,11.0692286,,restaurant
+osm:node/11936642391,node/11936642391,Ristorante Pizzeria La Prateria,45.8785552,10.89617,,restaurant
+osm:node/11951417706,node/11951417706,Forest Camp,45.8884073,10.9572089,,restaurant
+osm:node/11951539289,node/11951539289,Go Pizza,45.8859701,10.8409686,,restaurant
+osm:node/11977444468,node/11977444468,Ristorante Antica Gardumo,45.8881539,10.9479296,,restaurant
+osm:node/11989730056,node/11989730056,La Baita,45.8982225,10.9746652,1227,restaurant
+osm:node/12022527339,node/12022527339,Orso Grigio,46.0655651,11.1224418,,restaurant
+osm:node/12025724906,node/12025724906,Kayi Sushi - Arco,45.9079134,10.8674936,,restaurant
+osm:node/12041562850,node/12041562850,Caprizza,46.0694633,11.1201206,,restaurant
+osm:node/12047950434,node/12047950434,Alchimia del Gusto,46.0758489,11.1445327,,restaurant
+osm:node/12049958354,node/12049958354,Kusk La Locanda,46.3748962,11.6583763,,restaurant
+osm:node/12061001018,node/12061001018,La Movida,45.853213,10.9678279,,restaurant
+osm:node/12065984040,node/12065984040,Taverna al gufo,45.9145021,11.1756928,,restaurant
+osm:node/12066038201,node/12066038201,La Tana,46.229501,10.8269992,,restaurant
+osm:node/12068758610,node/12068758610,La Doga,46.177253,11.8302348,,restaurant
+osm:node/12070335205,node/12070335205,Cappelletti,45.91977,11.1613071,,restaurant
+osm:node/12076477691,node/12076477691,,45.8852062,10.8395573,,restaurant
+osm:node/12076555560,node/12076555560,Frischhh,46.2320389,10.8276879,,restaurant
+osm:node/12077527469,node/12077527469,RivaMia,45.8865014,10.8407439,,restaurant
+osm:node/12144489173,node/12144489173,Bar Trattoria Cescatti,45.8454306,10.977686,,restaurant
+osm:node/12146327657,node/12146327657,Salotto Amor,46.3117006,11.6024665,,restaurant
+osm:node/12146356989,node/12146356989,Pizzeria l'incontro,46.3142056,11.6012705,,restaurant
+osm:node/12161682439,node/12161682439,Hermes,46.1412103,11.0856898,,restaurant
+osm:node/12189590458,node/12189590458,Golf Rendena,46.1201371,10.757884,,restaurant
+osm:node/12192635727,node/12192635727,Locale tipico Sorne,45.8062428,10.9519003,,restaurant
+osm:node/12265635488,node/12265635488,Hotel Lago Smeraldo,46.4437512,11.1417326,,restaurant
+osm:node/12279573100,node/12279573100,Osteria Tipica Trentina,46.2963212,10.6881335,,restaurant
+osm:node/12298881620,node/12298881620,ristorante Silvana,45.916812,11.0600192,,restaurant
+osm:node/12393864533,node/12393864533,Ristorante Pizzeria Rolly,45.9033149,10.859632,,restaurant
+osm:node/12431036302,node/12431036302,Aidin,46.4862345,11.8002636,,restaurant
+osm:node/12456843777,node/12456843777,Macelleria Gastronomia Bonat di Luigi Valline,46.1551061,11.8069985,,restaurant
+osm:node/12471977407,node/12471977407,Kayi Sushi,46.091762,11.106811,,restaurant
+osm:node/12480543249,node/12480543249,Edy,46.4599385,11.7850774,,restaurant
+osm:node/12526527781,node/12526527781,,45.7322541,10.9379759,,restaurant
+osm:node/12534798829,node/12534798829,Chalet Forst,46.1501275,10.9963239,,restaurant
+osm:node/12534798831,node/12534798831,Ristorante Pizzeria Al picchio rosso,46.1787901,11.0144417,,restaurant
+osm:node/12534798838,node/12534798838,Baita Lovara,46.1471827,10.997615,,restaurant
+osm:node/12534903736,node/12534903736,La tana dell'ermellino,46.1841009,11.0130123,,restaurant
+osm:node/12578429304,node/12578429304,AtipicO,46.0405124,10.7478375,,restaurant
+osm:node/12620278935,node/12620278935,Virgin Pub e Pizza,46.3562296,10.6906278,,restaurant
+osm:node/12638364707,node/12638364707,La Ruina,45.8363792,11.0110852,,restaurant
+osm:node/12655703958,node/12655703958,,46.1916599,11.2593609,,restaurant
+osm:node/12673376360,node/12673376360,Trattoria Bar Alpino,46.1867893,11.2606414,,restaurant
+osm:node/12730450958,node/12730450958,Dalaip dei Pape,46.1880607,11.8746434,,restaurant
+osm:node/12737596348,node/12737596348,Pasta Fresco Bistro,45.8850721,10.8404361,,restaurant
+osm:node/12827982430,node/12827982430,Perbene - Burger o quasi,46.0658667,11.1197438,,restaurant
+osm:node/12833129939,node/12833129939,Camping Restaurant Lagorai,46.0888489,11.5985496,,restaurant
+osm:node/12856235499,node/12856235499,Al Vicolo,46.0545616,11.459362,,restaurant
+osm:node/12862101949,node/12862101949,Goodfellas,46.0849096,11.1135455,,restaurant
+osm:node/12865775525,node/12865775525,Ristoro,45.8546199,10.5672798,,restaurant
+osm:node/12872944005,node/12872944005,Osteria Corte dei Toldi,46.3620627,10.9255464,,restaurant
+osm:node/12877305265,node/12877305265,Pizza Chef Trento,46.0531234,11.1283476,,restaurant
+osm:node/12917450916,node/12917450916,El Tavel,46.1635348,11.0028066,,restaurant
+osm:node/12920706601,node/12920706601,Ristorante Pizzeria 600,45.8730398,10.8743277,,restaurant
+osm:node/12924642891,node/12924642891,Ristorante Pizzeria le Fucine,45.8852913,11.0299243,,restaurant
+osm:node/12964715376,node/12964715376,Ristorante Villaggio,46.2485068,11.3468519,,restaurant
+osm:node/12966946118,node/12966946118,,46.4140806,11.1724785,,restaurant
+osm:node/13011660550,node/13011660550,Le peze,46.1438101,11.7985195,,restaurant
+osm:node/13016236452,node/13016236452,Volée Bistrò,46.103651,11.114801,,restaurant
+osm:node/13051113815,node/13051113815,Ristorante al Vecchio Mulino,46.0769676,11.0194654,,restaurant
+osm:node/13060043168,node/13060043168,La vecchia cantina,46.0983153,11.0186365,,restaurant
+osm:node/13070415917,node/13070415917,Il gallo cedrone,46.2350452,10.824322,,restaurant
+osm:node/13087571082,node/13087571082,Ristorante Pizzeria Tobia,45.9397688,11.2632915,,restaurant
+osm:node/13089434401,node/13089434401,Pizzeria Mendola,46.4179686,11.2060846,,restaurant
+osm:node/13096495693,node/13096495693,'L Bartoleto,46.3108536,11.6011891,,restaurant
+osm:node/13096519404,node/13096519404,La Situa dei Ladins,46.4754175,11.7726374,,restaurant
+osm:node/13097667907,node/13097667907,Pizza House,46.3099023,11.6020899,,restaurant
+osm:node/13103849611,node/13103849611,Tajmahal,46.0539943,11.4566546,,restaurant
+osm:node/13121124701,node/13121124701,Burger bistrò 2.0,46.1770619,11.8301676,,restaurant
+osm:node/13152675103,node/13152675103,Plattkofelhütte Rifugio Sasso Piatto,46.5044487,11.7007133,,restaurant
+osm:node/13159428231,node/13159428231,Para Todos,46.0714793,11.1248664,,restaurant
+osm:node/13160547380,node/13160547380,A Bella Napoli,46.0666002,11.5234948,,restaurant
+osm:node/13168231681,node/13168231681,Chalet Val Genova,46.1739206,10.744299,,restaurant
+osm:node/13171769673,node/13171769673,Erica,46.0860614,10.9090955,,restaurant
+osm:node/13207027823,node/13207027823,Locanda Elisa,46.3251441,10.8751693,,restaurant
+osm:node/13283695637,node/13283695637,Pizzeria Les Arcs,46.1020756,10.7380223,,restaurant
+osm:node/13287818219,node/13287818219,Pizzeria Carè Alto,46.0975401,10.7332633,,restaurant
+osm:node/13291274214,node/13291274214,Ristorante Pizzeria Al Cavalletto,46.0605075,11.2393412,,restaurant
+osm:node/13294690824,node/13294690824,Bierhaus Trento Ristorante & Birra,46.0654083,11.1226101,,restaurant
+osm:node/13297301716,node/13297301716,La Prosciutteria,46.0667082,11.1220932,,restaurant
+osm:node/13316126174,node/13316126174,MIC Ramen Trento,46.0678902,11.1185965,,restaurant
+osm:node/13320027801,node/13320027801,La Cantina,46.0619602,11.1514911,,restaurant
+osm:node/13339238165,node/13339238165,L'è Bon,46.0684245,11.1197198,,restaurant
+osm:node/13352898314,node/13352898314,Ristorante Pizzeria 4 Stagioni,46.0752837,11.1378391,,restaurant
+osm:node/13355786349,node/13355786349,Augurio,46.0681075,11.1266775,,restaurant
+osm:node/13357303106,node/13357303106,Meridiane - Bistrot Pizzeria,46.337774,10.8926178,,restaurant
+osm:node/13391490265,node/13391490265,ZINT Hostaria,46.0556997,11.6157708,,restaurant
+osm:node/13395663274,node/13395663274,Al Dosarel,46.4185754,11.1273104,,restaurant
+osm:node/13417735669,node/13417735669,Alpe Bellaria,46.0651514,11.0804196,,restaurant
+osm:node/13432036440,node/13432036440,Ristorante Pizzeria Happy Days,46.0156356,11.2342446,,restaurant
+osm:node/13444981501,node/13444981501,Risto3 - Ristorante Self Via Maccani,46.0890793,11.1097803,,restaurant
+osm:node/13448244695,node/13448244695,Bar Ristorante al lago,46.1403478,11.2568555,,restaurant
+osm:node/13460645797,node/13460645797,IL Picchio,46.0367006,10.8613998,,restaurant
+osm:node/13481851641,node/13481851641,KINZU SUSHI,45.8730316,11.0214426,,restaurant
+osm:node/13518964669,node/13518964669,Ristorante Rendener Alpine Food,46.1615526,10.7631605,,restaurant
+osm:node/13522575501,node/13522575501,La Telia,46.4765682,11.7733056,,restaurant
+osm:node/13529654562,node/13529654562,Ramen House,46.065935,11.1210705,,restaurant
+osm:node/13595723070,node/13595723070,Osteria & Friends-Al 30,46.2285011,10.8268516,,restaurant
+osm:node/13595986446,node/13595986446,Ristorante Al Tablà,46.1583606,10.7651838,,restaurant
+osm:node/13622887284,node/13622887284,,46.1110309,11.0481765,,restaurant
+osm:node/13651531013,node/13651531013,,46.3105458,11.6321403,,restaurant
+osm:node/13651598180,node/13651598180,,46.4736454,11.7405374,,restaurant
+osm:node/13666429600,node/13666429600,Rialto,45.8813162,10.8550302,,restaurant
+osm:node/13691760515,node/13691760515,Spaghetti Club,46.0030108,11.2822651,,restaurant
+osm:node/13713174969,node/13713174969,,46.171341,11.0060893,,restaurant
+osm:node/13743342501,node/13743342501,Habesha Bar Ristorante,46.0751638,11.1244751,,restaurant
+osm:node/13817971501,node/13817971501,Il Gisto Pizza&Drinks,46.0715404,11.1248683,,restaurant
+osm:node/13839171723,node/13839171723,Chalet 44 Alpine Lounge,46.3308979,11.7087181,,restaurant
+osm:node/13871092401,node/13871092401,Black sheep raw,46.0682953,11.1212577,,restaurant
+osm:way/24862387,way/24862387,Mensa e bar Mesiano,46.0662418,11.1399894,,restaurant
+osm:way/26773480,way/26773480,Castel Pergine,46.0591615,11.2497918,,restaurant
+osm:way/29179675,way/29179675,Zimirlo Biergarten,46.067963,11.1842844,,restaurant
+osm:way/29334866,way/29334866,Al Fontanin,46.4199423,10.7735446,,restaurant
+osm:way/35212337,way/35212337,Capanna Viote,46.0204468,11.0424996,,restaurant
+osm:way/37103877,way/37103877,"Bar Ristorante ""alla Baracca""",46.0423825,11.14082,,restaurant
+osm:way/37241682,way/37241682,El Merendero,46.1028362,11.1028762,,restaurant
+osm:way/37419312,way/37419312,La Roccia,46.0169574,11.1447046,,restaurant
+osm:way/37811920,way/37811920,Ristorante TEX,45.9915968,11.2157433,,restaurant
+osm:way/37832976,way/37832976,Ristorante Vindimian,46.1391508,11.1013823,,restaurant
+osm:way/40223444,way/40223444,Hotel al Pian Bar Restaurant Pizzeria,45.9792911,11.2376104,878,restaurant
+osm:way/41772401,way/41772401,Pizzeria Boccon d'Oro,45.905511,10.8671491,,restaurant
+osm:way/44030265,way/44030265,Agriturismo Santa Barbara,45.8358687,10.5417874,,restaurant
+osm:way/44030961,way/44030961,Barambana,45.8494777,10.5592853,,restaurant
+osm:way/44031083,way/44031083,Firi,45.8444125,10.5836219,,restaurant
+osm:way/48459402,way/48459402,Maso Carpenè,45.8777001,11.0000907,,restaurant
+osm:way/50240170,way/50240170,Cogola,45.8878907,11.1541896,,restaurant
+osm:way/51681929,way/51681929,Rifugio Mezzavia - Halbweghütte,46.391191,11.2063015,,restaurant
+osm:way/54175290,way/54175290,Albergo Lago Santa Colomba,46.1243704,11.1798598,,restaurant
+osm:way/58425582,way/58425582,Ristorante Pizzeria Le Giare,46.4310219,11.6885554,,restaurant
+osm:way/58429469,way/58429469,Ristorante Al vecchio mulino,46.4304554,11.6915778,,restaurant
+osm:way/58533321,way/58533321,Bar Pizzeria Winkler,46.4285982,11.6971987,,restaurant
+osm:way/58632361,way/58632361,Ramon,46.4412795,11.6945127,,restaurant
+osm:way/58657634,way/58657634,Hotel Mirage,45.8792522,10.8574666,,restaurant
+osm:way/58733843,way/58733843,La Rocca,45.9230802,11.0931358,,restaurant
+osm:way/58737467,way/58737467,Dal Barba,45.9177278,11.0342912,,restaurant
+osm:way/58963022,way/58963022,Ponale Alto Belvedere,45.8618873,10.8312358,,restaurant
+osm:way/59132096,way/59132096,Il Giardino delle Spezie,46.0582989,10.980536,,restaurant
+osm:way/59180626,way/59180626,Ristorante La Berlera,45.9092984,10.8513636,,restaurant
+osm:way/59190635,way/59190635,Eden Marone,45.9004637,10.8350848,,restaurant
+osm:way/59276375,way/59276375,Baita Al Parco,46.475509,11.7686255,,restaurant
+osm:way/59296576,way/59296576,,46.4621537,11.7827674,,restaurant
+osm:way/59298311,way/59298311,Pizzeria Ristorante El Resole',46.4604599,11.7833023,,restaurant
+osm:way/59323472,way/59323472,Rifugio Genzianella - Enzianhütte,46.408805,11.2109616,,restaurant
+osm:way/59323474,way/59323474,Mendel Stube,46.4043999,11.2070386,1331,restaurant
+osm:way/59387680,way/59387680,Panarel,46.4571323,11.8016968,,restaurant
+osm:way/59415776,way/59415776,Albergo Rosalpina,45.8509248,10.8261153,,restaurant
+osm:way/59415779,way/59415779,Albergo Panorama,45.8513329,10.8246673,,restaurant
+osm:way/60537891,way/60537891,Oasi Lago Bagattoli 2.0,45.9829692,10.9220676,,restaurant
+osm:way/60803824,way/60803824,Bellariva,45.8799252,10.8537732,,restaurant
+osm:way/60882056,way/60882056,Capanna Grassi,45.9215927,10.7846,1056,restaurant
+osm:way/60891722,way/60891722,Albergo Deva,45.9082339,10.8334341,,restaurant
+osm:way/60922996,way/60922996,La Trifora,46.4051638,11.1431838,,restaurant
+osm:way/61594118,way/61594118,Hotel Passo Bordala,45.9073013,10.9770356,,restaurant
+osm:way/61672116,way/61672116,Pizzeria Ristorante da Lucio,45.9662661,10.8115172,,restaurant
+osm:way/61672117,way/61672117,Corona Bar Ristorante,45.9645296,10.8112591,,restaurant
+osm:way/61925517,way/61925517,Al Capriolo,46.2943523,10.9744002,,restaurant
+osm:way/61925531,way/61925531,Albergo Lago Rosso,46.2602284,10.9440256,,restaurant
+osm:way/61932653,way/61932653,Albergo al Passo,45.760108,11.1730669,,restaurant
+osm:way/62031984,way/62031984,Conca Verde,46.3953012,11.145777,,restaurant
+osm:way/62283377,way/62283377,Cà Briosi,45.9152726,10.8418091,,restaurant
+osm:way/62323714,way/62323714,Baita Santa Lucia da Fritz,45.8878204,10.6997636,,restaurant
+osm:way/64199563,way/64199563,Pizzeria Bar Al Lago,46.2667419,11.4067939,,restaurant
+osm:way/64392934,way/64392934,Ristorante Pizzeria Pineta,46.2680093,11.417791,,restaurant
+osm:way/64392979,way/64392979,Agritur Malga Arodolo,46.2617131,11.4269023,,restaurant
+osm:way/64659542,way/64659542,Pizza da Baffo,46.2882149,11.427516,,restaurant
+osm:way/65425151,way/65425151,Ristorante Bar Vecchia Stazione,46.2872504,11.4212674,,restaurant
+osm:way/65608560,way/65608560,Ristorante Prime Rose,46.0162085,11.2899617,,restaurant
+osm:way/65630321,way/65630321,Osteria da Carpano,46.4195266,11.6801606,,restaurant
+osm:way/66096229,way/66096229,Casa dello Speck da Tito,46.305617,11.4359151,,restaurant
+osm:way/66984834,way/66984834,Hotel Ristorante Villa Cristina,45.8818489,11.0324409,,restaurant
+osm:way/67103426,way/67103426,Ai Camini,45.8805805,11.2064331,,restaurant
+osm:way/67153594,way/67153594,Pizzeria Celeste,45.8808762,11.0370143,,restaurant
+osm:way/67331503,way/67331503,,45.7815808,10.9137964,,restaurant
+osm:way/68564711,way/68564711,Doppio Malto,46.0803974,11.1224671,,restaurant
+osm:way/68826695,way/68826695,Ristorante B&b Pian Schiavaneis,46.4987529,11.7912257,,restaurant
+osm:way/69735511,way/69735511,Zurigo,45.8516458,10.9717926,,restaurant
+osm:way/69991072,way/69991072,I Sapori,45.909461,10.8709155,,restaurant
+osm:way/70007944,way/70007944,Albergo Al Ponte,45.9130847,11.037271,,restaurant
+osm:way/70037769,way/70037769,Ristorante All'Amicizia,45.9166065,11.0306856,,restaurant
+osm:way/70144237,way/70144237,Rifugio Crucolo,46.1189616,11.4985713,1105,restaurant
+osm:way/70288364,way/70288364,Agriturismo La Pergola,45.9268266,11.0289472,,restaurant
+osm:way/70439832,way/70439832,Laghetto,46.0017476,11.0852898,,restaurant
+osm:way/70439885,way/70439885,Miramonti,46.0019505,11.0851147,,restaurant
+osm:way/71336735,way/71336735,Bait del Germano,46.1126498,10.9961131,,restaurant
+osm:way/71338160,way/71338160,Rifugio Garda,45.8368817,10.690584,1702,restaurant
+osm:way/71339813,way/71339813,Chalet Malga Terlaga,46.1416285,11.0217925,,restaurant
+osm:way/71393327,way/71393327,Albi de Mez,46.1463919,11.0239554,,restaurant
+osm:way/71438462,way/71438462,Ristorante Pizzeria al Parco,45.8862811,11.0079617,,restaurant
+osm:way/71550218,way/71550218,,45.8829844,11.0113264,,restaurant
+osm:way/71891221,way/71891221,Ristorante Pizzeria Al Maso,46.2368355,11.0525473,,restaurant
+osm:way/71891224,way/71891224,Baita Marnara,46.2342384,11.0444416,,restaurant
+osm:way/72528026,way/72528026,Ristorante Pizzeria Al Duomo,46.2092354,11.0940922,,restaurant
+osm:way/72557952,way/72557952,3 Pini,45.8619215,10.9995405,,restaurant
+osm:way/72667651,way/72667651,"Hotel ristorante ""Al Brenta""",46.0059855,11.2919981,,restaurant
+osm:way/72735951,way/72735951,,45.8501192,10.9803267,,restaurant
+osm:way/72767594,way/72767594,Surfer's Grill,45.8734755,10.8732047,,restaurant
+osm:way/72767636,way/72767636,Villa Cian,45.872399,10.8697599,,restaurant
+osm:way/73141151,way/73141151,Ai Piani Ristorante Pizzeria,46.2266859,11.072766,,restaurant
+osm:way/73412645,way/73412645,Ristorante Pozze,46.2175354,11.0978452,,restaurant
+osm:way/73424152,way/73424152,Ristorante Casa Nardon,46.2091113,11.0958935,,restaurant
+osm:way/73496855,way/73496855,,45.8517803,10.9795033,,restaurant
+osm:way/73879474,way/73879474,La Stua,45.8759377,11.2183342,,restaurant
+osm:way/73879491,way/73879491,Osteria Coe,45.8762955,11.2178153,,restaurant
+osm:way/74817159,way/74817159,,45.7963556,11.0246227,,restaurant
+osm:way/75310719,way/75310719,Ristorante da Pino,46.1981075,11.1243568,,restaurant
+osm:way/75670754,way/75670754,Genovesa,45.8823402,11.0624871,,restaurant
+osm:way/75670770,way/75670770,San Colombano,45.8854896,11.0599152,,restaurant
+osm:way/77405222,way/77405222,Ristorante Bar Aurora,45.9254492,10.8947381,,restaurant
+osm:way/77412681,way/77412681,Ristorante Villa Giara,45.9347968,10.8992051,,restaurant
+osm:way/77986765,way/77986765,Tre Roveri,45.9008278,11.0538704,,restaurant
+osm:way/78051365,way/78051365,Seesons,45.9294736,10.8912875,,restaurant
+osm:way/78328124,way/78328124,Ristoro Dolomiti di Brenta,46.0893052,10.8862055,,restaurant
+osm:way/78352284,way/78352284,Gino Pedrotti,46.0166097,10.9569459,,restaurant
+osm:way/78361649,way/78361649,Hotel Ciclamino,46.012127,10.9358207,,restaurant
+osm:way/79384396,way/79384396,La Gnoccata,46.0737274,11.1507782,,restaurant
+osm:way/79815978,way/79815978,Pizzeria Meeting,45.8759392,10.8706815,,restaurant
+osm:way/79816673,way/79816673,Trattoria Linfano,45.8795425,10.874519,,restaurant
+osm:way/79885576,way/79885576,Fior di Bosco,46.2287654,11.3625631,,restaurant
+osm:way/81106872,way/81106872,Ristorante Posta Vecchia,45.949891,11.1070103,,restaurant
+osm:way/81238051,way/81238051,Al Bersaglio,46.3680274,11.0203225,,restaurant
+osm:way/81246072,way/81246072,Agritur Malga Venegia,46.3222121,11.7960411,1778,restaurant
+osm:way/81276183,way/81276183,,45.9402705,11.1098972,,restaurant
+osm:way/81294979,way/81294979,Trattoria dal Bacon,45.9346949,10.8117407,,restaurant
+osm:way/81304119,way/81304119,Maso Trapp,45.9309107,11.1117961,,restaurant
+osm:way/81304124,way/81304124,Maso Trapp,45.9307928,11.1119817,,restaurant
+osm:way/81548268,way/81548268,"Trattoria ""La vineria"" de Tarczal",45.8956284,11.0169206,,restaurant
+osm:way/81550228,way/81550228,,45.8958808,11.0151517,,restaurant
+osm:way/81972799,way/81972799,La Cantinota,45.8809921,10.8746506,,restaurant
+osm:way/81972844,way/81972844,Pizzeria Villa Emma,45.8730416,10.8784079,,restaurant
+osm:way/81987869,way/81987869,Mas dei Chini,46.0867107,11.1254478,,restaurant
+osm:way/82591509,way/82591509,St. Sebastian,45.9448898,10.631779,,restaurant
+osm:way/82967086,way/82967086,Baita Penne Nere,45.9403914,11.059488,,restaurant
+osm:way/83813427,way/83813427,Osteria da Gio,45.9980727,10.954257,,restaurant
+osm:way/83825361,way/83825361,Albergo pizzeria Vezzano,46.0767531,10.9974269,,restaurant
+osm:way/83913606,way/83913606,Trattoria La Toresela,46.0469913,10.9776804,,restaurant
+osm:way/83913962,way/83913962,,46.0250942,10.9814236,,restaurant
+osm:way/84173109,way/84173109,Sanscrivel,45.9144338,11.1718739,,restaurant
+osm:way/84345910,way/84345910,Maso Palù,45.811912,10.9402137,,restaurant
+osm:way/84653321,way/84653321,Bar Ristorante Crepa Neigra,46.4467035,11.7719432,,restaurant
+osm:way/84653329,way/84653329,Baita Valeruz,46.4467227,11.7709932,,restaurant
+osm:way/84695057,way/84695057,Pizzeria Marina,45.8939073,10.6834451,,restaurant
+osm:way/84695058,way/84695058,Agritur al Marter,45.8757281,10.6573616,,restaurant
+osm:way/85405208,way/85405208,Ristorante Bel Bait,46.1625806,11.1306846,,restaurant
+osm:way/85541113,way/85541113,Antiche Contrade,46.0549589,11.23635,,restaurant
+osm:way/85739247,way/85739247,alla Segheria,45.9115673,11.181453,,restaurant
+osm:way/87054865,way/87054865,La Contea Pizzeria Ristorante Snow Pub,46.0308135,10.7332394,,restaurant
+osm:way/87513890,way/87513890,Agritur Maso Pan,46.1462761,10.7600846,,restaurant
+osm:way/87555295,way/87555295,,45.9340323,11.0951494,,restaurant
+osm:way/87600885,way/87600885,Albergo Centrale,45.7392464,11.0661474,,restaurant
+osm:way/87959579,way/87959579,Pappagallo,46.2252766,10.8235278,,restaurant
+osm:way/88039235,way/88039235,Hotel 3 Cime,46.2257774,11.1222103,,restaurant
+osm:way/88039283,way/88039283,Albergo Ai Spiazzi,46.2251914,11.1196227,,restaurant
+osm:way/88060196,way/88060196,Palù della Fava,46.2481035,10.8433272,,restaurant
+osm:way/88060217,way/88060217,Ristorante Cascina Zeledria,46.2453207,10.8354269,,restaurant
+osm:way/88060272,way/88060272,Il Ristoro di Carlo Magno,46.2456404,10.8451851,,restaurant
+osm:way/88088608,way/88088608,Agriturismo Maso Rocca,45.7466739,11.03507,,restaurant
+osm:way/88096534,way/88096534,La Pineta,45.7563025,10.9983807,,restaurant
+osm:way/88223910,way/88223910,Baita Costa Pelada,45.7850005,10.9253744,,restaurant
+osm:way/88227726,way/88227726,Chalet Dahù,45.7797838,10.9395634,,restaurant
+osm:way/88227797,way/88227797,Ristorante Pizzeria Camping Polsa,45.780118,10.9442332,,restaurant
+osm:way/88511927,way/88511927,Albergo Alpino,45.7594456,11.1446366,,restaurant
+osm:way/88518135,way/88518135,Ortesino,45.9014189,11.2068279,,restaurant
+osm:way/88535822,way/88535822,Agritur Mortigola,45.8065048,10.9259826,,restaurant
+osm:way/88681629,way/88681629,Passo Buole,45.7795291,11.1051285,,restaurant
+osm:way/89723503,way/89723503,Lo Scoiattolo,46.0370566,10.8668757,,restaurant
+osm:way/90576364,way/90576364,Chalet Paganella 2,46.1413642,11.0150027,,restaurant
+osm:way/92289735,way/92289735,Chalet Heidi,46.1156831,11.660853,,restaurant
+osm:way/93462452,way/93462452,,45.7808242,10.9411906,,restaurant
+osm:way/93462479,way/93462479,Polsa,45.781632,10.9412086,,restaurant
+osm:way/93732932,way/93732932,Agritur Malga Brigolina,46.0574017,11.0605804,998,restaurant
+osm:way/93812202,way/93812202,Costa Salici,46.2961159,11.4524104,,restaurant
+osm:way/95282973,way/95282973,Ristorante Kristiania,46.4825907,11.8018014,,restaurant
+osm:way/95420745,way/95420745,Baita Gherdeccia,46.4808948,11.800062,,restaurant
+osm:way/95744513,way/95744513,Baita Velon,46.2744541,10.6496207,,restaurant
+osm:way/95838436,way/95838436,Al posto giusto,46.0753177,11.1055215,,restaurant
+osm:way/96081135,way/96081135,Bar Ristorante Malga Ritorto,46.213775,10.8063127,,restaurant
+osm:way/96579225,way/96579225,Tana Incantata,45.9502254,11.2759931,,restaurant
+osm:way/96829016,way/96829016,Vecchia Osteria,46.2929216,11.4570699,,restaurant
+osm:way/96892308,way/96892308,Ristorante Al Doss da Armando,46.1824359,11.0206077,,restaurant
+osm:way/97116424,way/97116424,Agritur della Gens Paolazzi,46.2050437,11.231128,,restaurant
+osm:way/97240655,way/97240655,Albergo Ristorante Rampanelli,46.2216236,11.0498672,,restaurant
+osm:way/97251615,way/97251615,Agritur Maso Dorech,46.1835982,11.0311914,,restaurant
+osm:way/97251678,way/97251678,Albergo Bellavista,46.1836443,11.0218017,,restaurant
+osm:way/97851358,way/97851358,Agritur Malga Juribello,46.3119965,11.775132,1868,restaurant
+osm:way/98121730,way/98121730,Fontana Bona,46.1652052,10.6793668,,restaurant
+osm:way/98290165,way/98290165,"Agritur ""Malga Cadinel""",46.1812658,11.4385703,,restaurant
+osm:way/98290167,way/98290167,Baita Manghen Hütte,46.1744066,11.4402973,,restaurant
+osm:way/101164735,way/101164735,Bar Trattoria alla Lepre,46.0515122,10.7762351,,restaurant
+osm:way/102779821,way/102779821,Panorama,46.0043964,11.2588936,,restaurant
+osm:way/102779829,way/102779829,Biba's,46.0016524,11.2530551,,restaurant
+osm:way/103961662,way/103961662,Maso Mongidori,46.0146434,10.9898989,,restaurant
+osm:way/104248467,way/104248467,Spaghettihaus Village,45.9272273,10.8919448,,restaurant
+osm:way/105481834,way/105481834,Agritur Malga Sass,46.2014935,11.3793229,,restaurant
+osm:way/105602356,way/105602356,La corte sul lago,46.0016799,11.2486697,,restaurant
+osm:way/105642284,way/105642284,Binario 79 - Da Ciolda,46.024727,11.2300424,,restaurant
+osm:way/106688080,way/106688080,Lo Scoiattolo,46.2395326,11.0220924,,restaurant
+osm:way/107050297,way/107050297,Jausenstation,46.3558518,11.4957838,,restaurant
+osm:way/107240474,way/107240474,Agritur Torboli,45.9069026,10.934616,,restaurant
+osm:way/108737909,way/108737909,Ristorante Al Pescatore,46.0023051,11.2547589,,restaurant
+osm:way/108737910,way/108737910,Ristorante Europa,46.0026805,11.2549658,,restaurant
+osm:way/111544561,way/111544561,Nerina,46.3802651,11.0932498,,restaurant
+osm:way/113835061,way/113835061,Da Silvio,46.2061469,11.1430684,,restaurant
+osm:way/113870062,way/113870062,La Cacciatora,46.2065904,11.1412635,,restaurant
+osm:way/115093678,way/115093678,Trattoria Anselmi,46.4543756,11.1084639,,restaurant
+osm:way/115117950,way/115117950,Rifugio le Regole,46.4419589,11.1751382,,restaurant
+osm:way/115118009,way/115118009,La Monteson,46.4412929,11.1799551,,restaurant
+osm:way/115849758,way/115849758,Agritur Darial,46.2917509,11.5175112,,restaurant
+osm:way/116535418,way/116535418,Baita Ciamp de le Strie,46.3360708,11.7012266,,restaurant
+osm:way/116535436,way/116535436,Baita Bucaneve,46.3217856,11.6967373,,restaurant
+osm:way/116535441,way/116535441,Baita La Morea 3.0,46.3289891,11.7043603,,restaurant
+osm:way/116828666,way/116828666,La Capannina,46.1433329,11.2459054,,restaurant
+osm:way/118375845,way/118375845,Bar Ristorante Passo Durone,46.033406,10.7990525,,restaurant
+osm:way/120058131,way/120058131,Osteria Sant'Anna,46.0648542,11.0425749,,restaurant
+osm:way/120195041,way/120195041,Chalet Valbona,46.3576882,11.6845315,,restaurant
+osm:way/120805516,way/120805516,Maso Plaz,46.4328606,11.0871915,,restaurant
+osm:way/120987091,way/120987091,Bar Trattoria Alla Stua,46.0781905,11.412835,,restaurant
+osm:way/120987393,way/120987393,Ristorante alle Pozze,46.0683949,11.3806038,,restaurant
+osm:way/120987473,way/120987473,Agritur Paradiso,46.0806838,11.4014212,,restaurant
+osm:way/121382586,way/121382586,Pizzeria il Picchio,46.0497154,11.4109074,,restaurant
+osm:way/121433187,way/121433187,Alla Stazione,46.0367405,11.3981983,,restaurant
+osm:way/121789062,way/121789062,Baita Pineta,46.1565212,10.9665973,,restaurant
+osm:way/121789063,way/121789063,Albergo Ristorante Del Brenta,46.1518186,10.9609002,,restaurant
+osm:way/121789064,way/121789064,Ristorante Casina Bruniol,46.1542933,10.9736179,,restaurant
+osm:way/121789065,way/121789065,Rifugio Pradel,46.1514815,10.9603896,,restaurant
+osm:way/121913520,way/121913520,Hotel Ristorante Monte Baldo,45.6939465,10.9258016,,restaurant
+osm:way/122118926,way/122118926,Ristorante Bellavista,46.4336319,11.6658752,,restaurant
+osm:way/122159699,way/122159699,Chalet Ristorante Lago dei Caprioli,46.2920113,10.7668591,,restaurant
+osm:way/122950968,way/122950968,Albergo Bar Ristorante Sindech,45.9492571,11.2094658,,restaurant
+osm:way/123034782,way/123034782,Terme di Bresimo,46.4114587,10.9569422,,restaurant
+osm:way/123731350,way/123731350,Pizzeria Keller,46.1835123,11.0720242,,restaurant
+osm:way/126102188,way/126102188,Chalet Passo Sommo,45.9194596,11.2064628,,restaurant
+osm:way/126261128,way/126261128,Al Lago,46.1440258,11.219143,,restaurant
+osm:way/127102539,way/127102539,,46.1929472,11.1565776,,restaurant
+osm:way/127204307,way/127204307,Agritur Malga Venegiota,46.3135242,11.8149198,1824,restaurant
+osm:way/127551992,way/127551992,Albergo Ristorante Boniprati,45.9351181,10.6013374,,restaurant
+osm:way/128328157,way/128328157,Al Laghetto,46.0945634,11.4796389,,restaurant
+osm:way/128328218,way/128328218,La Ruscoletta,46.1003514,11.4875949,,restaurant
+osm:way/137046871,way/137046871,Trattoria bar Grotta di Bort Nadia,46.0464273,11.1514626,,restaurant
+osm:way/139501762,way/139501762,Cima 12,46.0430343,11.46074,,restaurant
+osm:way/139516174,way/139516174,Maso Valli Agritur,46.0580305,11.4648155,,restaurant
+osm:way/139516769,way/139516769,Shi Ra Yuki Sushi Wok,46.0533054,11.4547832,,restaurant
+osm:way/142048873,way/142048873,Alla Diga Polygon,46.3462669,11.0593759,,restaurant
+osm:way/143222277,way/143222277,Agritur Erta,45.7430665,10.968418,,restaurant
+osm:way/143763831,way/143763831,Agritur La Sabbionara,46.0110139,11.1989352,,restaurant
+osm:way/144884236,way/144884236,Baita Tonda Cermis,46.2646387,11.4803273,,restaurant
+osm:way/144908866,way/144908866,Trattoria Biancospino,46.1227284,11.09079,,restaurant
+osm:way/147587253,way/147587253,Ristorante Bar Pra' Rodont,46.1665802,10.7863757,,restaurant
+osm:way/151627477,way/151627477,Rifugio Petina,46.2069732,11.8282519,,restaurant
+osm:way/152876355,way/152876355,Betty's Hill,46.07806,11.5819687,,restaurant
+osm:way/153954677,way/153954677,Bar Albergo Ristorante Belvedere,46.1106456,11.3181622,,restaurant
+osm:way/159095828,way/159095828,Baita ai fortini di Napoleone,46.1268425,10.9502731,990,restaurant
+osm:way/163134096,way/163134096,Miravalle,45.9911324,10.687059,,restaurant
+osm:way/164841759,way/164841759,Alice,46.0484782,11.6517142,,restaurant
+osm:way/167096859,way/167096859,El Zirmo,46.3128041,11.6889793,,restaurant
+osm:way/167170832,way/167170832,Mas dela Fam,46.0256864,11.1107867,,restaurant
+osm:way/167610519,way/167610519,Baita Imperiale,46.1303733,11.203778,,restaurant
+osm:way/168154048,way/168154048,Bar Trattoria Carnielli,46.1181474,11.207765,,restaurant
+osm:way/168485335,way/168485335,Tre larici,46.3579459,10.6549772,,restaurant
+osm:way/168628123,way/168628123,Rifugio Orti,46.2902189,10.813172,,restaurant
+osm:way/168652767,way/168652767,Albergo Pont'Arnò,46.0275679,10.6509894,,restaurant
+osm:way/168652805,way/168652805,Albergo Bar Ristorante Limes,46.0136843,10.6692093,,restaurant
+osm:way/168707777,way/168707777,Agritur Ta Ciajaa,46.4248285,11.7452229,,restaurant
+osm:way/168707785,way/168707785,Baita Ciampiè,46.4215573,11.761704,,restaurant
+osm:way/169826246,way/169826246,Ristorante Carlon,46.0061737,11.380114,,restaurant
+osm:way/170278594,way/170278594,Baita Fraines,46.487952,11.7274551,,restaurant
+osm:way/172219934,way/172219934,Al Folon,46.4454966,11.1453201,,restaurant
+osm:way/172896396,way/172896396,Baita Locia Contrin,46.4504077,11.7907566,1736,restaurant
+osm:way/173152822,way/173152822,Ranch dei Lupi,46.0715484,11.5436347,,restaurant
+osm:way/176180177,way/176180177,Agritur Malga Arpaco,46.1149551,11.6983993,,restaurant
+osm:way/177004837,way/177004837,Dal Birbante,46.1078887,11.1098753,,restaurant
+osm:way/179370424,way/179370424,ristorante Al Prà,46.1775295,11.842208,,restaurant
+osm:way/181199400,way/181199400,Rifugio Stella Alpina,46.190158,10.6282298,1450,restaurant
+osm:way/182736417,way/182736417,Agritur dai Menegheti,45.7417542,10.9579775,,restaurant
+osm:way/184475982,way/184475982,Scoiattolo,46.4833503,11.1479078,,restaurant
+osm:way/184476031,way/184476031,Le Ciaspole,46.4801071,11.1426755,,restaurant
+osm:way/184476035,way/184476035,Aurora,46.4787758,11.1358593,,restaurant
+osm:way/188528877,way/188528877,Maso Sveseri,46.2067617,11.3236523,,restaurant
+osm:way/189817701,way/189817701,Solarium Predaia,46.3266024,11.1418026,1260,restaurant
+osm:way/199050996,way/199050996,Rifugio Capanna Passo Valles,46.3387385,11.8001116,,restaurant
+osm:way/199890591,way/199890591,BiciGrill Asgard,45.9272377,11.0788222,,restaurant
+osm:way/200233134,way/200233134,Rifugio Lupi di Toscana,45.936439,10.6054974,1175,restaurant
+osm:way/203462702,way/203462702,Baita Gardoné The Mountain Riviera,46.340451,11.5792809,,restaurant
+osm:way/208278471,way/208278471,Baita del Vecio,46.1854615,11.874177,,restaurant
+osm:way/210381187,way/210381187,Antermont,46.4038254,11.6083656,,restaurant
+osm:way/210381196,way/210381196,Rosengarten,46.4048053,11.6081582,,restaurant
+osm:way/210563371,way/210563371,Il Veliero,45.884407,10.8448292,,restaurant
+osm:way/216791841,way/216791841,Ristorante Airone,46.0082068,11.28455,,restaurant
+osm:way/216888950,way/216888950,Baita 7 larici,46.3462734,11.1346816,,restaurant
+osm:way/219346408,way/219346408,Castel Vasio,46.4262406,11.1128869,,restaurant
+osm:way/223044969,way/223044969,Prà dei Pezi,46.0358914,11.5231927,,restaurant
+osm:way/223871299,way/223871299,Riviera,46.0036878,11.2584448,,restaurant
+osm:way/224374897,way/224374897,Energy Hotel,46.0044361,11.2432649,,restaurant
+osm:way/226339862,way/226339862,Rifugio Belvedere,46.4762411,11.8073065,,restaurant
+osm:way/227692430,way/227692430,Ca'dei Boci,46.0985132,11.235847,,restaurant
+osm:way/229817069,way/229817069,Ristorante L'Osteria del Bosco - Baita Regazzini,46.3495843,10.9227837,,restaurant
+osm:way/229911477,way/229911477,Locanda al Legno,46.0096013,11.4242973,,restaurant
+osm:way/230752546,way/230752546,Chalet Caserina,46.3378493,11.5498806,,restaurant
+osm:way/231420615,way/231420615,Paradiso,46.4245791,11.1781053,,restaurant
+osm:way/232580438,way/232580438,Hotel Cristo d'Oro,46.0840223,11.5190355,,restaurant
+osm:way/232973841,way/232973841,Ristorante Pizzeria Le Fontane,46.0730681,10.7210719,,restaurant
+osm:way/234087529,way/234087529,Rifugio El Zedron,46.4339943,11.7357212,,restaurant
+osm:way/235514173,way/235514173,Agritur Malga Secine,46.3993895,11.6095277,,restaurant
+osm:way/240983135,way/240983135,Il Favo,46.0642077,10.7147395,,restaurant
+osm:way/241891323,way/241891323,Albergo Ristorante Moleta,46.0987744,10.7345335,,restaurant
+osm:way/244091809,way/244091809,Albergo Rifugio Gorck,46.0792909,10.6667267,,restaurant
+osm:way/244423388,way/244423388,Trattoria Castelbarco,45.7400313,10.9523785,,restaurant
+osm:way/245305386,way/245305386,,45.7885187,10.9215138,,restaurant
+osm:way/249571162,way/249571162,Bar Ristorante Malga Negritella,46.3744688,11.7528808,,restaurant
+osm:way/250300156,way/250300156,Ristorante Al Cacciatore,46.0361054,11.6458394,,restaurant
+osm:way/252046412,way/252046412,Rocce Rosse,46.0331542,11.0471487,,restaurant
+osm:way/253472677,way/253472677,Bar risortante Stella Alpina,46.2216298,11.293708,,restaurant
+osm:way/254644928,way/254644928,Chalet Isabella,46.3787376,11.7956695,,restaurant
+osm:way/254873224,way/254873224,Alochet,46.3750974,11.7553228,,restaurant
+osm:way/255404032,way/255404032,Bar Ristorante Rossi,45.921674,11.3240282,,restaurant
+osm:way/255405172,way/255405172,Bar Ristorante da Ferdy,45.9211512,11.3247522,,restaurant
+osm:way/255410491,way/255410491,Pizzeria da Mario,45.9201476,11.327587,,restaurant
+osm:way/255443503,way/255443503,BARaonda,46.0687408,11.4825016,,restaurant
+osm:way/255840627,way/255840627,Agritur Agua Biencia,46.4406302,11.6986822,,restaurant
+osm:way/259537211,way/259537211,"Maso ""La vecchia Quercia""",46.1442969,11.2552867,,restaurant
+osm:way/266008316,way/266008316,Ristorante al Mulino,46.0382265,11.5563859,,restaurant
+osm:way/266024331,way/266024331,Rifugio Cascate di Mezzo,46.2078118,10.8463698,,restaurant
+osm:way/266126021,way/266126021,Hotel Vallesinella,46.2068697,10.8516247,1513,restaurant
+osm:way/266158481,way/266158481,Ristorante Faloria,46.3767784,11.6602442,,restaurant
+osm:way/266299031,way/266299031,agritur maso Chemela,46.2906316,11.4877684,,restaurant
+osm:way/267106475,way/267106475,Ristorante pizzeria all'Isolotto,46.0268551,11.5887521,,restaurant
+osm:way/267968544,way/267968544,da Ugo,45.9143309,11.1763317,,restaurant
+osm:way/267991882,way/267991882,Trattoria al Fogolar,45.9144561,11.1758571,,restaurant
+osm:way/268014579,way/268014579,Forst Pizzeria,45.9148307,11.1744291,,restaurant
+osm:way/268014580,way/268014580,Scoiattolo Pizzeria,45.9148575,11.1743319,,restaurant
+osm:way/268273017,way/268273017,Giove Pizzeria,45.9157876,11.1726911,,restaurant
+osm:way/268750438,way/268750438,Al Parco,46.0109825,11.3080656,,restaurant
+osm:way/278003888,way/278003888,Baita del Neff,45.9548188,11.3173814,,restaurant
+osm:way/278008215,way/278008215,Ristorante Rivetta,45.9595968,11.3130802,,restaurant
+osm:way/286640705,way/286640705,Bar Centrale,46.3070673,11.118638,,restaurant
+osm:way/286961709,way/286961709,Al Cipriani,46.0153203,11.4450759,,restaurant
+osm:way/287641421,way/287641421,Agritur Cazzuffi,46.3649398,10.6902529,,restaurant
+osm:way/289037954,way/289037954,Bar Ristorante Dolomites,46.4972942,11.7650362,,restaurant
+osm:way/295394101,way/295394101,Bar Tulot,46.1762973,10.770863,,restaurant
+osm:way/297443140,way/297443140,Baita Passo Feudo Hütte,46.3471785,11.5594756,,restaurant
+osm:way/299963433,way/299963433,Pizzeria ristorante Casteltesino Camping,46.0677897,11.6328458,,restaurant
+osm:way/303193372,way/303193372,Al Bus,46.1409377,11.7737092,,restaurant
+osm:way/303463272,way/303463272,Trattoria Bar Centrale,45.6944423,10.9752258,,restaurant
+osm:way/307400975,way/307400975,Osteria Fiore,46.0284357,10.8785593,,restaurant
+osm:way/307449589,way/307449589,Maso Maròc,46.0251563,10.8878782,,restaurant
+osm:way/316660828,way/316660828,Ristorante La Baita,46.3146613,11.4713783,,restaurant
+osm:way/319776052,way/319776052,Tre Faggi,46.0086311,11.4315466,,restaurant
+osm:way/320282405,way/320282405,Al Tastavin,46.0669078,11.6519539,,restaurant
+osm:way/323265598,way/323265598,Spolverino,46.2850698,10.8376176,,restaurant
+osm:way/323676098,way/323676098,La Vecchia Fattoria,46.0102847,11.2967709,,restaurant
+osm:way/326624300,way/326624300,Mostizzolo,46.393594,11.0133453,,restaurant
+osm:way/327322455,way/327322455,Ristorante Al Capriolo,46.0965978,11.2618093,,restaurant
+osm:way/331045899,way/331045899,Osteria al Rabies,46.4008725,10.8459123,,restaurant
+osm:way/331155754,way/331155754,Albergo Vittoria,46.0512226,11.4096432,,restaurant
+osm:way/336929393,way/336929393,Ristorante ai Larici,46.0509183,11.6543597,,restaurant
+osm:way/361715942,way/361715942,Agritur Malga Sadole,46.2603345,11.5979899,,restaurant
+osm:way/362363665,way/362363665,Hotel Aurai,46.1344157,11.4765818,,restaurant
+osm:way/365552069,way/365552069,Miramonti - La Pozza,45.9856135,10.6615419,,restaurant
+osm:way/368209215,way/368209215,,45.7346333,10.9418909,,restaurant
+osm:way/374522887,way/374522887,Ristorante Malga Panna,46.3769895,11.6438525,,restaurant
+osm:way/374523110,way/374523110,Ristorante Malga Peniola,46.3650342,11.6353374,,restaurant
+osm:way/384982796,way/384982796,,46.0962861,10.9321267,,restaurant
+osm:way/386376071,way/386376071,Moja,45.8831306,11.0196636,,restaurant
+osm:way/394984768,way/394984768,Ristorante Bar Pizzeria Capriccio,46.1803846,11.8319083,,restaurant
+osm:way/395318007,way/395318007,Mas de la Bolp,46.3970684,10.8424185,,restaurant
+osm:way/395524072,way/395524072,Il Caminetto,46.1798835,11.839004,,restaurant
+osm:way/396222407,way/396222407,Pizzeria La Marisana,46.305371,11.4626139,,restaurant
+osm:way/404413967,way/404413967,BikeBreak - Bicigrill Faedo,46.2127949,11.1481444,,restaurant
+osm:way/404969237,way/404969237,Ristorante Pizzeria Bar Centrale,46.1610688,11.3024096,,restaurant
+osm:way/411716099,way/411716099,Agritur Malgola,46.2781448,10.6549732,,restaurant
+osm:way/411716123,way/411716123,Agriturismo Volpaia,46.2859333,10.6730825,,restaurant
+osm:way/421829960,way/421829960,Agritur Al Paradis,46.3026079,11.0603765,,restaurant
+osm:way/423844091,way/423844091,Albergo Passo Brocon,46.11847,11.6882069,,restaurant
+osm:way/423844092,way/423844092,Hotel Pizzo degli Uccelli,46.1189055,11.6883385,,restaurant
+osm:way/430645851,way/430645851,Baita Miara Hütte,46.5017104,11.749994,,restaurant
+osm:way/432347505,way/432347505,Trattoria La Fornace,46.1498582,11.7351066,,restaurant
+osm:way/432347514,way/432347514,Bar Lagorai,46.1485409,11.7349254,,restaurant
+osm:way/433049570,way/433049570,Chalet 44 Alpine Lounge,46.3308569,11.7087288,,restaurant
+osm:way/437649469,way/437649469,Ristorante alla Villa,46.4539251,11.1165811,,restaurant
+osm:way/438001203,way/438001203,Ristorante Alpino,46.4312281,11.1074086,,restaurant
+osm:way/440848492,way/440848492,Pizzeria alle piazze,46.1572346,11.7403787,,restaurant
+osm:way/449036456,way/449036456,,46.3001589,11.5993087,,restaurant
+osm:way/461838635,way/461838635,El Calderon,46.2853272,11.4652677,,restaurant
+osm:way/463282414,way/463282414,"Hostaria ""La Gamela""",46.1510577,11.7360481,,restaurant
+osm:way/465264122,way/465264122,Chalet Cimone,45.9545129,11.2841145,,restaurant
+osm:way/491909836,way/491909836,,45.6982949,10.9272516,,restaurant
+osm:way/499482793,way/499482793,La Bolp,46.4297614,11.7219512,,restaurant
+osm:way/508095908,way/508095908,Baita Enrosadira,46.4468783,11.6401256,,restaurant
+osm:way/511337508,way/511337508,Ristorante Scaranò,46.0161348,11.3156451,,restaurant
+osm:way/518731748,way/518731748,Agritur Solasna,46.3789855,10.9629579,,restaurant
+osm:way/552234234,way/552234234,Alfiero,46.2252589,10.8282783,,restaurant
+osm:way/557813326,way/557813326,Bici Grill Rovereto,45.8803855,11.0216469,,restaurant
+osm:way/557944128,way/557944128,Tema,45.8946215,11.0438941,,restaurant
+osm:way/588233834,way/588233834,Pizzeria Ristorante ai Giardini,45.9146224,11.0337564,,restaurant
+osm:way/614207326,way/614207326,Chalet degli Angeli,46.2898637,10.8497949,,restaurant
+osm:way/653276184,way/653276184,Ristorante Bar Posta,46.3728775,10.8786368,,restaurant
+osm:way/658992395,way/658992395,Lo Chalet,46.2371159,11.5023809,2170,restaurant
+osm:way/666737895,way/666737895,Casa dell'Orsetto,45.9189901,11.1937447,,restaurant
+osm:way/666737944,way/666737944,ristorante da giorgio,45.914239,11.1751509,,restaurant
+osm:way/681808230,way/681808230,Ristorante bar Miola,46.297979,11.606647,,restaurant
+osm:way/681808393,way/681808393,Agritur Maso Lena,46.2982524,11.6022645,,restaurant
+osm:way/690380723,way/690380723,El Casèl dei Masi,46.2221584,11.271801,,restaurant
+osm:way/700206987,way/700206987,Piccolo Fiore,45.8908225,11.0425318,,restaurant
+osm:way/721714716,way/721714716,El Raminel,45.8914748,11.0440752,,restaurant
+osm:way/724615063,way/724615063,Roadhouse,45.873182,11.030862,,restaurant
+osm:way/771578872,way/771578872,Rosspach,45.9160263,11.1390066,,restaurant
+osm:way/785329750,way/785329750,Ristorante Pizzeria Vidor,46.4206671,11.7076109,,restaurant
+osm:way/865728178,way/865728178,Acetaia,45.9147568,10.8439724,,restaurant
+osm:way/865810644,way/865810644,Trattoria Piè di castello,45.9150844,10.8413108,,restaurant
+osm:way/887490858,way/887490858,Chalet Spitz,45.9554389,11.3293653,,restaurant
+osm:way/912882570,way/912882570,,45.8536717,10.9794967,,restaurant
+osm:way/913911553,way/913911553,,45.8554649,10.9862797,,restaurant
+osm:way/964320024,way/964320024,Baita Rodella Hutte 2222,46.5010377,11.7545516,,restaurant
+osm:way/966990745,way/966990745,Locanda San Martino,46.368462,10.9589347,,restaurant
+osm:way/979802038,way/979802038,Chiosco agli Ulivi,45.9580404,10.9108305,,restaurant
+osm:way/982310528,way/982310528,Baita Laghetto,45.7820793,10.9368742,,restaurant
+osm:way/1009170774,way/1009170774,Alpen Grill,46.1172556,11.0893457,,restaurant
+osm:way/1019897165,way/1019897165,Bandus,46.0041782,11.2884364,,restaurant
+osm:way/1033323465,way/1033323465,Dovial Chesini,45.9283876,11.09353,,restaurant
+osm:way/1089527515,way/1089527515,Piccadilly,46.2236142,10.8283085,,restaurant
+osm:way/1092047294,way/1092047294,Baita Lino Brach,46.4926712,11.6961551,,restaurant
+osm:way/1126716977,way/1126716977,Locanda al Castello,45.7457797,10.9514771,,restaurant
+osm:way/1136138478,way/1136138478,,46.3645357,11.0330494,,restaurant
+osm:way/1166071361,way/1166071361,Al Pandèmia 19,46.4773594,11.7741396,,restaurant
+osm:way/1221415730,way/1221415730,Il Viandante,45.9490942,11.1065157,,restaurant
+osm:way/1229706960,way/1229706960,Bottega Bontadi,45.8902053,11.0437876,,restaurant
+osm:way/1280594758,way/1280594758,,45.9286685,11.0717524,,restaurant
+osm:way/1283288690,way/1283288690,,45.9121862,11.0232984,,restaurant
+osm:way/1342631032,way/1342631032,Rifugio SunBait,46.4844449,11.795642,,restaurant
+osm:way/1434887326,way/1434887326,Zoo Bar,45.9324793,10.8931238,,restaurant
+osm:relation/1388190,relation/1388190,Cantina De Tarczal,45.8947785,11.0163445,,restaurant
+osm:node/281692703,node/281692703,Malga Salanzada,46.272539,11.4638938,,malga
+osm:node/285976123,node/285976123,Malga Cambroncoi,46.1360828,11.3065372,1705,malga
+osm:node/463547596,node/463547596,Malga Canali,46.2232952,11.8884108,,malga
+osm:node/623894359,node/623894359,Malga Aloch,46.4231412,11.688932,,malga
+osm:node/721666676,node/721666676,Malga Tognòla,46.2442519,11.7674447,1988,malga
+osm:node/722738557,node/722738557,Malga Valcigolera,46.2613758,11.7608256,1880,malga
+osm:node/722739772,node/722739772,Malga Ces,46.2706958,11.7732329,1670,malga
+osm:node/1103418478,node/1103418478,Malga Pletzn,46.1172063,11.3632082,,malga
+osm:node/1230861638,node/1230861638,Malga Varena,46.3525463,11.4840643,,malga
+osm:node/1411029986,node/1411029986,Malga Kraun,46.2513352,11.1412315,1222,malga
+osm:node/1584766272,node/1584766272,Malga Pozza,46.3537542,11.6824337,,malga
+osm:node/1615509924,node/1615509924,Malga Zoccolo di Sotto,46.4031875,10.8671752,1657,malga
+osm:node/1836979545,node/1836979545,Malga Vael,46.4245333,11.6366551,2028,malga
+osm:node/1865600396,node/1865600396,Malga Valfontane - Agriturismo,46.1046888,11.6657079,,malga
+osm:node/2957454881,node/2957454881,Malga Roncac,46.3821423,11.6511042,,malga
+osm:node/3002405388,node/3002405388,Malga Campo,45.8109862,10.9098849,,malga
+osm:node/3138146062,node/3138146062,Malga Bassa di Presson,46.2854337,10.8678652,,malga
+osm:node/3138470379,node/3138470379,Malga Alta di Presson,46.2810552,10.8571771,,malga
+osm:node/4226761906,node/4226761906,Malga Vallazza Agritur,46.3413748,11.7904642,1935,malga
+osm:node/4742370821,node/4742370821,Malga Nambi,46.1360805,10.8092102,,malga
+osm:node/4967943605,node/4967943605,Malga Viosa Bassa,46.1549439,11.6615279,,malga
+osm:node/4967947755,node/4967947755,Malga Viosa Alta,46.1491931,11.6561179,,malga
+osm:node/5302481518,node/5302481518,Malga Gelo Bivacco Invernale,46.0000071,10.4966788,,malga
+osm:node/5827307719,node/5827307719,Malga Fornasa Alta,46.1774345,11.4091857,,malga
+osm:node/7778313903,node/7778313903,Malga Baessa,46.1476067,11.459201,,malga
+osm:node/7858386423,node/7858386423,Malga Mondent alta,46.3906833,10.893344,1913,malga
+osm:node/9759198506,node/9759198506,Malga Stabio,46.017372,10.773625,,malga
+osm:node/9759263122,node/9759263122,Malga Solvia,46.0038114,10.7526598,,malga
+osm:node/11132224043,node/11132224043,Malga Campostril,46.1370082,10.7271972,,malga
+osm:node/12084031000,node/12084031000,Malga Zochi,45.9639724,11.3138141,,malga
+osm:node/12084033843,node/12084033843,Malga Melegna Zonta,45.8663017,11.2286406,,malga
+osm:node/12112765937,node/12112765937,Malga San Giovanni al Monte,45.9725228,10.8894541,,malga
+osm:node/12141677535,node/12141677535,Malga Cime,45.7036873,10.9602783,,malga
+osm:node/13124802366,node/13124802366,Malga Cengledino,46.0439928,10.6801227,,malga
+osm:way/29334896,way/29334896,Malga Stablasolo,46.4300312,10.7688055,1539,malga
+osm:way/30286551,way/30286551,Malga Panciana,46.2855152,10.821162,,malga
+osm:way/35212334,way/35212334,Malga Roncher/ Malga Cavedine,45.9979084,11.0250474,,malga
+osm:way/38778241,way/38778241,Malga Termoncello,46.2513421,10.9664233,1856,malga
+osm:way/41989569,way/41989569,Malga Cimana,45.949854,11.0444473,,malga
+osm:way/44031807,way/44031807,Malga Monsur,45.8588157,10.6191834,,malga
+osm:way/59326765,way/59326765,Malga Romeno,46.3727172,11.1960773,1773,malga
+osm:way/59475042,way/59475042,Malga Borcola,45.8319927,11.2040549,,malga
+osm:way/60133602,way/60133602,Malga Nardis,45.9702962,10.7785898,1784,malga
+osm:way/60133604,way/60133604,malga Cogorna,45.9841479,10.7973558,1667,malga
+osm:way/60133605,way/60133605,Malga Casint,45.9723545,10.7418139,,malga
+osm:way/60133606,way/60133606,Malga Gavardina,45.9793207,10.7348855,1387,malga
+osm:way/60682445,way/60682445,Malga Bocche,46.3240752,11.7454075,1939,malga
+osm:way/61319179,way/61319179,Malga di Amblar,46.3711808,11.1795326,1730,malga
+osm:way/66390582,way/66390582,Malga Monte Corno - Trudner Horn Alm,46.287755,11.3273621,1710,malga
+osm:way/66403609,way/66403609,Malga Rolle,46.2961204,11.777017,,malga
+osm:way/67334218,way/67334218,Malga Dossioli,45.7578183,10.8804136,,malga
+osm:way/69623842,way/69623842,Malga Susine,45.7754931,10.9390718,,malga
+osm:way/70085323,way/70085323,Malga Nassere,46.1520232,11.5346806,1763,malga
+osm:way/70693571,way/70693571,Malga Baessa,46.1476457,11.4593558,,malga
+osm:way/71055698,way/71055698,Malga Valsorda,46.2092484,11.7428348,,malga
+osm:way/71152400,way/71152400,Malga Cere,46.1425921,11.4830985,1713,malga
+osm:way/71394350,way/71394350,Malga Zambana,46.1502717,11.0283673,1792,malga
+osm:way/72785842,way/72785842,Malga Fornasa Alta,46.1774347,11.409186,1892,malga
+osm:way/74864827,way/74864827,Malga Spora,46.1901583,10.9519518,1855,malga
+osm:way/75093426,way/75093426,Malga Sanzeno,46.3666133,11.1647488,1614,malga
+osm:way/75093447,way/75093447,Malga di Don,46.3680288,11.1698622,1662,malga
+osm:way/76829171,way/76829171,Malga di Fondo,46.4886649,11.1775672,,malga
+osm:way/78610772,way/78610772,Malga Zanga,45.9062261,10.9391609,,malga
+osm:way/84658997,way/84658997,Malga Jumela,46.4401661,11.7190152,,malga
+osm:way/87793185,way/87793185,Malga Campobrun,45.7107992,11.1344162,,malga
+osm:way/88073967,way/88073967,Malga Montagnoli,46.2327499,10.8464356,,malga
+osm:way/94715997,way/94715997,Malga Vigo,46.2643351,10.8333897,,malga
+osm:way/94716003,way/94716003,Malga Folgarida di Dimaro,46.2753139,10.8504935,1662,malga
+osm:way/94716007,way/94716007,Malga di Sadron,46.3014867,10.8931084,,malga
+osm:way/95122690,way/95122690,Malga Bordolona di Sotto,46.4322733,10.8892079,1806,malga
+osm:way/95166086,way/95166086,Malga Binasia di Sopra,46.4408241,10.9443323,2138,malga
+osm:way/95467400,way/95467400,Malga Lavazzè,46.4565506,10.9628692,1639,malga
+osm:way/95467411,way/95467411,Malga Masa Murada,46.4569902,10.9491884,2046,malga
+osm:way/95540841,way/95540841,Malga Monte Sole Alta,46.3926477,10.7714579,2048,malga
+osm:way/95545961,way/95545961,Malga Stablaz alta,46.4095091,10.7481277,2000,malga
+osm:way/95592028,way/95592028,Malga Frattasecca,46.3521509,10.6465299,,malga
+osm:way/95877506,way/95877506,Malga Artuic,46.2768237,10.7793543,1976,malga
+osm:way/95878043,way/95878043,Malga Sarodül,46.1872613,10.735542,1955,malga
+osm:way/96109066,way/96109066,Malga Selva Nera di Carciato,46.2958257,10.8897047,,malga
+osm:way/98121727,way/98121727,Malga Geridol,46.1831671,10.7356041,,malga
+osm:way/98182035,way/98182035,Malga Valsorda di Verdesina,46.0615384,10.6607634,,malga
+osm:way/102027360,way/102027360,Malga Leno,46.000011,10.4967503,,malga
+osm:way/105622539,way/105622539,Malga Nuova Coredo,46.323566,11.1741665,1562,malga
+osm:way/106612449,way/106612449,Malga Lozen,46.1908373,11.785307,1487,malga
+osm:way/109731262,way/109731262,Malga Stabli,46.3363502,10.7811389,1814,malga
+osm:way/109918465,way/109918465,Malga Zocchi,45.821277,11.1252348,,malga
+osm:way/120306219,way/120306219,Malga Monte Alto,46.2180283,11.1868164,1080,malga
+osm:way/121789066,way/121789066,Malga Tovre,46.155045,10.9588126,1450,malga
+osm:way/122054743,way/122054743,Malga Alta di Pellizzano,46.2937626,10.776461,1558,malga
+osm:way/122118919,way/122118919,Malga Couler,46.4447301,11.6436823,,malga
+osm:way/123034735,way/123034735,Malga Preghena di Sotto,46.4248722,10.9044897,1911,malga
+osm:way/124085340,way/124085340,Malga Val dei Brenzi,46.2017648,11.0592083,,malga
+osm:way/126997248,way/126997248,Malga Mendana,46.1171019,11.4244206,1847,malga
+osm:way/128400106,way/128400106,Malga Pradont,46.5191716,11.0771623,1905,malga
+osm:way/128957129,way/128957129,Malga Montagna Granda,46.0569708,11.3126166,,malga
+osm:way/133213812,way/133213812,Malga di Fai,46.1523242,11.049755,1650,malga
+osm:way/134580009,way/134580009,Malga Fierollo di Sopra,46.1036727,11.5811141,1747,malga
+osm:way/138998505,way/138998505,Malga Pegol,45.8398102,10.6551234,,malga
+osm:way/150649517,way/150649517,Malga Castrin - Aler Alm,46.515779,11.0541615,1814,malga
+osm:way/153152058,way/153152058,Malga Belem,45.962238,11.2774096,,malga
+osm:way/154553303,way/154553303,Malga Pletzn,46.1172439,11.3634803,1600,malga
+osm:way/162602634,way/162602634,Malga Cioca,46.1744767,10.8003792,,malga
+osm:way/162607233,way/162607233,Malga Mondifrà,46.2465915,10.8561872,,malga
+osm:way/165309354,way/165309354,Malga Fratte,45.9487649,11.3497526,,malga
+osm:way/166745999,way/166745999,Malga Broi,46.0422362,11.3563277,,malga
+osm:way/168707810,way/168707810,Malga Mezzaselva,46.4246243,11.7557053,,malga
+osm:way/168921354,way/168921354,Malga Crocifisso,46.4165178,11.7193331,1526,malga
+osm:way/169086996,way/169086996,Malga Cornisello,46.2232767,10.7238746,,malga
+osm:way/169282493,way/169282493,Malga Polinar,46.397416,10.8278184,1766,malga
+osm:way/170799073,way/170799073,Malga Casera (Soprasasso di sotto),46.3818617,10.8263638,1945,malga
+osm:way/170799074,way/170799074,Malga Soprasasso Alta,46.3780363,10.8229816,2207,malga
+osm:way/170983128,way/170983128,Malga Valletta Alta,46.1862528,11.3952711,1794,malga
+osm:way/174578099,way/174578099,Malga Sassa,46.350121,10.7179077,2042,malga
+osm:way/175498756,way/175498756,Malga Fossetta,46.1880629,11.9044191,,malga
+osm:way/176936117,way/176936117,Malga di Brez,46.4879043,11.0684934,1845,malga
+osm:way/180727296,way/180727296,Malga Scanaiol,46.2223831,11.7881051,1745,malga
+osm:way/181479853,way/181479853,Malga Faé -Malga Doss del Bue,45.9830652,11.2047519,1031,malga
+osm:way/183406899,way/183406899,Malga Rava di Sopra,46.113042,11.5612135,2030,malga
+osm:way/183407453,way/183407453,Malga Ravetta di Sopra,46.1144909,11.5531551,,malga
+osm:way/187931866,way/187931866,Malga Caino,45.9016678,10.6243234,,malga
+osm:way/189445798,way/189445798,Malga Tuena,46.2714363,10.9319044,,malga
+osm:way/191588222,way/191588222,Malga Quarazza,46.1164991,11.5965827,1604,malga
+osm:way/200145885,way/200145885,Malga Pra' Alpesina,45.7634295,10.8785533,,malga
+osm:way/203393481,way/203393481,Malga Millegrobbe,45.9364631,11.3203542,,malga
+osm:way/211170709,way/211170709,Malga Sasso Piatto,46.5054128,11.7070745,2250,malga
+osm:way/225333422,way/225333422,Malga Ortesino,45.8983366,11.20532,1425,malga
+osm:way/229447409,way/229447409,Malga Fratazza,46.254416,11.7951376,,malga
+osm:way/243494812,way/243494812,Malga Miesnotta di Mezzo,46.245857,11.6986666,,malga
+osm:way/243494815,way/243494815,Malga Miesnotta di Sopra,46.2492346,11.6973018,,malga
+osm:way/249332479,way/249332479,Malga Ai Piani,46.2271267,11.699651,,malga
+osm:way/249332945,way/249332945,Malga Ai Piani,46.2273389,11.7001785,,malga
+osm:way/255119471,way/255119471,Malga Vallazza,46.3414506,11.7906397,1947,malga
+osm:way/259199862,way/259199862,Malga Meda,45.9939308,10.745629,1658,malga
+osm:way/291746077,way/291746077,Malga Contrin,46.4289663,11.8176837,,malga
+osm:way/318974365,way/318974365,Malga Arzon,46.2242347,11.7548343,,malga
+osm:way/338525442,way/338525442,Malga Boer,46.3804417,11.8187881,,malga
+osm:way/363605931,way/363605931,Malga Cupolà di Sotto,46.2114954,11.5844826,1544,malga
+osm:way/365827453,way/365827453,Malga Campa,46.23367,10.9730983,1978,malga
+osm:way/378749292,way/378749292,Malga Fossernica di dentro,46.2249542,11.6429582,1785,malga
+osm:way/378750332,way/378750332,Malga Fiamena,46.1942494,11.7053003,,malga
+osm:way/378750825,way/378750825,Malga Boalon,46.1866644,11.7299211,,malga
+osm:way/378750826,way/378750826,Malga Boalon,46.1871537,11.7292829,,malga
+osm:way/435854700,way/435854700,Malga Fiamena,46.194457,11.7048745,,malga
+osm:way/438163683,way/438163683,Malga Fratte Bassa,46.4117217,10.7794002,1482,malga
+osm:way/441520112,way/441520112,Malga Niscli,46.1149354,10.6379314,,malga
+osm:way/454726498,way/454726498,Malga Stableti,46.3925393,10.7879943,1598,malga
+osm:way/479218878,way/479218878,Malga Tognola di san Vittore,46.2315277,11.7461738,,malga
+osm:way/490919066,way/490919066,Malga Rava di Sotto,46.102463,11.5613527,1671,malga
+osm:way/614045045,way/614045045,Malga Brenta Alta,46.1822716,10.8575633,,malga
+osm:way/625772047,way/625772047,Malga Pala,46.2719618,11.8143147,1897,malga
+osm:way/765413904,way/765413904,Malga Crel,46.2415273,11.7963261,1577,malga
+osm:way/871558724,way/871558724,Malga Cupolà di Sopra,46.2108916,11.5656212,1827,malga
+osm:relation/9813083,relation/9813083,Malga Valli,45.8517699,11.129004,1514,malga
+osm:node/12297239249,node/12297239249,Malga Soler,46.4094052,11.6293003,,malga
+osm:way/67493500,way/67493500,Malga Sorgazza,46.1336293,11.5981674,,malga
+osm:way/93282666,way/93282666,Malga Flavona,46.2252074,10.9306867,1858,malga
+osm:way/140515976,way/140515976,Malga Cima Verle,45.9659241,11.3272852,1507,malga
+osm:way/432923591,way/432923591,Malga Nambrone,46.2069278,10.7552169,1357,malga
+osm:way/438244395,way/438244395,Malga Caldesa bassa,46.4228503,10.8199867,1835,malga
+osm:node/2079120735,node/2079120735,Agritur La Lanterna,46.1721967,11.1286295,,agriturismo
+osm:way/432120248,way/432120248,Maso Santa Romina,46.1686656,11.7618164,,agriturismo
+osm:node/943772764,node/943772764,Al Cermolo,46.3594694,11.039789,,agriturismo
+osm:node/6796837006,node/6796837006,B&B Airone,46.007459,11.3339173,,agriturismo
+osm:node/7177341249,node/7177341249,La Dolce Mela,46.0888242,11.0132425,,agriturismo
+osm:node/7810372313,node/7810372313,Agritur Klopfhof,46.1084942,11.33237,1450,agriturismo
+osm:node/9142136107,node/9142136107,Agritur Maso Rover,46.1620049,11.1129425,,agriturismo
+osm:node/9466134695,node/9466134695,Agritur Vin e Amor,45.9562769,10.9038432,,agriturismo
+osm:node/9835241702,node/9835241702,Arcolive,45.9215157,10.8767916,,agriturismo
+osm:node/9836676659,node/9836676659,Agriturismo Il Melograno,45.9104747,10.8775792,,agriturismo
+osm:node/9845827818,node/9845827818,Cantina Madonna delle Vittorie;Frantoio Madonna delle Vittorie,45.880404,10.8748965,,agriturismo
+osm:node/9855283925,node/9855283925,O-Live Agriresort,45.8969673,10.8671147,,agriturismo
+osm:node/9858434789,node/9858434789,Agriturismo Linda,45.9057051,10.868103,,agriturismo
+osm:node/9861891621,node/9861891621,Casa di Campagna,45.8957594,10.85715,,agriturismo
+osm:node/9869823111,node/9869823111,Agritur Planchenstainer,45.8910964,10.8598394,,agriturismo
+osm:node/9882505766,node/9882505766,Agritur Giovanazzi,45.8988826,10.8689627,,agriturismo
+osm:node/10945682231,node/10945682231,Agritur Maso Tratta,46.1588351,11.1152477,,agriturismo
+osm:node/10945682232,node/10945682232,Agritur Maso Grener,46.158038,11.1142663,,agriturismo
+osm:node/11510438368,node/11510438368,Azienda agricola Pinabel,45.8924321,10.7009959,,agriturismo
+osm:node/13568322844,node/13568322844,Ca' de Mel,46.0080216,10.8501561,,agriturismo
+osm:way/39690597,way/39690597,Agritur Masi Brenta,45.877986,11.086114,,agriturismo
+osm:way/69063454,way/69063454,Agritur Girasole,45.8996409,10.86932,,agriturismo
+osm:way/87537714,way/87537714,Chalet Fogajard,46.2058464,10.8186393,,agriturismo
+osm:way/88062515,way/88062515,La Caigola,45.7494194,10.9968379,,agriturismo
+osm:way/93739003,way/93739003,Agritur Malga Candriai,46.0669322,11.0820927,,agriturismo
+osm:way/111436094,way/111436094,Agriturismo La Val,45.9972709,11.1911009,,agriturismo
+osm:way/118714287,way/118714287,Athabaska,46.0799671,10.9275484,,agriturismo
+osm:way/127541072,way/127541072,La Casa Gialla,46.0099079,11.1078652,,agriturismo
+osm:way/208489885,way/208489885,Agrituorismo La Torretta,46.2089013,11.1127229,,agriturismo
+osm:way/218010425,way/218010425,Maso San Bartolomeo,46.3943434,11.1090915,,agriturismo
+osm:way/255811693,way/255811693,Agritur Maso al Sole,46.0936075,11.2011831,,agriturismo
+osm:way/255840628,way/255840628,,46.4406145,11.6985874,,agriturismo
+osm:way/288266963,way/288266963,Maso Naranch,45.8865267,10.9173813,,agriturismo
+osm:way/373933670,way/373933670,Agritur Malga Riondera,45.7245739,10.9668738,,agriturismo
+osm:way/437249664,way/437249664,Agritur Pisani,46.4529031,11.108484,,agriturismo
+osm:way/437249665,way/437249665,Agritur Belsogno,46.452868,11.1091409,,agriturismo
+osm:way/439355498,way/439355498,Agritur Maso Forcola,46.4435271,11.108791,,agriturismo
+osm:way/506505145,way/506505145,Agritur Berry House,46.0030571,11.1773993,,agriturismo
+osm:way/562069894,way/562069894,Agritur Verderame,46.0778394,11.1695844,,agriturismo
+osm:way/770869614,way/770869614,8 Grappoli Agritur,46.0621806,11.1483652,,agriturismo
+osm:way/1162543897,way/1162543897,Agritur Ponte Alto,46.0727068,11.1525044,,agriturismo

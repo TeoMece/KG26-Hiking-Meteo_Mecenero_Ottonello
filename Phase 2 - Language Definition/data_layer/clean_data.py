@@ -170,9 +170,9 @@ def point(e):
 def place_row(e):
     lat, lon = point(e)
     t = e["tags"]
-    ele = number(t.get("ele"))
+    ele = number(t.get("ele"))  # ele=0 is a placeholder (the lowest point of Trentino is about 65 m): missing
     return {"placeId": f"osm:{e['type']}/{e['id']}", "osmId": f"{e['type']}/{e['id']}", "name": text(t.get("name")),
-            "latitude": lat, "longitude": lon, "elevation": round(ele) if ele is not None else None}
+            "latitude": lat, "longitude": lon, "elevation": round(ele) if ele else None}
 
 
 PLACE = ["placeId", "osmId", "name", "latitude", "longitude", "elevation"]
@@ -298,7 +298,7 @@ def clean_trails(municipality_by_key):
         if hhmm_to_min(d["t_ritorno"]) is None:
             ret_missing.append(code)
         trails.append({
-            "satCode": code, "osmId": ";".join(f"relation/{r['id']}" for r in matches), "name": text(d["denominaz"]),
+            "pathId": f"sat:{code}", "satCode": code, "osmId": ";".join(f"relation/{r['id']}" for r in matches), "name": text(d["denominaz"]),
             "difficulty": d["difficolta"], "durationOutbound": hhmm_to_min(d["t_andata"]),
             "durationReturn": hhmm_to_min(d["t_ritorno"]), "length": length,
             "osmAscent": next(iter(ascents)) if len(ascents) == 1 else None,
@@ -318,7 +318,7 @@ def clean_trails(municipality_by_key):
     log(f"  empty name: {sum(1 for t in trails if not t['name'])}")
     log(f"  municipality names not found in OSM (kept as written): {dict(unmatched_mun) or 'none'}")
     log(f"  old names of merged municipalities replaced: {dict(merged_used) or 'none'} -> {MERGED}")
-    write("trails.csv", trails, ["satCode", "osmId", "name", "difficulty", "durationOutbound", "durationReturn",
+    write("trails.csv", trails, ["pathId", "satCode", "osmId", "name", "difficulty", "durationOutbound", "durationReturn",
                                  "length", "osmAscent", "minAltitude", "maxAltitude", "isInMountainGroup", "crosses",
                                  "startsAt", "endsAt", "geometry"])
     tp = []
@@ -333,33 +333,52 @@ def clean_trails(municipality_by_key):
     write("trail_points.csv", sorted(tp, key=lambda r: r["placeId"]), ["placeId", "name", "latitude", "longitude", "elevation"])
     groups = sorted({t["isInMountainGroup"] for t in trails if t["isInMountainGroup"]})
     write("mountain_groups.csv", [{"name": g} for g in groups], ["name"])
-    return rels, {t["satCode"] for t in trails}
+    return rels, {t["satCode"]: t["osmId"] for t in trails}
 
 
 # ---------------------------------------------------------------- OSM routes
-def clean_routes(rels, sat_codes):
+def clean_routes(rels, trail_rels):
+    """trail_rels: satCode -> the OSM relations matched to that SAT trail ('relation/1;relation/2')."""
     log("\n== Routes (OSM route=hiking, network rwn/nwn/iwn)")
-    ids = {r["id"] for r in rels}
+    by_id = {r["id"]: r for r in rels}
+
+    def ways(r, seen):
+        """OSM ways of a relation, also those of its member relations (the stages of a long route)."""
+        seen.add(r["id"])
+        out = set()
+        for m in r.get("members", []):
+            if m["type"] == "way":
+                out.add(m["ref"])
+            elif m["type"] == "relation" and m["ref"] in by_id and m["ref"] not in seen:
+                out |= ways(by_id[m["ref"]], seen)
+        return out
+    trail_ways = {code: set().union(*(ways(by_id[int(i.split("/")[1])], set()) for i in ids.split(";")))
+                  for code, ids in trail_rels.items() if ids}
+    trail_ways = {code: w for code, w in trail_ways.items() if w}
     rows, dropped = [], Counter()
     for r in rels:
         t = r["tags"]
         net = t.get("network")
         if net not in ("rwn", "nwn", "iwn"):
-            dropped["trail-level relation matched to SAT" if t.get("reg_ref", "").strip().upper() in sat_codes
+            dropped["trail-level relation matched to SAT" if t.get("reg_ref", "").strip().upper() in trail_rels
                     else f"network={net}, not matched to a SAT trail"] += 1
             continue
-        members = [m for m in r.get("members", []) if m["type"] == "relation" and m["ref"] in ids]
+        # composedOf: the SAT trails with at least half of their OSM ways in the route
+        route_ways = ways(r, set())
+        parts = sorted(code for code, w in trail_ways.items() if len(w & route_ways) >= len(w) / 2)
         length = km_to_m(t.get("distance"))
-        rows.append({"osmId": f"relation/{r['id']}", "name": text(t.get("name")),
+        rows.append({"pathId": f"osm:relation/{r['id']}", "osmId": f"relation/{r['id']}", "name": text(t.get("name")),
                      "length": length, "totalDuration": hhmm_to_min(t.get("duration")),
                      "elevationGain": round(number(t["ascent"])) if number(t.get("ascent")) is not None else None,
-                     "composedOf": ";".join(f"relation/{m['ref']}" for m in members)})
+                     "composedOf": ";".join(f"sat:{code}" for code in parts)})
     log("  relations not kept as Route:", dict(dropped))
     long = [(r["name"], r["length"]) for r in rows if r["length"] and r["length"] > 300000]
     log(f"  routes with length > 300 km (OSM 'distance' of the whole long-distance path, kept): {long}")
     log(f"  with length: {sum(1 for r in rows if r['length'])}, totalDuration: {sum(1 for r in rows if r['totalDuration'])}, "
-        f"elevationGain: {sum(1 for r in rows if r['elevationGain'] is not None)}, with member relations: {sum(1 for r in rows if r['composedOf'])}")
-    write("routes.csv", rows, ["osmId", "name", "length", "totalDuration", "elevationGain", "composedOf"])
+        f"elevationGain: {sum(1 for r in rows if r['elevationGain'] is not None)}, "
+        f"composedOf (SAT trails with >= half of their OSM ways in the route): {sum(1 for r in rows if r['composedOf'])}, "
+        f"{sum(len(r['composedOf'].split(';')) for r in rows if r['composedOf'])} links")
+    write("routes.csv", rows, ["pathId", "osmId", "name", "length", "totalDuration", "elevationGain", "composedOf"])
 
 
 # ---------------------------------------------------------------- via ferratas
@@ -439,25 +458,32 @@ def clean_via_ferratas():
             matched[code].append(r["osmId"])
         if not hits:
             only_osm.append(r)
-    # key: satCode for the SAT rows, osmId for the OSM-only rows; viaFerrataScale is the SAT grade (F, PD, D, MD)
-    out = [{"satCode": d["numero"], "osmId": ";".join(matched[d["numero"]]),
+    # key pathId: sat:<SAT code> for the SAT rows, osm:<type>/<id> for the OSM-only rows (Identifying attributes);
+    # viaFerrataScale is the SAT grade (F, PD, D, MD)
+    out = [{"pathId": f"sat:{d['numero']}", "osmId": ";".join(matched[d["numero"]]),
             "name": text(d["denominaz"]), "viaFerrataScale": d["difficolta"].removeprefix("EEA-"), "length": int(d["lun_planim"]),
             "minAltitude": int(d["quota_min"]), "maxAltitude": int(d["quota_max"]), "isInMountainGroup": text(d["gr_mont"]),
             "durationOutbound": hhmm_to_min(d["t_andata"]), "source": "SAT", "geometry": wkt_line([d["points"]])}
            for d in sat]
     for r in only_osm:
-        out.append({**r, "viaFerrataScale": SAT_GRADE.get(r["viaFerrataScale"][:1], ""), "source": "OSM"})
+        out.append({**r, "pathId": f"osm:{r['osmId']}", "viaFerrataScale": SAT_GRADE.get(r["viaFerrataScale"][:1], ""),
+                    "source": "OSM"})
     log(f"  SAT: {len(sat)} EEA segments, {sum(1 for d in sat if matched[d['numero']])} with an OSM via ferrata within 100 m")
     log(f"  OSM via ferratas already in SAT (filtered out, id kept in osmId of the SAT row): {len(rows) - len(only_osm)}; "
         f"only in OSM (added): {len(only_osm)}, of which named {sum(1 for r in only_osm if r['name'])}, "
         f"with a scale converted to the SAT grade {sum(1 for r in out if r['source'] == 'OSM' and r['viaFerrataScale'])}")
     lengths = [r["length"] for r in out]
     log(f"  via ferratas: {len(out)}; length min/median/max: {min(lengths)}/{round(statistics.median(lengths))}/{max(lengths)} m")
-    write("via_ferratas.csv", out, ["satCode", "osmId", "name", "viaFerrataScale", "length", "minAltitude", "maxAltitude",
-                                    "isInMountainGroup", "durationOutbound", "source", "geometry"])
+    # satCode and source only build pathId; minAltitude and durationOutbound are not in the teleology
+    write("via_ferratas.csv", out, ["pathId", "osmId", "name", "viaFerrataScale", "length", "maxAltitude",
+                                    "isInMountainGroup", "geometry"])
 
 
 # ---------------------------------------------------------------- OSM points of interest
+KIND = {"MountainHut": "mountain hut", "Bivouac": "bivouac", "Restaurant": "restaurant", "Malga": "malga",
+        "Agriturismo": "agriturismo"}
+
+
 def clean_pois():
     log("\n== Points of interest (OSM)")
     merged = {}
@@ -491,36 +517,25 @@ def clean_pois():
         else:
             dropped["other"] += 1
             continue
-        row = place_row(e)
-        row["openingHours"] = text(t.get("opening_hours"))
-        row["capacity"] = int(t["capacity"]) if t.get("capacity", "").isdigit() else None
-        row["isFreeAccess"] = {"no": True, "yes": False}.get(t.get("fee", ""))
-        row["cuisine"] = text(t.get("cuisine")).replace(";", ", ")
-        classes[cls].append(row)
+        classes[cls].append({**place_row(e), "kind": KIND[cls]})
     log("  kept:", {k: len(v) for k, v in classes.items()})
     log("  filtered out:", dict(dropped))
-    write("mountain_huts.csv", classes["MountainHut"], PLACE + ["openingHours"])
-    write("bivouacs.csv", classes["Bivouac"], PLACE + ["capacity", "isFreeAccess"])
-    write("restaurants.csv", classes["Restaurant"], PLACE + ["cuisine", "openingHours"])
-    write("malghe.csv", classes["Malga"], PLACE + ["openingHours"])
-    write("agriturismi.csv", classes["Agriturismo"], PLACE + ["openingHours"])
+    # one file per entity type of the teleology, the subtype in `kind`
+    write("shelters.csv", classes["MountainHut"] + classes["Bivouac"], PLACE + ["kind"])
+    write("food_places.csv", classes["Restaurant"] + classes["Malga"] + classes["Agriturismo"], PLACE + ["kind"])
 
-    pp = osm("osm_peaks_passes.json")
-    write("peaks.csv", [place_row(e) for e in pp if e["tags"].get("natural") == "peak"], PLACE)
-    write("mountain_passes.csv", [place_row(e) for e in pp if e["tags"].get("natural") != "peak"], PLACE)
-    lv = osm("osm_lakes_viewpoints.json")
-    write("lakes.csv", [place_row(e) for e in lv if e["tags"].get("water") == "lake"], PLACE)
-    write("viewpoints.csv", [place_row(e) for e in lv if e["tags"].get("tourism") == "viewpoint"], PLACE)
+    write("landforms.csv", [{**place_row(e), "kind": "peak" if e["tags"].get("natural") == "peak" else "mountain pass"}
+                            for e in osm("osm_peaks_passes.json")], PLACE + ["kind"])
+    scenic = []
+    for e in osm("osm_lakes_viewpoints.json"):
+        kinds = [k for k, ok in (("lake", e["tags"].get("water") == "lake"),
+                                 ("viewpoint", e["tags"].get("tourism") == "viewpoint")) if ok]
+        if kinds:
+            scenic.append({**place_row(e), "kind": ";".join(kinds)})
+    write("scenic_spots.csv", scenic, PLACE + ["kind"])
 
     # all parkings are kept (team decision 27/11)
-    parking = []
-    for e in osm("osm_parking.json"):
-        t = e["tags"]
-        row = place_row(e)
-        row["capacity"] = int(t["capacity"]) if t.get("capacity", "").isdigit() else None
-        row["fee"] = {"yes": True, "no": False}.get(t.get("fee", ""))
-        parking.append(row)
-    write("parkings.csv", parking, PLACE + ["capacity", "fee"])
+    write("parkings.csv", [place_row(e) for e in osm("osm_parking.json")], PLACE)
 
 
 # ---------------------------------------------------------------- public transport
@@ -565,10 +580,8 @@ def gtfs_bus_stops(feed, in_province):
         if not in_province(float(s["stop_lat"]), float(s["stop_lon"])):
             skipped["outside the Provincia di Trento"] += 1
             continue
-        rows.append({"placeId": f"gtfs:{feed}:{s['stop_id']}", "stopId": s["stop_id"], "name": text(s["stop_name"]),
-                     "latitude": float(s["stop_lat"]), "longitude": float(s["stop_lon"]), "stopType": "bus stop",
-                     "operator": "Trentino Trasporti",
-                     "lines": ";".join(sorted({routes[r]["route_short_name"] for r in rs if routes[r]["route_type"] == "3"}))})
+        rows.append({"placeId": f"gtfs:{feed}:{s['stop_id']}", "name": text(s["stop_name"]),
+                     "latitude": float(s["stop_lat"]), "longitude": float(s["stop_lon"]), "kind": "bus stop"})
     log(f"  GTFS {feed}: {len(rows)} bus stops; skipped {dict(skipped)}")
     return rows
 
@@ -580,9 +593,7 @@ def clean_transport():
     els = osm("osm_transport.json")
     for e in els:
         if e["tags"].get("railway") in ("station", "halt"):
-            r = place_row(e)
-            r.update(stopType="train station", operator=text(e["tags"].get("operator")))
-            rows.append(r)
+            rows.append({**place_row(e), "kind": "train station"})
     lines = [e for e in els if e["type"] == "way" and e["tags"].get("aerialway") in ("cable_car", "gondola")]
     stations = [e for e in els if e["tags"].get("aerialway") == "station"]
     # for every end of a cable car / gondola line, the nearest station within 50 m; the others serve ski lifts
@@ -594,24 +605,18 @@ def clean_transport():
                 chosen[(s["type"], s["id"])] = s
             else:
                 no_station += 1
-    for s in chosen.values():
-        r = place_row(s)
-        r.update(stopType="cable car station", operator=text(s["tags"].get("operator")),
-                 openingPeriod=text(s["tags"].get("opening_hours")))
-        rows.append(r)
-    log(f"  OSM: {sum(1 for r in rows if r['stopType'] == 'train station')} train stations; {len(chosen)} cable car stations "
+    rows += [{**place_row(s), "kind": "cable car station"} for s in chosen.values()]
+    log(f"  OSM: {sum(1 for r in rows if r['kind'] == 'train station')} train stations; {len(chosen)} cable car stations "
         f"(nearest station within 50 m of each of the {2 * len(lines)} line ends; {no_station} ends without a station); "
         f"{len(stations) - len(chosen)} other aerialway stations (ski lifts) filtered out")
-    write("public_transport_stops.csv", rows, ["placeId", "stopId", "osmId", "name", "latitude", "longitude", "elevation",
-                                               "stopType", "operator", "lines", "openingPeriod"])
-    # from / to (the stations at the two ends) are linked in Phase 4 from the line geometry in raw/
+    write("public_transport_stops.csv", rows, ["placeId", "osmId", "name", "latitude", "longitude", "elevation", "kind"])
+    # from / to (the stations at the two ends) are linked in Phase 4 from the line geometry in raw/;
+    # osmId and name are not in the teleology, they stay until then to find the line of each ride
     jr = [{"osmId": f"way/{l['id']}", "name": text(l["tags"].get("name")),
-           "travelTime": aerialway_minutes(l["tags"].get("aerialway:duration")),
-           "length": round(line_length([(p["lat"], p["lon"]) for p in l["geometry"]])),
-           "openingPeriod": text(l["tags"].get("opening_hours"))} for l in lines]
+           "travelTime": aerialway_minutes(l["tags"].get("aerialway:duration"))} for l in lines]
     log(f"  cable car journeys: {len(jr)}, with travelTime: {sum(1 for r in jr if r['travelTime'])}; "
         f"unparsed durations: {[l['tags']['aerialway:duration'] for l in lines if l['tags'].get('aerialway:duration') and aerialway_minutes(l['tags']['aerialway:duration']) is None]}")
-    write("cable_car_journeys.csv", jr, ["osmId", "name", "travelTime", "length", "openingPeriod"])
+    write("cable_car_journeys.csv", jr, ["osmId", "name", "travelTime"])
 
 
 # ---------------------------------------------------------------- weather (snow fields)
@@ -654,7 +659,7 @@ def clean_snow():
             not_in_list[r["codice_campo"]] += 1
             continue
         dd, mm, yyyy = r["DataRilievo"][:10].split("/")
-        by_day[(r["codice_campo"], f"{yyyy}-{mm}-{dd}")].append(r)
+        by_day[(r["codice_campo"], f"{yyyy}-{mm}-{dd}T00:00:00")].append(r)  # xsd:dateTime
     obs, dup = [], 0
     for (code, day), rs in sorted(by_day.items()):
         if len(rs) > 1:
@@ -692,15 +697,15 @@ def clean_openmeteo(path, id_field, out_name):
             assert u[k] == unit_in, f"{k} is in {u[k]}, expected {unit_in}"
             for day, v in zip(d["time"], d[k]):
                 if v is not None:
-                    rows.append({"observedAt": p[id_field], "date": day, "observationType": obs_type,
+                    rows.append({"observedAt": p[id_field], "date": f"{day}T00:00:00", "observationType": obs_type,
                                  "value": round(v * factor, 1), "unit": unit_out, "source": "Open-Meteo"})
     write(out_name, rows, OBS)
 
 
 def main():
     municipality_by_key = clean_areas()
-    rels, sat_codes = clean_trails(municipality_by_key)
-    clean_routes(rels, sat_codes)
+    rels, trail_rels = clean_trails(municipality_by_key)
+    clean_routes(rels, trail_rels)
     clean_via_ferratas()
     clean_pois()
     clean_transport()
