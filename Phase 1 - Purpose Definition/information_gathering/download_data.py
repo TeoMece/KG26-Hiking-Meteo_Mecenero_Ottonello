@@ -18,6 +18,7 @@ the parkings near a via ferrata (raw/osrm_car_journeys.json, about 60 requests, 
 Run:  python3 download_data.py        (Python >= 3.9, standard library only)
       python3 download_data.py --summary   (only print what is in raw/)
 """
+import http.client
 import json
 import math
 import re
@@ -192,15 +193,29 @@ def inside(lon, lat, boundaries):
     return False
 
 
-def elevations(points, batch=100):
-    """Terrain elevation (Copernicus DEM 90 m) of each point, from the Open-Meteo elevation API."""
+def elevations(points, batch=100, pause=15):
+    """Terrain elevation (Copernicus DEM 90 m) of each point, from the Open-Meteo elevation API.
+    Every coordinate counts as one call against the free-tier limit of 600 calls/minute: with one
+    second between batches of 100 the limit was hit (429 on 11/12), so a batch goes every `pause`
+    seconds (400 calls/minute) and a 429 is retried after a minute."""
     out = []
     for i in range(0, len(points), batch):
         b = points[i:i + batch]
         q = urllib.parse.urlencode({"latitude": ",".join(str(p["latitude"]) for p in b),
                                     "longitude": ",".join(str(p["longitude"]) for p in b)})
-        out += json.loads(get(f"{ELEVATION_API}?{q}", timeout=60))["elevation"]
-        time.sleep(1)
+        for attempt in range(5):
+            try:
+                out += json.loads(get(f"{ELEVATION_API}?{q}", timeout=60))["elevation"]
+                break
+            except urllib.error.HTTPError as err:
+                if err.code != 429 or attempt == 4:
+                    raise
+                reason = err.read()[:200].decode(errors="replace")
+                print(f"  elevation API rate limit ({reason!r}), waiting 1 minute")
+                time.sleep(60)
+        print(f"  elevation: {len(out)}/{len(points)} points")
+        if i + batch < len(points):
+            time.sleep(pause)
     return out
 
 
@@ -316,6 +331,11 @@ def open_meteo(name, url, variables, batch=20, pause=400, only=None):
                     return
                 print(f"  rate limit ({reason!r}), waiting 10 minutes")
                 time.sleep(600)
+            except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as err:
+                # no network (Wi-Fi down, Mac just woken up) or a dropped connection: the batch is asked again
+                # (crash of 11/12 at 320 points, DNS error); after 12 failures in a row the script stops
+                print(f"  network error ({err}), retrying in 5 minutes")
+                time.sleep(300)
         else:
             raise SystemExit(f"could not download {name}: progress kept in {partial.name}")
         for p, r in zip(b, resp if isinstance(resp, list) else [resp]):

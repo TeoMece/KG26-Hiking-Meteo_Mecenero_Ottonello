@@ -1,0 +1,7469 @@
+[
+ {
+  "pointId": "G000-014",
+  "kind": "model point",
+  "latitude": 45.684096,
+  "longitude": 10.921853,
+  "elevation": 352.0
+ },
+ {
+  "pointId": "G001-014",
+  "kind": "model point",
+  "latitude": 45.706554,
+  "longitude": 10.921853,
+  "elevation": 146.0
+ },
+ {
+  "pointId": "G001-015",
+  "kind": "model point",
+  "latitude": 45.706554,
+  "longitude": 10.954243,
+  "elevation": 967.0
+ },
+ {
+  "pointId": "G001-016",
+  "kind": "model point",
+  "latitude": 45.706554,
+  "longitude": 10.986633,
+  "elevation": 1347.0
+ },
+ {
+  "pointId": "G001-017",
+  "kind": "model point",
+  "latitude": 45.706554,
+  "longitude": 11.019022,
+  "elevation": 1690.0
+ },
+ {
+  "pointId": "G001-019",
+  "kind": "model point",
+  "latitude": 45.706554,
+  "longitude": 11.083801,
+  "elevation": 1144.0
+ },
+ {
+  "pointId": "G001-020",
+  "kind": "model point",
+  "latitude": 45.706554,
+  "longitude": 11.116191,
+  "elevation": 1377.0
+ },
+ {
+  "pointId": "G002-012",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 10.857074,
+  "elevation": 1632.0
+ },
+ {
+  "pointId": "G002-013",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 10.889464,
+  "elevation": 1104.0
+ },
+ {
+  "pointId": "G002-014",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 10.921853,
+  "elevation": 615.0
+ },
+ {
+  "pointId": "G002-015",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 10.954243,
+  "elevation": 197.0
+ },
+ {
+  "pointId": "G002-016",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 10.986633,
+  "elevation": 881.0
+ },
+ {
+  "pointId": "G002-017",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 11.019022,
+  "elevation": 1223.0
+ },
+ {
+  "pointId": "G002-018",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 11.051412,
+  "elevation": 868.0
+ },
+ {
+  "pointId": "G002-019",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 11.083801,
+  "elevation": 1029.0
+ },
+ {
+  "pointId": "G002-020",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 11.116191,
+  "elevation": 1937.0
+ },
+ {
+  "pointId": "G002-021",
+  "kind": "model point",
+  "latitude": 45.729011,
+  "longitude": 11.14858,
+  "elevation": 1461.0
+ },
+ {
+  "pointId": "G003-013",
+  "kind": "model point",
+  "latitude": 45.751469,
+  "longitude": 10.889464,
+  "elevation": 1280.0
+ },
+ {
+  "pointId": "G003-014",
+  "kind": "model point",
+  "latitude": 45.751469,
+  "longitude": 10.921853,
+  "elevation": 458.0
+ },
+ {
+  "pointId": "G003-015",
+  "kind": "model point",
+  "latitude": 45.751469,
+  "longitude": 10.954243,
+  "elevation": 653.0
+ },
+ {
+  "pointId": "G003-016",
+  "kind": "model point",
+  "latitude": 45.751469,
+  "longitude": 10.986633,
+  "elevation": 135.0
+ },
+ {
+  "pointId": "G003-017",
+  "kind": "model point",
+  "latitude": 45.751469,
+  "longitude": 11.019022,
+  "elevation": 345.0
+ },
+ {
+  "pointId": "G003-018",
+  "kind": "model point",
+  "latitude": 45.751469,
+  "longitude": 11.051412,
+  "elevation": 891.0
+ },
+ {
+  "pointId": "G003-019",
+  "kind": "model point",
+  "latitude": 45.751469,
+  "longitude": 11.083801,
+  "elevation": 1617.0
+ },
+ {
+  "pointId": "G003-020",
+  "kind": "model point",
+  "latitude": 45.751469,
+  "longitude": 11.116191,
+  "elevation": 1167.0
+ },
+ {
+  "pointId": "G003-021",
+  "kind": "model point",
+  "latitude": 45.751469,
+  "longitude": 11.14858,
+  "elevation": 1127.0
+ },
+ {
+  "pointId": "G004-013",
+  "kind": "model point",
+  "latitude": 45.773927,
+  "longitude": 10.889464,
+  "elevation": 1134.0
+ },
+ {
+  "pointId": "G004-014",
+  "kind": "model point",
+  "latitude": 45.773927,
+  "longitude": 10.921853,
+  "elevation": 1443.0
+ },
+ {
+  "pointId": "G004-015",
+  "kind": "model point",
+  "latitude": 45.773927,
+  "longitude": 10.954243,
+  "elevation": 1384.0
+ },
+ {
+  "pointId": "G004-016",
+  "kind": "model point",
+  "latitude": 45.773927,
+  "longitude": 10.986633,
+  "elevation": 638.0
+ },
+ {
+  "pointId": "G004-017",
+  "kind": "model point",
+  "latitude": 45.773927,
+  "longitude": 11.019022,
+  "elevation": 290.0
+ },
+ {
+  "pointId": "G004-018",
+  "kind": "model point",
+  "latitude": 45.773927,
+  "longitude": 11.051412,
+  "elevation": 592.0
+ },
+ {
+  "pointId": "G004-019",
+  "kind": "model point",
+  "latitude": 45.773927,
+  "longitude": 11.083801,
+  "elevation": 1451.0
+ },
+ {
+  "pointId": "G004-020",
+  "kind": "model point",
+  "latitude": 45.773927,
+  "longitude": 11.116191,
+  "elevation": 738.0
+ },
+ {
+  "pointId": "G004-021",
+  "kind": "model point",
+  "latitude": 45.773927,
+  "longitude": 11.14858,
+  "elevation": 1286.0
+ },
+ {
+  "pointId": "G005-002",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 10.533179,
+  "elevation": 459.0
+ },
+ {
+  "pointId": "G005-003",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 10.565568,
+  "elevation": 951.0
+ },
+ {
+  "pointId": "G005-013",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 10.889464,
+  "elevation": 1566.0
+ },
+ {
+  "pointId": "G005-014",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 10.921853,
+  "elevation": 1178.0
+ },
+ {
+  "pointId": "G005-015",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 10.954243,
+  "elevation": 836.0
+ },
+ {
+  "pointId": "G005-016",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 10.986633,
+  "elevation": 820.0
+ },
+ {
+  "pointId": "G005-017",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 11.019022,
+  "elevation": 151.0
+ },
+ {
+  "pointId": "G005-018",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 11.051412,
+  "elevation": 890.0
+ },
+ {
+  "pointId": "G005-019",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 11.083801,
+  "elevation": 1131.0
+ },
+ {
+  "pointId": "G005-020",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 11.116191,
+  "elevation": 914.0
+ },
+ {
+  "pointId": "G005-021",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 11.14858,
+  "elevation": 1683.0
+ },
+ {
+  "pointId": "G005-022",
+  "kind": "model point",
+  "latitude": 45.796385,
+  "longitude": 11.18097,
+  "elevation": 2108.0
+ },
+ {
+  "pointId": "G006-003",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 10.565568,
+  "elevation": 1034.0
+ },
+ {
+  "pointId": "G006-004",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 10.597958,
+  "elevation": 1466.0
+ },
+ {
+  "pointId": "G006-005",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 10.630347,
+  "elevation": 1219.0
+ },
+ {
+  "pointId": "G006-013",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 10.889464,
+  "elevation": 1848.0
+ },
+ {
+  "pointId": "G006-014",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 10.921853,
+  "elevation": 1289.0
+ },
+ {
+  "pointId": "G006-015",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 10.954243,
+  "elevation": 709.0
+ },
+ {
+  "pointId": "G006-016",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 10.986633,
+  "elevation": 534.0
+ },
+ {
+  "pointId": "G006-017",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 11.019022,
+  "elevation": 582.0
+ },
+ {
+  "pointId": "G006-018",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 11.051412,
+  "elevation": 1458.0
+ },
+ {
+  "pointId": "G006-019",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 11.083801,
+  "elevation": 645.0
+ },
+ {
+  "pointId": "G006-020",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 11.116191,
+  "elevation": 1507.0
+ },
+ {
+  "pointId": "G006-021",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 11.14858,
+  "elevation": 1870.0
+ },
+ {
+  "pointId": "G006-022",
+  "kind": "model point",
+  "latitude": 45.818842,
+  "longitude": 11.18097,
+  "elevation": 1598.0
+ },
+ {
+  "pointId": "G007-002",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.533179,
+  "elevation": 851.0
+ },
+ {
+  "pointId": "G007-003",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.565568,
+  "elevation": 385.0
+ },
+ {
+  "pointId": "G007-004",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.597958,
+  "elevation": 636.0
+ },
+ {
+  "pointId": "G007-005",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.630347,
+  "elevation": 922.0
+ },
+ {
+  "pointId": "G007-006",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.662737,
+  "elevation": 1348.0
+ },
+ {
+  "pointId": "G007-007",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.695127,
+  "elevation": 1856.0
+ },
+ {
+  "pointId": "G007-009",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.759906,
+  "elevation": 1249.0
+ },
+ {
+  "pointId": "G007-010",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.792295,
+  "elevation": 1225.0
+ },
+ {
+  "pointId": "G007-011",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.824685,
+  "elevation": 250.0
+ },
+ {
+  "pointId": "G007-012",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.857074,
+  "elevation": 65.0
+ },
+ {
+  "pointId": "G007-013",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.889464,
+  "elevation": 1069.0
+ },
+ {
+  "pointId": "G007-014",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.921853,
+  "elevation": 850.0
+ },
+ {
+  "pointId": "G007-015",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.954243,
+  "elevation": 377.0
+ },
+ {
+  "pointId": "G007-016",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 10.986633,
+  "elevation": 311.0
+ },
+ {
+  "pointId": "G007-017",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 11.019022,
+  "elevation": 256.0
+ },
+ {
+  "pointId": "G007-018",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 11.051412,
+  "elevation": 1164.0
+ },
+ {
+  "pointId": "G007-019",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 11.083801,
+  "elevation": 854.0
+ },
+ {
+  "pointId": "G007-020",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 11.116191,
+  "elevation": 1637.0
+ },
+ {
+  "pointId": "G007-021",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 11.14858,
+  "elevation": 1807.0
+ },
+ {
+  "pointId": "G007-022",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 11.18097,
+  "elevation": 1423.0
+ },
+ {
+  "pointId": "G007-023",
+  "kind": "model point",
+  "latitude": 45.8413,
+  "longitude": 11.21336,
+  "elevation": 1531.0
+ },
+ {
+  "pointId": "G008-002",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.533179,
+  "elevation": 1672.0
+ },
+ {
+  "pointId": "G008-003",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.565568,
+  "elevation": 607.0
+ },
+ {
+  "pointId": "G008-004",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.597958,
+  "elevation": 1287.0
+ },
+ {
+  "pointId": "G008-005",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.630347,
+  "elevation": 1288.0
+ },
+ {
+  "pointId": "G008-006",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.662737,
+  "elevation": 1242.0
+ },
+ {
+  "pointId": "G008-007",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.695127,
+  "elevation": 1632.0
+ },
+ {
+  "pointId": "G008-008",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.727516,
+  "elevation": 934.0
+ },
+ {
+  "pointId": "G008-009",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.759906,
+  "elevation": 860.0
+ },
+ {
+  "pointId": "G008-010",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.792295,
+  "elevation": 506.0
+ },
+ {
+  "pointId": "G008-011",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.824685,
+  "elevation": 326.0
+ },
+ {
+  "pointId": "G008-012",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.857074,
+  "elevation": 65.0
+ },
+ {
+  "pointId": "G008-013",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.889464,
+  "elevation": 330.0
+ },
+ {
+  "pointId": "G008-014",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.921853,
+  "elevation": 216.0
+ },
+ {
+  "pointId": "G008-015",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.954243,
+  "elevation": 666.0
+ },
+ {
+  "pointId": "G008-016",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 10.986633,
+  "elevation": 569.0
+ },
+ {
+  "pointId": "G008-017",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 11.019022,
+  "elevation": 174.0
+ },
+ {
+  "pointId": "G008-018",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 11.051412,
+  "elevation": 534.0
+ },
+ {
+  "pointId": "G008-019",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 11.083801,
+  "elevation": 695.0
+ },
+ {
+  "pointId": "G008-020",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 11.116191,
+  "elevation": 769.0
+ },
+ {
+  "pointId": "G008-021",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 11.14858,
+  "elevation": 1278.0
+ },
+ {
+  "pointId": "G008-022",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 11.18097,
+  "elevation": 696.0
+ },
+ {
+  "pointId": "G008-023",
+  "kind": "model point",
+  "latitude": 45.863758,
+  "longitude": 11.21336,
+  "elevation": 1587.0
+ },
+ {
+  "pointId": "G009-001",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.500789,
+  "elevation": 1837.0
+ },
+ {
+  "pointId": "G009-002",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.533179,
+  "elevation": 1595.0
+ },
+ {
+  "pointId": "G009-003",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.565568,
+  "elevation": 1632.0
+ },
+ {
+  "pointId": "G009-004",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.597958,
+  "elevation": 446.0
+ },
+ {
+  "pointId": "G009-005",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.630347,
+  "elevation": 1156.0
+ },
+ {
+  "pointId": "G009-006",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.662737,
+  "elevation": 914.0
+ },
+ {
+  "pointId": "G009-007",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.695127,
+  "elevation": 771.0
+ },
+ {
+  "pointId": "G009-008",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.727516,
+  "elevation": 666.0
+ },
+ {
+  "pointId": "G009-009",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.759906,
+  "elevation": 748.0
+ },
+ {
+  "pointId": "G009-010",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.792295,
+  "elevation": 1562.0
+ },
+ {
+  "pointId": "G009-011",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.824685,
+  "elevation": 1107.0
+ },
+ {
+  "pointId": "G009-012",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.857074,
+  "elevation": 71.0
+ },
+ {
+  "pointId": "G009-013",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.889464,
+  "elevation": 302.0
+ },
+ {
+  "pointId": "G009-014",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.921853,
+  "elevation": 962.0
+ },
+ {
+  "pointId": "G009-015",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.954243,
+  "elevation": 1029.0
+ },
+ {
+  "pointId": "G009-016",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 10.986633,
+  "elevation": 1062.0
+ },
+ {
+  "pointId": "G009-017",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 11.019022,
+  "elevation": 180.0
+ },
+ {
+  "pointId": "G009-018",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 11.051412,
+  "elevation": 222.0
+ },
+ {
+  "pointId": "G009-019",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 11.083801,
+  "elevation": 896.0
+ },
+ {
+  "pointId": "G009-020",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 11.116191,
+  "elevation": 1322.0
+ },
+ {
+  "pointId": "G009-021",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 11.14858,
+  "elevation": 1250.0
+ },
+ {
+  "pointId": "G009-022",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 11.18097,
+  "elevation": 1593.0
+ },
+ {
+  "pointId": "G009-023",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 11.21336,
+  "elevation": 1550.0
+ },
+ {
+  "pointId": "G009-024",
+  "kind": "model point",
+  "latitude": 45.886216,
+  "longitude": 11.245749,
+  "elevation": 1634.0
+ },
+ {
+  "pointId": "G010-002",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.533179,
+  "elevation": 1614.0
+ },
+ {
+  "pointId": "G010-003",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.565568,
+  "elevation": 1205.0
+ },
+ {
+  "pointId": "G010-004",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.597958,
+  "elevation": 1012.0
+ },
+ {
+  "pointId": "G010-005",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.630347,
+  "elevation": 832.0
+ },
+ {
+  "pointId": "G010-006",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.662737,
+  "elevation": 1151.0
+ },
+ {
+  "pointId": "G010-007",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.695127,
+  "elevation": 1096.0
+ },
+ {
+  "pointId": "G010-008",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.727516,
+  "elevation": 767.0
+ },
+ {
+  "pointId": "G010-009",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.759906,
+  "elevation": 1694.0
+ },
+ {
+  "pointId": "G010-010",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.792295,
+  "elevation": 1138.0
+ },
+ {
+  "pointId": "G010-011",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.824685,
+  "elevation": 847.0
+ },
+ {
+  "pointId": "G010-012",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.857074,
+  "elevation": 79.0
+ },
+ {
+  "pointId": "G010-013",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.889464,
+  "elevation": 89.0
+ },
+ {
+  "pointId": "G010-014",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.921853,
+  "elevation": 577.0
+ },
+ {
+  "pointId": "G010-015",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.954243,
+  "elevation": 1445.0
+ },
+ {
+  "pointId": "G010-016",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 10.986633,
+  "elevation": 1192.0
+ },
+ {
+  "pointId": "G010-017",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 11.019022,
+  "elevation": 252.0
+ },
+ {
+  "pointId": "G010-018",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 11.051412,
+  "elevation": 352.0
+ },
+ {
+  "pointId": "G010-019",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 11.083801,
+  "elevation": 474.0
+ },
+ {
+  "pointId": "G010-020",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 11.116191,
+  "elevation": 1085.0
+ },
+ {
+  "pointId": "G010-021",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 11.14858,
+  "elevation": 725.0
+ },
+ {
+  "pointId": "G010-022",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 11.18097,
+  "elevation": 1162.0
+ },
+ {
+  "pointId": "G010-023",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 11.21336,
+  "elevation": 1224.0
+ },
+ {
+  "pointId": "G010-024",
+  "kind": "model point",
+  "latitude": 45.908674,
+  "longitude": 11.245749,
+  "elevation": 1410.0
+ },
+ {
+  "pointId": "G011-001",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.500789,
+  "elevation": 2217.0
+ },
+ {
+  "pointId": "G011-002",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.533179,
+  "elevation": 1806.0
+ },
+ {
+  "pointId": "G011-003",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.565568,
+  "elevation": 1980.0
+ },
+ {
+  "pointId": "G011-004",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.597958,
+  "elevation": 1267.0
+ },
+ {
+  "pointId": "G011-005",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.630347,
+  "elevation": 736.0
+ },
+ {
+  "pointId": "G011-006",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.662737,
+  "elevation": 1461.0
+ },
+ {
+  "pointId": "G011-007",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.695127,
+  "elevation": 2024.0
+ },
+ {
+  "pointId": "G011-008",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.727516,
+  "elevation": 1095.0
+ },
+ {
+  "pointId": "G011-009",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.759906,
+  "elevation": 1577.0
+ },
+ {
+  "pointId": "G011-010",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.792295,
+  "elevation": 1170.0
+ },
+ {
+  "pointId": "G011-011",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.824685,
+  "elevation": 582.0
+ },
+ {
+  "pointId": "G011-012",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.857074,
+  "elevation": 661.0
+ },
+ {
+  "pointId": "G011-013",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.889464,
+  "elevation": 231.0
+ },
+ {
+  "pointId": "G011-014",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.921853,
+  "elevation": 656.0
+ },
+ {
+  "pointId": "G011-015",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.954243,
+  "elevation": 1699.0
+ },
+ {
+  "pointId": "G011-016",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 10.986633,
+  "elevation": 1567.0
+ },
+ {
+  "pointId": "G011-017",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.019022,
+  "elevation": 706.0
+ },
+ {
+  "pointId": "G011-018",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.051412,
+  "elevation": 292.0
+ },
+ {
+  "pointId": "G011-019",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.083801,
+  "elevation": 186.0
+ },
+ {
+  "pointId": "G011-020",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.116191,
+  "elevation": 378.0
+ },
+ {
+  "pointId": "G011-021",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.14858,
+  "elevation": 677.0
+ },
+ {
+  "pointId": "G011-022",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.18097,
+  "elevation": 1679.0
+ },
+ {
+  "pointId": "G011-023",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.21336,
+  "elevation": 1329.0
+ },
+ {
+  "pointId": "G011-024",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.245749,
+  "elevation": 1015.0
+ },
+ {
+  "pointId": "G011-025",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.278139,
+  "elevation": 1182.0
+ },
+ {
+  "pointId": "G011-026",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.310528,
+  "elevation": 1108.0
+ },
+ {
+  "pointId": "G011-027",
+  "kind": "model point",
+  "latitude": 45.931131,
+  "longitude": 11.342918,
+  "elevation": 1451.0
+ },
+ {
+  "pointId": "G012-001",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.500789,
+  "elevation": 2281.0
+ },
+ {
+  "pointId": "G012-002",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.533179,
+  "elevation": 1766.0
+ },
+ {
+  "pointId": "G012-003",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.565568,
+  "elevation": 1691.0
+ },
+ {
+  "pointId": "G012-004",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.597958,
+  "elevation": 1066.0
+ },
+ {
+  "pointId": "G012-005",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.630347,
+  "elevation": 1031.0
+ },
+ {
+  "pointId": "G012-006",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.662737,
+  "elevation": 972.0
+ },
+ {
+  "pointId": "G012-007",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.695127,
+  "elevation": 1525.0
+ },
+ {
+  "pointId": "G012-008",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.727516,
+  "elevation": 1560.0
+ },
+ {
+  "pointId": "G012-009",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.759906,
+  "elevation": 1682.0
+ },
+ {
+  "pointId": "G012-010",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.792295,
+  "elevation": 1351.0
+ },
+ {
+  "pointId": "G012-011",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.824685,
+  "elevation": 1355.0
+ },
+ {
+  "pointId": "G012-012",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.857074,
+  "elevation": 746.0
+ },
+ {
+  "pointId": "G012-013",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.889464,
+  "elevation": 697.0
+ },
+ {
+  "pointId": "G012-014",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.921853,
+  "elevation": 334.0
+ },
+ {
+  "pointId": "G012-015",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.954243,
+  "elevation": 780.0
+ },
+ {
+  "pointId": "G012-016",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 10.986633,
+  "elevation": 1093.0
+ },
+ {
+  "pointId": "G012-017",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.019022,
+  "elevation": 995.0
+ },
+ {
+  "pointId": "G012-018",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.051412,
+  "elevation": 1270.0
+ },
+ {
+  "pointId": "G012-019",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.083801,
+  "elevation": 685.0
+ },
+ {
+  "pointId": "G012-020",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.116191,
+  "elevation": 500.0
+ },
+ {
+  "pointId": "G012-021",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.14858,
+  "elevation": 1392.0
+ },
+ {
+  "pointId": "G012-022",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.18097,
+  "elevation": 1860.0
+ },
+ {
+  "pointId": "G012-023",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.21336,
+  "elevation": 1126.0
+ },
+ {
+  "pointId": "G012-024",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.245749,
+  "elevation": 1200.0
+ },
+ {
+  "pointId": "G012-025",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.278139,
+  "elevation": 1361.0
+ },
+ {
+  "pointId": "G012-026",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.310528,
+  "elevation": 1415.0
+ },
+ {
+  "pointId": "G012-027",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.342918,
+  "elevation": 1402.0
+ },
+ {
+  "pointId": "G012-028",
+  "kind": "model point",
+  "latitude": 45.953589,
+  "longitude": 11.375307,
+  "elevation": 1507.0
+ },
+ {
+  "pointId": "G013-000",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.4684,
+  "elevation": 2203.0
+ },
+ {
+  "pointId": "G013-001",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.500789,
+  "elevation": 2328.0
+ },
+ {
+  "pointId": "G013-002",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.533179,
+  "elevation": 1131.0
+ },
+ {
+  "pointId": "G013-003",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.565568,
+  "elevation": 1336.0
+ },
+ {
+  "pointId": "G013-004",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.597958,
+  "elevation": 1960.0
+ },
+ {
+  "pointId": "G013-005",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.630347,
+  "elevation": 1598.0
+ },
+ {
+  "pointId": "G013-006",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.662737,
+  "elevation": 784.0
+ },
+ {
+  "pointId": "G013-007",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.695127,
+  "elevation": 1534.0
+ },
+ {
+  "pointId": "G013-008",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.727516,
+  "elevation": 1418.0
+ },
+ {
+  "pointId": "G013-009",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.759906,
+  "elevation": 1602.0
+ },
+ {
+  "pointId": "G013-010",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.792295,
+  "elevation": 1829.0
+ },
+ {
+  "pointId": "G013-011",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.824685,
+  "elevation": 796.0
+ },
+ {
+  "pointId": "G013-012",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.857074,
+  "elevation": 704.0
+ },
+ {
+  "pointId": "G013-013",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.889464,
+  "elevation": 1211.0
+ },
+ {
+  "pointId": "G013-014",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.921853,
+  "elevation": 227.0
+ },
+ {
+  "pointId": "G013-015",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.954243,
+  "elevation": 687.0
+ },
+ {
+  "pointId": "G013-016",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 10.986633,
+  "elevation": 665.0
+ },
+ {
+  "pointId": "G013-017",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.019022,
+  "elevation": 1439.0
+ },
+ {
+  "pointId": "G013-018",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.051412,
+  "elevation": 827.0
+ },
+ {
+  "pointId": "G013-019",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.083801,
+  "elevation": 379.0
+ },
+ {
+  "pointId": "G013-020",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.116191,
+  "elevation": 249.0
+ },
+ {
+  "pointId": "G013-021",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.14858,
+  "elevation": 1596.0
+ },
+ {
+  "pointId": "G013-022",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.18097,
+  "elevation": 1683.0
+ },
+ {
+  "pointId": "G013-023",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.21336,
+  "elevation": 991.0
+ },
+ {
+  "pointId": "G013-024",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.245749,
+  "elevation": 596.0
+ },
+ {
+  "pointId": "G013-025",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.278139,
+  "elevation": 739.0
+ },
+ {
+  "pointId": "G013-026",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.310528,
+  "elevation": 1243.0
+ },
+ {
+  "pointId": "G013-027",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.342918,
+  "elevation": 1795.0
+ },
+ {
+  "pointId": "G013-035",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.602034,
+  "elevation": 1357.0
+ },
+ {
+  "pointId": "G013-036",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.634424,
+  "elevation": 1439.0
+ },
+ {
+  "pointId": "G013-037",
+  "kind": "model point",
+  "latitude": 45.976047,
+  "longitude": 11.666813,
+  "elevation": 885.0
+ },
+ {
+  "pointId": "G014-000",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.4684,
+  "elevation": 2247.0
+ },
+ {
+  "pointId": "G014-001",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.500789,
+  "elevation": 1521.0
+ },
+ {
+  "pointId": "G014-002",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.533179,
+  "elevation": 1597.0
+ },
+ {
+  "pointId": "G014-003",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.565568,
+  "elevation": 1722.0
+ },
+ {
+  "pointId": "G014-004",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.597958,
+  "elevation": 2320.0
+ },
+ {
+  "pointId": "G014-005",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.630347,
+  "elevation": 1629.0
+ },
+ {
+  "pointId": "G014-006",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.662737,
+  "elevation": 1281.0
+ },
+ {
+  "pointId": "G014-007",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.695127,
+  "elevation": 804.0
+ },
+ {
+  "pointId": "G014-008",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.727516,
+  "elevation": 1611.0
+ },
+ {
+  "pointId": "G014-009",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.759906,
+  "elevation": 1727.0
+ },
+ {
+  "pointId": "G014-010",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.792295,
+  "elevation": 1029.0
+ },
+ {
+  "pointId": "G014-011",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.824685,
+  "elevation": 694.0
+ },
+ {
+  "pointId": "G014-012",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.857074,
+  "elevation": 701.0
+ },
+ {
+  "pointId": "G014-013",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.889464,
+  "elevation": 1189.0
+ },
+ {
+  "pointId": "G014-014",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.921853,
+  "elevation": 275.0
+ },
+ {
+  "pointId": "G014-015",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.954243,
+  "elevation": 243.0
+ },
+ {
+  "pointId": "G014-016",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 10.986633,
+  "elevation": 550.0
+ },
+ {
+  "pointId": "G014-017",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.019022,
+  "elevation": 1501.0
+ },
+ {
+  "pointId": "G014-018",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.051412,
+  "elevation": 1742.0
+ },
+ {
+  "pointId": "G014-019",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.083801,
+  "elevation": 951.0
+ },
+ {
+  "pointId": "G014-020",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.116191,
+  "elevation": 183.0
+ },
+ {
+  "pointId": "G014-021",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.14858,
+  "elevation": 746.0
+ },
+ {
+  "pointId": "G014-022",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.18097,
+  "elevation": 710.0
+ },
+ {
+  "pointId": "G014-023",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.21336,
+  "elevation": 647.0
+ },
+ {
+  "pointId": "G014-024",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.245749,
+  "elevation": 520.0
+ },
+ {
+  "pointId": "G014-025",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.278139,
+  "elevation": 460.0
+ },
+ {
+  "pointId": "G014-026",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.310528,
+  "elevation": 437.0
+ },
+ {
+  "pointId": "G014-027",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.342918,
+  "elevation": 613.0
+ },
+ {
+  "pointId": "G014-028",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.375307,
+  "elevation": 1105.0
+ },
+ {
+  "pointId": "G014-029",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.407697,
+  "elevation": 1006.0
+ },
+ {
+  "pointId": "G014-030",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.440086,
+  "elevation": 1196.0
+ },
+ {
+  "pointId": "G014-031",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.472476,
+  "elevation": 2159.0
+ },
+ {
+  "pointId": "G014-035",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.602034,
+  "elevation": 1196.0
+ },
+ {
+  "pointId": "G014-036",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.634424,
+  "elevation": 919.0
+ },
+ {
+  "pointId": "G014-037",
+  "kind": "model point",
+  "latitude": 45.998505,
+  "longitude": 11.666813,
+  "elevation": 238.0
+ },
+ {
+  "pointId": "G015-001",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.500789,
+  "elevation": 2089.0
+ },
+ {
+  "pointId": "G015-002",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.533179,
+  "elevation": 1827.0
+ },
+ {
+  "pointId": "G015-003",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.565568,
+  "elevation": 2676.0
+ },
+ {
+  "pointId": "G015-004",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.597958,
+  "elevation": 1708.0
+ },
+ {
+  "pointId": "G015-005",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.630347,
+  "elevation": 1477.0
+ },
+ {
+  "pointId": "G015-006",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.662737,
+  "elevation": 1164.0
+ },
+ {
+  "pointId": "G015-007",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.695127,
+  "elevation": 1354.0
+ },
+ {
+  "pointId": "G015-008",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.727516,
+  "elevation": 790.0
+ },
+ {
+  "pointId": "G015-009",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.759906,
+  "elevation": 1193.0
+ },
+ {
+  "pointId": "G015-010",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.792295,
+  "elevation": 1743.0
+ },
+ {
+  "pointId": "G015-011",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.824685,
+  "elevation": 714.0
+ },
+ {
+  "pointId": "G015-012",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.857074,
+  "elevation": 453.0
+ },
+ {
+  "pointId": "G015-013",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.889464,
+  "elevation": 715.0
+ },
+ {
+  "pointId": "G015-014",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.921853,
+  "elevation": 964.0
+ },
+ {
+  "pointId": "G015-015",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.954243,
+  "elevation": 250.0
+ },
+ {
+  "pointId": "G015-016",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 10.986633,
+  "elevation": 488.0
+ },
+ {
+  "pointId": "G015-017",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.019022,
+  "elevation": 1614.0
+ },
+ {
+  "pointId": "G015-018",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.051412,
+  "elevation": 1666.0
+ },
+ {
+  "pointId": "G015-019",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.083801,
+  "elevation": 1178.0
+ },
+ {
+  "pointId": "G015-020",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.116191,
+  "elevation": 185.0
+ },
+ {
+  "pointId": "G015-021",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.14858,
+  "elevation": 489.0
+ },
+ {
+  "pointId": "G015-022",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.18097,
+  "elevation": 1496.0
+ },
+ {
+  "pointId": "G015-023",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.21336,
+  "elevation": 979.0
+ },
+ {
+  "pointId": "G015-024",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.245749,
+  "elevation": 446.0
+ },
+ {
+  "pointId": "G015-025",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.278139,
+  "elevation": 587.0
+ },
+ {
+  "pointId": "G015-026",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.310528,
+  "elevation": 684.0
+ },
+ {
+  "pointId": "G015-027",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.342918,
+  "elevation": 577.0
+ },
+ {
+  "pointId": "G015-028",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.375307,
+  "elevation": 423.0
+ },
+ {
+  "pointId": "G015-029",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.407697,
+  "elevation": 818.0
+ },
+ {
+  "pointId": "G015-030",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.440086,
+  "elevation": 961.0
+ },
+ {
+  "pointId": "G015-031",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.472476,
+  "elevation": 888.0
+ },
+ {
+  "pointId": "G015-032",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.504866,
+  "elevation": 1388.0
+ },
+ {
+  "pointId": "G015-033",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.537255,
+  "elevation": 1233.0
+ },
+ {
+  "pointId": "G015-034",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.569645,
+  "elevation": 698.0
+ },
+ {
+  "pointId": "G015-035",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.602034,
+  "elevation": 294.0
+ },
+ {
+  "pointId": "G015-036",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.634424,
+  "elevation": 514.0
+ },
+ {
+  "pointId": "G015-037",
+  "kind": "model point",
+  "latitude": 46.020962,
+  "longitude": 11.666813,
+  "elevation": 1329.0
+ },
+ {
+  "pointId": "G016-001",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.500789,
+  "elevation": 2098.0
+ },
+ {
+  "pointId": "G016-002",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.533179,
+  "elevation": 2384.0
+ },
+ {
+  "pointId": "G016-003",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.565568,
+  "elevation": 2741.0
+ },
+ {
+  "pointId": "G016-004",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.597958,
+  "elevation": 2257.0
+ },
+ {
+  "pointId": "G016-005",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.630347,
+  "elevation": 1409.0
+ },
+ {
+  "pointId": "G016-006",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.662737,
+  "elevation": 2007.0
+ },
+ {
+  "pointId": "G016-007",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.695127,
+  "elevation": 1272.0
+ },
+ {
+  "pointId": "G016-008",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.727516,
+  "elevation": 555.0
+ },
+ {
+  "pointId": "G016-009",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.759906,
+  "elevation": 501.0
+ },
+ {
+  "pointId": "G016-010",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.792295,
+  "elevation": 1036.0
+ },
+ {
+  "pointId": "G016-011",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.824685,
+  "elevation": 1139.0
+ },
+ {
+  "pointId": "G016-012",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.857074,
+  "elevation": 541.0
+ },
+ {
+  "pointId": "G016-013",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.889464,
+  "elevation": 417.0
+ },
+ {
+  "pointId": "G016-014",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.921853,
+  "elevation": 1245.0
+ },
+ {
+  "pointId": "G016-015",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.954243,
+  "elevation": 249.0
+ },
+ {
+  "pointId": "G016-016",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 10.986633,
+  "elevation": 422.0
+ },
+ {
+  "pointId": "G016-017",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.019022,
+  "elevation": 1427.0
+ },
+ {
+  "pointId": "G016-018",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.051412,
+  "elevation": 1369.0
+ },
+ {
+  "pointId": "G016-019",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.083801,
+  "elevation": 1311.0
+ },
+ {
+  "pointId": "G016-020",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.116191,
+  "elevation": 182.0
+ },
+ {
+  "pointId": "G016-021",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.14858,
+  "elevation": 424.0
+ },
+ {
+  "pointId": "G016-022",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.18097,
+  "elevation": 1128.0
+ },
+ {
+  "pointId": "G016-023",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.21336,
+  "elevation": 716.0
+ },
+ {
+  "pointId": "G016-024",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.245749,
+  "elevation": 599.0
+ },
+ {
+  "pointId": "G016-025",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.278139,
+  "elevation": 999.0
+ },
+ {
+  "pointId": "G016-026",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.310528,
+  "elevation": 1602.0
+ },
+ {
+  "pointId": "G016-027",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.342918,
+  "elevation": 1569.0
+ },
+ {
+  "pointId": "G016-028",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.375307,
+  "elevation": 1041.0
+ },
+ {
+  "pointId": "G016-029",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.407697,
+  "elevation": 458.0
+ },
+ {
+  "pointId": "G016-030",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.440086,
+  "elevation": 437.0
+ },
+ {
+  "pointId": "G016-031",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.472476,
+  "elevation": 430.0
+ },
+ {
+  "pointId": "G016-032",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.504866,
+  "elevation": 428.0
+ },
+ {
+  "pointId": "G016-033",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.537255,
+  "elevation": 313.0
+ },
+ {
+  "pointId": "G016-034",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.569645,
+  "elevation": 753.0
+ },
+ {
+  "pointId": "G016-035",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.602034,
+  "elevation": 1123.0
+ },
+ {
+  "pointId": "G016-036",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.634424,
+  "elevation": 717.0
+ },
+ {
+  "pointId": "G016-037",
+  "kind": "model point",
+  "latitude": 46.04342,
+  "longitude": 11.666813,
+  "elevation": 1076.0
+ },
+ {
+  "pointId": "G017-001",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.500789,
+  "elevation": 2430.0
+ },
+ {
+  "pointId": "G017-002",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.533179,
+  "elevation": 1763.0
+ },
+ {
+  "pointId": "G017-003",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.565568,
+  "elevation": 2570.0
+ },
+ {
+  "pointId": "G017-004",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.597958,
+  "elevation": 2741.0
+ },
+ {
+  "pointId": "G017-005",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.630347,
+  "elevation": 2256.0
+ },
+ {
+  "pointId": "G017-006",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.662737,
+  "elevation": 1893.0
+ },
+ {
+  "pointId": "G017-007",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.695127,
+  "elevation": 1075.0
+ },
+ {
+  "pointId": "G017-008",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.727516,
+  "elevation": 886.0
+ },
+ {
+  "pointId": "G017-009",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.759906,
+  "elevation": 1057.0
+ },
+ {
+  "pointId": "G017-010",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.792295,
+  "elevation": 1228.0
+ },
+ {
+  "pointId": "G017-011",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.824685,
+  "elevation": 938.0
+ },
+ {
+  "pointId": "G017-012",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.857074,
+  "elevation": 1585.0
+ },
+ {
+  "pointId": "G017-013",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.889464,
+  "elevation": 639.0
+ },
+ {
+  "pointId": "G017-014",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.921853,
+  "elevation": 623.0
+ },
+ {
+  "pointId": "G017-015",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.954243,
+  "elevation": 868.0
+ },
+ {
+  "pointId": "G017-016",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 10.986633,
+  "elevation": 247.0
+ },
+ {
+  "pointId": "G017-017",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.019022,
+  "elevation": 911.0
+ },
+ {
+  "pointId": "G017-018",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.051412,
+  "elevation": 700.0
+ },
+ {
+  "pointId": "G017-019",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.083801,
+  "elevation": 966.0
+ },
+ {
+  "pointId": "G017-020",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.116191,
+  "elevation": 193.0
+ },
+ {
+  "pointId": "G017-021",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.14858,
+  "elevation": 364.0
+ },
+ {
+  "pointId": "G017-022",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.18097,
+  "elevation": 704.0
+ },
+ {
+  "pointId": "G017-023",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.21336,
+  "elevation": 439.0
+ },
+ {
+  "pointId": "G017-024",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.245749,
+  "elevation": 491.0
+ },
+ {
+  "pointId": "G017-025",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.278139,
+  "elevation": 1099.0
+ },
+ {
+  "pointId": "G017-026",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.310528,
+  "elevation": 1195.0
+ },
+ {
+  "pointId": "G017-027",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.342918,
+  "elevation": 2025.0
+ },
+ {
+  "pointId": "G017-028",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.375307,
+  "elevation": 1407.0
+ },
+ {
+  "pointId": "G017-029",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.407697,
+  "elevation": 1035.0
+ },
+ {
+  "pointId": "G017-030",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.440086,
+  "elevation": 650.0
+ },
+ {
+  "pointId": "G017-031",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.472476,
+  "elevation": 577.0
+ },
+ {
+  "pointId": "G017-032",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.504866,
+  "elevation": 410.0
+ },
+ {
+  "pointId": "G017-033",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.537255,
+  "elevation": 522.0
+ },
+ {
+  "pointId": "G017-034",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.569645,
+  "elevation": 1276.0
+ },
+ {
+  "pointId": "G017-035",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.602034,
+  "elevation": 821.0
+ },
+ {
+  "pointId": "G017-036",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.634424,
+  "elevation": 836.0
+ },
+ {
+  "pointId": "G017-037",
+  "kind": "model point",
+  "latitude": 46.065878,
+  "longitude": 11.666813,
+  "elevation": 1077.0
+ },
+ {
+  "pointId": "G018-002",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.533179,
+  "elevation": 2562.0
+ },
+ {
+  "pointId": "G018-003",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.565568,
+  "elevation": 1891.0
+ },
+ {
+  "pointId": "G018-004",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.597958,
+  "elevation": 2584.0
+ },
+ {
+  "pointId": "G018-005",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.630347,
+  "elevation": 2160.0
+ },
+ {
+  "pointId": "G018-006",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.662737,
+  "elevation": 1788.0
+ },
+ {
+  "pointId": "G018-007",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.695127,
+  "elevation": 1425.0
+ },
+ {
+  "pointId": "G018-008",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.727516,
+  "elevation": 648.0
+ },
+ {
+  "pointId": "G018-009",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.759906,
+  "elevation": 1498.0
+ },
+ {
+  "pointId": "G018-010",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.792295,
+  "elevation": 1490.0
+ },
+ {
+  "pointId": "G018-011",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.824685,
+  "elevation": 1675.0
+ },
+ {
+  "pointId": "G018-012",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.857074,
+  "elevation": 1886.0
+ },
+ {
+  "pointId": "G018-013",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.889464,
+  "elevation": 1106.0
+ },
+ {
+  "pointId": "G018-014",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.921853,
+  "elevation": 827.0
+ },
+ {
+  "pointId": "G018-015",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.954243,
+  "elevation": 1360.0
+ },
+ {
+  "pointId": "G018-016",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 10.986633,
+  "elevation": 896.0
+ },
+ {
+  "pointId": "G018-017",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.019022,
+  "elevation": 574.0
+ },
+ {
+  "pointId": "G018-018",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.051412,
+  "elevation": 423.0
+ },
+ {
+  "pointId": "G018-019",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.083801,
+  "elevation": 702.0
+ },
+ {
+  "pointId": "G018-020",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.116191,
+  "elevation": 197.0
+ },
+ {
+  "pointId": "G018-021",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.14858,
+  "elevation": 714.0
+ },
+ {
+  "pointId": "G018-022",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.18097,
+  "elevation": 460.0
+ },
+ {
+  "pointId": "G018-023",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.21336,
+  "elevation": 578.0
+ },
+ {
+  "pointId": "G018-024",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.245749,
+  "elevation": 911.0
+ },
+ {
+  "pointId": "G018-025",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.278139,
+  "elevation": 831.0
+ },
+ {
+  "pointId": "G018-026",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.310528,
+  "elevation": 1235.0
+ },
+ {
+  "pointId": "G018-027",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.342918,
+  "elevation": 1712.0
+ },
+ {
+  "pointId": "G018-028",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.375307,
+  "elevation": 2201.0
+ },
+ {
+  "pointId": "G018-029",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.407697,
+  "elevation": 1692.0
+ },
+ {
+  "pointId": "G018-030",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.440086,
+  "elevation": 1009.0
+ },
+ {
+  "pointId": "G018-031",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.472476,
+  "elevation": 1398.0
+ },
+ {
+  "pointId": "G018-032",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.504866,
+  "elevation": 560.0
+ },
+ {
+  "pointId": "G018-033",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.537255,
+  "elevation": 1199.0
+ },
+ {
+  "pointId": "G018-034",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.569645,
+  "elevation": 1140.0
+ },
+ {
+  "pointId": "G018-035",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.602034,
+  "elevation": 1287.0
+ },
+ {
+  "pointId": "G018-036",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.634424,
+  "elevation": 1222.0
+ },
+ {
+  "pointId": "G018-037",
+  "kind": "model point",
+  "latitude": 46.088336,
+  "longitude": 11.666813,
+  "elevation": 1632.0
+ },
+ {
+  "pointId": "G019-003",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.565568,
+  "elevation": 2089.0
+ },
+ {
+  "pointId": "G019-004",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.597958,
+  "elevation": 3246.0
+ },
+ {
+  "pointId": "G019-005",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.630347,
+  "elevation": 2220.0
+ },
+ {
+  "pointId": "G019-006",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.662737,
+  "elevation": 1834.0
+ },
+ {
+  "pointId": "G019-007",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.695127,
+  "elevation": 1815.0
+ },
+ {
+  "pointId": "G019-008",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.727516,
+  "elevation": 1254.0
+ },
+ {
+  "pointId": "G019-009",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.759906,
+  "elevation": 948.0
+ },
+ {
+  "pointId": "G019-010",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.792295,
+  "elevation": 1796.0
+ },
+ {
+  "pointId": "G019-011",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.824685,
+  "elevation": 1531.0
+ },
+ {
+  "pointId": "G019-012",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.857074,
+  "elevation": 2425.0
+ },
+ {
+  "pointId": "G019-013",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.889464,
+  "elevation": 1419.0
+ },
+ {
+  "pointId": "G019-014",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.921853,
+  "elevation": 1772.0
+ },
+ {
+  "pointId": "G019-015",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.954243,
+  "elevation": 932.0
+ },
+ {
+  "pointId": "G019-016",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 10.986633,
+  "elevation": 1642.0
+ },
+ {
+  "pointId": "G019-017",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.019022,
+  "elevation": 1205.0
+ },
+ {
+  "pointId": "G019-018",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.051412,
+  "elevation": 762.0
+ },
+ {
+  "pointId": "G019-019",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.083801,
+  "elevation": 245.0
+ },
+ {
+  "pointId": "G019-020",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.116191,
+  "elevation": 356.0
+ },
+ {
+  "pointId": "G019-021",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.14858,
+  "elevation": 778.0
+ },
+ {
+  "pointId": "G019-022",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.18097,
+  "elevation": 731.0
+ },
+ {
+  "pointId": "G019-023",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.21336,
+  "elevation": 674.0
+ },
+ {
+  "pointId": "G019-024",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.245749,
+  "elevation": 952.0
+ },
+ {
+  "pointId": "G019-025",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.278139,
+  "elevation": 1413.0
+ },
+ {
+  "pointId": "G019-026",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.310528,
+  "elevation": 914.0
+ },
+ {
+  "pointId": "G019-027",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.342918,
+  "elevation": 1555.0
+ },
+ {
+  "pointId": "G019-028",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.375307,
+  "elevation": 2017.0
+ },
+ {
+  "pointId": "G019-029",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.407697,
+  "elevation": 1944.0
+ },
+ {
+  "pointId": "G019-030",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.440086,
+  "elevation": 1973.0
+ },
+ {
+  "pointId": "G019-031",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.472476,
+  "elevation": 1638.0
+ },
+ {
+  "pointId": "G019-032",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.504866,
+  "elevation": 994.0
+ },
+ {
+  "pointId": "G019-033",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.537255,
+  "elevation": 2019.0
+ },
+ {
+  "pointId": "G019-034",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.569645,
+  "elevation": 2317.0
+ },
+ {
+  "pointId": "G019-035",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.602034,
+  "elevation": 1636.0
+ },
+ {
+  "pointId": "G019-036",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.634424,
+  "elevation": 1393.0
+ },
+ {
+  "pointId": "G019-037",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.666813,
+  "elevation": 1668.0
+ },
+ {
+  "pointId": "G019-038",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.699203,
+  "elevation": 1617.0
+ },
+ {
+  "pointId": "G019-039",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.731593,
+  "elevation": 1228.0
+ },
+ {
+  "pointId": "G019-040",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.763982,
+  "elevation": 1258.0
+ },
+ {
+  "pointId": "G019-041",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.796372,
+  "elevation": 1466.0
+ },
+ {
+  "pointId": "G019-042",
+  "kind": "model point",
+  "latitude": 46.110794,
+  "longitude": 11.828761,
+  "elevation": 1883.0
+ },
+ {
+  "pointId": "G020-003",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.565568,
+  "elevation": 2331.0
+ },
+ {
+  "pointId": "G020-004",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.597958,
+  "elevation": 2991.0
+ },
+ {
+  "pointId": "G020-005",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.630347,
+  "elevation": 2364.0
+ },
+ {
+  "pointId": "G020-006",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.662737,
+  "elevation": 2191.0
+ },
+ {
+  "pointId": "G020-007",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.695127,
+  "elevation": 1976.0
+ },
+ {
+  "pointId": "G020-008",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.727516,
+  "elevation": 1943.0
+ },
+ {
+  "pointId": "G020-009",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.759906,
+  "elevation": 725.0
+ },
+ {
+  "pointId": "G020-010",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.792295,
+  "elevation": 1489.0
+ },
+ {
+  "pointId": "G020-011",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.824685,
+  "elevation": 1971.0
+ },
+ {
+  "pointId": "G020-012",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.857074,
+  "elevation": 2476.0
+ },
+ {
+  "pointId": "G020-013",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.889464,
+  "elevation": 2032.0
+ },
+ {
+  "pointId": "G020-014",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.921853,
+  "elevation": 1677.0
+ },
+ {
+  "pointId": "G020-015",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.954243,
+  "elevation": 827.0
+ },
+ {
+  "pointId": "G020-016",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 10.986633,
+  "elevation": 1477.0
+ },
+ {
+  "pointId": "G020-017",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.019022,
+  "elevation": 1932.0
+ },
+ {
+  "pointId": "G020-018",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.051412,
+  "elevation": 1077.0
+ },
+ {
+  "pointId": "G020-019",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.083801,
+  "elevation": 204.0
+ },
+ {
+  "pointId": "G020-020",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.116191,
+  "elevation": 284.0
+ },
+ {
+  "pointId": "G020-021",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.14858,
+  "elevation": 691.0
+ },
+ {
+  "pointId": "G020-022",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.18097,
+  "elevation": 860.0
+ },
+ {
+  "pointId": "G020-023",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.21336,
+  "elevation": 809.0
+ },
+ {
+  "pointId": "G020-024",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.245749,
+  "elevation": 967.0
+ },
+ {
+  "pointId": "G020-025",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.278139,
+  "elevation": 1501.0
+ },
+ {
+  "pointId": "G020-026",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.310528,
+  "elevation": 1642.0
+ },
+ {
+  "pointId": "G020-027",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.342918,
+  "elevation": 1429.0
+ },
+ {
+  "pointId": "G020-028",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.375307,
+  "elevation": 1778.0
+ },
+ {
+  "pointId": "G020-029",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.407697,
+  "elevation": 2122.0
+ },
+ {
+  "pointId": "G020-030",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.440086,
+  "elevation": 1998.0
+ },
+ {
+  "pointId": "G020-031",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.472476,
+  "elevation": 1298.0
+ },
+ {
+  "pointId": "G020-032",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.504866,
+  "elevation": 1254.0
+ },
+ {
+  "pointId": "G020-033",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.537255,
+  "elevation": 1988.0
+ },
+ {
+  "pointId": "G020-034",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.569645,
+  "elevation": 2292.0
+ },
+ {
+  "pointId": "G020-035",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.602034,
+  "elevation": 1416.0
+ },
+ {
+  "pointId": "G020-036",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.634424,
+  "elevation": 1798.0
+ },
+ {
+  "pointId": "G020-037",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.666813,
+  "elevation": 1953.0
+ },
+ {
+  "pointId": "G020-038",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.699203,
+  "elevation": 1298.0
+ },
+ {
+  "pointId": "G020-039",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.731593,
+  "elevation": 597.0
+ },
+ {
+  "pointId": "G020-040",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.763982,
+  "elevation": 898.0
+ },
+ {
+  "pointId": "G020-041",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.796372,
+  "elevation": 1432.0
+ },
+ {
+  "pointId": "G020-042",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.828761,
+  "elevation": 933.0
+ },
+ {
+  "pointId": "G020-043",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.861151,
+  "elevation": 1241.0
+ },
+ {
+  "pointId": "G020-044",
+  "kind": "model point",
+  "latitude": 46.133251,
+  "longitude": 11.89354,
+  "elevation": 1424.0
+ },
+ {
+  "pointId": "G021-003",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.565568,
+  "elevation": 3031.0
+ },
+ {
+  "pointId": "G021-004",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.597958,
+  "elevation": 2699.0
+ },
+ {
+  "pointId": "G021-005",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.630347,
+  "elevation": 2204.0
+ },
+ {
+  "pointId": "G021-006",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.662737,
+  "elevation": 1755.0
+ },
+ {
+  "pointId": "G021-007",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.695127,
+  "elevation": 1553.0
+ },
+ {
+  "pointId": "G021-008",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.727516,
+  "elevation": 1831.0
+ },
+ {
+  "pointId": "G021-009",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.759906,
+  "elevation": 758.0
+ },
+ {
+  "pointId": "G021-010",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.792295,
+  "elevation": 1315.0
+ },
+ {
+  "pointId": "G021-011",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.824685,
+  "elevation": 1916.0
+ },
+ {
+  "pointId": "G021-012",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.857074,
+  "elevation": 2682.0
+ },
+ {
+  "pointId": "G021-013",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.889464,
+  "elevation": 2513.0
+ },
+ {
+  "pointId": "G021-014",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.921853,
+  "elevation": 2113.0
+ },
+ {
+  "pointId": "G021-015",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.954243,
+  "elevation": 1470.0
+ },
+ {
+  "pointId": "G021-016",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 10.986633,
+  "elevation": 1113.0
+ },
+ {
+  "pointId": "G021-017",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.019022,
+  "elevation": 1405.0
+ },
+ {
+  "pointId": "G021-018",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.051412,
+  "elevation": 1576.0
+ },
+ {
+  "pointId": "G021-019",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.083801,
+  "elevation": 201.0
+ },
+ {
+  "pointId": "G021-020",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.116191,
+  "elevation": 364.0
+ },
+ {
+  "pointId": "G021-021",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.14858,
+  "elevation": 382.0
+ },
+ {
+  "pointId": "G021-022",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.18097,
+  "elevation": 383.0
+ },
+ {
+  "pointId": "G021-023",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.21336,
+  "elevation": 377.0
+ },
+ {
+  "pointId": "G021-024",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.245749,
+  "elevation": 1129.0
+ },
+ {
+  "pointId": "G021-025",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.278139,
+  "elevation": 1053.0
+ },
+ {
+  "pointId": "G021-026",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.310528,
+  "elevation": 1220.0
+ },
+ {
+  "pointId": "G021-027",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.342918,
+  "elevation": 1927.0
+ },
+ {
+  "pointId": "G021-028",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.375307,
+  "elevation": 2226.0
+ },
+ {
+  "pointId": "G021-029",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.407697,
+  "elevation": 1781.0
+ },
+ {
+  "pointId": "G021-030",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.440086,
+  "elevation": 1542.0
+ },
+ {
+  "pointId": "G021-031",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.472476,
+  "elevation": 2069.0
+ },
+ {
+  "pointId": "G021-032",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.504866,
+  "elevation": 1846.0
+ },
+ {
+  "pointId": "G021-033",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.537255,
+  "elevation": 1841.0
+ },
+ {
+  "pointId": "G021-034",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.569645,
+  "elevation": 2275.0
+ },
+ {
+  "pointId": "G021-035",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.602034,
+  "elevation": 2156.0
+ },
+ {
+  "pointId": "G021-036",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.634424,
+  "elevation": 2131.0
+ },
+ {
+  "pointId": "G021-037",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.666813,
+  "elevation": 1512.0
+ },
+ {
+  "pointId": "G021-038",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.699203,
+  "elevation": 1243.0
+ },
+ {
+  "pointId": "G021-039",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.731593,
+  "elevation": 731.0
+ },
+ {
+  "pointId": "G021-040",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.763982,
+  "elevation": 1380.0
+ },
+ {
+  "pointId": "G021-041",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.796372,
+  "elevation": 820.0
+ },
+ {
+  "pointId": "G021-042",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.828761,
+  "elevation": 1047.0
+ },
+ {
+  "pointId": "G021-043",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.861151,
+  "elevation": 1342.0
+ },
+ {
+  "pointId": "G021-044",
+  "kind": "model point",
+  "latitude": 46.155709,
+  "longitude": 11.89354,
+  "elevation": 1394.0
+ },
+ {
+  "pointId": "G022-003",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.565568,
+  "elevation": 2744.0
+ },
+ {
+  "pointId": "G022-004",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.597958,
+  "elevation": 2456.0
+ },
+ {
+  "pointId": "G022-005",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.630347,
+  "elevation": 1552.0
+ },
+ {
+  "pointId": "G022-006",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.662737,
+  "elevation": 2182.0
+ },
+ {
+  "pointId": "G022-007",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.695127,
+  "elevation": 2166.0
+ },
+ {
+  "pointId": "G022-008",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.727516,
+  "elevation": 1611.0
+ },
+ {
+  "pointId": "G022-009",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.759906,
+  "elevation": 1239.0
+ },
+ {
+  "pointId": "G022-010",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.792295,
+  "elevation": 1409.0
+ },
+ {
+  "pointId": "G022-011",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.824685,
+  "elevation": 1618.0
+ },
+ {
+  "pointId": "G022-012",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.857074,
+  "elevation": 1780.0
+ },
+ {
+  "pointId": "G022-013",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.889464,
+  "elevation": 2535.0
+ },
+ {
+  "pointId": "G022-014",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.921853,
+  "elevation": 2042.0
+ },
+ {
+  "pointId": "G022-015",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.954243,
+  "elevation": 2205.0
+ },
+ {
+  "pointId": "G022-016",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 10.986633,
+  "elevation": 1570.0
+ },
+ {
+  "pointId": "G022-017",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.019022,
+  "elevation": 1024.0
+ },
+ {
+  "pointId": "G022-018",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.051412,
+  "elevation": 997.0
+ },
+ {
+  "pointId": "G022-019",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.083801,
+  "elevation": 838.0
+ },
+ {
+  "pointId": "G022-020",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.116191,
+  "elevation": 203.0
+ },
+ {
+  "pointId": "G022-021",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.14858,
+  "elevation": 818.0
+ },
+ {
+  "pointId": "G022-022",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.18097,
+  "elevation": 917.0
+ },
+ {
+  "pointId": "G022-023",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.21336,
+  "elevation": 835.0
+ },
+ {
+  "pointId": "G022-024",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.245749,
+  "elevation": 453.0
+ },
+ {
+  "pointId": "G022-025",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.278139,
+  "elevation": 852.0
+ },
+ {
+  "pointId": "G022-026",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.310528,
+  "elevation": 1534.0
+ },
+ {
+  "pointId": "G022-027",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.342918,
+  "elevation": 1382.0
+ },
+ {
+  "pointId": "G022-028",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.375307,
+  "elevation": 1988.0
+ },
+ {
+  "pointId": "G022-029",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.407697,
+  "elevation": 1903.0
+ },
+ {
+  "pointId": "G022-030",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.440086,
+  "elevation": 1899.0
+ },
+ {
+  "pointId": "G022-031",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.472476,
+  "elevation": 2306.0
+ },
+ {
+  "pointId": "G022-032",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.504866,
+  "elevation": 2196.0
+ },
+ {
+  "pointId": "G022-033",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.537255,
+  "elevation": 2136.0
+ },
+ {
+  "pointId": "G022-034",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.569645,
+  "elevation": 1935.0
+ },
+ {
+  "pointId": "G022-035",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.602034,
+  "elevation": 2570.0
+ },
+ {
+  "pointId": "G022-036",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.634424,
+  "elevation": 1662.0
+ },
+ {
+  "pointId": "G022-037",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.666813,
+  "elevation": 1685.0
+ },
+ {
+  "pointId": "G022-038",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.699203,
+  "elevation": 843.0
+ },
+ {
+  "pointId": "G022-039",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.731593,
+  "elevation": 1744.0
+ },
+ {
+  "pointId": "G022-040",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.763982,
+  "elevation": 1659.0
+ },
+ {
+  "pointId": "G022-041",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.796372,
+  "elevation": 1738.0
+ },
+ {
+  "pointId": "G022-042",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.828761,
+  "elevation": 738.0
+ },
+ {
+  "pointId": "G022-043",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.861151,
+  "elevation": 1321.0
+ },
+ {
+  "pointId": "G022-044",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.89354,
+  "elevation": 1730.0
+ },
+ {
+  "pointId": "G022-045",
+  "kind": "model point",
+  "latitude": 46.178167,
+  "longitude": 11.92593,
+  "elevation": 2033.0
+ },
+ {
+  "pointId": "G023-003",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.565568,
+  "elevation": 2398.0
+ },
+ {
+  "pointId": "G023-004",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.597958,
+  "elevation": 1814.0
+ },
+ {
+  "pointId": "G023-005",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.630347,
+  "elevation": 2055.0
+ },
+ {
+  "pointId": "G023-006",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.662737,
+  "elevation": 2875.0
+ },
+ {
+  "pointId": "G023-007",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.695127,
+  "elevation": 2553.0
+ },
+ {
+  "pointId": "G023-008",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.727516,
+  "elevation": 2143.0
+ },
+ {
+  "pointId": "G023-009",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.759906,
+  "elevation": 1349.0
+ },
+ {
+  "pointId": "G023-010",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.792295,
+  "elevation": 1417.0
+ },
+ {
+  "pointId": "G023-011",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.824685,
+  "elevation": 1181.0
+ },
+ {
+  "pointId": "G023-012",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.857074,
+  "elevation": 1784.0
+ },
+ {
+  "pointId": "G023-013",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.889464,
+  "elevation": 2295.0
+ },
+ {
+  "pointId": "G023-014",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.921853,
+  "elevation": 2416.0
+ },
+ {
+  "pointId": "G023-015",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.954243,
+  "elevation": 2625.0
+ },
+ {
+  "pointId": "G023-016",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 10.986633,
+  "elevation": 1610.0
+ },
+ {
+  "pointId": "G023-017",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.019022,
+  "elevation": 783.0
+ },
+ {
+  "pointId": "G023-018",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.051412,
+  "elevation": 1095.0
+ },
+ {
+  "pointId": "G023-019",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.083801,
+  "elevation": 763.0
+ },
+ {
+  "pointId": "G023-020",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.116191,
+  "elevation": 211.0
+ },
+ {
+  "pointId": "G023-021",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.14858,
+  "elevation": 331.0
+ },
+ {
+  "pointId": "G023-022",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.18097,
+  "elevation": 929.0
+ },
+ {
+  "pointId": "G023-023",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.21336,
+  "elevation": 1250.0
+ },
+ {
+  "pointId": "G023-024",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.245749,
+  "elevation": 848.0
+ },
+ {
+  "pointId": "G023-025",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.278139,
+  "elevation": 836.0
+ },
+ {
+  "pointId": "G023-026",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.310528,
+  "elevation": 1112.0
+ },
+ {
+  "pointId": "G023-027",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.342918,
+  "elevation": 1507.0
+ },
+ {
+  "pointId": "G023-028",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.375307,
+  "elevation": 1917.0
+ },
+ {
+  "pointId": "G023-029",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.407697,
+  "elevation": 1871.0
+ },
+ {
+  "pointId": "G023-030",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.440086,
+  "elevation": 1445.0
+ },
+ {
+  "pointId": "G023-031",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.472476,
+  "elevation": 2072.0
+ },
+ {
+  "pointId": "G023-032",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.504866,
+  "elevation": 2296.0
+ },
+ {
+  "pointId": "G023-033",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.537255,
+  "elevation": 2289.0
+ },
+ {
+  "pointId": "G023-034",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.569645,
+  "elevation": 1853.0
+ },
+ {
+  "pointId": "G023-035",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.602034,
+  "elevation": 1552.0
+ },
+ {
+  "pointId": "G023-036",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.634424,
+  "elevation": 1474.0
+ },
+ {
+  "pointId": "G023-037",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.666813,
+  "elevation": 879.0
+ },
+ {
+  "pointId": "G023-038",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.699203,
+  "elevation": 1448.0
+ },
+ {
+  "pointId": "G023-039",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.731593,
+  "elevation": 2091.0
+ },
+ {
+  "pointId": "G023-040",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.763982,
+  "elevation": 2228.0
+ },
+ {
+  "pointId": "G023-041",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.796372,
+  "elevation": 1678.0
+ },
+ {
+  "pointId": "G023-042",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.828761,
+  "elevation": 1071.0
+ },
+ {
+  "pointId": "G023-043",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.861151,
+  "elevation": 1204.0
+ },
+ {
+  "pointId": "G023-044",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.89354,
+  "elevation": 1921.0
+ },
+ {
+  "pointId": "G023-045",
+  "kind": "model point",
+  "latitude": 46.200625,
+  "longitude": 11.92593,
+  "elevation": 1096.0
+ },
+ {
+  "pointId": "G024-004",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.597958,
+  "elevation": 2742.0
+ },
+ {
+  "pointId": "G024-005",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.630347,
+  "elevation": 3226.0
+ },
+ {
+  "pointId": "G024-006",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.662737,
+  "elevation": 3116.0
+ },
+ {
+  "pointId": "G024-007",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.695127,
+  "elevation": 2880.0
+ },
+ {
+  "pointId": "G024-008",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.727516,
+  "elevation": 2133.0
+ },
+ {
+  "pointId": "G024-009",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.759906,
+  "elevation": 2005.0
+ },
+ {
+  "pointId": "G024-010",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.792295,
+  "elevation": 1980.0
+ },
+ {
+  "pointId": "G024-011",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.824685,
+  "elevation": 1495.0
+ },
+ {
+  "pointId": "G024-012",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.857074,
+  "elevation": 2030.0
+ },
+ {
+  "pointId": "G024-013",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.889464,
+  "elevation": 2284.0
+ },
+ {
+  "pointId": "G024-014",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.921853,
+  "elevation": 2022.0
+ },
+ {
+  "pointId": "G024-015",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.954243,
+  "elevation": 2410.0
+ },
+ {
+  "pointId": "G024-016",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 10.986633,
+  "elevation": 1991.0
+ },
+ {
+  "pointId": "G024-017",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.019022,
+  "elevation": 816.0
+ },
+ {
+  "pointId": "G024-018",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.051412,
+  "elevation": 557.0
+ },
+ {
+  "pointId": "G024-019",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.083801,
+  "elevation": 234.0
+ },
+ {
+  "pointId": "G024-020",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.116191,
+  "elevation": 727.0
+ },
+ {
+  "pointId": "G024-021",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.14858,
+  "elevation": 206.0
+ },
+ {
+  "pointId": "G024-022",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.18097,
+  "elevation": 1028.0
+ },
+ {
+  "pointId": "G024-024",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.245749,
+  "elevation": 1392.0
+ },
+ {
+  "pointId": "G024-025",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.278139,
+  "elevation": 1206.0
+ },
+ {
+  "pointId": "G024-026",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.310528,
+  "elevation": 729.0
+ },
+ {
+  "pointId": "G024-027",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.342918,
+  "elevation": 1462.0
+ },
+ {
+  "pointId": "G024-028",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.375307,
+  "elevation": 1666.0
+ },
+ {
+  "pointId": "G024-029",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.407697,
+  "elevation": 1492.0
+ },
+ {
+  "pointId": "G024-030",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.440086,
+  "elevation": 1986.0
+ },
+ {
+  "pointId": "G024-031",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.472476,
+  "elevation": 2113.0
+ },
+ {
+  "pointId": "G024-032",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.504866,
+  "elevation": 2344.0
+ },
+ {
+  "pointId": "G024-033",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.537255,
+  "elevation": 2301.0
+ },
+ {
+  "pointId": "G024-034",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.569645,
+  "elevation": 1999.0
+ },
+ {
+  "pointId": "G024-035",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.602034,
+  "elevation": 1686.0
+ },
+ {
+  "pointId": "G024-036",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.634424,
+  "elevation": 1589.0
+ },
+ {
+  "pointId": "G024-037",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.666813,
+  "elevation": 1934.0
+ },
+ {
+  "pointId": "G024-038",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.699203,
+  "elevation": 1511.0
+ },
+ {
+  "pointId": "G024-039",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.731593,
+  "elevation": 1548.0
+ },
+ {
+  "pointId": "G024-040",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.763982,
+  "elevation": 1984.0
+ },
+ {
+  "pointId": "G024-041",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.796372,
+  "elevation": 1525.0
+ },
+ {
+  "pointId": "G024-042",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.828761,
+  "elevation": 1469.0
+ },
+ {
+  "pointId": "G024-043",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.861151,
+  "elevation": 1606.0
+ },
+ {
+  "pointId": "G024-044",
+  "kind": "model point",
+  "latitude": 46.223082,
+  "longitude": 11.89354,
+  "elevation": 1433.0
+ },
+ {
+  "pointId": "G025-004",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.597958,
+  "elevation": 2245.0
+ },
+ {
+  "pointId": "G025-005",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.630347,
+  "elevation": 2509.0
+ },
+ {
+  "pointId": "G025-006",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.662737,
+  "elevation": 2029.0
+ },
+ {
+  "pointId": "G025-007",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.695127,
+  "elevation": 2611.0
+ },
+ {
+  "pointId": "G025-008",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.727516,
+  "elevation": 2633.0
+ },
+ {
+  "pointId": "G025-009",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.759906,
+  "elevation": 2432.0
+ },
+ {
+  "pointId": "G025-010",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.792295,
+  "elevation": 2125.0
+ },
+ {
+  "pointId": "G025-011",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.824685,
+  "elevation": 1948.0
+ },
+ {
+  "pointId": "G025-012",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.857074,
+  "elevation": 1661.0
+ },
+ {
+  "pointId": "G025-013",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.889464,
+  "elevation": 2660.0
+ },
+ {
+  "pointId": "G025-014",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.921853,
+  "elevation": 1544.0
+ },
+ {
+  "pointId": "G025-015",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.954243,
+  "elevation": 1704.0
+ },
+ {
+  "pointId": "G025-016",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 10.986633,
+  "elevation": 1405.0
+ },
+ {
+  "pointId": "G025-017",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.019022,
+  "elevation": 550.0
+ },
+ {
+  "pointId": "G025-018",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.051412,
+  "elevation": 353.0
+ },
+ {
+  "pointId": "G025-019",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.083801,
+  "elevation": 851.0
+ },
+ {
+  "pointId": "G025-020",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.116191,
+  "elevation": 1744.0
+ },
+ {
+  "pointId": "G025-021",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.14858,
+  "elevation": 1148.0
+ },
+ {
+  "pointId": "G025-022",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.18097,
+  "elevation": 207.0
+ },
+ {
+  "pointId": "G025-025",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.278139,
+  "elevation": 1534.0
+ },
+ {
+  "pointId": "G025-026",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.310528,
+  "elevation": 1102.0
+ },
+ {
+  "pointId": "G025-027",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.342918,
+  "elevation": 830.0
+ },
+ {
+  "pointId": "G025-028",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.375307,
+  "elevation": 1516.0
+ },
+ {
+  "pointId": "G025-029",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.407697,
+  "elevation": 1143.0
+ },
+ {
+  "pointId": "G025-030",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.440086,
+  "elevation": 1741.0
+ },
+ {
+  "pointId": "G025-031",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.472476,
+  "elevation": 1709.0
+ },
+ {
+  "pointId": "G025-032",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.504866,
+  "elevation": 2158.0
+ },
+ {
+  "pointId": "G025-033",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.537255,
+  "elevation": 2050.0
+ },
+ {
+  "pointId": "G025-034",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.569645,
+  "elevation": 2093.0
+ },
+ {
+  "pointId": "G025-035",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.602034,
+  "elevation": 2267.0
+ },
+ {
+  "pointId": "G025-036",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.634424,
+  "elevation": 1812.0
+ },
+ {
+  "pointId": "G025-037",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.666813,
+  "elevation": 1909.0
+ },
+ {
+  "pointId": "G025-038",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.699203,
+  "elevation": 1767.0
+ },
+ {
+  "pointId": "G025-039",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.731593,
+  "elevation": 2012.0
+ },
+ {
+  "pointId": "G025-040",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.763982,
+  "elevation": 2040.0
+ },
+ {
+  "pointId": "G025-041",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.796372,
+  "elevation": 1649.0
+ },
+ {
+  "pointId": "G025-042",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.828761,
+  "elevation": 1837.0
+ },
+ {
+  "pointId": "G025-043",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.861151,
+  "elevation": 2355.0
+ },
+ {
+  "pointId": "G025-044",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.89354,
+  "elevation": 2488.0
+ },
+ {
+  "pointId": "G025-045",
+  "kind": "model point",
+  "latitude": 46.24554,
+  "longitude": 11.92593,
+  "elevation": 2485.0
+ },
+ {
+  "pointId": "G026-004",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.597958,
+  "elevation": 1959.0
+ },
+ {
+  "pointId": "G026-005",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.630347,
+  "elevation": 1422.0
+ },
+ {
+  "pointId": "G026-006",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.662737,
+  "elevation": 1444.0
+ },
+ {
+  "pointId": "G026-007",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.695127,
+  "elevation": 2126.0
+ },
+ {
+  "pointId": "G026-008",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.727516,
+  "elevation": 2121.0
+ },
+ {
+  "pointId": "G026-009",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.759906,
+  "elevation": 1994.0
+ },
+ {
+  "pointId": "G026-010",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.792295,
+  "elevation": 2495.0
+ },
+ {
+  "pointId": "G026-011",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.824685,
+  "elevation": 1912.0
+ },
+ {
+  "pointId": "G026-012",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.857074,
+  "elevation": 1581.0
+ },
+ {
+  "pointId": "G026-013",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.889464,
+  "elevation": 2407.0
+ },
+ {
+  "pointId": "G026-014",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.921853,
+  "elevation": 1877.0
+ },
+ {
+  "pointId": "G026-015",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.954243,
+  "elevation": 1190.0
+ },
+ {
+  "pointId": "G026-016",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 10.986633,
+  "elevation": 1527.0
+ },
+ {
+  "pointId": "G026-017",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.019022,
+  "elevation": 912.0
+ },
+ {
+  "pointId": "G026-018",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.051412,
+  "elevation": 378.0
+ },
+ {
+  "pointId": "G026-019",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.083801,
+  "elevation": 529.0
+ },
+ {
+  "pointId": "G026-020",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.116191,
+  "elevation": 873.0
+ },
+ {
+  "pointId": "G026-021",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.14858,
+  "elevation": 792.0
+ },
+ {
+  "pointId": "G026-026",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.310528,
+  "elevation": 1617.0
+ },
+ {
+  "pointId": "G026-027",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.342918,
+  "elevation": 926.0
+ },
+ {
+  "pointId": "G026-029",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.407697,
+  "elevation": 848.0
+ },
+ {
+  "pointId": "G026-030",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.440086,
+  "elevation": 1062.0
+ },
+ {
+  "pointId": "G026-031",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.472476,
+  "elevation": 1245.0
+ },
+ {
+  "pointId": "G026-032",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.504866,
+  "elevation": 1321.0
+ },
+ {
+  "pointId": "G026-033",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.537255,
+  "elevation": 1385.0
+ },
+ {
+  "pointId": "G026-034",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.569645,
+  "elevation": 1472.0
+ },
+ {
+  "pointId": "G026-035",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.602034,
+  "elevation": 1537.0
+ },
+ {
+  "pointId": "G026-036",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.634424,
+  "elevation": 2094.0
+ },
+ {
+  "pointId": "G026-037",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.666813,
+  "elevation": 2298.0
+ },
+ {
+  "pointId": "G026-038",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.699203,
+  "elevation": 2279.0
+ },
+ {
+  "pointId": "G026-039",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.731593,
+  "elevation": 2460.0
+ },
+ {
+  "pointId": "G026-040",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.763982,
+  "elevation": 2107.0
+ },
+ {
+  "pointId": "G026-041",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.796372,
+  "elevation": 1661.0
+ },
+ {
+  "pointId": "G026-042",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.828761,
+  "elevation": 2255.0
+ },
+ {
+  "pointId": "G026-043",
+  "kind": "model point",
+  "latitude": 46.267998,
+  "longitude": 11.861151,
+  "elevation": 2614.0
+ },
+ {
+  "pointId": "G027-004",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.597958,
+  "elevation": 2582.0
+ },
+ {
+  "pointId": "G027-005",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.630347,
+  "elevation": 2263.0
+ },
+ {
+  "pointId": "G027-006",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.662737,
+  "elevation": 1707.0
+ },
+ {
+  "pointId": "G027-007",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.695127,
+  "elevation": 1412.0
+ },
+ {
+  "pointId": "G027-008",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.727516,
+  "elevation": 1652.0
+ },
+ {
+  "pointId": "G027-009",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.759906,
+  "elevation": 1541.0
+ },
+ {
+  "pointId": "G027-010",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.792295,
+  "elevation": 1773.0
+ },
+ {
+  "pointId": "G027-011",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.824685,
+  "elevation": 1896.0
+ },
+ {
+  "pointId": "G027-012",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.857074,
+  "elevation": 1734.0
+ },
+ {
+  "pointId": "G027-013",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.889464,
+  "elevation": 1652.0
+ },
+ {
+  "pointId": "G027-014",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.921853,
+  "elevation": 2176.0
+ },
+ {
+  "pointId": "G027-015",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.954243,
+  "elevation": 1420.0
+ },
+ {
+  "pointId": "G027-016",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 10.986633,
+  "elevation": 1497.0
+ },
+ {
+  "pointId": "G027-017",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.019022,
+  "elevation": 902.0
+ },
+ {
+  "pointId": "G027-018",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.051412,
+  "elevation": 571.0
+ },
+ {
+  "pointId": "G027-019",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.083801,
+  "elevation": 498.0
+ },
+ {
+  "pointId": "G027-020",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.116191,
+  "elevation": 853.0
+ },
+ {
+  "pointId": "G027-021",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.14858,
+  "elevation": 1504.0
+ },
+ {
+  "pointId": "G027-029",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.407697,
+  "elevation": 1048.0
+ },
+ {
+  "pointId": "G027-030",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.440086,
+  "elevation": 1064.0
+ },
+ {
+  "pointId": "G027-031",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.472476,
+  "elevation": 986.0
+ },
+ {
+  "pointId": "G027-032",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.504866,
+  "elevation": 1066.0
+ },
+ {
+  "pointId": "G027-033",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.537255,
+  "elevation": 1087.0
+ },
+ {
+  "pointId": "G027-034",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.569645,
+  "elevation": 990.0
+ },
+ {
+  "pointId": "G027-035",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.602034,
+  "elevation": 1221.0
+ },
+ {
+  "pointId": "G027-036",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.634424,
+  "elevation": 1667.0
+ },
+ {
+  "pointId": "G027-037",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.666813,
+  "elevation": 1784.0
+ },
+ {
+  "pointId": "G027-038",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.699203,
+  "elevation": 1541.0
+ },
+ {
+  "pointId": "G027-039",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.731593,
+  "elevation": 1957.0
+ },
+ {
+  "pointId": "G027-040",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.763982,
+  "elevation": 1822.0
+ },
+ {
+  "pointId": "G027-041",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.796372,
+  "elevation": 1930.0
+ },
+ {
+  "pointId": "G027-042",
+  "kind": "model point",
+  "latitude": 46.290456,
+  "longitude": 11.828761,
+  "elevation": 2856.0
+ },
+ {
+  "pointId": "G028-003",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.565568,
+  "elevation": 2776.0
+ },
+ {
+  "pointId": "G028-004",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.597958,
+  "elevation": 2401.0
+ },
+ {
+  "pointId": "G028-005",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.630347,
+  "elevation": 2577.0
+ },
+ {
+  "pointId": "G028-006",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.662737,
+  "elevation": 2266.0
+ },
+ {
+  "pointId": "G028-007",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.695127,
+  "elevation": 1954.0
+ },
+ {
+  "pointId": "G028-008",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.727516,
+  "elevation": 980.0
+ },
+ {
+  "pointId": "G028-009",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.759906,
+  "elevation": 1025.0
+ },
+ {
+  "pointId": "G028-010",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.792295,
+  "elevation": 912.0
+ },
+ {
+  "pointId": "G028-011",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.824685,
+  "elevation": 1011.0
+ },
+ {
+  "pointId": "G028-012",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.857074,
+  "elevation": 1068.0
+ },
+ {
+  "pointId": "G028-013",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.889464,
+  "elevation": 1165.0
+ },
+ {
+  "pointId": "G028-014",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.921853,
+  "elevation": 1904.0
+ },
+ {
+  "pointId": "G028-015",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.954243,
+  "elevation": 2129.0
+ },
+ {
+  "pointId": "G028-016",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 10.986633,
+  "elevation": 1037.0
+ },
+ {
+  "pointId": "G028-017",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.019022,
+  "elevation": 608.0
+ },
+ {
+  "pointId": "G028-018",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.051412,
+  "elevation": 517.0
+ },
+ {
+  "pointId": "G028-019",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.083801,
+  "elevation": 714.0
+ },
+ {
+  "pointId": "G028-020",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.116191,
+  "elevation": 908.0
+ },
+ {
+  "pointId": "G028-021",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.14858,
+  "elevation": 1253.0
+ },
+ {
+  "pointId": "G028-022",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.18097,
+  "elevation": 1604.0
+ },
+ {
+  "pointId": "G028-029",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.407697,
+  "elevation": 1352.0
+ },
+ {
+  "pointId": "G028-030",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.440086,
+  "elevation": 1430.0
+ },
+ {
+  "pointId": "G028-031",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.472476,
+  "elevation": 1363.0
+ },
+ {
+  "pointId": "G028-032",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.504866,
+  "elevation": 1214.0
+ },
+ {
+  "pointId": "G028-033",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.537255,
+  "elevation": 1931.0
+ },
+ {
+  "pointId": "G028-034",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.569645,
+  "elevation": 2143.0
+ },
+ {
+  "pointId": "G028-035",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.602034,
+  "elevation": 1015.0
+ },
+ {
+  "pointId": "G028-036",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.634424,
+  "elevation": 1210.0
+ },
+ {
+  "pointId": "G028-037",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.666813,
+  "elevation": 1392.0
+ },
+ {
+  "pointId": "G028-038",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.699203,
+  "elevation": 1659.0
+ },
+ {
+  "pointId": "G028-039",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.731593,
+  "elevation": 1702.0
+ },
+ {
+  "pointId": "G028-040",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.763982,
+  "elevation": 1805.0
+ },
+ {
+  "pointId": "G028-041",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.796372,
+  "elevation": 2143.0
+ },
+ {
+  "pointId": "G028-042",
+  "kind": "model point",
+  "latitude": 46.312914,
+  "longitude": 11.828761,
+  "elevation": 2388.0
+ },
+ {
+  "pointId": "G029-003",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.565568,
+  "elevation": 2366.0
+ },
+ {
+  "pointId": "G029-004",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.597958,
+  "elevation": 2034.0
+ },
+ {
+  "pointId": "G029-005",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.630347,
+  "elevation": 2087.0
+ },
+ {
+  "pointId": "G029-006",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.662737,
+  "elevation": 2181.0
+ },
+ {
+  "pointId": "G029-007",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.695127,
+  "elevation": 1558.0
+ },
+ {
+  "pointId": "G029-008",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.727516,
+  "elevation": 1672.0
+ },
+ {
+  "pointId": "G029-009",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.759906,
+  "elevation": 1858.0
+ },
+ {
+  "pointId": "G029-010",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.792295,
+  "elevation": 1937.0
+ },
+ {
+  "pointId": "G029-011",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.824685,
+  "elevation": 1714.0
+ },
+ {
+  "pointId": "G029-012",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.857074,
+  "elevation": 1377.0
+ },
+ {
+  "pointId": "G029-013",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.889464,
+  "elevation": 746.0
+ },
+ {
+  "pointId": "G029-014",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.921853,
+  "elevation": 1420.0
+ },
+ {
+  "pointId": "G029-015",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.954243,
+  "elevation": 1711.0
+ },
+ {
+  "pointId": "G029-016",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 10.986633,
+  "elevation": 1584.0
+ },
+ {
+  "pointId": "G029-017",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.019022,
+  "elevation": 751.0
+ },
+ {
+  "pointId": "G029-018",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.051412,
+  "elevation": 542.0
+ },
+ {
+  "pointId": "G029-019",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.083801,
+  "elevation": 718.0
+ },
+ {
+  "pointId": "G029-020",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.116191,
+  "elevation": 1000.0
+ },
+ {
+  "pointId": "G029-021",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.14858,
+  "elevation": 1276.0
+ },
+ {
+  "pointId": "G029-022",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.18097,
+  "elevation": 1353.0
+ },
+ {
+  "pointId": "G029-031",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.472476,
+  "elevation": 1778.0
+ },
+ {
+  "pointId": "G029-032",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.504866,
+  "elevation": 1853.0
+ },
+ {
+  "pointId": "G029-033",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.537255,
+  "elevation": 1877.0
+ },
+ {
+  "pointId": "G029-034",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.569645,
+  "elevation": 1890.0
+ },
+ {
+  "pointId": "G029-035",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.602034,
+  "elevation": 1226.0
+ },
+ {
+  "pointId": "G029-036",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.634424,
+  "elevation": 1818.0
+ },
+ {
+  "pointId": "G029-037",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.666813,
+  "elevation": 2133.0
+ },
+ {
+  "pointId": "G029-038",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.699203,
+  "elevation": 1916.0
+ },
+ {
+  "pointId": "G029-039",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.731593,
+  "elevation": 2205.0
+ },
+ {
+  "pointId": "G029-040",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.763982,
+  "elevation": 2241.0
+ },
+ {
+  "pointId": "G029-041",
+  "kind": "model point",
+  "latitude": 46.335371,
+  "longitude": 11.796372,
+  "elevation": 1887.0
+ },
+ {
+  "pointId": "G030-003",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.565568,
+  "elevation": 2831.0
+ },
+ {
+  "pointId": "G030-004",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.597958,
+  "elevation": 2781.0
+ },
+ {
+  "pointId": "G030-005",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.630347,
+  "elevation": 2277.0
+ },
+ {
+  "pointId": "G030-006",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.662737,
+  "elevation": 1482.0
+ },
+ {
+  "pointId": "G030-007",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.695127,
+  "elevation": 1340.0
+ },
+ {
+  "pointId": "G030-008",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.727516,
+  "elevation": 2556.0
+ },
+ {
+  "pointId": "G030-009",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.759906,
+  "elevation": 2374.0
+ },
+ {
+  "pointId": "G030-010",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.792295,
+  "elevation": 2393.0
+ },
+ {
+  "pointId": "G030-011",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.824685,
+  "elevation": 2340.0
+ },
+ {
+  "pointId": "G030-012",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.857074,
+  "elevation": 2177.0
+ },
+ {
+  "pointId": "G030-013",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.889464,
+  "elevation": 1344.0
+ },
+ {
+  "pointId": "G030-014",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.921853,
+  "elevation": 724.0
+ },
+ {
+  "pointId": "G030-015",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.954243,
+  "elevation": 927.0
+ },
+ {
+  "pointId": "G030-016",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 10.986633,
+  "elevation": 1704.0
+ },
+ {
+  "pointId": "G030-017",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.019022,
+  "elevation": 749.0
+ },
+ {
+  "pointId": "G030-018",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.051412,
+  "elevation": 514.0
+ },
+ {
+  "pointId": "G030-019",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.083801,
+  "elevation": 735.0
+ },
+ {
+  "pointId": "G030-020",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.116191,
+  "elevation": 1074.0
+ },
+ {
+  "pointId": "G030-021",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.14858,
+  "elevation": 1389.0
+ },
+ {
+  "pointId": "G030-022",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.18097,
+  "elevation": 1949.0
+ },
+ {
+  "pointId": "G030-032",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.504866,
+  "elevation": 1870.0
+ },
+ {
+  "pointId": "G030-034",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.569645,
+  "elevation": 2612.0
+ },
+ {
+  "pointId": "G030-035",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.602034,
+  "elevation": 1752.0
+ },
+ {
+  "pointId": "G030-036",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.634424,
+  "elevation": 1332.0
+ },
+ {
+  "pointId": "G030-037",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.666813,
+  "elevation": 2054.0
+ },
+ {
+  "pointId": "G030-038",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.699203,
+  "elevation": 1879.0
+ },
+ {
+  "pointId": "G030-039",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.731593,
+  "elevation": 2010.0
+ },
+ {
+  "pointId": "G030-040",
+  "kind": "model point",
+  "latitude": 46.357829,
+  "longitude": 11.763982,
+  "elevation": 2531.0
+ },
+ {
+  "pointId": "G031-005",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.630347,
+  "elevation": 2744.0
+ },
+ {
+  "pointId": "G031-006",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.662737,
+  "elevation": 2421.0
+ },
+ {
+  "pointId": "G031-007",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.695127,
+  "elevation": 1365.0
+ },
+ {
+  "pointId": "G031-008",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.727516,
+  "elevation": 2561.0
+ },
+ {
+  "pointId": "G031-009",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.759906,
+  "elevation": 1860.0
+ },
+ {
+  "pointId": "G031-010",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.792295,
+  "elevation": 2238.0
+ },
+ {
+  "pointId": "G031-011",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.824685,
+  "elevation": 2061.0
+ },
+ {
+  "pointId": "G031-012",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.857074,
+  "elevation": 1425.0
+ },
+ {
+  "pointId": "G031-013",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.889464,
+  "elevation": 1409.0
+ },
+ {
+  "pointId": "G031-014",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.921853,
+  "elevation": 1841.0
+ },
+ {
+  "pointId": "G031-015",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.954243,
+  "elevation": 1001.0
+ },
+ {
+  "pointId": "G031-016",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 10.986633,
+  "elevation": 758.0
+ },
+ {
+  "pointId": "G031-017",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.019022,
+  "elevation": 950.0
+ },
+ {
+  "pointId": "G031-018",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.051412,
+  "elevation": 595.0
+ },
+ {
+  "pointId": "G031-019",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.083801,
+  "elevation": 759.0
+ },
+ {
+  "pointId": "G031-020",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.116191,
+  "elevation": 945.0
+ },
+ {
+  "pointId": "G031-021",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.14858,
+  "elevation": 1263.0
+ },
+ {
+  "pointId": "G031-022",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.18097,
+  "elevation": 1548.0
+ },
+ {
+  "pointId": "G031-034",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.569645,
+  "elevation": 2695.0
+ },
+ {
+  "pointId": "G031-035",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.602034,
+  "elevation": 2418.0
+ },
+ {
+  "pointId": "G031-036",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.634424,
+  "elevation": 1696.0
+ },
+ {
+  "pointId": "G031-037",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.666813,
+  "elevation": 1224.0
+ },
+ {
+  "pointId": "G031-038",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.699203,
+  "elevation": 2005.0
+ },
+ {
+  "pointId": "G031-039",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.731593,
+  "elevation": 2126.0
+ },
+ {
+  "pointId": "G031-040",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.763982,
+  "elevation": 1945.0
+ },
+ {
+  "pointId": "G031-041",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.796372,
+  "elevation": 1935.0
+ },
+ {
+  "pointId": "G031-042",
+  "kind": "model point",
+  "latitude": 46.380287,
+  "longitude": 11.828761,
+  "elevation": 1856.0
+ },
+ {
+  "pointId": "G032-005",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.630347,
+  "elevation": 3568.0
+ },
+ {
+  "pointId": "G032-006",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.662737,
+  "elevation": 2454.0
+ },
+ {
+  "pointId": "G032-007",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.695127,
+  "elevation": 1679.0
+ },
+ {
+  "pointId": "G032-008",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.727516,
+  "elevation": 2649.0
+ },
+ {
+  "pointId": "G032-009",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.759906,
+  "elevation": 2135.0
+ },
+ {
+  "pointId": "G032-010",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.792295,
+  "elevation": 1543.0
+ },
+ {
+  "pointId": "G032-011",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.824685,
+  "elevation": 1443.0
+ },
+ {
+  "pointId": "G032-012",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.857074,
+  "elevation": 1392.0
+ },
+ {
+  "pointId": "G032-013",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.889464,
+  "elevation": 2375.0
+ },
+ {
+  "pointId": "G032-014",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.921853,
+  "elevation": 1929.0
+ },
+ {
+  "pointId": "G032-015",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.954243,
+  "elevation": 1471.0
+ },
+ {
+  "pointId": "G032-016",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 10.986633,
+  "elevation": 1379.0
+ },
+ {
+  "pointId": "G032-017",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.019022,
+  "elevation": 731.0
+ },
+ {
+  "pointId": "G032-018",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.051412,
+  "elevation": 1150.0
+ },
+ {
+  "pointId": "G032-019",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.083801,
+  "elevation": 688.0
+ },
+ {
+  "pointId": "G032-020",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.116191,
+  "elevation": 979.0
+ },
+ {
+  "pointId": "G032-021",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.14858,
+  "elevation": 1071.0
+ },
+ {
+  "pointId": "G032-022",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.18097,
+  "elevation": 1288.0
+ },
+ {
+  "pointId": "G032-023",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.21336,
+  "elevation": 1462.0
+ },
+ {
+  "pointId": "G032-036",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.634424,
+  "elevation": 1739.0
+ },
+ {
+  "pointId": "G032-037",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.666813,
+  "elevation": 1396.0
+ },
+ {
+  "pointId": "G032-038",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.699203,
+  "elevation": 2173.0
+ },
+ {
+  "pointId": "G032-039",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.731593,
+  "elevation": 2090.0
+ },
+ {
+  "pointId": "G032-040",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.763982,
+  "elevation": 2436.0
+ },
+ {
+  "pointId": "G032-041",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.796372,
+  "elevation": 2602.0
+ },
+ {
+  "pointId": "G032-042",
+  "kind": "model point",
+  "latitude": 46.402745,
+  "longitude": 11.828761,
+  "elevation": 2197.0
+ },
+ {
+  "pointId": "G033-005",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.630347,
+  "elevation": 3248.0
+ },
+ {
+  "pointId": "G033-006",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.662737,
+  "elevation": 2596.0
+ },
+ {
+  "pointId": "G033-007",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.695127,
+  "elevation": 2599.0
+ },
+ {
+  "pointId": "G033-008",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.727516,
+  "elevation": 3108.0
+ },
+ {
+  "pointId": "G033-009",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.759906,
+  "elevation": 1978.0
+ },
+ {
+  "pointId": "G033-010",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.792295,
+  "elevation": 2250.0
+ },
+ {
+  "pointId": "G033-011",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.824685,
+  "elevation": 1938.0
+ },
+ {
+  "pointId": "G033-012",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.857074,
+  "elevation": 2353.0
+ },
+ {
+  "pointId": "G033-013",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.889464,
+  "elevation": 2007.0
+ },
+ {
+  "pointId": "G033-014",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.921853,
+  "elevation": 1636.0
+ },
+ {
+  "pointId": "G033-015",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.954243,
+  "elevation": 1655.0
+ },
+ {
+  "pointId": "G033-016",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 10.986633,
+  "elevation": 1315.0
+ },
+ {
+  "pointId": "G033-017",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.019022,
+  "elevation": 938.0
+ },
+ {
+  "pointId": "G033-018",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.051412,
+  "elevation": 1213.0
+ },
+ {
+  "pointId": "G033-019",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.083801,
+  "elevation": 907.0
+ },
+ {
+  "pointId": "G033-020",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.116191,
+  "elevation": 727.0
+ },
+ {
+  "pointId": "G033-021",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.14858,
+  "elevation": 1046.0
+ },
+ {
+  "pointId": "G033-022",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.18097,
+  "elevation": 1310.0
+ },
+ {
+  "pointId": "G033-036",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.634424,
+  "elevation": 2098.0
+ },
+ {
+  "pointId": "G033-037",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.666813,
+  "elevation": 1538.0
+ },
+ {
+  "pointId": "G033-038",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.699203,
+  "elevation": 1355.0
+ },
+ {
+  "pointId": "G033-039",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.731593,
+  "elevation": 2031.0
+ },
+ {
+  "pointId": "G033-040",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.763982,
+  "elevation": 1960.0
+ },
+ {
+  "pointId": "G033-041",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.796372,
+  "elevation": 2237.0
+ },
+ {
+  "pointId": "G033-042",
+  "kind": "model point",
+  "latitude": 46.425203,
+  "longitude": 11.828761,
+  "elevation": 2516.0
+ },
+ {
+  "pointId": "G034-006",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 10.662737,
+  "elevation": 3046.0
+ },
+ {
+  "pointId": "G034-007",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 10.695127,
+  "elevation": 3050.0
+ },
+ {
+  "pointId": "G034-008",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 10.727516,
+  "elevation": 3168.0
+ },
+ {
+  "pointId": "G034-009",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 10.759906,
+  "elevation": 2236.0
+ },
+ {
+  "pointId": "G034-010",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 10.792295,
+  "elevation": 2715.0
+ },
+ {
+  "pointId": "G034-014",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 10.921853,
+  "elevation": 2566.0
+ },
+ {
+  "pointId": "G034-015",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 10.954243,
+  "elevation": 2061.0
+ },
+ {
+  "pointId": "G034-016",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 10.986633,
+  "elevation": 1533.0
+ },
+ {
+  "pointId": "G034-017",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.019022,
+  "elevation": 1128.0
+ },
+ {
+  "pointId": "G034-018",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.051412,
+  "elevation": 935.0
+ },
+ {
+  "pointId": "G034-019",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.083801,
+  "elevation": 1470.0
+ },
+ {
+  "pointId": "G034-020",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.116191,
+  "elevation": 882.0
+ },
+ {
+  "pointId": "G034-021",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.14858,
+  "elevation": 1154.0
+ },
+ {
+  "pointId": "G034-022",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.18097,
+  "elevation": 1415.0
+ },
+ {
+  "pointId": "G034-023",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.21336,
+  "elevation": 1628.0
+ },
+ {
+  "pointId": "G034-036",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.634424,
+  "elevation": 2080.0
+ },
+ {
+  "pointId": "G034-037",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.666813,
+  "elevation": 1751.0
+ },
+ {
+  "pointId": "G034-038",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.699203,
+  "elevation": 1351.0
+ },
+ {
+  "pointId": "G034-039",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.731593,
+  "elevation": 2220.0
+ },
+ {
+  "pointId": "G034-040",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.763982,
+  "elevation": 2346.0
+ },
+ {
+  "pointId": "G034-041",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.796372,
+  "elevation": 1774.0
+ },
+ {
+  "pointId": "G034-042",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.828761,
+  "elevation": 2338.0
+ },
+ {
+  "pointId": "G034-043",
+  "kind": "model point",
+  "latitude": 46.44766,
+  "longitude": 11.861151,
+  "elevation": 2534.0
+ },
+ {
+  "pointId": "G035-008",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 10.727516,
+  "elevation": 2985.0
+ },
+ {
+  "pointId": "G035-009",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 10.759906,
+  "elevation": 2774.0
+ },
+ {
+  "pointId": "G035-016",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 10.986633,
+  "elevation": 2097.0
+ },
+ {
+  "pointId": "G035-019",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.083801,
+  "elevation": 1604.0
+ },
+ {
+  "pointId": "G035-020",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.116191,
+  "elevation": 1352.0
+ },
+ {
+  "pointId": "G035-021",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.14858,
+  "elevation": 1207.0
+ },
+ {
+  "pointId": "G035-022",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.18097,
+  "elevation": 1426.0
+ },
+ {
+  "pointId": "G035-023",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.21336,
+  "elevation": 1650.0
+ },
+ {
+  "pointId": "G035-036",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.634424,
+  "elevation": 2475.0
+ },
+ {
+  "pointId": "G035-037",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.666813,
+  "elevation": 2388.0
+ },
+ {
+  "pointId": "G035-038",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.699203,
+  "elevation": 1947.0
+ },
+ {
+  "pointId": "G035-039",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.731593,
+  "elevation": 1393.0
+ },
+ {
+  "pointId": "G035-040",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.763982,
+  "elevation": 1664.0
+ },
+ {
+  "pointId": "G035-041",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.796372,
+  "elevation": 2090.0
+ },
+ {
+  "pointId": "G035-042",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.828761,
+  "elevation": 2256.0
+ },
+ {
+  "pointId": "G035-043",
+  "kind": "model point",
+  "latitude": 46.470118,
+  "longitude": 11.861151,
+  "elevation": 2510.0
+ },
+ {
+  "pointId": "G036-019",
+  "kind": "model point",
+  "latitude": 46.492576,
+  "longitude": 11.083801,
+  "elevation": 1853.0
+ },
+ {
+  "pointId": "G036-020",
+  "kind": "model point",
+  "latitude": 46.492576,
+  "longitude": 11.116191,
+  "elevation": 1144.0
+ },
+ {
+  "pointId": "G036-022",
+  "kind": "model point",
+  "latitude": 46.492576,
+  "longitude": 11.18097,
+  "elevation": 1665.0
+ },
+ {
+  "pointId": "G036-037",
+  "kind": "model point",
+  "latitude": 46.492576,
+  "longitude": 11.666813,
+  "elevation": 2003.0
+ },
+ {
+  "pointId": "G036-038",
+  "kind": "model point",
+  "latitude": 46.492576,
+  "longitude": 11.699203,
+  "elevation": 1915.0
+ },
+ {
+  "pointId": "G036-039",
+  "kind": "model point",
+  "latitude": 46.492576,
+  "longitude": 11.731593,
+  "elevation": 1895.0
+ },
+ {
+  "pointId": "G036-040",
+  "kind": "model point",
+  "latitude": 46.492576,
+  "longitude": 11.763982,
+  "elevation": 2058.0
+ },
+ {
+  "pointId": "G036-041",
+  "kind": "model point",
+  "latitude": 46.492576,
+  "longitude": 11.796372,
+  "elevation": 2074.0
+ },
+ {
+  "pointId": "G037-018",
+  "kind": "model point",
+  "latitude": 46.515034,
+  "longitude": 11.051412,
+  "elevation": 1780.0
+ },
+ {
+  "pointId": "G037-019",
+  "kind": "model point",
+  "latitude": 46.515034,
+  "longitude": 11.083801,
+  "elevation": 1936.0
+ },
+ {
+  "pointId": "G037-041",
+  "kind": "model point",
+  "latitude": 46.515034,
+  "longitude": 11.796372,
+  "elevation": 2754.0
+ },
+ {
+  "pointId": "11AN",
+  "kind": "snow field",
+  "latitude": 46.171456,
+  "longitude": 11.001019,
+  "elevation": 1047.0,
+  "snowFieldCode": "11AN",
+  "snowFieldName": "ANDALO"
+ },
+ {
+  "pointId": "21MB",
+  "kind": "snow field",
+  "latitude": 46.052904,
+  "longitude": 10.514122,
+  "elevation": 1780.0,
+  "snowFieldCode": "21MB",
+  "snowFieldName": "MALGA BISSINA"
+ },
+ {
+  "pointId": "43BU",
+  "kind": "snow field",
+  "latitude": 46.430363,
+  "longitude": 11.723802,
+  "elevation": 2060.0,
+  "snowFieldCode": "43BU",
+  "snowFieldName": "BUFFAURE"
+ },
+ {
+  "pointId": "23MC",
+  "kind": "snow field",
+  "latitude": 46.227263,
+  "longitude": 10.801528,
+  "elevation": 2015.0,
+  "snowFieldCode": "23MC",
+  "snowFieldName": "MADONNA DI CAMPIGLIO - PANCUGOLO"
+ },
+ {
+  "pointId": "18SB",
+  "kind": "snow field",
+  "latitude": 46.170573,
+  "longitude": 11.774545,
+  "elevation": 1150.0,
+  "snowFieldCode": "18SB",
+  "snowFieldName": "MASI LOZEN"
+ },
+ {
+  "pointId": "39BE",
+  "kind": "snow field",
+  "latitude": 46.484856,
+  "longitude": 11.800709,
+  "elevation": 2121.0,
+  "snowFieldCode": "39BE",
+  "snowFieldName": "BELVEDERE - SAS BECE' (CANAZEI)"
+ },
+ {
+  "pointId": "17CA",
+  "kind": "snow field",
+  "latitude": 46.20067,
+  "longitude": 11.671338,
+  "elevation": 915.0,
+  "snowFieldCode": "17CA",
+  "snowFieldName": "CAORIA"
+ },
+ {
+  "pointId": "22CI",
+  "kind": "snow field",
+  "latitude": 46.44599,
+  "longitude": 11.769081,
+  "elevation": 2145.0,
+  "snowFieldCode": "22CI",
+  "snowFieldName": "CANAZEI CIAMPAC"
+ },
+ {
+  "pointId": "27CM",
+  "kind": "snow field",
+  "latitude": 46.433041,
+  "longitude": 11.663027,
+  "elevation": 1975.0,
+  "snowFieldCode": "27CM",
+  "snowFieldName": "VIGO DI FASSA CIAMPEDIE"
+ },
+ {
+  "pointId": "35VC",
+  "kind": "snow field",
+  "latitude": 46.261433,
+  "longitude": 11.761506,
+  "elevation": 1880.0,
+  "snowFieldCode": "35VC",
+  "snowFieldName": "MALGA VAL CIGOLERA"
+ },
+ {
+  "pointId": "38CV",
+  "kind": "snow field",
+  "latitude": 46.271282,
+  "longitude": 11.817057,
+  "elevation": 1877.0,
+  "snowFieldCode": "38CV",
+  "snowFieldName": "COL VERDE"
+ },
+ {
+  "pointId": "44DO",
+  "kind": "snow field",
+  "latitude": 45.758567,
+  "longitude": 10.881764,
+  "elevation": 1430.0,
+  "snowFieldCode": "44DO",
+  "snowFieldName": "DOSSIOLI-PRA ALPESINA"
+ },
+ {
+  "pointId": "12FO",
+  "kind": "snow field",
+  "latitude": 45.918647,
+  "longitude": 11.206076,
+  "elevation": 1360.0,
+  "snowFieldCode": "12FO",
+  "snowFieldName": "FOLGARIA - PASSO SOMMO"
+ },
+ {
+  "pointId": "29FL",
+  "kind": "snow field",
+  "latitude": 46.290174,
+  "longitude": 10.846682,
+  "elevation": 1890.0,
+  "snowFieldCode": "29FL",
+  "snowFieldName": "FOLGARIDA MALGHET AUT"
+ },
+ {
+  "pointId": "41GR",
+  "kind": "snow field",
+  "latitude": 46.217725,
+  "longitude": 10.889758,
+  "elevation": 2265.0,
+  "snowFieldCode": "41GR",
+  "snowFieldName": "GROSTE'"
+ },
+ {
+  "pointId": "18CL",
+  "kind": "snow field",
+  "latitude": 46.201605,
+  "longitude": 11.788655,
+  "elevation": 1588.0,
+  "snowFieldCode": "18CL",
+  "snowFieldName": "LAGO DI CALAITA"
+ },
+ {
+  "pointId": "42LU",
+  "kind": "snow field",
+  "latitude": 46.346281,
+  "longitude": 11.682069,
+  "elevation": 2050.0,
+  "snowFieldCode": "42LU",
+  "snowFieldName": "LUSIA"
+ },
+ {
+  "pointId": "20BA",
+  "kind": "snow field",
+  "latitude": 46.147425,
+  "longitude": 11.4589,
+  "elevation": 1320.0,
+  "snowFieldCode": "20BA",
+  "snowFieldName": "MALGA BAESSA"
+ },
+ {
+  "pointId": "48MZ",
+  "kind": "snow field",
+  "latitude": 45.807558,
+  "longitude": 11.058163,
+  "elevation": 1610.0,
+  "snowFieldCode": "48MZ",
+  "snowFieldName": "MALGA ZUGNA"
+ },
+ {
+  "pointId": "50MA",
+  "kind": "snow field",
+  "latitude": 46.437449,
+  "longitude": 11.878395,
+  "elevation": 2925.0,
+  "snowFieldCode": "50MA",
+  "snowFieldName": "MARMOLADA"
+ },
+ {
+  "pointId": "16PT",
+  "kind": "snow field",
+  "latitude": 46.116677,
+  "longitude": 11.663267,
+  "elevation": 1608.0,
+  "snowFieldCode": "16PT",
+  "snowFieldName": "PASSO BROCON - MALGA MARANDE"
+ },
+ {
+  "pointId": "34PD",
+  "kind": "snow field",
+  "latitude": 46.037083,
+  "longitude": 10.795736,
+  "elevation": 1007.0,
+  "snowFieldCode": "34PD",
+  "snowFieldName": "PASSO DURONE"
+ },
+ {
+  "pointId": "34FE",
+  "kind": "snow field",
+  "latitude": 46.457613,
+  "longitude": 11.866076,
+  "elevation": 2100.0,
+  "snowFieldCode": "34FE",
+  "snowFieldName": "PASSO FEDAIA"
+ },
+ {
+  "pointId": "31RO",
+  "kind": "snow field",
+  "latitude": 46.29792,
+  "longitude": 11.787124,
+  "elevation": 2012.0,
+  "snowFieldCode": "31RO",
+  "snowFieldName": "PASSO ROLLE"
+ },
+ {
+  "pointId": "26SP",
+  "kind": "snow field",
+  "latitude": 46.384177,
+  "longitude": 11.795139,
+  "elevation": 1980.0,
+  "snowFieldCode": "26SP",
+  "snowFieldName": "PASSO SAN PELLEGRINO"
+ },
+ {
+  "pointId": "5PSV",
+  "kind": "snow field",
+  "latitude": 45.782962,
+  "longitude": 10.910676,
+  "elevation": 1320.0,
+  "snowFieldCode": "5PSV",
+  "snowFieldName": "PASSO SAN VALENTINO"
+ },
+ {
+  "pointId": "25TO",
+  "kind": "snow field",
+  "latitude": 46.262565,
+  "longitude": 10.596828,
+  "elevation": 1880.0,
+  "snowFieldCode": "25TO",
+  "snowFieldName": "PASSO TONALE SCUOLA PAT"
+ },
+ {
+  "pointId": "7PVA",
+  "kind": "snow field",
+  "latitude": 46.33947,
+  "longitude": 11.801232,
+  "elevation": 2045.0,
+  "snowFieldCode": "7PVA",
+  "snowFieldName": "PASSO VALLES"
+ },
+ {
+  "pointId": "40PA",
+  "kind": "snow field",
+  "latitude": 46.143008,
+  "longitude": 11.021504,
+  "elevation": 1790.0,
+  "snowFieldCode": "40PA",
+  "snowFieldName": "PAGANELLA"
+ },
+ {
+  "pointId": "40MZ",
+  "kind": "snow field",
+  "latitude": 46.1494,
+  "longitude": 11.028398,
+  "elevation": 1798.0,
+  "snowFieldCode": "40MZ",
+  "snowFieldName": "PAGANELLA - MALGA ZAMBANA"
+ },
+ {
+  "pointId": "45VB",
+  "kind": "snow field",
+  "latitude": 46.139334,
+  "longitude": 11.021515,
+  "elevation": 1861.0,
+  "snowFieldCode": "45VB",
+  "snowFieldName": "PAGANELLA - VALLE BIANCA"
+ },
+ {
+  "pointId": "10PM",
+  "kind": "snow field",
+  "latitude": 46.342396,
+  "longitude": 11.539623,
+  "elevation": 1760.0,
+  "snowFieldCode": "10PM",
+  "snowFieldName": "PAMPEAGO"
+ },
+ {
+  "pointId": "10MS",
+  "kind": "snow field",
+  "latitude": 46.347123,
+  "longitude": 11.551903,
+  "elevation": 1985.0,
+  "snowFieldCode": "10MS",
+  "snowFieldName": "PAMPEAGO - MONSORNO"
+ },
+ {
+  "pointId": "10NT",
+  "kind": "snow field",
+  "latitude": 46.334485,
+  "longitude": 11.554464,
+  "elevation": 2080.0,
+  "snowFieldCode": "10NT",
+  "snowFieldName": "PAMPEAGO TRESCA"
+ },
+ {
+  "pointId": "9PTA",
+  "kind": "snow field",
+  "latitude": 46.050179,
+  "longitude": 11.319889,
+  "elevation": 1775.0,
+  "snowFieldCode": "9PTA",
+  "snowFieldName": "PANAROTTA"
+ },
+ {
+  "pointId": "8PAN",
+  "kind": "snow field",
+  "latitude": 46.30952,
+  "longitude": 11.747503,
+  "elevation": 1535.0,
+  "snowFieldCode": "8PAN",
+  "snowFieldName": "PANEVEGGIO"
+ },
+ {
+  "pointId": "1PEI",
+  "kind": "snow field",
+  "latitude": 46.370399,
+  "longitude": 10.662712,
+  "elevation": 1985.0,
+  "snowFieldCode": "1PEI",
+  "snowFieldName": "PEJO TARLENTA"
+ },
+ {
+  "pointId": "51PJ",
+  "kind": "snow field",
+  "latitude": 46.384176,
+  "longitude": 10.631957,
+  "elevation": 2960.0,
+  "snowFieldCode": "51PJ",
+  "snowFieldName": "Pejo 3000 Crozzi Taviela"
+ },
+ {
+  "pointId": "3PIN",
+  "kind": "snow field",
+  "latitude": 46.172263,
+  "longitude": 10.812237,
+  "elevation": 1885.0,
+  "snowFieldCode": "3PIN",
+  "snowFieldName": "PINZOLO - GRUAL"
+ },
+ {
+  "pointId": "14PO",
+  "kind": "snow field",
+  "latitude": 46.427249,
+  "longitude": 11.699031,
+  "elevation": 1365.0,
+  "snowFieldCode": "14PO",
+  "snowFieldName": "POZZA DI FASSA"
+ },
+ {
+  "pointId": "23PL",
+  "kind": "snow field",
+  "latitude": 46.249695,
+  "longitude": 10.813895,
+  "elevation": 2084.0,
+  "snowFieldCode": "23PL",
+  "snowFieldName": "CAMPIGLIO - PRADALAGO"
+ },
+ {
+  "pointId": "13PR",
+  "kind": "snow field",
+  "latitude": 46.340311,
+  "longitude": 11.575774,
+  "elevation": 1675.0,
+  "snowFieldCode": "13PR",
+  "snowFieldName": "PREDAZZO GARDONÈ"
+ },
+ {
+  "pointId": "30PN",
+  "kind": "snow field",
+  "latitude": 46.228093,
+  "longitude": 10.578733,
+  "elevation": 2735.0,
+  "snowFieldCode": "30PN",
+  "snowFieldName": "PRESENA"
+ },
+ {
+  "pointId": "2RAB",
+  "kind": "snow field",
+  "latitude": 46.409579,
+  "longitude": 10.803199,
+  "elevation": 1335.0,
+  "snowFieldCode": "2RAB",
+  "snowFieldName": "RABBI"
+ },
+ {
+  "pointId": "36RT",
+  "kind": "snow field",
+  "latitude": 46.049765,
+  "longitude": 10.611615,
+  "elevation": 1650.0,
+  "snowFieldCode": "36RT",
+  "snowFieldName": "RIFUGIO TRIVENA"
+ },
+ {
+  "pointId": "28RM",
+  "kind": "snow field",
+  "latitude": 46.45385,
+  "longitude": 11.008492,
+  "elevation": 1100.0,
+  "snowFieldCode": "28RM",
+  "snowFieldName": "RUMO"
+ },
+ {
+  "pointId": "4SMC",
+  "kind": "snow field",
+  "latitude": 46.261623,
+  "longitude": 11.796306,
+  "elevation": 1465.0,
+  "snowFieldCode": "4SMC",
+  "snowFieldName": "SAN MARTINO DI CASTROZZA"
+ },
+ {
+  "pointId": "15TR",
+  "kind": "snow field",
+  "latitude": 45.841667,
+  "longitude": 10.684144,
+  "elevation": 1550.0,
+  "snowFieldCode": "15TR",
+  "snowFieldName": "TREMALZO"
+ },
+ {
+  "pointId": "60TN",
+  "kind": "snow field",
+  "latitude": 46.07194,
+  "longitude": 11.120948,
+  "elevation": 194.0,
+  "snowFieldCode": "60TN",
+  "snowFieldName": "TRENTO CITTA'"
+ },
+ {
+  "pointId": "24NO",
+  "kind": "snow field",
+  "latitude": 46.138718,
+  "longitude": 11.839286,
+  "elevation": 1020.0,
+  "snowFieldCode": "24NO",
+  "snowFieldName": "VAL NOANA DIGA"
+ },
+ {
+  "pointId": "19PF",
+  "kind": "snow field",
+  "latitude": 45.758897,
+  "longitude": 11.174829,
+  "elevation": 1170.0,
+  "snowFieldCode": "19PF",
+  "snowFieldName": "VALLARSA PIAN FUGAZZE"
+ },
+ {
+  "pointId": "49VA",
+  "kind": "snow field",
+  "latitude": 46.037414,
+  "longitude": 11.060217,
+  "elevation": 1670.0,
+  "snowFieldCode": "49VA",
+  "snowFieldName": "MONTE BONDONE VASON-PALON"
+ },
+ {
+  "pointId": "46VE",
+  "kind": "snow field",
+  "latitude": 46.297523,
+  "longitude": 10.689368,
+  "elevation": 1280.0,
+  "snowFieldCode": "46VE",
+  "snowFieldName": "VERMIGLIO"
+ },
+ {
+  "pointId": "6BON",
+  "kind": "snow field",
+  "latitude": 46.013652,
+  "longitude": 11.054878,
+  "elevation": 1495.0,
+  "snowFieldCode": "6BON",
+  "snowFieldName": "BONDONE VIOTE"
+ },
+ {
+  "pointId": "37VW",
+  "kind": "snow field",
+  "latitude": 46.198931,
+  "longitude": 11.868612,
+  "elevation": 1040.0,
+  "snowFieldCode": "37VW",
+  "snowFieldName": "VILLA WELSPERG"
+ }
+]
