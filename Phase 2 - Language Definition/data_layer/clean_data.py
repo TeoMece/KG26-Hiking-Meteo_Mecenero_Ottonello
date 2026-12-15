@@ -988,7 +988,9 @@ def add_agriturismi(food, malghe):
         name and osmId, gets placeId odt:<N_prog> and the kind `agriturismo` (`malga` too when the list says so).
         The OSM food places come first, then the elements named Malga that OSM does not tag as a food place;
       - a farm not found in OSM is added with the position of the list, if it has one in its municipality.
-    An OSM agriturismo that the list gives without meals for passers-by (rooms only) is not a food place."""
+    An OSM agriturismo that the list gives without meals for passers-by (rooms only) is not a food place.
+    The altitude of the list is not used: for some malghe it is the one of the farm in the valley (Malga Mondifrà
+    782 m, 1637 m in the SAT catalogue)."""
     locate, areas = area_index("osm_municipality_boundaries.json")
     towns = {norm_name(v): nm for nm, _, _ in areas for v in (nm, *re.split(r"\s+-\s+", nm))}
     farms = [r for r in read_xls("pat_agritur_attivi.xls") if r["pubblicare"] in ("SÌ", "SI")]
@@ -1020,10 +1022,9 @@ def add_agriturismi(food, malghe):
     for farm in serving:
         here, r, d = find(farm)
         kinds = {"agriturismo"} | ({"malga"} if farm["malga"].upper() == "SI" else set())
-        height = number(farm["Altitudine"])
-        new = {"placeId": f"odt:{farm['N_prog']}", "elevation": round(height) if height else None}
-        assert new["placeId"] not in seen
-        seen.add(new["placeId"])
+        place_id = f"odt:{farm['N_prog']}"
+        assert place_id not in seen
+        seen.add(place_id)
         if r is not None:
             how["in OSM as " + (r.get("kind") or "a Malga that is not a food place")] += 1
             if d > 250:
@@ -1032,10 +1033,10 @@ def add_agriturismi(food, malghe):
                 kinds.add("malga")
                 food.append(r)
             r["kind"] = ";".join(sorted(kinds | set(filter(None, r.get("kind", "").split(";")))))
-            r["placeId"], r["elevation"] = new["placeId"], r["elevation"] or new["elevation"]
+            r["placeId"] = place_id
         elif here:
             how["only in the list, with its position"] += 1
-            food.append({**new, "osmId": "", "name": farm["Denominazione_Agriturismo"], "latitude": here[0],
+            food.append({"placeId": place_id, "osmId": "", "name": farm["Denominazione_Agriturismo"], "latitude": here[0],
                          "longitude": here[1], "kind": ";".join(sorted(kinds))})
         else:
             how["not in OSM and without a valid position (left out)"] += 1

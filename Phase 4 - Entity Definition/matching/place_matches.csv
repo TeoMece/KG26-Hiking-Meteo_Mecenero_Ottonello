@@ -1,0 +1,424 @@
+placeId,samePlaceAs,rule,metres,name,sameName,sameType,elevation,sameElevation
+"tp:45.97100,11.18595",osm:way/1287114357,by hand,17,BIVACCO VIGOLANA,Bivacco Giacomelli alla Madonnina,bivouac,1989,
+"tp:46.15970,10.81363",osm:node/310139031,by hand,17,PASSO BANDALORS,Passo Bregn de l'Ors,mountain pass,1845,1836
+"tp:46.25136,11.14150",osm:node/1411029986,by hand,21,RIFUGIO e MALGA CRAUN,Malga Kraun,malga,1219,1222
+"tp:46.34359,11.70143",osm:node/4798244929,by hand,40,PAS DE LUJIA,Passo Lusia - Sansòm,mountain pass,2052,2055
+"tp:46.34374,11.70121",osm:node/4798244929,by hand,24,PAS DE LUJIA,Passo Lusia - Sansòm,mountain pass,2052,2055
+"tp:46.40456,11.60828",osm:node/29540123,by hand,63,PASSO CAREZZA - JOUF DE CIAREJA,Passo di Costalunga - Karerpass,mountain pass,1749,1745
+"tp:46.41673,11.71932",osm:way/168921354,by hand,24,MALGA CROCEFISSO,Malga Crocifisso,malga;restaurant,1522,1526
+"tp:46.45742,11.86477",osm:way/107176081,by hand,33,CAPANNA CIMA 11,Rifugio Cima Undici,mountain hut,2090,
+"tp:46.50499,11.70775",odt:186,by hand,70,MALGA SASSOPIATTO - o del Luch,Malga Sasso Piatto,agriturismo;malga;restaurant,2247,2250
+"tp:45.72365,11.12943",osm:way/87793181,name,34,RIFUGIO MARIO FRACCAROLI,Rifugio Mario Fraccaroli,mountain hut,2221,2239
+"tp:45.72536,11.12874",osm:node/5942482723,name,0,BOCCHETTA DEL CHERLÓNG,Bocchetta del Cherlong,mountain pass,2169,2165
+"tp:45.72837,11.17057",osm:node/732822659,name,150,PASSO DI CAMPOGROSSO,Passo di Campogrosso,mountain pass,1449,1453
+"tp:45.72947,11.12153",osm:node/458785369,name,0,BOCCHETTA DELLA NEVE,Bocchetta della Neve,mountain pass,2095,2097
+"tp:45.73855,11.17762",osm:node/530828588,name,37,PASSO DEL BÀFFELAN - bivio 149-CAI,Passo del Baffelan,mountain pass,1658,1661
+"tp:45.74699,11.17618",osm:node/530831149,name,2,MONTE CORNETTO,Monte Cornetto,peak,1897,1899
+"tp:45.76036,11.17294",osm:node/306484136,name,36,PASSO PIAN DELLE FUGAZZE,Pian delle Fugazze,mountain pass,1163,1163
+"tp:45.76045,11.17276",osm:node/306484136,name,52,PASSO PIAN DELLE FUGAZZE,Pian delle Fugazze,mountain pass,1163,1163
+"tp:45.76741,10.94122",osm:node/469267563,name,51,BOCCA D'ARDOLE,Bocca d'Ardole,mountain pass,1390,1390
+"tp:45.77620,11.08450",osm:node/309550185,name,0,PASSO BUÒLE - pr. baitella,Passo Buole,mountain pass,1454,1475
+"tp:45.77828,11.08463",osm:node/309549969,name,2,PASSO BUÒLE - pr. cappella,Passo Buole,mountain pass,1456,1460
+"tp:45.79359,11.17646",osm:node/457518029,name,0,SELLETTA TEN. SALVATORE DAMAGGIO,Selletta Damaggio,mountain pass,2200,2175
+"tp:45.79461,11.18420",osm:node/520498726,name,145,SELLETTA COMANDO,Selletta Comando,mountain pass,2072,2070
+"tp:45.79562,11.17586",osm:node/457518072,name,0,SELLETTA DEI DUE DENTI,Sella dei Due Denti,mountain pass,2169,2168
+"tp:45.79870,10.89362",osm:node/305160126,name,15,BOCCA DEL CREER - Rifugio Graziani,Bocca del Creer,mountain pass,1617,1617
+"tp:45.80770,11.11956",osm:node/2874374066,name,0,SELLA DELLA TRAPPOLA,Sella della Trappola,mountain pass,1415,1434
+"tp:45.80783,11.05837",osm:way/59428765,name,20,RIFUGIO MONTE ZUGNA,Rifugio Coni Zugna,mountain hut,1618,1628
+"tp:45.81058,10.89069",osm:way/60442163,name,33,RIFUGIO ALTISSIMO,"Rifugio Altissimo ""Damiano Chiesa""",mountain hut,2057,2059
+"tp:45.81464,11.12466",osm:node/430368075,name,0,SELLETTA BATTISTI,Selletta Battisti,mountain pass,1737,1740
+"tp:45.81814,11.16706",osm:node/351122651,name,0,SELLA DELLE POZZE,Sella delle Pozze,mountain pass,1903,1903
+"tp:45.82394,11.11727",osm:node/312865579,name,25,VALICO DEL MÈNDERLE,Valico del Menderle,mountain pass,1679,1679
+"tp:45.82612,10.89763",osm:node/171002228,name,0,SELLA NE MONTE VARAGNA,Sella Nord Est del Monte Varagna,mountain pass,1711,
+"tp:45.82717,11.14456",osm:way/36743997,name,19,"RIFUGIO ""VINCENZO LANCIA""",Rifugio Alpe Pozza - Vincenzo Lancia,mountain hut,1800,1825
+"tp:45.83097,11.20435",osm:node/301757594,name,224,PASSO DELLA BÓRCOLA,Passo della Borcola,mountain pass,1215,1207
+"tp:45.83187,11.20502",osm:way/59475042,name,76,MALGA BÓRCOLA,Malga Borcola,malga;restaurant,1184,
+"tp:45.83400,10.79022",osm:node/401289411,name,0,PASSO DI VIL - o Passo di Guìl,Passo Guil,mountain pass,1210,1209
+"tp:45.83668,10.69025",osm:node/75646889,name,2,PASSO DI TREMALZO,Passo di Tremalzo,mountain pass,1701,1664
+"tp:45.83674,10.81497",osm:node/1737618077,name,6,BOCCA LARICI - bivio 122-130 CAI,Bocca Larici,mountain pass,881,890
+"tp:45.84039,11.18981",osm:node/763618411,name,48,PASSO LUCCO,Passo Lucco,mountain pass,1369,1373
+"tp:45.85645,10.82060",osm:node/415278844,name,24,BOCCA DA LÉ,Bocca da Lè,mountain pass,806,800
+"tp:45.85658,10.82035",osm:node/415278844,name,0,BOCCA DA LÉ,Bocca da Lè,mountain pass,806,800
+"tp:45.85878,10.68993",osm:node/262392613,name,1,BOCCA CASÉT,Bocca Casèt,mountain pass,1596,1603
+"tp:45.87089,10.71863",osm:node/410959494,name,0,BOCHÉT DE LA SPINÈRA,Bochet de la Spinera,mountain pass,1318,1320
+"tp:45.87367,10.51949",osm:way/44030338,name,81,MALGA VACIL,Bivacco Malga Vacil,bivouac,1817,1800
+"tp:45.87553,10.82115",osm:node/1813898092,name,1,BOCCA PASUMÈR,Bocca Pasumer,mountain pass,976,980
+"tp:45.88042,10.82240",osm:node/759269889,name,0,BOCHÉT DEI CONCOLÌ,Bochet dei Concolì,mountain pass,1214,1207
+"tp:45.88349,10.97104",osm:node/313155440,name,87,MONTE BIAÉNA,Monte Biaena,peak,1603,1618
+"tp:45.88851,10.80160",osm:node/299500496,name,0,BOCCA GIUMELLA,Bocca Giumella,mountain pass,1416,1408
+"tp:45.89612,10.94103",osm:node/303167641,name,57,PASSO DI SANTA BARBARA,Passo Santa Barbara,mountain pass,1167,1169
+"tp:45.89854,10.97427",osm:node/11989730056,name,46,BORDALA - Ristorante La Baita,La Baita,restaurant,1199,1227
+"tp:45.90030,11.11486",osm:way/42375538,name,17,"RIF. FINÓNCHIO ""FRATELLI FILZI""",Rifugio Finonchio Fratelli Filzi,mountain hut,1588,1603
+"tp:45.90081,10.78376",osm:node/434495225,name,0,BOCCA DROMAÈ - o Campigolo,Bocca Dromaé,mountain pass,1684,1680
+"tp:45.90740,10.97783",osm:node/303165922,name,60,PASSO BORDALA,Passo Bordala,mountain pass,1252,1250
+"tp:45.90983,10.71496",osm:node/526960574,name,0,BOCHÉT DE ZORI,Bochet de Zori,mountain pass,1173,
+"tp:45.91100,10.76378",osm:node/434495028,name,11,BOCCA DE SAVÀL,Bocca di Saval,mountain pass,1740,1739
+"tp:45.92096,10.96197",osm:way/61376550,name,21,"RIF. STIVO ""PROSPERO MARCHETTI""",Rifugio Stivo Prospero Marchetti,mountain hut,2012,2012
+"tp:45.92773,10.76611",osm:node/310192154,name,8,BOCCA DI TRAT,Bocca di Trat,mountain pass,1579,1581
+"tp:45.92812,10.76605",osm:node/310192154,name,40,BOCCA DI TRAT,Bocca di Trat,mountain pass,1579,1581
+"tp:45.93223,10.76391",osm:node/411553131,name,0,MAZZA DI PICHÈA,Mazza di Pichea,peak,1878,1879
+"tp:45.93283,10.83820",osm:way/61972114,name,35,RIFUGIO MONTE SAN PIETRO,Rifugio San Pietro,mountain hut,972,976
+"tp:45.93586,10.81150",osm:way/113186960,name,60,LAGO DI TÉNNO - parcheggio,Parcheggio Lago di Tenno,parkings,603,
+"tp:45.93867,10.69846",osm:node/26863801,name,14,MONTE CÀDRIA - o Monte Geometra,Monte Cadria,peak,2247,2250
+"tp:45.94061,10.51353",osm:node/833835012,name,0,BOCCHETTA DI REMÀ,Bocca di Remà,mountain pass,2251,2282
+"tp:45.94146,10.49160",osm:node/729651433,name,71,MONTE BRUFFIONE,Monte Bruffione,peak,2663,2665
+"tp:45.94200,10.67751",osm:way/397478877,name,93,MALGA RINGIA,Bivacco Malga Ringia,bivouac,1391,
+"tp:45.94403,10.74275",osm:node/5658295404,name,10,RIFUGIO AL FAGGIO - Val di Concei,Rifugio al Faggio,restaurant,964,
+"tp:45.94529,10.86422",osm:node/322100311,name,10,BOCCA DI TOVO,Bocca di Tovo,mountain pass,1090,1079
+"tp:45.94986,11.20987",osm:way/122950968,name,74,BAR RISTORANTE AL SINDECH,Albergo Bar Ristorante Sindech,restaurant,1104,
+"tp:45.95922,10.48678",osm:node/1581747238,name,8,PASSO SEROSINE,Passo Serosine,mountain pass,2427,2428
+"tp:45.95941,11.20353",osm:node/4839553472,name,19,MONTE SPILECH,Monte Spilech,peak,1731,1730
+"tp:45.96323,10.76623",osm:node/5420302430,name,0,SELLA DEL DOSS DELLA TORTA,Sella Doss della Torta,mountain pass,2106,2100
+"tp:45.96365,10.52358",osm:node/2369359876,name,0,BOCCA FRONTALE,Bocca Frontale,mountain pass,1809,
+"tp:45.96448,10.83098",osm:node/301563023,name,8,CALCHERÒLA - o Sella Misone,Sella del Misone,mountain pass,1587,
+"tp:45.97000,10.75160",osm:node/747055546,name,8,MONTE GAVARDINA,Gavardina,peak,2043,2047
+"tp:45.97037,10.77846",osm:way/60133602,name,13,MALGA NARDÌS,Malga Nardis,malga,1784,1784
+"tp:45.97079,11.17950",osm:node/1398840499,name,6,BOCCA LAVINELLA,Bocca Lavinella,mountain pass,2047,2045
+"tp:45.97213,10.46748",osm:node/1256832041,name,6,PASSO DEL TERMINE,Passo del Termine,mountain pass,2332,2334
+"tp:45.97462,10.60596",osm:node/729658156,name,11,DOSSO DEI MORTI,Doss dei Morti,peak,2182,2183
+"tp:45.97471,10.82033",osm:node/1498614257,name,45,"PASSO BALLINO - SS 421 km 48,2",Passo Del Ballino,mountain pass,763,750
+"tp:45.97760,11.15742",osm:node/1398901228,name,10,BÈCCO DELLA CERIOLA,Becco della Ceriola,peak,1930,1938
+"tp:45.98412,10.79724",osm:way/60133604,name,10,MALGA CASINA COGORNA - Bivacco,malga Cogorna,malga,1663,1667
+"tp:45.98857,11.30095",osm:node/317526677,name,28,LÒCHERE - Trattoria alla Vedova,Paoli Hotel - Antica Trattoria alla Vedova,restaurant,503,
+"tp:45.99156,10.75260",osm:node/5419658778,name,22,BOCHÉT DE LA MÉDA,Bochet de la Meda,mountain pass,1876,
+"tp:45.99608,11.04450",osm:node/306134397,name,35,CIMA VERDE,Cima Verde,peak,2089,2102
+"tp:46.00119,11.47995",osm:way/308903127,name,47,BIVACCO BUSE DELLE DODESE,"Bivacco Busa delle Dodese ""Roger Lenzi""",bivouac,2079,2050
+"tp:46.01003,11.42498",osm:way/229911482,name,21,SELLA - parcheggio ex Hotel Legno,Parcheggio Locanda al Legno,parkings,831,
+"tp:46.02680,11.05896",osm:node/4696050496,name,5,CIMA PALÓN,Palon,peak,2078,2098
+"tp:46.02765,11.16589",osm:way/320980323,name,19,RIFUGIO MARANZA,Rifugio Maranza,mountain hut,1069,1080
+"tp:46.02789,11.16582",osm:way/320980323,name,34,RIFUGIO MARANZA,Rifugio Maranza,mountain hut,1069,1080
+"tp:46.02837,11.16503",osm:way/320980323,name,97,RIFUGIO MARANZA,Rifugio Maranza,mountain hut,1069,1080
+"tp:46.02985,10.92453",osm:node/12389967734,name,23,"CAPANNA ""DON ZIO PISONI""",Rifugio Don Zio Pisoni,mountain hut,1588,1590
+"tp:46.03030,11.18531",osm:node/424308125,name,15,SELLA DELLA MARZÒLA,Sella della Marzola,mountain pass,1692,1692
+"tp:46.03111,10.92823",osm:node/1389912649,name,61,MONTE CASALE,Monte Casale,peak,1630,1630
+"tp:46.03630,11.15419",osm:way/118394979,name,24,RIFUGIO BINDESI PINO PRATI,Rifugio Bindesi - Pino Prati,mountain hut,615,611
+"tp:46.04097,10.66419",osm:node/677416720,name,91,MONTE CENGLEDINO o Campantich,Monte Cengledino,peak,2132,2145
+"tp:46.04916,11.58263",osm:node/14203596754,name,24,LA FORZELÉTA,La Forzeleta,mountain pass,1534,1540
+"tp:46.04937,11.58261",osm:node/14203596754,name,2,LA FORZELÉTA,La Forzeleta,mountain pass,1534,1540
+"tp:46.05002,10.61230",osm:way/59701053,name,17,RIFUGIO TRIVENA,Rifugio Trivena,mountain hut,1648,1650
+"tp:46.05632,10.57511",osm:node/2371034234,name,7,PASSO DI BREGUZZO,Passo di Breguzzo,mountain pass,2769,2768
+"tp:46.05753,11.33815",osm:node/484297157,name,26,LA BASSA,La Bassa,mountain pass,1831,1834
+"tp:46.05902,10.63862",osm:node/3721331654,name,29,BOCHÉT DE LAGHISÒL,Bocchetta Laghisol,mountain pass,2412,2415
+"tp:46.05960,11.54942",osm:node/2765439862,name,44,MONTE LÉFRE,Monte Lefre,peak,1305,1305
+"tp:46.06176,10.48927",osm:node/3022159995,name,13,PASSO IGNAGA - o di Casinelle,Passo Ignaga,mountain pass,2526,2527
+"tp:46.06760,11.18465",osm:node/274232982,name,0,PASSO DEL CIMIRLO,Passo del Cimirlo,mountain pass,732,730
+"tp:46.06762,10.59138",osm:node/5022007537,name,48,BOCCHETTA COP DI CASA,Bocchetta del Cop di Casa,mountain pass,2777,2775
+"tp:46.07114,11.59171",osm:node/300442527,name,63,PASSO FORCELLA,Passo della Forcella,mountain pass,910,910
+"tp:46.07153,10.58436",osm:node/2371034236,name,20,PASSO DI SAN VALENTINO,Passo di San Valentino,mountain pass,2764,2768
+"tp:46.07354,11.38892",osm:node/417322481,name,57,RIFUGIO SERÒT,Rifugio Serot,mountain hut,1576,1566
+"tp:46.07377,11.38809",osm:node/417322481,name,35,RIFUGIO SERÒT,Rifugio Serot,mountain hut,1576,1566
+"tp:46.07858,10.74552",osm:node/457877990,name,0,PASSO DAONE - Pra de l'Asen,Passo Daone,mountain pass,1291,1290
+"tp:46.08434,10.56250",osm:way/82967465,name,15,RIFUGIO VAL DI FUMO,Rifugio Val Di Fumo,mountain hut,1911,1997
+"tp:46.09028,10.76407",osm:node/6243899657,name,5,PASSO CAMPIOL,Passo di Campiol,mountain pass,1671,1671
+"tp:46.09684,11.14571",osm:node/268914134,name,0,SELLA DI VAL MISTÀI,Sella di Val Mistai,mountain pass,1031,1025
+"tp:46.09805,11.14330",osm:node/374292023,name,10,MONTE CALISIO,Monte Calisio,peak,1093,1096
+"tp:46.10434,10.78039",osm:node/6243899656,name,0,PASSO DELLE MALGHETTE,Passo delle Malghette,mountain pass,1723,1723
+"tp:46.10512,11.37698",osm:node/290356681,name,0,PASSO DEL LAGO,Passo del Lago,mountain pass,2219,2213
+"tp:46.10513,11.37691",osm:node/290356681,name,6,PASSO DEL LAGO,Passo del Lago,mountain pass,2219,2213
+"tp:46.10747,10.62588",osm:way/62030411,name,26,"RIF. CARÈ ALTO ""D. ONGARI""",Rifugio Carè Alto,mountain hut,2450,2450
+"tp:46.10754,10.62595",osm:way/62030411,name,17,"RIF. CARÈ ALTO ""D. ONGARI""",Rifugio Carè Alto,mountain hut,2450,2450
+"tp:46.10778,10.62588",osm:way/62030411,name,22,"RIF. CARÈ ALTO ""D. ONGARI""",Rifugio Carè Alto,mountain hut,2450,2450
+"tp:46.10918,10.61470",osm:node/3060820449,name,131,BOCCHETTA DEL CANNONE,Bocchetta Del Cannone,mountain pass,2838,2827
+"tp:46.11287,11.56127",osm:way/183406899,name,19,MALGA RAVA DI SOPRA - Bivacco,Malga Rava di Sopra,malga,2035,2030
+"tp:46.11424,11.38791",osm:node/3787016542,name,0,FORCELLA CAVÉ,Forcella Cavè,mountain pass,2182,2184
+"tp:46.11488,10.98225",osm:node/499407826,name,9,PASSO DI SAN GIOVANNI,Passo San Giovanni,mountain pass,1674,1667
+"tp:46.11495,10.98227",osm:node/499407826,name,0,PASSO DI SAN GIOVANNI,Passo San Giovanni,mountain pass,1674,1667
+"tp:46.11578,10.80853",osm:node/299927723,name,9,RIFUGIO GHEDINA,Rifugio Ghedina,mountain hut,1130,
+"tp:46.11806,11.39497",osm:node/1406313407,name,23,FORCELLA DELLE CONELLE - SENSATTEL,Forcella delle Conelle,mountain pass,2188,2198
+"tp:46.11879,11.68761",osm:node/1538607731,name,74,PASSO DEL BROCÓN,Passo Brocon,mountain pass,1618,1616
+"tp:46.11906,11.00554",osm:node/4413733743,name,36,PASSO DI SAN GIACOMO,Passo di San Giacomo,mountain pass,1960,1963
+"tp:46.12040,10.64533",osm:node/2347316011,name,0,PASSO ALTAR,Passo Altar,mountain pass,2402,2386
+"tp:46.12184,11.56896",osm:node/1471906320,name,0,PASSO DEL TOMBOLIN,Passo del Tombolin,mountain pass,2346,
+"tp:46.12190,11.54920",osm:node/471945679,name,0,FORCELLA RAVETTA,Forcella Ravetta,mountain pass,2223,2219
+"tp:46.12208,11.54961",osm:node/471945679,name,37,FORCELLA RAVETTA,Forcella Ravetta,mountain pass,2223,2219
+"tp:46.12420,11.56881",osm:node/471940186,name,0,FORZELON DE RAVA,Forzelon de Rava,mountain pass,2396,2397
+"tp:46.12505,10.62000",osm:node/388118603,name,42,PASSO DEI POZZONI,Passo dei Pozzoni,mountain pass,2817,2814
+"tp:46.12583,11.18180",osm:relation/5965884,name,191,LAGO DI SANTA COLOMBA,Lago di Santa Colomba,lake,926,
+"tp:46.12918,11.40090",osm:node/1340059172,name,0,FORCELLA D'EZZE,Forcella d'Ezze,mountain pass,2264,2270
+"tp:46.13001,11.06180",osm:relation/7376227,name,124,LAGO DI LAMAR,Lago di Lamar,lake,718,
+"tp:46.13013,10.88008",osm:way/38564018,name,38,RIFUGIO AL CACCIATORE,Rifugio Cacciatore,mountain hut,1823,1820
+"tp:46.13216,11.28921",osm:node/285976286,name,42,DOSSO DI COSTALTA,Dosso di Costalta,peak,1954,1955
+"tp:46.13233,11.39215",osm:way/289394722,name,17,RIFUGIO SETTE SELLE,Rifugio Sette Selle,mountain hut,1974,2014
+"tp:46.13442,11.59880",osm:way/67493498,name,86,MALGA SORGAZZA,Rifugio Malga Sorgazza,mountain hut,1435,1450
+"tp:46.13445,11.59871",osm:way/67493498,name,90,MALGA SORGAZZA,Rifugio Malga Sorgazza,mountain hut,1435,1450
+"tp:46.13556,11.74929",osm:node/26863994,name,0,MONTE TOTÒGA,Monte Totoga,peak,1704,1705
+"tp:46.13635,11.02214",osm:node/12848578946,name,111,PASSO DI SANT'ANTONIO,Passo di Sant'Antonio,mountain pass,1887,1893
+"tp:46.13641,11.38894",osm:node/289865284,name,0,PASSO DEI GAROFANI,Passo dei Garofani,mountain pass,2155,2158
+"tp:46.13686,11.32230",osm:node/2894465844,name,116,PASSO DEL REDEBÙS,Passo del Redebus - Sontbisn,mountain pass,1453,1455
+"tp:46.13826,10.89418",osm:node/455563522,name,0,FORCOLOTTA DI NOGHERA,Forcolotta di Noghera,mountain pass,2413,2423
+"tp:46.13833,11.04107",osm:node/519185456,name,37,LA RODA - ex Rifugio Cesare Battisti,La Roda,peak,2079,2080
+"tp:46.13922,11.85710",osm:way/303193375,name,14,RIFUGIO FONTEGHI,Rifugio Fonteghi,mountain hut,1102,1100
+"tp:46.14260,10.86952",osm:way/38564403,name,19,"RIFUGIO VAL D'AMBIÉZ ""S. AGOSTINI""",Rifugio Val d'Ambiez - Silvio Agostini,mountain hut,2404,2410
+"tp:46.14483,10.70455",osm:way/94835545,name,18,RIFUGIO SAN GIULIANO,Rifugio San Giuliano,mountain hut,1956,1960
+"tp:46.14483,10.94370",osm:way/203593405,name,30,MALGA CÉDA DI ANDALO,Rifugio Malga Andalo,mountain hut,1369,1357
+"tp:46.14792,11.45817",osm:node/7778313903,name,87,MALGA BAÉSSA,Malga Baessa,malga;restaurant,1327,
+"tp:46.15053,10.84762",osm:way/74324575,name,21,RIF. XII APOSTOLI GARBARI,Rifugio XII Apostoli,mountain hut,2489,2489
+"tp:46.15129,11.37858",osm:node/801033982,name,0,PASSO CAGNÓN DI SOPRA,Passo Cagnon di sopra,mountain pass,2120,
+"tp:46.15153,11.85929",osm:node/739660877,name,29,RIFUGIO CALTENA,Rifugio Caltena,mountain hut,1258,1265
+"tp:46.15234,10.86367",osm:node/3048267920,name,0,BOCCA DEI CAMOSCI,Bocca dei Camosci,mountain pass,2760,2757
+"tp:46.15236,10.81400",osm:node/298876307,name,29,PASSO DEL GOTRO,Passo del Gotro,mountain pass,1849,1858
+"tp:46.15423,10.89884",osm:way/183878988,name,11,"RIFUGIO TOSA e ""T. PEDROTTI""",Rifugio Tommaso Pedrotti,mountain hut,2489,2491
+"tp:46.15674,10.89519",osm:node/455646516,name,7,BOCCA DI BRENTA,Bocca di Brenta,mountain pass,2552,2552
+"tp:46.15739,11.37043",osm:node/4089495928,name,18,PASSO DI VAL MATTIO,Passo di Val Mattio,mountain pass,2288,2289
+"tp:46.15795,11.06600",osm:node/8641598769,name,8,MOLINÈL,Molinel,viewpoint,409,410
+"tp:46.15905,11.32856",odt:497,name,29,MALGA STRAMAIÒLO BASSA,Agritur Malga Stramaiolo,agriturismo;malga;restaurant,1676,
+"tp:46.16123,10.92614",osm:node/554849478,name,13,RIFUGIO DELLA SELVATA,Rifugio Selvata,mountain hut,1656,1630
+"tp:46.16342,11.38463",osm:node/801947875,name,2,PASSO SCALÉT,Passo Scalet,mountain pass,2211,2212
+"tp:46.16402,11.61159",osm:node/2431229811,name,0,FORCELLA DEL PASSÉTTO,Forcella del Passetto,mountain pass,2491,2490
+"tp:46.16420,10.59299",osm:node/304574423,name,12,PASSO DELLE TOPETTE,Passo delle Topette,mountain pass,2904,2902
+"tp:46.16490,11.58084",osm:node/471958514,name,0,FORCELLA MAGNA,Forcella Magna,mountain pass,2118,2117
+"tp:46.16491,11.39948",osm:node/760584451,name,0,PASSO CADIN o di FIEMME,Passo Cadin,mountain pass,2115,2115
+"tp:46.16850,10.56505",osm:way/121812828,name,22,"RIF. LOBBIA ALTA ""CADUTI ADAMELLO""",Rifugio ai Caduti dell'Adamello,mountain hut,3021,3025
+"tp:46.16935,11.39249",osm:node/281996516,name,0,MONTE CROCE,Monte Croce,peak,2488,2489
+"tp:46.17030,11.60462",osm:way/66387405,name,17,RIFUGIO CIMA D'ASTA,Rifugio Cima d'Asta Ottone Brentari,mountain hut,2474,2476
+"tp:46.17038,11.53953",osm:way/103589635,name,37,RIFUGIO MALGA CONSÈRIA,Rifugio Malga Consèria,mountain hut,1846,1848
+"tp:46.17094,11.60416",osm:relation/8315676,name,171,LAGO DI CIMA D'ASTA,Lago di Cima d'Asta,lake,2455,2451
+"tp:46.17319,11.59896",osm:node/471958645,name,0,PASSO SOCÉDE,Passo Socede,mountain pass,2517,2518
+"tp:46.17344,11.44104",osm:node/274599257,name,40,PASSO DEL MÀNGHEN,Passo Manghen,mountain pass,2043,2047
+"tp:46.17349,11.44112",osm:node/274599257,name,38,PASSO DEL MÀNGHEN,Passo Manghen,mountain pass,2043,2047
+"tp:46.17421,10.89978",osm:node/1861275205,name,1,BOCCHETTA BASSA DEI MASSODI,Bocchetta Bassa del Massodi,mountain pass,2797,
+"tp:46.17450,10.79997",osm:way/162602634,name,32,MALGA CIOCA,Malga Cioca,malga;restaurant,1714,
+"tp:46.17512,11.55024",osm:node/803257625,name,32,PASSO CINQUE CROCI,Passo Cinque Croci,mountain pass,2018,2023
+"tp:46.17579,10.87654",osm:way/38612573,name,73,RIFUGIO AI BRENTÈI,Rifugio Maria e Alberto al Brentei,mountain hut,2174,2182
+"tp:46.17932,11.48599",osm:way/60748449,name,92,LAGO DI MONTALÓN,Lago Montalon,lake,2089,
+"tp:46.17942,10.94532",osm:node/850850230,name,0,PASSO DEL CLÀMER,Passo del Clamer,mountain pass,2164,2164
+"tp:46.18375,11.61176",osm:node/1738154196,name,0,FORCELLA COL DEL VENTO,Forcella Col del vento,mountain pass,2500,2495
+"tp:46.18556,10.90101",osm:node/475854894,name,0,BOCCA DI TUCKETT,Bocca del Tuckett,mountain pass,2647,2648
+"tp:46.18988,10.95119",odt:459,name,67,MALGA SPORA,Malga Spora,agriturismo;malga,1859,1855
+"tp:46.19203,10.88232",osm:way/38613134,name,14,"RIF. ""F.F.TUCKETT e Q. SELLA""",Rifugio Francis Fox Tuckett,mountain hut,2271,2272
+"tp:46.19214,10.69599",osm:way/256167232,name,6,"BIVACCO PRESANELLA ""V. ROBERTI""",Bivacco Roberti,bivouac,2207,2205
+"tp:46.19285,11.90423",osm:node/1860619494,name,94,PASSO CEREDA,Passo Cereda,mountain pass,1370,1369
+"tp:46.19426,11.37204",osm:node/1744459998,name,0,PASSO MIRAFIORI o DEI VASONI,Passo Mirafiori,mountain pass,2043,2047
+"tp:46.19447,11.75758",osm:node/2379382330,name,2,FORCELLA FÓLGA,Forcella Folga,mountain pass,2193,2197
+"tp:46.19535,11.50960",osm:node/277383913,name,0,FORCELLA VALSORDA,Forcella Valsorda,mountain pass,2255,2256
+"tp:46.19707,11.20543",osm:way/37583022,name,242,LAGO SANTO - bivio SI-E5,Lago Santo,lake,1202,1210
+"tp:46.19752,10.59656",osm:way/181210538,name,18,"RIFUGIO ""ADAMELLO COLLINI"" - BÉDOLE",Rifugio Adamello Collini al Bedole,mountain hut,1638,1640
+"tp:46.19995,10.85834",osm:way/121064776,name,23,RIFUGIO CASINÈI,Rifugio Casinei,mountain hut,1825,1850
+"tp:46.19998,10.85856",osm:way/121064776,name,38,RIFUGIO CASINÈI,Rifugio Casinei,mountain hut,1825,1850
+"tp:46.20338,10.58913",osm:node/13045926439,name,37,I CROZZETTI,I Crozzetti,peak,2255,2246
+"tp:46.20913,10.71095",osm:node/11138943607,name,12,"RIF. VAL D'ÀMOLA ""GIOVANNI SEGANTINI""",Rifugio Val Amola-Giovanni Segantini,bivouac,2372,
+"tp:46.20939,11.19627",osm:node/1677462354,name,0,POZZE,Pozze,mountain pass,1036,1054
+"tp:46.21296,11.19185",osm:node/447883850,name,0,PASSO DELLA CRÓCCOLA,Passo della Crocola,mountain pass,950,948
+"tp:46.21386,11.79611",osm:node/722739841,name,0,FORCELLA DI CALÀITA,Forcella Calaita,mountain pass,1659,1663
+"tp:46.21427,11.21891",osm:node/336491568,name,0,ZISE - bivio SI-E5,Zise,mountain pass,1244,1245
+"tp:46.21431,11.21888",osm:node/336491568,name,5,ZISE - bivio SI-E5,Zise,mountain pass,1244,1245
+"tp:46.21500,10.96420",osm:node/3069084230,name,9,SELLA DEL MONTÒZ,Sella del Montoz,mountain pass,2328,2327
+"tp:46.21551,10.90265",osm:node/453629817,name,0,PASSO DEL GROSTÉ,Passo del Grostè,mountain pass,2444,2442
+"tp:46.21608,11.62354",osm:way/399458941,name,27,RIFUGIO REFAVAIE,Rifugio Refavaie,mountain hut,1101,1100
+"tp:46.21937,10.57800",osm:node/1728871727,name,25,PASSO MAROCCARO,Passo del Maroccaro,mountain pass,2969,2973
+"tp:46.21966,10.88902",osm:node/6592652529,name,30,"RIF. GROSTÉ ""GIORGIO GRAFFER""",Rifugio Giorgio Graffer al Grostè,mountain hut,2259,2261
+"tp:46.22002,10.58493",osm:node/2972730609,name,8,PASSO PRESÉNA,Passo Presena,mountain pass,2990,2990
+"tp:46.22087,11.34484",osm:node/937732242,name,22,BAITA MONTE PAT,Baita Monte Pat,restaurant,1496,
+"tp:46.22158,10.73430",osm:relation/11153796,name,129,LAGO DI CORNISÈLLO INFERIORE,Lago di Cornisello Inferiore,lake,2090,
+"tp:46.23125,11.84275",osm:way/355326941,name,10,RIFUGIO VELO DELLA MADONNA,Velo della Madonna,mountain hut,2329,2358
+"tp:46.23370,11.91522",osm:node/2201543976,name,0,FORCELLA DELLE MUGHE - o Forcella d'Ortiga,Forcella delle Mughe,mountain pass,2259,2244
+"tp:46.23379,10.97288",osm:way/365827453,name,21,MALGA CAMPA - Bivacco,Malga Campa,malga,1982,1978
+"tp:46.23489,11.25175",osm:way/125480046,name,15,RIFUGIO POTZMÀUER - bivio SI-E5,Rifugio Potzmauer,mountain hut,1295,1282
+"tp:46.23697,11.58430",osm:node/298672610,name,39,PASSO SÀDOLE,Passo Sadole,mountain pass,2062,2066
+"tp:46.23701,11.90297",osm:way/210004305,name,22,RIFUGIO TREVISO,Rifugio Treviso,mountain hut,1630,1631
+"tp:46.23751,11.67123",osm:node/4069786193,name,2,FORCELLA PARADISI,Forcella Paradisi,mountain pass,2074,2080
+"tp:46.23929,10.58087",osm:node/565432737,name,30,PASSO PARADISO o Monticello,Passo Paradiso (o del Monticello),mountain pass,2571,2600
+"tp:46.23975,11.84668",osm:node/945276141,name,9,FORCELLA DEL PORTON,Forcella Porton,mountain pass,2420,2460
+"tp:46.23989,11.84665",osm:node/945276141,name,6,FORCELLA DEL PORTON,Forcella Porton,mountain pass,2420,2460
+"tp:46.24150,10.80161",osm:way/61852742,name,139,LAGO NAMBINO,Lago di Nambino,lake,1769,
+"tp:46.24325,10.65512",osm:way/95877357,name,20,"RIFUGIO STAVÈL ""F. DENZA""",Rifugio Stavèl Francesco Denza,mountain hut,2301,2298
+"tp:46.24453,11.85384",osm:way/129947081,name,44,RIFUGIO PRADIDALI,Rifugio Pradidali,mountain hut,2280,2278
+"tp:46.24513,10.83499",osm:way/88060217,name,40,MALGA ZELEDRIA,Ristorante Cascina Zeledria,restaurant,1773,
+"tp:46.24582,10.76887",osm:node/472273794,name,60,PASSO DI NAMBRÓNE,Passo di Nambrone,mountain pass,2453,2454
+"tp:46.24634,10.89175",osm:node/1431217188,name,0,PASSO VAL GELADA DI TUENNO,Passo di Val Gelada,mountain pass,2678,2678
+"tp:46.24635,10.75773",osm:way/61853724,name,141,LAGO DI NAMBRÓNE,Lago Nambrone,lake,2440,2440
+"tp:46.24662,10.77858",osm:relation/11155756,name,181,LAGO SERÒDOLI,Lago Serodoli,lake,2388,2368
+"tp:46.24662,11.84682",osm:node/559196684,name,24,"PASSO DI ""BALL""",Passo di Ball,mountain pass,2451,2443
+"tp:46.24680,10.85625",odt:2,name,23,MALGA MONDIFRÀ,Malga Mondifrà,agriturismo;malga;restaurant,1637,
+"tp:46.24833,10.70415",osm:way/368282820,name,4,"BIVACCO ""JACK CANALI""",Bivacco Jack Canali,bivouac,2474,2480
+"tp:46.24923,10.81410",osm:way/173506566,name,28,RIFUGIO PRADALAGO - Viviani,Rifugio Viviani Pradalago,mountain hut,2085,2082
+"tp:46.25068,11.86439",osm:node/1394209513,name,0,PASSO DELLE LEDE,Passo delle Lede,mountain pass,2697,2695
+"tp:46.25088,10.79437",osm:node/3648501185,name,3,BOCCHETTA DEI TRE LAGHI,Passo dei Tre Laghi,mountain pass,2379,2380
+"tp:46.25117,10.96614",osm:way/38778241,name,29,MALGA TERMONCELLO - Bivacco,Malga Termoncello,malga,1855,1856
+"tp:46.25535,11.90150",osm:node/759285952,name,0,PASSO CANALI,Passo Canali,mountain pass,2469,2467
+"tp:46.25710,11.66519",osm:node/1894913826,name,70,FORCELLA DI VALMAGGIÓRE - Bivacco,Forcella di Valmaggiore - Sèla de Valmaòr,mountain pass,2172,2180
+"tp:46.25795,11.87159",osm:node/500342942,name,0,PASSO FRADUSTA,Passo della Fradusta,mountain pass,2678,2680
+"tp:46.25808,11.86445",osm:node/500342925,name,0,PASSO PRADIDALI BASSO,Passo di Pradidali basso,mountain pass,2657,2658
+"tp:46.25994,11.13411",osm:node/1589793263,name,5,CIMA ROCCAPIANA,Cima Roccapiana,peak,1872,1874
+"tp:46.26044,11.59886",odt:170,name,68,MALGA SÀDOLE - BAITA MONTE CAURIÒL,Agritur Malga Sadole,agriturismo;malga;restaurant,1593,
+"tp:46.26186,11.76017",osm:node/722738557,name,74,MALGA VALCIGOLÉRA,Malga Valcigolera,malga;restaurant,1893,1880
+"tp:46.26423,10.70983",osm:relation/11124466,name,44,LAGO PICCOLO,Lago Piccolo,lake,2316,2316
+"tp:46.26734,11.83928",osm:way/240938276,name,23,RIF. ROSETTA - bivio 702 PPPSM,"Rifugio Rosetta ""Giovanni Pedrotti""",mountain hut,2575,2580
+"tp:46.27088,11.77358",osm:node/722739772,name,34,RISTORANTE MALGA CÉS,Malga Ces,malga;restaurant,1671,1670
+"tp:46.27165,10.93196",odt:371,name,24,MALGA TUENA,Malga Tuena,agriturismo;malga,1738,
+"tp:46.27389,10.76142",osm:way/805586121,name,6,MALGA BASELGA,Bivacco Malga Baselga,bivouac,1995,2006
+"tp:46.27461,10.90418",osm:node/1992845886,name,0,PASSO DI PRA CASTRON,Passo di Pra Castron,mountain pass,2503,2503
+"tp:46.27488,10.70860",osm:relation/11116389,name,186,LAGO DI BARCO,Lago di Barco,lake,1914,1903
+"tp:46.27896,10.89576",osm:way/234881372,name,8,"BIVACCO ""CLAUDIO COSTANZI""",Bivacco Claudio Costanzi Albasini,bivouac,2362,2365
+"tp:46.28104,11.13722",osm:node/7713402578,name,27,VALICO PRA D'ARZA,Valico Prà d'Arza,mountain pass,1566,1540
+"tp:46.28118,11.76659",osm:relation/2435554,name,114,LAGHI DI COLBRICON,Laghi di Colbricon,lake,1926,
+"tp:46.28240,11.67056",osm:way/127623496,name,192,LAGO DI CÉCE,Lago di Cece,lake,1879,1879
+"tp:46.28760,11.32731",osm:way/66390582,name,17,MALGA MONTE CORNO,Malga Monte Corno - Trudner Horn Alm,malga,1709,1710
+"tp:46.28981,11.32333",osm:node/26863836,name,39,MONTE CORNO,Monte Corno - Trudner Horn,peak,1763,1781
+"tp:46.28996,11.15516",osm:node/7713402570,name,12,SELLA DI FAVOGNA - bivio 3-AVS,Sella di Favogna - Fenner Joch,mountain pass,1572,1563
+"tp:46.29405,10.91994",osm:node/1575879579,name,111,PASSO DELLA NANA,Passo Della Nana,mountain pass,2206,2195
+"tp:46.29581,11.77592",odt:3,name,91,MALGA ROLLE,Malga Rolle,agriturismo;malga;restaurant,1896,
+"tp:46.29874,11.80428",osm:way/127204295,name,19,BAITA SEGANTINI,Baita Segantini,mountain hut,2182,2200
+"tp:46.30825,11.17301",odt:487,name,2,MALGA RODEZA - o Malga di Tres,Malga Rodeza,agriturismo;malga,1572,1570
+"tp:46.30978,11.48594",osm:node/8830154872,name,0,MONTE CUCAL,Cucal,peak,1699,1704
+"tp:46.31929,10.96140",osm:way/80307300,name,41,LAGHETTO DORIGAT,Lago Dorigat,lake,1868,
+"tp:46.32205,10.95247",osm:way/96109724,name,24,RIFUGIO PÉLLER,Rifugio Peller,mountain hut,1988,2022
+"tp:46.33205,11.80746",osm:node/470705044,name,0,FORCELLA VENEGIA - bivio 751 PPPSM,Forcella Venegia,mountain pass,2216,2212
+"tp:46.33615,10.78098",osm:way/109731262,name,26,MALGA STABLI - parcheggio,Malga Stabli,malga;restaurant,1822,1814
+"tp:46.33862,11.80116",osm:node/273143871,name,69,PASSO VALLES,Passo Valles,mountain pass,2032,2032
+"tp:46.34115,11.79044",osm:way/255119471,name,37,MALGA VALLAZZA,Malga Vallazza,malga,1940,1947
+"tp:46.34220,11.77107",osm:way/179367533,name,170,LAGO DI IURIBRUTTO,Lago Juribrutto,lake,2222,
+"tp:46.34222,10.73185",osm:way/174538914,name,64,MALGA CAMPO,Nestalp - Malga Campo,mountain hut,1973,1979
+"tp:46.34472,11.55901",osm:node/279292686,name,7,PASSO DEL FEUDO,Passo Feudo - Satteljoch,mountain pass,2118,2118
+"tp:46.34575,11.51226",osm:node/267976756,name,12,PALA DI SANTA,Pala di Santa - Pala de Zanca,peak,2490,2493
+"tp:46.34756,11.73374",osm:node/4907635382,name,0,SFORCELA DE LUJIA - o del Caserin,Sforcèla de Lujia o del Cajerin,mountain pass,2363,2361
+"tp:46.35138,11.76163",osm:node/419891060,name,0,SFORCELA GRANA - o Iuribrutto,Passo Juribrutto - Sforcèla Grana,mountain pass,2387,2387
+"tp:46.35308,11.74581",osm:node/5715274677,name,4,SFORCELA DI BOCCHE - BOCE,Forcella Bocche - Sforcèla de Boce,mountain pass,2540,2539
+"tp:46.35422,11.75271",osm:node/419891128,name,0,CIMA DI BOCCHE - BOCE,Cima Bocche - Cimon de Boce,peak,2744,2745
+"tp:46.35467,11.49274",osm:node/1375243562,name,0,PASSO DI LAVAZÈ,Passo di Lavazè,mountain pass,1807,1807
+"tp:46.35760,11.77401",osm:node/1819009907,name,1,EL SFORCELIN,Forcella Vallazza - El Sforcelin,mountain pass,2514,2518
+"tp:46.37102,11.17917",osm:way/61319179,name,33,ex MALGA DI AMBLAR - Bivacco,Malga di Amblar,malga,1733,1730
+"tp:46.37245,11.19642",osm:way/59326765,name,39,RIF. MALGA DI ROMENO - bivio 560-CAI,Malga Romeno,malga;restaurant,1766,1773
+"tp:46.37459,11.57082",osm:node/4308975128,name,9,"BIVACCO LATEMAR ""ATTILIO SIEFF""",Bivacco Latemar Attilio Sieff,bivouac,2384,2306
+"tp:46.37475,11.75199",osm:way/249571162,name,76,MALGA NEGRITELLA,Bar Ristorante Malga Negritella,restaurant,1768,
+"tp:46.37856,11.60855",osm:node/4763705128,name,7,SFORCELA DEL FONTANEL - o del Toac',Forcella Toac del Fontanel,mountain pass,2270,2273
+"tp:46.38039,10.65946",osm:node/4393058908,name,37,RISTORANTE DOSS DEI GEMBRI,Rifugio Doss dei Cembri / Doss dei Gembri,mountain hut,2310,2316
+"tp:46.38157,11.58070",osm:node/1259738821,name,5,"FORCELLA GRANDE - Bivacco ""Mario Rigatti""",Bivacco Mario Rigatti,bivouac,2634,2620
+"tp:46.38486,11.59740",osm:node/1339618854,name,0,SFORCELA PICCOLA DEL LATEMAR - bivio 18-AVS,Forcella Piccola del Latemar - Kleine Latemarscharte,mountain pass,2523,2526
+"tp:46.38711,11.73355",osm:node/4429692326,name,14,SFORCELA DE RICOLETA,Forc. Ricoleta,mountain pass,2428,2440
+"tp:46.39018,10.91777",osm:node/2008968354,name,10,CIMA VÉSE,Cima Vese,peak,2392,2400
+"tp:46.39030,10.78418",osm:node/14132808701,name,29,PARCHEGGIO FONTANÓN,Parcheggio Fontanon,parkings,1554,
+"tp:46.39207,10.80362",osm:node/11138357309,name,66,CAMPO SECCO,campo secco,viewpoint,2321,
+"tp:46.39410,10.83781",osm:node/1805154542,name,18,PONTÌN - parcheggio Valorz,Valorz,parkings,1250,
+"tp:46.39448,11.74050",osm:way/122374780,name,21,"RIFUGIO MONZONI ""T. TARAMELLI""",Rifugio Taramelli,mountain hut,2041,2045
+"tp:46.39702,11.76266",osm:node/269035230,name,0,PASSO LE SELLE - PAS DE LE SELE,Passo delle Selle,mountain pass,2528,2530
+"tp:46.39914,10.63594",osm:way/76139910,name,14,"RIFUGIO VIOZ ""MANTOVA""",Rifugio Mantova al Vioz,mountain hut,3530,3535
+"tp:46.39920,10.90816",osm:node/2008933369,name,0,PASS DE L'OM,Pass dell'Om,mountain pass,2326,2331
+"tp:46.40468,10.69829",odt:488,name,64,MALGA PONTEVECCHIO,Malga Pontevecchio,agriturismo;malga,1761,
+"tp:46.40549,10.91555",osm:node/4279745175,name,0,PASSO LÀINERT,Passo Lainert,mountain pass,2210,
+"tp:46.41013,11.82464",osm:node/3060883532,name,79,PAS DA LE CIRELE,Pas de le Cirèle,mountain pass,2683,2683
+"tp:46.41405,10.82349",osm:way/73906445,name,82,PARCHEGGIO CAVALAR,Cavallar,parkings,1478,1475
+"tp:46.41466,11.83830",osm:node/3060885633,name,36,PAS DE OMBRETOLA - bivio 612-CAI,Passo di Ombrettola,mountain pass,2855,2861
+"tp:46.41574,11.61464",osm:way/172785021,name,29,RIFUGIO PAOLINA,Rifugio Paolina,mountain hut,2129,2125
+"tp:46.41676,11.20737",osm:node/1641022409,name,73,PASSO MÈNDOLA - bivio 521-CAI,Passo della Mendola - Mendelpass,mountain pass,1364,1363
+"tp:46.41727,10.77638",osm:way/437868414,name,29,PARCHEGGIO FONTANIN AL CÒLER,Fontanin al Coler,parkings,1366,
+"tp:46.41990,11.63009",osm:way/292970157,name,30,RIFUGIO RODA DI VAEL,Rifugio Roda di Vael,mountain hut,2281,2283
+"tp:46.42271,11.79132",osm:node/2423927189,name,1,PAS DE SEN NICOLÒ,Pas de sèn Nicolò - Passo San Nicolò,mountain pass,2340,2338
+"tp:46.42438,10.90395",odt:311,name,69,MALGA PREGHÉNA DI SOTTO,Malga Preghena di Sotto,agriturismo;malga;restaurant,1920,1911
+"tp:46.42907,10.86206",osm:node/1348533228,name,0,PASSO PALÙ,Passo Palù,mountain pass,2414,2412
+"tp:46.42954,11.81587",osm:way/172896399,name,25,RIFUGIO CONTRIN,Rifugio Contrin,mountain hut,2011,2016
+"tp:46.43045,11.84642",osm:node/2893701184,name,0,PAS DE OMBRETA - bivio 610-CAI,Pas de Ombreta,mountain pass,2706,2702
+"tp:46.43215,10.88869",odt:246,name,42,MALGA BORDOLONA DI SOTTO,Malga Bordolona di Sotto,agriturismo;malga;restaurant,1805,1806
+"tp:46.43243,10.88928",odt:246,name,19,MALGA BORDOLONA DI SOTTO,Malga Bordolona di Sotto,agriturismo;malga;restaurant,1805,1806
+"tp:46.43685,10.66587",osm:way/228873234,name,12,"RIFUGIO CEVEDALE ""GUIDO LARCHER""",Rifugio Guido Larcher al Cevedale,mountain hut,2607,2608
+"tp:46.43716,11.75940",osm:node/297616001,name,14,SELA BRUNECH,Sela dal Brunéch,mountain pass,2420,2420
+"tp:46.43946,11.21659",osm:node/1641022421,name,79,MONTE PENEGAL,Penegal,peak,1725,1737
+"tp:46.43984,11.61934",osm:node/294852911,name,0,PAS DA LE CORONELE,Tschager Joch - Pas da le Coronele - Passo delle Coronelle,mountain pass,2636,2630
+"tp:46.44025,10.82091",osm:way/120229927,name,16,RIFUGIO STELLA ALPINA AL LAGO CORVO,Rifugio Stella Alpina Al Lago Corvo,mountain hut,2426,2425
+"tp:46.44075,10.94467",osm:way/95166086,name,27,MALGA BINASIA DI SOPRA - Bivacco,Malga Binasia di Sopra,malga,2137,2138
+"tp:46.45637,10.96261",osm:way/95467400,name,28,MALGA LAVAZZÈ,Malga Lavazzè,malga,1644,1639
+"tp:46.45857,11.63233",osm:way/74495667,name,30,RIFUGI VAIOLET e PREUSS,Rifugio Vajolet,mountain hut,2247,2243
+"tp:46.46057,10.75184",osm:way/232381119,name,10,"RIFUGIO SAÈNT ""SILVIO DORIGONI""",Rifugio Silvio Dorigoni,mountain hut,2437,2437
+"tp:46.46695,10.93791",osm:node/1970751374,name,0,CIMA STUBELE,Stübele - Cima Stubele,peak,2670,2650
+"tp:46.47114,11.65635",osm:node/929034593,name,0,PAS DE LAUSSA,Passo di Lausa,mountain pass,2712,
+"tp:46.47245,10.72903",osm:node/1981170584,name,0,PASSO SAÈNT,Passo Saent - Sallentjoch,mountain pass,2965,2965
+"tp:46.47410,11.63915",osm:way/152250683,name,30,PASSO PRINCIPE-Rifugio,Rifugio Passo Principe - Grasleitenpasshütte,mountain hut,2600,2601
+"tp:46.47558,11.10573",osm:way/117124409,name,25,REGOLA - Ristorante Arnica,Trattoria Arnica,mountain hut,1246,
+"tp:46.47730,11.66401",osm:way/74495656,name,30,RIFUGIO ANTERMOIA,Rifugio Antermoia,mountain hut,2492,2497
+"tp:46.48285,11.67390",osm:node/482857764,name,0,PAS DE CIAREJOLES,Pas de Ciaréjoles - Passo Ciaregole,mountain pass,2281,2282
+"tp:46.48786,11.81163",osm:node/3564946399,name,55,PASSO PORDOI-JOUF DE PORDOI,Jouf de Pordoi - Passo Pordoi - Pordoijoch,mountain pass,2238,2239
+"tp:46.48875,11.17676",odt:59,name,63,MALGA DI FONDO,Malga di Fondo,agriturismo;malga,1490,
+"tp:46.49059,11.70749",osm:node/9951593620,name,21,RIFUGIO MICHELUZZI,Rifugio Micheluzzi,mountain hut,1846,1860
+"tp:46.49664,11.75123",osm:way/65400061,name,31,RIFUGIO DES ALPES,Rifugio Des Alpes,mountain hut,2395,2387
+"tp:46.49752,11.65362",osm:node/269036807,name,2,PAS DE DURON - Sella Cresta Nera,Jëuf da Duron - Mahlknechtjoch - Passo Duron,mountain pass,2181,2204
+"tp:46.50028,11.80775",osm:way/42257301,name,18,RIFUGIO MARIA AL SAS PORDOI,Rifugio Maria,mountain hut,2948,2950
+"tp:46.50177,11.81233",osm:node/271961227,name,0,FORCELLA PORDOI - RIFUGIO,Forcella Pordoi,mountain pass,2850,2848
+"tp:46.50472,11.70069",osm:way/97941683,name,37,RIFUGIO SASSO PIATTO,Plattkofelhütte - Rifugio Sasso Piatto,mountain hut,2304,2300
+"tp:46.50660,11.75719",osm:way/68827782,name,73,"COLOMBELA - Rifugio ""Carlo Valentini""",Carlo Valentini,mountain hut,2214,2218
+"tp:46.50795,11.76809",osm:node/272338771,name,60,PASSO SELLA - JOUF DE SELA,Jouf de Sela - Passo Sella - Sellajoch,mountain pass,2240,2240
+"tp:46.51452,11.82363",osm:way/42224521,name,28,RIFUGIO BOÈ,Rifugio Boé,mountain hut,2869,2871
+"tp:46.51493,11.79088",osm:node/1363007493,name,1,PIZ SELVA,Piz Sëlva,peak,2940,2940
+"tp:45.74955,11.16961",osm:node/1537030158,position,0,SELLETTA Nord-Ovest,Selletta Nordovest,mountain pass,1584,1611
+"tp:45.76740,10.94056",osm:node/469267563,position,0,,Bocca d'Ardole,mountain pass,,1390
+"tp:45.78432,11.18665",osm:node/262350010,position,0,,Porte del Pasubio,mountain pass,,1928
+"tp:45.79075,11.16724",osm:node/772027369,position,8,pr. SELLA COSMAGNÓN,Sella di Cosmagnon,mountain pass,1937,1934
+"tp:45.81548,11.13010",osm:node/311391352,position,8,,Bocchetta di Foxi,mountain pass,,1720
+"tp:45.81902,11.14647",osm:node/311391563,position,4,,Bocchetta delle Corde,mountain pass,,1900
+"tp:45.82968,11.15307",osm:node/765981300,position,5,,Sella dei Col Santi,mountain pass,,
+"tp:45.86983,10.82028",osm:way/60132987,position,6,,Bivacco Arcioni,bivouac,,858
+"tp:45.88311,10.62547",osm:node/999097573,position,0,,Passo di Rango,mountain pass,,
+"tp:45.91119,10.76566",osm:node/434495011,position,0,pr. BOCCA DE SAVÀL,Bocca Saval,mountain pass,1721,1720
+"tp:45.91958,10.50947",osm:node/2679422264,position,0,,Passo di Bruffione,mountain pass,,2143
+"tp:45.92577,10.52417",osm:node/768554560,position,0,,Sella di Bondolo,mountain pass,,1944
+"tp:45.92665,10.76877",osm:way/60888512,position,8,,"Rifugio Bocca di Trat ""Nino Pernici""",mountain hut,,1600
+"tp:45.92690,10.66925",osm:way/232781304,position,6,,Bivacco malga Campel,bivouac,,
+"tp:45.92792,10.97884",osm:node/314630212,position,0,,La Bassa Madonnina,mountain pass,,1684
+"tp:45.94108,10.83701",osm:node/290220751,position,0,pr. SELLA DEL CALINO,Sella di Calino,mountain pass,956,966
+"tp:45.96267,11.01151",osm:node/307213801,position,0,,La Becca,mountain pass,,1601
+"tp:45.96556,11.26687",osm:node/6252464827,position,6,MONTE CIMONE,Monte Cimon,peak,1526,1525
+"tp:45.96777,10.74433",osm:node/528106712,position,0,,Bocca dell'Ussol,mountain pass,,1878
+"tp:45.99444,11.43685",osm:way/286955749,position,9,BAITE LANZÓLA,Bivacco Aldo e Mario,bivouac,1322,
+"tp:46.00637,10.58207",osm:node/2425950477,position,6,,passo del frate,mountain pass,,2240
+"tp:46.02345,11.18134",osm:way/155511927,position,14,"BIVACCO MARZÒLA - ""RAFFAELE BAILONI""",Bivacco Raffaele Bailoni,bivouac,1622,1632
+"tp:46.04229,10.56787",osm:node/2371034239,position,14,,Porte di Danerba,mountain pass,,2718
+"tp:46.05736,11.33837",osm:node/484297157,position,6,,La Bassa,mountain pass,,1834
+"tp:46.05747,11.33858",osm:node/484297157,position,14,,La Bassa,mountain pass,,1834
+"tp:46.07085,10.62491",osm:way/367464095,position,10,,Bivacco Cunella,bivouac,,2245
+"tp:46.09401,11.36589",osm:node/877597868,position,4,,Passo della Portela,mountain pass,,2152
+"tp:46.10425,10.78034",osm:node/6243899656,position,11,,Passo delle Malghette,mountain pass,,1723
+"tp:46.12734,11.66563",osm:node/1738115176,position,0,FORCELLA VIÓSA o STERNÒZZENA,Forcella della Cavallara,mountain pass,2015,1985
+"tp:46.13487,11.56875",osm:node/840891796,position,0,pr. FORCELLA ORSÈRA,Forcella Orsera,mountain pass,2298,2305
+"tp:46.13847,11.38862",osm:node/1305199577,position,0,,Passo Palù,mountain pass,,2071
+"tp:46.16379,11.58602",osm:node/905073896,position,0,VERSANTE SO DI CIMA TELLINA,Forcella Tellina,mountain pass,2185,2185
+"tp:46.16494,11.58096",osm:node/471958514,position,11,,Forcella Magna,mountain pass,,2117
+"tp:46.16495,11.58079",osm:node/471958514,position,6,,Forcella Magna,mountain pass,,2117
+"tp:46.16537,11.62963",osm:node/4465905335,position,0,,Forcella di Val Regana,mountain pass,,2047
+"tp:46.16862,11.42379",osm:way/183361960,position,5,,Bivacco ANA Telve,bivouac,,2080
+"tp:46.17075,11.42610",osm:node/282064520,position,0,,Passo Cadino,mountain pass,,1954
+"tp:46.17315,11.59886",osm:node/471958645,position,9,,Passo Socede,mountain pass,,2518
+"tp:46.17468,11.46146",osm:node/426869502,position,6,,Forcella Ziolera,mountain pass,,2250
+"tp:46.18254,11.48616",osm:node/760355757,position,0,,Forcella Montalon,mountain pass,,2133
+"tp:46.18944,11.53803",osm:node/803824329,position,0,,Passo Val Cion,mountain pass,,2076
+"tp:46.20141,11.50351",osm:node/1727863326,position,3,,Forcella Di Val Moena,mountain pass,,2287
+"tp:46.20250,10.57134",osm:way/66296759,position,15,RIFUGIO MANDRON,Rifugio Mandrone,mountain hut,2444,2442
+"tp:46.20926,10.71094",osm:way/94750442,position,11,,Rifugio Segantini,mountain hut,,2373
+"tp:46.20932,10.71065",osm:way/94750442,position,15,,Rifugio Segantini,mountain hut,,2373
+"tp:46.21391,11.79619",osm:node/722739841,position,9,,Forcella Calaita,mountain pass,,1663
+"tp:46.25462,11.90836",osm:node/2202174107,position,0,,Forcella dell'Orsa,mountain pass,,2330
+"tp:46.25547,10.73726",osm:way/368283752,position,5,ex BAITO CALDURA,Bivacco - Caldura baito,bivouac,2153,2156
+"tp:46.25647,11.66527",osm:node/1894913826,position,0,,Forcella di Valmaggiore - Sèla de Valmaòr,mountain pass,,2180
+"tp:46.26269,11.68888",osm:node/287669553,position,2,,Forcella di Cece,mountain pass,,2393
+"tp:46.27005,11.74453",osm:node/287658795,position,0,,Forcella Ceremana,mountain pass,,2428
+"tp:46.29249,11.55876",osm:node/3115484810,position,7,,Punta Polse,peak,,1450
+"tp:46.35199,10.51910",osm:node/5769792441,position,10,PASSO DELLA SFORZELLINA NORD,,mountain pass,3020,3021
+"tp:46.35461,11.49269",osm:node/1375243562,position,8,,Passo di Lavazè,mountain pass,,1807
+"tp:46.38732,11.72475",osm:node/4429662391,position,10,SPIZ DE MALINVERN,Cima Malinverno,peak,2625,2630
+"tp:46.39281,11.70959",osm:node/4970932032,position,1,LA COSTELA,Forcella la Costella,mountain pass,2519,2510
+"tp:46.40425,11.60913",osm:node/29540123,position,11,PASSO CAREZZA - Jouf de Ciareja,Passo di Costalunga - Karerpass,mountain pass,1751,1745
+"tp:46.40426,11.70915",osm:way/152409700,position,10,"BIVACCO VALACIA - ""Donato Zeni""",Bivacco Donato Zeni,bivouac,2077,2100
+"tp:46.43683,10.66602",osm:way/228873234,position,10,,Rifugio Guido Larcher al Cevedale,mountain hut,,2608
+"tp:46.43705,11.75932",osm:node/297616001,position,0,,Sela dal Brunéch,mountain pass,,2420
+"tp:46.47079,11.64568",osm:node/302576577,position,0,PAS DE ANTERMOA,Passo di Antermoia,mountain pass,2768,2770
+osm:node/10266184675,osm:way/290693229,twice in OpenStreetMap,2,Baita La Zondra,Baita La Zondra,mountain hut,,
+osm:node/11618747081,osm:way/68827782,twice in OpenStreetMap,2,Carlo Valentini,Carlo Valentini,mountain hut,,2218
+osm:node/13152675103,osm:way/97941683,twice in OpenStreetMap,16,Plattkofelhütte Rifugio Sasso Piatto,Plattkofelhütte - Rifugio Sasso Piatto,mountain hut,,2300
+osm:node/1523162612,osm:node/1503398796,twice in OpenStreetMap,19,Chef Pizzeria,Pizzeria Chef,restaurant,,
+osm:node/1633007340,osm:node/13159428231,twice in OpenStreetMap,18,Para Todos,Para Todos,restaurant,,
+osm:node/431658713,osm:node/12022527339,twice in OpenStreetMap,14,Orso Grigio,Orso Grigio,restaurant,,
+osm:node/5060180852,osm:node/5060180851,twice in OpenStreetMap,13,Busa dei Orsi,Busa dei Orsi,viewpoint,,
+osm:node/559245410,osm:node/5060180851,twice in OpenStreetMap,20,Busa dei Orsi,Busa dei Orsi,viewpoint,,
+osm:node/7881055585,osm:way/168485242,twice in OpenStreetMap,7,Rifugio Scoiattolo,Rifugio Scoiattolo,mountain hut,,2008
+osm:way/116543951,osm:node/13839363879,twice in OpenStreetMap,1,Rifugio Passo Lusia,Rifugio Passo Lusia,mountain hut,2055,
+osm:way/151627477,osm:node/11010942890,twice in OpenStreetMap,6,Rifugio Petina,Rifugio Petina,mountain hut,,
+osm:way/154553303,odt:334,twice in OpenStreetMap,21,Malga Pletzn,Malga Pletzn,agriturismo;malga;restaurant,1600,
+osm:way/168628123,osm:node/3683404313,twice in OpenStreetMap,7,Rifugio Orti,Rifugio Orti,mountain hut,,
+osm:way/235514173,osm:node/2437695832,twice in OpenStreetMap,18,Agritur Malga Secine,Agritur Malga Secine,agriturismo;restaurant,,
+osm:way/244423388,osm:node/5004880452,twice in OpenStreetMap,29,Trattoria Castelbarco,Trattoria Castelbarco,restaurant,,
+osm:way/249332945,osm:way/249332479,twice in OpenStreetMap,47,Malga Ai Piani,Malga Ai Piani,malga,,
+osm:way/288266963,odt:213,twice in OpenStreetMap,20,Maso Naranch,Maso Naranch,agriturismo;restaurant,,
+osm:way/308668540,osm:way/308668539,twice in OpenStreetMap,33,Laghetto del Vedes,Laghetto del Vedes,lake,,
+osm:way/433049570,osm:node/13839171723,twice in OpenStreetMap,5,Chalet 44 Alpine Lounge,Chalet 44 Alpine Lounge,restaurant,,
+osm:way/435854700,osm:way/378750332,twice in OpenStreetMap,40,Malga Fiamena,Malga Fiamena,malga,,
+osm:way/70693571,osm:node/7778313903,twice in OpenStreetMap,13,Malga Baessa,Malga Baessa,malga;restaurant,,
+osm:way/72785842,osm:node/5827307719,twice in OpenStreetMap,0,Malga Fornasa Alta,Malga Fornasa Alta,malga,1892,
+osm:way/81304124,osm:way/81304119,twice in OpenStreetMap,19,Maso Trapp,Maso Trapp,restaurant,,
