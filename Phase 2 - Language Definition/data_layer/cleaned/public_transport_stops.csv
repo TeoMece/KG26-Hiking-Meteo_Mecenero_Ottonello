@@ -3838,7 +3838,7 @@ osm:node/279318407,node/279318407,Mollaro,46.2948169,11.0682542,,train station,P
 osm:node/279323906,node/279323906,Cles - Polo Scolastico,46.3699694,11.0337961,,train station,Cles
 osm:node/279326220,node/279326220,Denno,46.2628927,11.0601609,,train station,Denno
 osm:node/279327776,node/279327776,Crescino,46.2440933,11.0588133,,train station,Campodenno
-osm:node/299127393,node/299127393,Bastione,45.8846548,10.8360422,,train station,Riva del Garda
+osm:node/299127393,node/299127393,Bastione,45.8846548,10.8360422,,cable car station,Riva del Garda
 osm:node/311380464,node/311380464,Grumo - San Michele,46.193903,11.1279605,,train station,San Michele all'Adige
 osm:node/311380528,node/311380528,Nave San Felice,46.1681511,11.1139628,,train station,Lavis
 osm:node/311380553,node/311380553,Zambana,46.1512683,11.1007472,,train station,Lavis
@@ -3877,7 +3877,7 @@ osm:node/6018351090,node/6018351090,Mezzocorona Ferrovia,46.2063858,11.1272011,,
 osm:node/6813208618,node/6813208618,Trento San Bartolameo,46.0475939,11.1352094,,train station,Trento
 osm:node/6817029780,node/6817029780,San Cristoforo al Lago - Ischia,46.0397311,11.2339293,,train station,Pergine Valsugana
 osm:node/6817033417,node/6817033417,Pergine Valsugana,46.0629337,11.2321578,,train station,Pergine Valsugana
-osm:node/7868962456,node/7868962456,Riva del Garda,45.8841702,10.8378861,,train station,Riva del Garda
+osm:node/7868962456,node/7868962456,Riva del Garda,45.8841702,10.8378861,,cable car station,Riva del Garda
 osm:node/9799570214,node/9799570214,Trento FTM,46.0741396,11.1206332,,train station,Trento
 osm:node/9800819396,node/9800819396,Lavis,46.1400238,11.1061184,,train station,Lavis
 osm:node/9860704974,node/9860704974,Lamar,46.1255242,11.1073705,,train station,Trento

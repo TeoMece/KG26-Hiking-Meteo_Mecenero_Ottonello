@@ -64,7 +64,7 @@
 == Public transport stops (GTFS + OSM) and journeys (cable cars)
   GTFS extraurbano: 2719 bus stops; skipped {'outside the Provincia di Trento': 102, 'only rail / cable car (taken from OSM)': 36}
   GTFS urbano: 1114 bus stops; skipped {'only rail / cable car (taken from OSM)': 2}
-  OSM: 71 train stations; 123 cable car stations (nearest station within 50 m of each of the 142 line ends; 13 ends without a station); 459 other aerialway stations (ski lifts) filtered out
+  OSM: 69 train stations; 123 cable car stations (nearest station within 50 m of each of the 142 line ends; 13 ends without a station); 459 other aerialway stations (ski lifts) filtered out; 2 funicular stations, kind cable car station: ['Bastione', 'Riva del Garda']
   -> public_transport_stops.csv: 4027 rows
   cable car journeys: 122 = 2 directions x 61 lines with a station at both ends (of 71 lines), with travelTime: 86; unparsed durations: []
   -> public_transport_journeys.csv: 122 rows

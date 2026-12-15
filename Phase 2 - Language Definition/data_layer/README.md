@@ -152,7 +152,7 @@ Terms: `placeId` (`gtfs:<feed>:<stop_id>` or `osm:<type>/<id>`, key), `osmId`, `
 
 - **Bus stops:** 2719 (extraurbano) + 1114 (urbano) GTFS stops served by at least one bus. The 38 stops served only by train or cable car are taken from OSM instead.
 - **Filtered out:** 102 extraurbano stops outside the Provincia di Trento (for example Salorno and Egna in South Tyrol, Falcade and Primolano in Veneto), because all the other sources are limited to the province. The test is point-in-polygon on the 16 Comunità di Valle boundaries.
-- **Train stations:** 71 OSM `railway=station`/`halt`.
+- **Train stations:** 69 OSM `railway=station`/`halt`. The 2 stations tagged `station=funicular` (Bastione and Riva del Garda) are not train stations: their `kind` is `cable car station`.
 - **Cable car stations:** for each end of the 71 gondola and cable car lines, the nearest OSM `aerialway=station` within 50 m: 123 stations (13 ends have none). The other 459 aerialway stations serve ski lifts and are filtered out.
 - **Public Transport Journeys, cable cars:** a ride from one station of a line to the other, in both directions, because a cable car carries people up and down. Terms: `from`, `to` (the `placeId` of the cable car stations at the two ends of the line), `travelTime` (OSM `aerialway:duration`, minutes: `7.5`, `6:10` = 6 min 10 s; 86 of the 122 rides) and `transfers` = 0 (one vehicle). 61 of the 71 lines have a station at both ends, which gives 122 rides; the other 10 lines have no `from` or `to` and are left out. No two lines join the same two stations, so `from` + `to` is a key, as the teleology wants. The bus and train journeys (GTFS) are not computed yet.
 

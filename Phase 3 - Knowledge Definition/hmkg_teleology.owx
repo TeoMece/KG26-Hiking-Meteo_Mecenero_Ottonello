@@ -1733,7 +1733,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>http://knowdive.disi.unitn.it/etype#has_isMultiDay</IRI>
-        <Literal xml:lang="en">whether a route takes more than one day to complete, requiring at least one overnight stop; derived from its total duration (more than about 8 hours of walking)</Literal>
+        <Literal xml:lang="en">whether a route takes more than one day to complete, requiring at least one overnight stop; derived from its length (more than 30 km)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -1743,7 +1743,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>http://knowdive.disi.unitn.it/etype#has_isMultiDay</IRI>
-        <Literal xml:lang="en">Modelling note: Derived from totalDuration: true when the route takes more than about 8 hours of walking.</Literal>
+        <Literal xml:lang="en">Modelling note: Derived from the length of the route geometry: true when the route is longer than 30 km. totalDuration is known for 1 route of 146 only, so it cannot be used.</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
@@ -2168,7 +2168,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>http://knowdive.disi.unitn.it/etype#has_passesNear</IRI>
-        <Literal xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold between the trail geometry and the place.</Literal>
+        <Literal xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold between the trail geometry and the place (200 m).</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty IRI="http://knowdive.disi.unitn.it/etype#conceptId"/>
@@ -2428,6 +2428,6 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>http://knowdive.disi.unitn.it/etype#has_isNear</IRI>
-        <Literal xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold, only for the pairs used by the competency questions: trail start and Parking / Public Transport Stop, Landform of kind peak and Shelter.</Literal>
+        <Literal xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold, only for the pairs used by the competency questions: start of a hiking path and Parking / Public Transport Stop (500 m), end of a trail and Public Transport Stop of kind train station (500 m), Landform of kind peak and Shelter (200 m).</Literal>
     </AnnotationAssertion>
 </Ontology>

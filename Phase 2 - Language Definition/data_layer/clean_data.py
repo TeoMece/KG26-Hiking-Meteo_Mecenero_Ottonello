@@ -1207,7 +1207,10 @@ def clean_transport():
     els = osm("osm_transport.json")
     for e in els:
         if e["tags"].get("railway") in ("station", "halt"):
-            rows.append({**place_row(e), "kind": "train station"})
+            # a funicular is tagged railway=station too, but it is no train: with the cable cars
+            funicular = e["tags"].get("station") == "funicular"
+            rows.append({**place_row(e), "kind": "cable car station" if funicular else "train station"})
+    funiculars = [r["name"] for r in rows if r["kind"] == "cable car station"]
     lines = [e for e in els if e["type"] == "way" and e["tags"].get("aerialway") in ("cable_car", "gondola")]
     stations = [e for e in els if e["tags"].get("aerialway") == "station"]
     # for every end of a cable car / gondola line, the nearest station within 50 m; the others serve ski lifts
@@ -1224,7 +1227,8 @@ def clean_transport():
     rows += [{**place_row(s), "kind": "cable car station"} for s in chosen.values()]
     log(f"  OSM: {sum(1 for r in rows if r['kind'] == 'train station')} train stations; {len(chosen)} cable car stations "
         f"(nearest station within 50 m of each of the {2 * len(lines)} line ends; {no_station} ends without a station); "
-        f"{len(stations) - len(chosen)} other aerialway stations (ski lifts) filtered out")
+        f"{len(stations) - len(chosen)} other aerialway stations (ski lifts) filtered out; {len(funiculars)} funicular stations, "
+        f"kind cable car station: {funiculars}")
     write("public_transport_stops.csv", rows, ["placeId", "osmId", "name", "latitude", "longitude", "elevation", "kind"])
     # Public Transport Journeys: a ride from one station of a line to the other, in both directions (a cable
     # car carries people up and down); only the lines with a station at both ends; no change of vehicle

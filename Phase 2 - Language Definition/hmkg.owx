@@ -837,7 +837,7 @@
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#isMultiDay</IRI>
-        <Literal xml:lang="en">whether a route takes more than one day to complete, requiring at least one overnight stop; derived from its total duration (more than about 8 hours of walking)</Literal>
+        <Literal xml:lang="en">whether a route takes more than one day to complete, requiring at least one overnight stop; derived from its length (more than 30 km)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
