@@ -111,11 +111,11 @@ For the queries:
 |---|---|---|---|
 | Trail: `difficulty` | SAT | official catalogue of the body that manages the trails; OSM `cai_scale` agrees on 1050 of 1067 trails | applied |
 | Trail: `length` | SAT | official; OSM is 3% longer (median) | applied |
-| Trail: `name` | SAT | official, but only 391 of 1080 trails have one; OSM has the name of 16 of the other 689 | applied; **to decide:** take the 16 names from OSM? |
+| Trail: `name` | SAT | official, but only 391 of 1080 trails have one; OSM has the name of 16 of the other 689 | applied; the 16 names of OSM are taken in the files for Karma (`prepare_karma.py`) |
 | Via Ferrata: all | SAT, OSM only for the 45 that SAT does not have | official grade, length and altitude | applied |
 | Place: `latitude`, `longitude` | OSM | the SAT point is the end of the track, not the building or the pass (14 m away, median) | applied in `place_matches.csv` |
-| Place: `name` | OSM, SAT if OSM has none (1 pass) | mixed case and both languages | **to confirm**, applied with the files for Karma |
-| Place: `elevation` | SAT (nearest trail point) for the 337 matched places that have it, OSM for the others | where they differ by more than 20 m, SAT is closer to the terrain model in 20 cases of 23; 46 places have no elevation in OSM | **to confirm**, applied with the files for Karma |
+| Place: `name` | OSM, SAT if OSM has none (1 pass) | mixed case and both languages | applied in the files for Karma |
+| Place: `elevation` | SAT (nearest trail point) for the 337 matched places that have it, OSM for the others | where they differ by more than 20 m, SAT is closer to the terrain model in 20 cases of 23; 46 places have no elevation in OSM | applied in the files for Karma |
 | Agriturismo: `placeId` and being a food place | official list | register of the Province | applied |
 | Agriturismo: name and position | OSM, the list if not in OSM | the list has a position for half of the farms, sometimes wrong by some km | applied |
 | Municipality: `name` | current name, as in OSM | after the mergers | applied |

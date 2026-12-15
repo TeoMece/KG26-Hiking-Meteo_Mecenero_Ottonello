@@ -2,7 +2,7 @@
 
 A relation with more than one value does not fit in a CSV with one row per entity. `bridge_tables.py` writes one table per relation in `bridge_tables/`: two columns, one row per link, no empty cells, no link twice.
 
-**In Karma, map the links from `bridge_tables/` and not from `karma_input/`.** The files with the same name in `karma_input/` are the input of the script: they still have the ids of the trail points that are now huts, passes or other places (see `entity_matching.md`).
+These tables have the ids of Phase 2. The files to map in Karma, with the uris, are the ones with the same name in `karma/csv/` (`prepare_karma.md`). The files with the same name in `karma_input/` are the input of the script: they still have the ids of the trail points that are now huts, passes or other places (see `entity_matching.md`).
 
 | File | Link | Rows | From |
 |---|---|---|---|
@@ -22,14 +22,13 @@ A relation with more than one value does not fit in a CSV with one row per entit
 
 - The relations with one value at most (`startsAt`, `endsAt`, `locatedIn`, `weatherPoint`, `observedAt`, `from`, `to`, and `isInValley` of municipalities and weather points) have no bridge table: they are a column of the file of the entity (point 2).
 - `connectsTo` and `isNear` are symmetric in the ontology: each pair is written once, and the reasoner (or `hmkg:has_connectsTo|^hmkg:has_connectsTo` in SPARQL) gives the other direction.
-- The ids are the ones of Phase 2. The `uri` columns are added with the URI scheme (points 2 and 11).
 
-## Mountain groups: open point
+## Mountain groups
 
 29 of the 95 names in `mountain_groups.csv` (Phase 2) are not a mountain group, but two or three groups in one string, because the field `gr_mont` of the SAT catalogue lists them with a comma ("MARZÒLA, VIGOLANA"). The real groups are 66, and each of them is also there on its own.
 
 - **In the bridge tables it is solved:** one row per group. It concerns 33 trails (2 of them via ferratas), and in the files of `karma_input/` 29 rows of routes and OSM via ferratas and 132 landforms.
-- **Still to do:** the file of the Mountain Group entities for Karma (point 2) must have the 66 groups and not the 95 names.
+- **Also in the file of the entities:** `karma/csv/MountainGroup.csv` (point 2) has the 66 groups.
 - **To confirm:** a landform whose nearest trail is in two groups is now in both.
 - The names in Phase 2 are not changed: `derived_properties.py` reads them, and its last check would stop.
 

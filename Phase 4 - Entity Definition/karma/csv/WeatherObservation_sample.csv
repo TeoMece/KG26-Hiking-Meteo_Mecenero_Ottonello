@@ -1,0 +1,801 @@
+uri,observedAt,date,observationType,value,unit,source
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-11-30_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-11-30T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-11-30_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-11-30T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-02_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-02T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-02_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-02T00:00:00,new snow,1,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-03_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-03T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-03_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-03T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-04_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-04T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-04_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-04T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-05_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-05T00:00:00,snow depth,22,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-05_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-05T00:00:00,new snow,2,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-06_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-06T00:00:00,snow depth,22,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-07_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-07T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-07_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-07T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-08_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-08T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-09_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-09T00:00:00,snow depth,19,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-09_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-09T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-10_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-10T00:00:00,snow depth,17,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-10_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-10T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-11_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-11T00:00:00,snow depth,17,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-11_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-11T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-12_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-12T00:00:00,snow depth,17,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-12_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-12T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-13_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-13T00:00:00,snow depth,17,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-13_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-13T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-14_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-14T00:00:00,snow depth,16,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-15_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-15T00:00:00,snow depth,16,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-15_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-15T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-16_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-16T00:00:00,snow depth,16,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-16_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-16T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-17_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-17T00:00:00,snow depth,18,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-17_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-17T00:00:00,new snow,2,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-18_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-18T00:00:00,snow depth,19,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-18_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-18T00:00:00,new snow,1,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-19_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-19T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-20_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-20T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-20_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-20T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-21_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-21T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-21_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-21T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-22_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-22T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-22_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-22T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-23_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-23T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-24_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-24T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-24_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-24T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-25_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-25T00:00:00,snow depth,25,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-25_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-25T00:00:00,new snow,7,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-26_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-26T00:00:00,snow depth,24,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-27_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-27T00:00:00,snow depth,24,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-28_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-28T00:00:00,snow depth,24,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-29_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-29T00:00:00,snow depth,24,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-30_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-30T00:00:00,snow depth,24,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-31_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-31T00:00:00,snow depth,23,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2025-12-31_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2025-12-31T00:00:00,new snow,0,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-01_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-01T00:00:00,snow depth,23,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-02_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-02T00:00:00,snow depth,22,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-03_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-03T00:00:00,snow depth,22,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-04_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-04T00:00:00,snow depth,22,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-05_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-05T00:00:00,snow depth,22,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-06_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-06T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-07_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-07T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-08_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-08T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-09_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-09T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-10_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-10T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-11_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-11T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-12_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-12T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-13_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-13T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-14_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-14T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-15_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-15T00:00:00,snow depth,19,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-16_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-16T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-16_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-16T00:00:00,new snow,1,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-17_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-17T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-18_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-18T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-19_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-19T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-19_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-19T00:00:00,new snow,1,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-20_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-20T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-21_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-21T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-22_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-22T00:00:00,snow depth,21,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-23_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-23T00:00:00,snow depth,20,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-24_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-24T00:00:00,snow depth,24,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-24_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-24T00:00:00,new snow,3,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-25_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-25T00:00:00,snow depth,39,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-25_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-25T00:00:00,new snow,14,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-26_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-26T00:00:00,snow depth,44,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-26_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-26T00:00:00,new snow,16,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-27_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-27T00:00:00,snow depth,48,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-28_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-28T00:00:00,snow depth,49,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-28_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-28T00:00:00,new snow,4,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-29_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-29T00:00:00,snow depth,69,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-29_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-29T00:00:00,new snow,17,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-30_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-30T00:00:00,snow depth,61,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-01-31_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-01-31T00:00:00,snow depth,57,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-01_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-01T00:00:00,snow depth,56,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-02_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-02T00:00:00,snow depth,55,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-03_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-03T00:00:00,snow depth,54,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-04_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-04T00:00:00,snow depth,55,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-06_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-06T00:00:00,snow depth,60,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-06_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-06T00:00:00,new snow,8,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-07_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-07T00:00:00,snow depth,59,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-08_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-08T00:00:00,snow depth,60,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-08_new_snow,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-08T00:00:00,new snow,1,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/10MS_2026-02-09_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/10MS,2026-02-09T00:00:00,snow depth,59,cm,Meteotrentino
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-01_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-01T00:00:00,precipitation,8.8,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-02_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-02T00:00:00,precipitation,0.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-03_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-03T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-04_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-04T00:00:00,precipitation,2.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-05_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-05T00:00:00,precipitation,3.9,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-06_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-06T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-07_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-07T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-08_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-08T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-09_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-09T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-10_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-10T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-11_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-11T00:00:00,precipitation,0.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-12_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-12T00:00:00,precipitation,1.3,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-13_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-13T00:00:00,precipitation,6,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-14_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-14T00:00:00,precipitation,0.2,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-15_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-15T00:00:00,precipitation,0.6,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-16_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-16T00:00:00,precipitation,0.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-17_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-17T00:00:00,precipitation,2.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-18_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-18T00:00:00,precipitation,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-19_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-19T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-20_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-20T00:00:00,precipitation,7.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-21_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-21T00:00:00,precipitation,7.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-22_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-22T00:00:00,precipitation,0.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-23_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-23T00:00:00,precipitation,18.2,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-24_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-24T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-25_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-25T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-26_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-26T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-27_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-27T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-28_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-28T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-29_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-29T00:00:00,precipitation,0.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-30_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-30T00:00:00,precipitation,12.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-31_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-31T00:00:00,precipitation,3.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-01_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-01T00:00:00,precipitation,0.3,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-02_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-02T00:00:00,precipitation,21.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-03_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-03T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-04_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-04T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-05_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-05T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-06_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-06T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-07_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-07T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-08_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-08T00:00:00,precipitation,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-09_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-09T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-10_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-10T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-11_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-11T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-12_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-12T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-13_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-13T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-14_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-14T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-15_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-15T00:00:00,precipitation,6.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-16_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-16T00:00:00,precipitation,27.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-17_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-17T00:00:00,precipitation,16.3,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-18_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-18T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-19_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-19T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-20_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-20T00:00:00,precipitation,1.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-21_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-21T00:00:00,precipitation,14.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-22_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-22T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-23_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-23T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-24_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-24T00:00:00,precipitation,6.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-25_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-25T00:00:00,precipitation,2.6,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-26_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-26T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-27_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-27T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-28_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-28T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-29_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-29T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-30_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-30T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-01_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-01T00:00:00,precipitation,6.9,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-02_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-02T00:00:00,precipitation,1.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-03_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-03T00:00:00,precipitation,1.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-04_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-04T00:00:00,precipitation,0.9,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-05_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-05T00:00:00,precipitation,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-06_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-06T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-07_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-07T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-08_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-08T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-09_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-09T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-10_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-10T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-11_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-11T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-12_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-12T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-13_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-13T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-14_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-14T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-15_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-15T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-16_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-16T00:00:00,precipitation,9.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-17_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-17T00:00:00,precipitation,8.2,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-18_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-18T00:00:00,precipitation,0.9,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-19_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-19T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-20_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-20T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-21_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-21T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-22_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-22T00:00:00,precipitation,0.2,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-23_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-23T00:00:00,precipitation,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-24_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-24T00:00:00,precipitation,16.7,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-25_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-25T00:00:00,precipitation,11.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-26_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-26T00:00:00,precipitation,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-27_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-27T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-28_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-28T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-29_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-29T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-30_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-30T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-31_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-31T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-01_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-01T00:00:00,precipitation,0.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-02_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-02T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-03_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-03T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-04_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-04T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-05_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-05T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-06_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-06T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-07_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-07T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-08_precipitation,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-08T00:00:00,precipitation,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-01_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-01T00:00:00,rain,8.8,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-02_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-02T00:00:00,rain,0.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-03_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-03T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-04_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-04T00:00:00,rain,2.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-05_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-05T00:00:00,rain,3.9,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-06_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-06T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-07_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-07T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-08_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-08T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-09_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-09T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-10_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-10T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-11_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-11T00:00:00,rain,0.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-12_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-12T00:00:00,rain,1.3,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-13_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-13T00:00:00,rain,6,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-14_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-14T00:00:00,rain,0.2,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-15_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-15T00:00:00,rain,0.6,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-16_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-16T00:00:00,rain,0.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-17_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-17T00:00:00,rain,2.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-18_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-18T00:00:00,rain,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-19_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-19T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-20_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-20T00:00:00,rain,7.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-21_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-21T00:00:00,rain,7.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-22_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-22T00:00:00,rain,0.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-23_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-23T00:00:00,rain,18.2,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-24_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-24T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-25_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-25T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-26_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-26T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-27_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-27T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-28_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-28T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-29_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-29T00:00:00,rain,0.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-30_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-30T00:00:00,rain,12.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-31_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-31T00:00:00,rain,3.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-01_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-01T00:00:00,rain,0.3,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-02_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-02T00:00:00,rain,21.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-03_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-03T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-04_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-04T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-05_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-05T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-06_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-06T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-07_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-07T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-08_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-08T00:00:00,rain,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-09_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-09T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-10_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-10T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-11_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-11T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-12_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-12T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-13_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-13T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-14_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-14T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-15_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-15T00:00:00,rain,6.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-16_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-16T00:00:00,rain,27.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-17_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-17T00:00:00,rain,16.3,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-18_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-18T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-19_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-19T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-20_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-20T00:00:00,rain,1.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-21_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-21T00:00:00,rain,14.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-22_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-22T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-23_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-23T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-24_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-24T00:00:00,rain,6.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-25_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-25T00:00:00,rain,2.6,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-26_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-26T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-27_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-27T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-28_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-28T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-29_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-29T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-30_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-30T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-01_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-01T00:00:00,rain,6.9,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-02_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-02T00:00:00,rain,1.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-03_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-03T00:00:00,rain,1.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-04_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-04T00:00:00,rain,0.9,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-05_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-05T00:00:00,rain,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-06_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-06T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-07_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-07T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-08_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-08T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-09_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-09T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-10_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-10T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-11_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-11T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-12_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-12T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-13_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-13T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-14_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-14T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-15_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-15T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-16_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-16T00:00:00,rain,9.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-17_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-17T00:00:00,rain,8.2,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-18_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-18T00:00:00,rain,0.9,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-19_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-19T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-20_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-20T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-21_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-21T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-22_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-22T00:00:00,rain,0.2,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-23_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-23T00:00:00,rain,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-24_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-24T00:00:00,rain,16.7,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-25_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-25T00:00:00,rain,11.5,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-26_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-26T00:00:00,rain,0.1,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-27_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-27T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-28_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-28T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-29_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-29T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-30_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-30T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-31_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-31T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-01_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-01T00:00:00,rain,0.4,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-02_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-02T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-03_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-03T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-04_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-04T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-05_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-05T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-06_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-06T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-07_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-07T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-08_rain,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-08T00:00:00,rain,0,mm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-01_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-01T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-02_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-02T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-03_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-03T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-04_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-04T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-05_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-05T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-06_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-06T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-07_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-07T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-08_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-08T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-09_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-09T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-10_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-10T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-11_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-11T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-12_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-12T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-13_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-13T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-14_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-14T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-15_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-15T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-16_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-16T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-17_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-17T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-18_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-18T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-19_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-19T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-20_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-20T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-21_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-21T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-22_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-22T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-23_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-23T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-24_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-24T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-25_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-25T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-26_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-26T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-27_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-27T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-28_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-28T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-29_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-29T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-30_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-30T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-31_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-31T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-01_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-01T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-02_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-02T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-03_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-03T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-04_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-04T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-05_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-05T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-06_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-06T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-07_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-07T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-08_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-08T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-09_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-09T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-10_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-10T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-11_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-11T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-12_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-12T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-13_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-13T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-14_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-14T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-15_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-15T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-16_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-16T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-17_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-17T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-18_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-18T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-19_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-19T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-20_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-20T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-21_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-21T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-22_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-22T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-23_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-23T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-24_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-24T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-25_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-25T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-26_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-26T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-27_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-27T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-28_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-28T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-29_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-29T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-30_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-30T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-01_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-01T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-02_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-02T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-03_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-03T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-04_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-04T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-05_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-05T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-06_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-06T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-07_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-07T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-08_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-08T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-09_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-09T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-10_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-10T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-11_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-11T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-12_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-12T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-13_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-13T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-14_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-14T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-15_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-15T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-16_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-16T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-17_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-17T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-18_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-18T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-19_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-19T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-20_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-20T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-21_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-21T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-22_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-22T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-23_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-23T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-24_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-24T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-25_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-25T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-26_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-26T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-27_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-27T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-28_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-28T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-29_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-29T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-30_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-30T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-31_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-31T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-01_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-01T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-02_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-02T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-03_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-03T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-04_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-04T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-05_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-05T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-06_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-06T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-07_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-07T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-08_snowfall,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-08T00:00:00,snowfall,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-01_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-01T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-02_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-02T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-03_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-03T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-04_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-04T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-05_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-05T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-06_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-06T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-07_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-07T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-08_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-08T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-09_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-09T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-10_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-10T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-11_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-11T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-12_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-12T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-13_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-13T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-14_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-14T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-15_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-15T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-16_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-16T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-17_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-17T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-18_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-18T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-19_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-19T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-20_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-20T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-21_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-21T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-22_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-22T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-23_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-23T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-24_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-24T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-25_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-25T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-26_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-26T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-27_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-27T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-28_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-28T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-29_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-29T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-30_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-30T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-31_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-31T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-01_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-01T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-02_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-02T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-03_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-03T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-04_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-04T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-05_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-05T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-06_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-06T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-07_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-07T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-08_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-08T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-09_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-09T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-10_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-10T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-11_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-11T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-12_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-12T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-13_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-13T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-14_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-14T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-15_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-15T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-16_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-16T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-17_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-17T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-18_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-18T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-19_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-19T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-20_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-20T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-21_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-21T00:00:00,snow depth,5,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-22_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-22T00:00:00,snow depth,2,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-23_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-23T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-24_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-24T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-25_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-25T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-26_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-26T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-27_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-27T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-28_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-28T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-29_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-29T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-30_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-30T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-01_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-01T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-02_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-02T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-03_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-03T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-04_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-04T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-05_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-05T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-06_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-06T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-07_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-07T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-08_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-08T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-09_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-09T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-10_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-10T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-11_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-11T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-12_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-12T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-13_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-13T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-14_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-14T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-15_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-15T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-16_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-16T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-17_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-17T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-18_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-18T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-19_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-19T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-20_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-20T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-21_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-21T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-22_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-22T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-23_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-23T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-24_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-24T00:00:00,snow depth,2,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-25_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-25T00:00:00,snow depth,7,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-26_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-26T00:00:00,snow depth,3,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-27_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-27T00:00:00,snow depth,2,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-28_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-28T00:00:00,snow depth,1,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-29_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-29T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-30_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-30T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-31_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-31T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-01_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-01T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-02_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-02T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-03_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-03T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-04_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-04T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-05_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-05T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-06_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-06T00:00:00,snow depth,0,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-07_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-07T00:00:00,snow depth,1,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-08_snow_depth,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-08T00:00:00,snow depth,1,cm,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-01_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-01T00:00:00,cloud cover,63,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-02_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-02T00:00:00,cloud cover,14,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-03_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-03T00:00:00,cloud cover,70,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-04_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-04T00:00:00,cloud cover,69,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-05_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-05T00:00:00,cloud cover,73,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-06_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-06T00:00:00,cloud cover,39,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-07_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-07T00:00:00,cloud cover,15,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-08_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-08T00:00:00,cloud cover,28,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-09_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-09T00:00:00,cloud cover,71,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-10_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-10T00:00:00,cloud cover,45,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-11_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-11T00:00:00,cloud cover,43,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-12_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-12T00:00:00,cloud cover,81,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-13_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-13T00:00:00,cloud cover,89,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-14_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-14T00:00:00,cloud cover,61,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-15_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-15T00:00:00,cloud cover,28,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-16_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-16T00:00:00,cloud cover,44,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-17_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-17T00:00:00,cloud cover,45,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-18_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-18T00:00:00,cloud cover,27,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-19_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-19T00:00:00,cloud cover,83,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-20_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-20T00:00:00,cloud cover,100,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-21_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-21T00:00:00,cloud cover,99,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-22_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-22T00:00:00,cloud cover,95,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-23_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-23T00:00:00,cloud cover,88,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-24_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-24T00:00:00,cloud cover,16,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-25_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-25T00:00:00,cloud cover,48,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-26_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-26T00:00:00,cloud cover,34,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-27_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-27T00:00:00,cloud cover,55,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-28_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-28T00:00:00,cloud cover,14,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-29_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-29T00:00:00,cloud cover,64,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-30_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-30T00:00:00,cloud cover,100,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-31_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-31T00:00:00,cloud cover,97,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-01_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-01T00:00:00,cloud cover,99,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-02_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-02T00:00:00,cloud cover,95,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-03_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-03T00:00:00,cloud cover,1,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-04_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-04T00:00:00,cloud cover,0,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-05_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-05T00:00:00,cloud cover,18,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-06_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-06T00:00:00,cloud cover,4,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-07_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-07T00:00:00,cloud cover,37,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-08_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-08T00:00:00,cloud cover,49,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-09_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-09T00:00:00,cloud cover,32,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-10_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-10T00:00:00,cloud cover,11,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-11_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-11T00:00:00,cloud cover,28,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-12_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-12T00:00:00,cloud cover,29,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-13_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-13T00:00:00,cloud cover,51,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-14_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-14T00:00:00,cloud cover,51,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-15_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-15T00:00:00,cloud cover,91,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-16_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-16T00:00:00,cloud cover,95,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-17_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-17T00:00:00,cloud cover,83,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-18_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-18T00:00:00,cloud cover,45,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-19_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-19T00:00:00,cloud cover,67,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-20_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-20T00:00:00,cloud cover,96,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-21_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-21T00:00:00,cloud cover,95,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-22_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-22T00:00:00,cloud cover,83,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-23_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-23T00:00:00,cloud cover,40,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-24_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-24T00:00:00,cloud cover,100,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-25_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-25T00:00:00,cloud cover,67,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-26_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-26T00:00:00,cloud cover,60,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-27_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-27T00:00:00,cloud cover,9,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-28_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-28T00:00:00,cloud cover,1,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-29_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-29T00:00:00,cloud cover,49,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-30_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-30T00:00:00,cloud cover,80,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-01_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-01T00:00:00,cloud cover,100,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-02_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-02T00:00:00,cloud cover,93,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-03_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-03T00:00:00,cloud cover,89,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-04_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-04T00:00:00,cloud cover,97,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-05_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-05T00:00:00,cloud cover,53,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-06_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-06T00:00:00,cloud cover,58,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-07_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-07T00:00:00,cloud cover,90,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-08_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-08T00:00:00,cloud cover,48,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-09_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-09T00:00:00,cloud cover,22,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-10_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-10T00:00:00,cloud cover,12,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-11_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-11T00:00:00,cloud cover,20,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-12_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-12T00:00:00,cloud cover,5,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-13_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-13T00:00:00,cloud cover,0,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-14_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-14T00:00:00,cloud cover,3,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-15_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-15T00:00:00,cloud cover,53,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-16_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-16T00:00:00,cloud cover,100,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-17_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-17T00:00:00,cloud cover,100,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-18_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-18T00:00:00,cloud cover,86,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-19_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-19T00:00:00,cloud cover,72,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-20_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-20T00:00:00,cloud cover,76,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-21_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-21T00:00:00,cloud cover,87,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-22_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-22T00:00:00,cloud cover,91,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-23_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-23T00:00:00,cloud cover,100,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-24_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-24T00:00:00,cloud cover,100,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-25_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-25T00:00:00,cloud cover,97,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-26_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-26T00:00:00,cloud cover,56,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-27_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-27T00:00:00,cloud cover,1,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-28_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-28T00:00:00,cloud cover,2,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-29_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-29T00:00:00,cloud cover,1,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-30_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-30T00:00:00,cloud cover,16,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-31_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-31T00:00:00,cloud cover,56,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-01_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-01T00:00:00,cloud cover,56,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-02_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-02T00:00:00,cloud cover,59,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-03_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-03T00:00:00,cloud cover,13,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-04_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-04T00:00:00,cloud cover,10,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-05_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-05T00:00:00,cloud cover,76,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-06_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-06T00:00:00,cloud cover,97,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-07_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-07T00:00:00,cloud cover,23,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-08_cloud_cover,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-08T00:00:00,cloud cover,35,%,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-01_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-01T00:00:00,maximum wind gust,23,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-02_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-02T00:00:00,maximum wind gust,29.5,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-03_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-03T00:00:00,maximum wind gust,25.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-04_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-04T00:00:00,maximum wind gust,28.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-05_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-05T00:00:00,maximum wind gust,33.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-06_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-06T00:00:00,maximum wind gust,24.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-07_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-07T00:00:00,maximum wind gust,24.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-08_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-08T00:00:00,maximum wind gust,21.2,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-09_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-09T00:00:00,maximum wind gust,22.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-10_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-10T00:00:00,maximum wind gust,24.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-11_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-11T00:00:00,maximum wind gust,23.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-12_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-12T00:00:00,maximum wind gust,21.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-13_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-13T00:00:00,maximum wind gust,21.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-14_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-14T00:00:00,maximum wind gust,22.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-15_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-15T00:00:00,maximum wind gust,26.3,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-16_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-16T00:00:00,maximum wind gust,18.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-17_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-17T00:00:00,maximum wind gust,22.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-18_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-18T00:00:00,maximum wind gust,24.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-19_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-19T00:00:00,maximum wind gust,23,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-20_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-20T00:00:00,maximum wind gust,14.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-21_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-21T00:00:00,maximum wind gust,23,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-22_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-22T00:00:00,maximum wind gust,21.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-23_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-23T00:00:00,maximum wind gust,38.9,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-24_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-24T00:00:00,maximum wind gust,41.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-25_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-25T00:00:00,maximum wind gust,19.4,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-26_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-26T00:00:00,maximum wind gust,23,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-27_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-27T00:00:00,maximum wind gust,24.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-28_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-28T00:00:00,maximum wind gust,24.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-29_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-29T00:00:00,maximum wind gust,19.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-30_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-30T00:00:00,maximum wind gust,20.5,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-10-31_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-10-31T00:00:00,maximum wind gust,17.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-01_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-01T00:00:00,maximum wind gust,22,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-02_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-02T00:00:00,maximum wind gust,29.5,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-03_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-03T00:00:00,maximum wind gust,46.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-04_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-04T00:00:00,maximum wind gust,20.5,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-05_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-05T00:00:00,maximum wind gust,22,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-06_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-06T00:00:00,maximum wind gust,19.4,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-07_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-07T00:00:00,maximum wind gust,17.3,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-08_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-08T00:00:00,maximum wind gust,23,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-09_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-09T00:00:00,maximum wind gust,19.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-10_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-10T00:00:00,maximum wind gust,24.5,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-11_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-11T00:00:00,maximum wind gust,23.4,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-12_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-12T00:00:00,maximum wind gust,24.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-13_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-13T00:00:00,maximum wind gust,26.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-14_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-14T00:00:00,maximum wind gust,23,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-15_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-15T00:00:00,maximum wind gust,20.2,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-16_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-16T00:00:00,maximum wind gust,25.2,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-17_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-17T00:00:00,maximum wind gust,28.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-18_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-18T00:00:00,maximum wind gust,49.3,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-19_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-19T00:00:00,maximum wind gust,19.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-20_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-20T00:00:00,maximum wind gust,19.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-21_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-21T00:00:00,maximum wind gust,35.3,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-22_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-22T00:00:00,maximum wind gust,41,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-23_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-23T00:00:00,maximum wind gust,24.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-24_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-24T00:00:00,maximum wind gust,11.9,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-25_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-25T00:00:00,maximum wind gust,22.3,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-26_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-26T00:00:00,maximum wind gust,32.4,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-27_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-27T00:00:00,maximum wind gust,27,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-28_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-28T00:00:00,maximum wind gust,19.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-29_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-29T00:00:00,maximum wind gust,22.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-11-30_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-11-30T00:00:00,maximum wind gust,19.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-01_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-01T00:00:00,maximum wind gust,21.2,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-02_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-02T00:00:00,maximum wind gust,15.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-03_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-03T00:00:00,maximum wind gust,15.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-04_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-04T00:00:00,maximum wind gust,17.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-05_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-05T00:00:00,maximum wind gust,19.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-06_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-06T00:00:00,maximum wind gust,24.5,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-07_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-07T00:00:00,maximum wind gust,22,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-08_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-08T00:00:00,maximum wind gust,22.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-09_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-09T00:00:00,maximum wind gust,16.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-10_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-10T00:00:00,maximum wind gust,21.2,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-11_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-11T00:00:00,maximum wind gust,15.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-12_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-12T00:00:00,maximum wind gust,25.9,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-13_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-13T00:00:00,maximum wind gust,27.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-14_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-14T00:00:00,maximum wind gust,25.2,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-15_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-15T00:00:00,maximum wind gust,16.2,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-16_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-16T00:00:00,maximum wind gust,29.5,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-17_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-17T00:00:00,maximum wind gust,22.3,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-18_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-18T00:00:00,maximum wind gust,18.4,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-19_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-19T00:00:00,maximum wind gust,19.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-20_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-20T00:00:00,maximum wind gust,15.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-21_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-21T00:00:00,maximum wind gust,15.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-22_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-22T00:00:00,maximum wind gust,15.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-23_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-23T00:00:00,maximum wind gust,23.8,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-24_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-24T00:00:00,maximum wind gust,58.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-25_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-25T00:00:00,maximum wind gust,53.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-26_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-26T00:00:00,maximum wind gust,16.2,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-27_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-27T00:00:00,maximum wind gust,23,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-28_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-28T00:00:00,maximum wind gust,27.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-29_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-29T00:00:00,maximum wind gust,22.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-30_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-30T00:00:00,maximum wind gust,25.2,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2025-12-31_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2025-12-31T00:00:00,maximum wind gust,25.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-01_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-01T00:00:00,maximum wind gust,23,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-02_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-02T00:00:00,maximum wind gust,22.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-03_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-03T00:00:00,maximum wind gust,23.4,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-04_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-04T00:00:00,maximum wind gust,22.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-05_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-05T00:00:00,maximum wind gust,17.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-06_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-06T00:00:00,maximum wind gust,16.6,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-07_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-07T00:00:00,maximum wind gust,24.1,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G000-014_2026-01-08_maximum_wind_gust,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G000-014,2026-01-08T00:00:00,maximum wind gust,22.7,km/h,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-01_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-01T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-02_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-02T00:00:00,weather code,2,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-03_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-03T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-04_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-04T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-05_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-05T00:00:00,weather code,81,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-06_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-06T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-07_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-07T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-08_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-08T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-09_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-09T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-10_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-10T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-11_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-11T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-12_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-12T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-13_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-13T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-14_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-14T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-15_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-15T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-16_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-16T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-17_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-17T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-18_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-18T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-19_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-19T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-20_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-20T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-21_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-21T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-22_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-22T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-23_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-23T00:00:00,weather code,96,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-24_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-24T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-25_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-25T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-26_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-26T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-27_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-27T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-28_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-28T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-29_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-29T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-30_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-30T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-10-31_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-10-31T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-01_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-01T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-02_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-02T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-03_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-03T00:00:00,weather code,1,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-04_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-04T00:00:00,weather code,2,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-05_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-05T00:00:00,weather code,1,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-06_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-06T00:00:00,weather code,2,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-07_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-07T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-08_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-08T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-09_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-09T00:00:00,weather code,2,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-10_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-10T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-11_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-11T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-12_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-12T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-13_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-13T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-14_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-14T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-15_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-15T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-16_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-16T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-17_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-17T00:00:00,weather code,61,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-18_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-18T00:00:00,weather code,48,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-19_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-19T00:00:00,weather code,85,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-20_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-20T00:00:00,weather code,86,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-21_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-21T00:00:00,weather code,86,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-22_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-22T00:00:00,weather code,71,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-23_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-23T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-24_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-24T00:00:00,weather code,85,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-25_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-25T00:00:00,weather code,86,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-26_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-26T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-27_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-27T00:00:00,weather code,1,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-28_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-28T00:00:00,weather code,1,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-29_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-29T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-11-30_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-11-30T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-01_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-01T00:00:00,weather code,85,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-02_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-02T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-03_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-03T00:00:00,weather code,85,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-04_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-04T00:00:00,weather code,61,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-05_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-05T00:00:00,weather code,85,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-06_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-06T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-07_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-07T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-08_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-08T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-09_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-09T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-10_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-10T00:00:00,weather code,1,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-11_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-11T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-12_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-12T00:00:00,weather code,2,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-13_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-13T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-14_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-14T00:00:00,weather code,2,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-15_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-15T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-16_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-16T00:00:00,weather code,61,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-17_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-17T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-18_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-18T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-19_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-19T00:00:00,weather code,45,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-20_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-20T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-21_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-21T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-22_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-22T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-23_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-23T00:00:00,weather code,80,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-24_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-24T00:00:00,weather code,86,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-25_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-25T00:00:00,weather code,86,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-26_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-26T00:00:00,weather code,2,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-27_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-27T00:00:00,weather code,0,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-28_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-28T00:00:00,weather code,0,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-29_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-29T00:00:00,weather code,0,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-30_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-30T00:00:00,weather code,1,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2025-12-31_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2025-12-31T00:00:00,weather code,1,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2026-01-01_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2026-01-01T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2026-01-02_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2026-01-02T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2026-01-03_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2026-01-03T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2026-01-04_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2026-01-04T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2026-01-05_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2026-01-05T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2026-01-06_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2026-01-06T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2026-01-07_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2026-01-07T00:00:00,weather code,3,WMO code,Open-Meteo
+http://knowdive.disi.unitn.it/hmkg/observation/G001-020_2026-01-08_weather_code,http://knowdive.disi.unitn.it/hmkg/weatherpoint/G001-020,2026-01-08T00:00:00,weather code,3,WMO code,Open-Meteo

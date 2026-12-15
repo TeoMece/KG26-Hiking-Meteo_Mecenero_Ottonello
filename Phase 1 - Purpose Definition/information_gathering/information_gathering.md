@@ -159,9 +159,8 @@ Nothing has been changed in `raw/`. How each problem is handled is in `Phase 2 -
 ## 4. Decisions
 
 Still open:
-1. **Routes:** `totalDuration` (CQ18) is on 1 route and `elevationGain` (CQ19) on 14 of 146. Either they are computed from the trails of the route, or the two CQs stay answerable only in part.
-2. **Trail names:** 16 of the 689 SAT trails without a name have one in OSM.
+- **Routes:** `totalDuration` (CQ18) is on 1 route and `elevationGain` (CQ19) on 14 of 146. Either they are computed from the trails of the route, or the two CQs stay answerable only in part.
 
-Decided after the first version of this document: the Weather Points are a 2.5 km grid plus the snow fields; the areas are the 16 Comunità di Valle (EType Valley); Car Journey, Public Transport Journey and Agriturismo are kept.
+Decided after the first version of this document: the Weather Points are a 2.5 km grid plus the snow fields; the areas are the 16 Comunità di Valle (EType Valley); Car Journey, Public Transport Journey and Agriturismo are kept; the 16 SAT trails without a name that have one in OSM take it from there (Phase 4).
 
 Decided on 27/11: one Weather Observation per point and day (changed on 29/11: one per point, day and variable); elevation gain from the OSM `ascent` only, no DEM; via ferratas from the SAT EEA segments (72, 71 named) plus the OSM via ferratas not in SAT (45, of which 34 named; OSM has 114 pieces, 62 named, and 50 SAT segments have an OSM via ferrata within 100 m).
