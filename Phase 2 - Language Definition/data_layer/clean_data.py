@@ -1124,13 +1124,13 @@ def clean_pois():
 BAND = 0.01  # degrees of latitude: the boundary segments are indexed by latitude band
 
 
-def area_index(name):
+def area_index(name, snap=SNAP_M):
     """OSM boundary relations in raw/<name> -> (locate, areas).
 
     locate(lat, lon) -> (area name or None, how):
       "inside":  the point is in the area (even-odd ray casting on all the member ways, so inner rings
                  are holes; a bounding box and the latitude band of the point first);
-      "border":  outside every area but within SNAP_M of a boundary (a pass or a peak on the province
+      "border":  outside every area but within snap metres of a boundary (a pass or a peak on the province
                  border): the nearest area;
       "outside": farther than that;
       "several": in two areas (overlapping boundaries), no area given.
@@ -1146,7 +1146,7 @@ def area_index(name):
         bx = e["bounds"]
         areas.append((text(e["tags"].get("name")), (bx["minlat"], bx["maxlat"], bx["minlon"], bx["maxlon"]), bands))
     kx, ky = 111320 * math.cos(math.radians(46.0)), 110574.0  # metres per degree around Trentino
-    dlat, dlon = SNAP_M / ky, SNAP_M / kx
+    dlat, dlon = snap / ky, snap / kx
 
     def locate(lat, lon):
         found = []
@@ -1166,7 +1166,7 @@ def area_index(name):
                         d = point_seg(p, (x1 * kx, y1 * ky), (x2 * kx, y2 * ky))[0]
                         if d < best[0]:
                             best = (d, nm)
-        return (best[1], "border") if best[0] <= SNAP_M else (None, "outside")
+        return (best[1], "border") if best[0] <= snap else (None, "outside")
     return locate, areas
 
 
@@ -1441,7 +1441,8 @@ def spatial_joins():
         add_column(name, column, value)
         log(f"    {column}: {dict(how)}" + (f"; not inside: {notes}" if notes and len(notes) <= 15 else ""))
 
-    join("weather_points.csv", "isInValley", valley, "snowFieldName")
+    # two snow fields of Meteotrentino (Pampeago - Monsorno, Passo Valles) are 17 and 36 m outside the border
+    join("weather_points.csv", "isInValley", area_index("osm_valley_boundaries.json", snap=50)[0], "snowFieldName")
     for f in PLACE_FILES:
         join(f, "locatedIn", municipality, "name")
 

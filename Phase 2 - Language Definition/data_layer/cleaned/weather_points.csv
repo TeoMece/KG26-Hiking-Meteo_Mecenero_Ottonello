@@ -1,5 +1,5 @@
 pointId,latitude,longitude,elevation,kind,snowFieldCode,snowFieldName,isInValley
-10MS,46.3471225,11.551903,1985,snow field,10MS,PAMPEAGO - MONSORNO,
+10MS,46.3471225,11.551903,1985,snow field,10MS,PAMPEAGO - MONSORNO,Comunità territoriale della Val di Fiemme
 10NT,46.3344847,11.5544637,2080,snow field,10NT,PAMPEAGO TRESCA,Comunità territoriale della Val di Fiemme
 10PM,46.3423959,11.539623,1760,snow field,10PM,PAMPEAGO,Comunità territoriale della Val di Fiemme
 11AN,46.1714564,11.0010189,1047,snow field,11AN,ANDALO,Comunità della Paganella
@@ -51,7 +51,7 @@ pointId,latitude,longitude,elevation,kind,snowFieldCode,snowFieldName,isInValley
 5PSV,45.7829622,10.9106764,1320,snow field,5PSV,PASSO SAN VALENTINO,Comunità della Vallagarina
 60TN,46.0719397,11.1209481,194,snow field,60TN,TRENTO CITTA',Territorio Val d'Adige
 6BON,46.0136521,11.0548777,1495,snow field,6BON,BONDONE VIOTE,Territorio Val d'Adige
-7PVA,46.3394699,11.8012323,2045,snow field,7PVA,PASSO VALLES,
+7PVA,46.3394699,11.8012323,2045,snow field,7PVA,PASSO VALLES,Comunità di Primiero
 8PAN,46.3095203,11.7475026,1535,snow field,8PAN,PANEVEGGIO,Comunità territoriale della Val di Fiemme
 9PTA,46.0501787,11.3198895,1775,snow field,9PTA,PANAROTTA,Comunità Alta Valsugana e Bersntol
 G000-014,45.684096,10.921853,352,model point,,,Comunità della Vallagarina

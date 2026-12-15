@@ -45,6 +45,20 @@ BY_HAND = {"tp:46.40456,11.60828": "osm:node/29540123",     # Passo Carezza - Jo
            "tp:45.97100,11.18595": "osm:way/1287114357",    # Bivacco Vigolana = Bivacco Giacomelli alla Madonnina
            "tp:46.41673,11.71932": "osm:way/168921354",     # Malga Crocefisso = Malga Crocifisso
            "tp:46.50499,11.70775": "odt:186"}               # Malga Sassopiatto - o del Luch = Malga Sasso Piatto
+# The same place twice in OpenStreetMap under two names, checked by hand (26 m at most): replaced -> the one that stays
+TWICE = {"osm:node/1336725512": "odt:191",               # Fogajard = Chalet Fogajard
+         "osm:node/9845827818": "odt:235",               # Cantina Madonna delle Vittorie = Madonna delle Vittorie
+         "osm:way/255119471": "odt:270",                 # Malga Vallazza = Malga Vallazza Agritur
+         "osm:node/3096744952": "osm:node/3096744951",   # Ristorante Rifugio Predaia = Rifugio Predaia
+         "osm:node/5083826693": "osm:way/320980323",     # Maranza = Rifugio Maranza
+         "osm:node/6709617864": "osm:way/160080025",     # Ristorante Valbiolo = Rifugio Malga Valbiolo
+         "osm:node/9524677473": "osm:way/162774975",     # Doss del Sabion = Rifugio Doss del Sabion
+         "osm:node/11138943607": "osm:way/94750442",     # Rifugio Val Amola-Giovanni Segantini = Rifugio Segantini
+         "osm:node/292021580": "osm:node/13352898314",   # Pizzeria Quattro Stagioni = Ristorante Pizzeria 4 Stagioni
+         "osm:node/4315381290": "osm:node/4945613322",   # Lago d'oro = Ristorante Lago d'oro
+         "osm:node/4773487682": "osm:node/5052297238",   # Col de Costabela = Cima di Costabella
+         "osm:node/3461744776": "osm:node/5126109261",   # a peak without a name in the position of Cima Spiaz
+         "osm:node/14315959409": "osm:node/14315942275"} # two viewpoints without a name in the same position
 # First word of a SAT name -> where the place can be (file, kind), in order of preference
 HUT, FOOD = ("shelters", ""), ("food_places", "")
 TYPES = {w: places for words, places in (
@@ -147,10 +161,12 @@ def match_position(point, places):
 
 
 def duplicates(places):
-    """The same place twice in OpenStreetMap: same name (not empty), same file, or a hut that is also a restaurant.
-    The hut stays before the restaurant, the agriturismo of the official list before the OSM element."""
+    """The same place twice in OpenStreetMap: the ones of TWICE, and the ones with the same name (not empty) in the same
+    file, or in the huts and in the restaurants. The hut stays before the restaurant, the agriturismo of the official
+    list before the OSM element."""
     rank = lambda r: (r["file"] != "shelters", not r["placeId"].startswith("odt:"), r["placeId"])
-    out = {}
+    by_id = places.by_id
+    out = {a: (by_id[a], by_id[b], haversine(by_id[a]["p"], by_id[b]["p"])) for a, b in TWICE.items()}
     for r in sorted((r for c in list(places.cells.values()) for r in c if r["name"] and r["file"] != "parkings"), key=rank):
         for d, s in places.near(r["p"], DUPLICATE_M):
             if (s["placeId"] != r["placeId"] and s["placeId"] not in out and r["placeId"] not in out
@@ -176,7 +192,9 @@ def match():
             rule, found = "position", match_position(t, places)
         if found:
             r, d = found
-            r = same[r["placeId"]][1] if r["placeId"] in same else r
+            if r["placeId"] in same:
+                r = same[r["placeId"]][1]
+                d = haversine(t["p"], r["p"])
             rows.append({"placeId": t["placeId"], "samePlaceAs": r["placeId"], "rule": rule, "metres": round(d),
                          "name": t["name"], "sameName": r["name"], "elevation": t["elevation"], "sameElevation": r["elevation"],
                          "sameType": r["kind"] or r["file"]})

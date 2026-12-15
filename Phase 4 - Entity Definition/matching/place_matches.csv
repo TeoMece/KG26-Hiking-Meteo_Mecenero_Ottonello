@@ -196,7 +196,7 @@ placeId,samePlaceAs,rule,metres,name,sameName,sameType,elevation,sameElevation
 "tp:46.19995,10.85834",osm:way/121064776,name,23,RIFUGIO CASINÈI,Rifugio Casinei,mountain hut,1825,1850
 "tp:46.19998,10.85856",osm:way/121064776,name,38,RIFUGIO CASINÈI,Rifugio Casinei,mountain hut,1825,1850
 "tp:46.20338,10.58913",osm:node/13045926439,name,37,I CROZZETTI,I Crozzetti,peak,2255,2246
-"tp:46.20913,10.71095",osm:node/11138943607,name,12,"RIF. VAL D'ÀMOLA ""GIOVANNI SEGANTINI""",Rifugio Val Amola-Giovanni Segantini,bivouac,2372,
+"tp:46.20913,10.71095",osm:way/94750442,name,17,"RIF. VAL D'ÀMOLA ""GIOVANNI SEGANTINI""",Rifugio Segantini,mountain hut,2372,2373
 "tp:46.20939,11.19627",osm:node/1677462354,name,0,POZZE,Pozze,mountain pass,1036,1054
 "tp:46.21296,11.19185",osm:node/447883850,name,0,PASSO DELLA CRÓCCOLA,Passo della Crocola,mountain pass,950,948
 "tp:46.21386,11.79611",osm:node/722739841,name,0,FORCELLA DI CALÀITA,Forcella Calaita,mountain pass,1659,1663
@@ -266,7 +266,7 @@ placeId,samePlaceAs,rule,metres,name,sameName,sameType,elevation,sameElevation
 "tp:46.33205,11.80746",osm:node/470705044,name,0,FORCELLA VENEGIA - bivio 751 PPPSM,Forcella Venegia,mountain pass,2216,2212
 "tp:46.33615,10.78098",osm:way/109731262,name,26,MALGA STABLI - parcheggio,Malga Stabli,malga;restaurant,1822,1814
 "tp:46.33862,11.80116",osm:node/273143871,name,69,PASSO VALLES,Passo Valles,mountain pass,2032,2032
-"tp:46.34115,11.79044",osm:way/255119471,name,37,MALGA VALLAZZA,Malga Vallazza,malga,1940,1947
+"tp:46.34115,11.79044",odt:270,name,25,MALGA VALLAZZA,Malga Vallazza Agritur,agriturismo;malga;restaurant,1940,1935
 "tp:46.34220,11.77107",osm:way/179367533,name,170,LAGO DI IURIBRUTTO,Lago Juribrutto,lake,2222,
 "tp:46.34222,10.73185",osm:way/174538914,name,64,MALGA CAMPO,Nestalp - Malga Campo,mountain hut,1973,1979
 "tp:46.34472,11.55901",osm:node/279292686,name,7,PASSO DEL FEUDO,Passo Feudo - Satteljoch,mountain pass,2118,2118
@@ -400,14 +400,26 @@ placeId,samePlaceAs,rule,metres,name,sameName,sameType,elevation,sameElevation
 "tp:46.43705,11.75932",osm:node/297616001,position,0,,Sela dal Brunéch,mountain pass,,2420
 "tp:46.47079,11.64568",osm:node/302576577,position,0,PAS DE ANTERMOA,Passo di Antermoia,mountain pass,2768,2770
 osm:node/10266184675,osm:way/290693229,twice in OpenStreetMap,2,Baita La Zondra,Baita La Zondra,mountain hut,,
+osm:node/11138943607,osm:way/94750442,twice in OpenStreetMap,14,Rifugio Val Amola-Giovanni Segantini,Rifugio Segantini,mountain hut,,2373
 osm:node/11618747081,osm:way/68827782,twice in OpenStreetMap,2,Carlo Valentini,Carlo Valentini,mountain hut,,2218
 osm:node/13152675103,osm:way/97941683,twice in OpenStreetMap,16,Plattkofelhütte Rifugio Sasso Piatto,Plattkofelhütte - Rifugio Sasso Piatto,mountain hut,,2300
+osm:node/1336725512,odt:191,twice in OpenStreetMap,3,Fogajard,Chalet Fogajard,agriturismo,,
+osm:node/14315959409,osm:node/14315942275,twice in OpenStreetMap,0,,,viewpoint,,
 osm:node/1523162612,osm:node/1503398796,twice in OpenStreetMap,19,Chef Pizzeria,Pizzeria Chef,restaurant,,
 osm:node/1633007340,osm:node/13159428231,twice in OpenStreetMap,18,Para Todos,Para Todos,restaurant,,
+osm:node/292021580,osm:node/13352898314,twice in OpenStreetMap,3,Pizzeria Quattro Stagioni,Ristorante Pizzeria 4 Stagioni,restaurant,,
+osm:node/3096744952,osm:node/3096744951,twice in OpenStreetMap,22,Ristorante Rifugio Predaia «ai Todes ci»,Rifugio Predaia «ai Todes ci»,mountain hut,1400,1400
+osm:node/3461744776,osm:node/5126109261,twice in OpenStreetMap,0,,Cima Spiaz,peak,2092,
+osm:node/4315381290,osm:node/4945613322,twice in OpenStreetMap,5,Lago d'oro,Ristorante Lago d'oro,restaurant,,
 osm:node/431658713,osm:node/12022527339,twice in OpenStreetMap,14,Orso Grigio,Orso Grigio,restaurant,,
+osm:node/4773487682,osm:node/5052297238,twice in OpenStreetMap,18,Col de Costabela,Cima di Costabella,peak,2762,2765
 osm:node/5060180852,osm:node/5060180851,twice in OpenStreetMap,13,Busa dei Orsi,Busa dei Orsi,viewpoint,,
+osm:node/5083826693,osm:way/320980323,twice in OpenStreetMap,6,Maranza,Rifugio Maranza,mountain hut,,1080
 osm:node/559245410,osm:node/5060180851,twice in OpenStreetMap,20,Busa dei Orsi,Busa dei Orsi,viewpoint,,
+osm:node/6709617864,osm:way/160080025,twice in OpenStreetMap,4,Ristorante Valbiolo,Rifugio Malga Valbiolo,mountain hut,,2250
 osm:node/7881055585,osm:way/168485242,twice in OpenStreetMap,7,Rifugio Scoiattolo,Rifugio Scoiattolo,mountain hut,,2008
+osm:node/9524677473,osm:way/162774975,twice in OpenStreetMap,6,Doss del Sabion,Rifugio Doss del Sabion,mountain hut,,2100
+osm:node/9845827818,odt:235,twice in OpenStreetMap,26,Cantina Madonna delle Vittorie;Frantoio Madonna delle Vittorie,Madonna delle Vittorie,agriturismo;restaurant,,
 osm:way/116543951,osm:node/13839363879,twice in OpenStreetMap,1,Rifugio Passo Lusia,Rifugio Passo Lusia,mountain hut,2055,
 osm:way/151627477,osm:node/11010942890,twice in OpenStreetMap,6,Rifugio Petina,Rifugio Petina,mountain hut,,
 osm:way/154553303,odt:334,twice in OpenStreetMap,21,Malga Pletzn,Malga Pletzn,agriturismo;malga;restaurant,1600,
@@ -415,6 +427,7 @@ osm:way/168628123,osm:node/3683404313,twice in OpenStreetMap,7,Rifugio Orti,Rifu
 osm:way/235514173,osm:node/2437695832,twice in OpenStreetMap,18,Agritur Malga Secine,Agritur Malga Secine,agriturismo;restaurant,,
 osm:way/244423388,osm:node/5004880452,twice in OpenStreetMap,29,Trattoria Castelbarco,Trattoria Castelbarco,restaurant,,
 osm:way/249332945,osm:way/249332479,twice in OpenStreetMap,47,Malga Ai Piani,Malga Ai Piani,malga,,
+osm:way/255119471,odt:270,twice in OpenStreetMap,16,Malga Vallazza,Malga Vallazza Agritur,agriturismo;malga;restaurant,1947,1935
 osm:way/288266963,odt:213,twice in OpenStreetMap,20,Maso Naranch,Maso Naranch,agriturismo;restaurant,,
 osm:way/308668540,osm:way/308668539,twice in OpenStreetMap,33,Laghetto del Vedes,Laghetto del Vedes,lake,,
 osm:way/433049570,osm:node/13839171723,twice in OpenStreetMap,5,Chalet 44 Alpine Lounge,Chalet 44 Alpine Lounge,restaurant,,

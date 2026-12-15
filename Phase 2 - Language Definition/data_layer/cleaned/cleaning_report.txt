@@ -104,7 +104,7 @@
   municipalities per valley: {'Comunità delle Giudicarie': 25, 'Comunità della Val di Non': 23, 'Comunità Valsugana e Tesino': 18, 'Comunità della Vallagarina': 17, 'Comunità Alta Valsugana e Bersntol': 15, 'Comunità della Valle di Sole': 13, 'Comunità territoriale della Val di Fiemme': 9, 'Comunità Alto Garda e Ledro': 7, 'Comunità della Valle di Cembra': 7, 'Comunità Rotaliana-Königsberg': 6, 'Comun General de Fascia': 6, 'Comunità di Primiero': 5, 'Comunità della Paganella': 5, "Territorio Val d'Adige": 4, 'Magnifica Comunità degli Altipiani Cimbri': 3, 'Comunità della Valle dei Laghi': 3}
   -> municipalities.csv: 166 rows
   -> weather_points.csv: 1051 rows
-    isInValley: {'outside': 2, 'inside': 1049}; not inside: ['PAMPEAGO - MONSORNO (outside)', 'PASSO VALLES (outside)']
+    isInValley: {'border': 2, 'inside': 1049}; not inside: ['PAMPEAGO - MONSORNO (border)', 'PASSO VALLES (border)']
   -> trail_points.csv: 2428 rows
     locatedIn: {'outside': 50, 'inside': 2364, 'border': 14}
   -> landforms.csv: 2713 rows

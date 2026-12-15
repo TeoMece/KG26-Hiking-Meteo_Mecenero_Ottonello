@@ -14,8 +14,8 @@ Which records of different sources are the same entity, which field of each sour
 | Public Transport Stop | GTFS, OSM | type of stop: buses from GTFS, trains and cable cars from OSM | 38 GTFS stops of trains and cable cars left out, they are the OSM stations | Phase 2, `clean_transport` |
 | Weather Point | our grid, Meteotrentino snow fields | snow field code | 55 snow fields in both, 996 grid points | Phase 2, `clean_snow` |
 | Weather Observation | Meteotrentino, Open-Meteo | point + date + type | 3594 snow depths in both | Phase 2, `clean_openmeteo` |
-| **Trail points = places** | SAT start / end points and junctions, OSM places, list of the agriturismi | type of place + name + distance, or position (see below) | 400 of the 2428 trail points are one of 367 places | **`entity_matching.py`** |
-| **Places twice in OSM** | OSM | same name, within 50 m | 23, of which 6 huts that are also mapped as a restaurant | **`entity_matching.py`** |
+| **Trail points = places** | SAT start / end points and junctions, OSM places, list of the agriturismi | type of place + name + distance, or position (see below) | 400 of the 2428 trail points are one of 366 places | **`entity_matching.py`** |
+| **Places twice in OSM** | OSM | same name, within 50 m (23), or two names of the same place, checked by hand, within 26 m (13, for example Lago d'oro = Ristorante Lago d'oro) | 36, of which 10 huts that are also mapped as a restaurant | **`entity_matching.py`** |
 
 One source only, no matching: Route, Landform, ScenicSpot, Shelter, Parking, Valley (OSM), Mountain Group (SAT), Car Journey (OSRM), cable car journeys (OSM).
 
@@ -32,26 +32,26 @@ One source only, no matching: Route, Landform, ScenicSpot, Shelter, Parking, Val
 - **Not matched on purpose:** names that say where the point is and not what it is ("pr. Malga …", "Versante …", "Bivio …"), unless the point is within 15 m of the place ("pr. Bocca de Savàl" is 0 m from Bocca Saval). `passesNear` (200 m) covers the others.
 - **One match to confirm:** Baite Lanzòla = Bivacco Aldo e Mario (9 m, both bivouacs of the municipality of Borgo Valsugana, but no source gives the two names together).
 - **Why 15 m for the position only:** on the trail points with a name, the nearest hut, pass or peak within 15 m has a word of the name in common in 155 cases of 165.
-- **Types of the 367 places:** mostly mountain passes (210 trail points), mountain huts (77), peaks (32), bivouacs (19), food places (39), lakes (15).
+- **Types of the 366 places:** mostly mountain passes (210 trail points), mountain huts (78), peaks (32), bivouacs (18), food places (39), lakes (15).
 - **Effect on the network:** 604 trails, routes and via ferratas change `startsAt`, `endsAt` or `passesThrough`. No link between two paths is lost, and 32 more pairs of paths now meet at the same place, because the SAT tracks reach the same hut or pass from different sides without touching.
 
 **Checks**
-1. Distances recomputed from the raw OSM coordinates (423 of 423 equal); every path keeps all its places; no start or end repeated in `passesThrough`; every place is within 205 m of the track (over 100 m only passes and lakes).
+1. Distances recomputed from the raw OSM coordinates (436 of 436 equal); every path keeps all its places; no start or end repeated in `passesThrough`; every place is within 205 m of the track (over 100 m only passes and lakes).
 2. A second script with another method (string similarity) finds 246 matches: 244 are the same, the other 2 are points with two names ("Forcella Grande - Bivacco Mario Rigatti").
-3. Elevation, not used by the rules: where both SAT and OSM give it (310 trail points) the median difference is 3 m, and 287 are within 20 m. Of the 23 above 20 m, all at most 47 m from the place, the terrain model of Open-Meteo (90 m) is closer to SAT in 20: the elevation in OSM is wrong, not the match (Rifugio Val di Fumo: SAT 1911 m, OSM 1997 m, model 1895 m).
+3. Elevation, not used by the rules: where both SAT and OSM give it (311 trail points) the median difference is 3 m, and 288 are within 20 m. Of the 23 above 20 m, all at most 47 m from the place, the terrain model of Open-Meteo (90 m) is closer to SAT in 20: the elevation in OSM is wrong, not the match (Rifugio Val di Fumo: SAT 1911 m, OSM 1997 m, model 1895 m).
 4. Dry run of the whole graph with the rules below: no functional property with two values, no `isNear` from a place to itself, no class without its `kind`, no unknown id.
 
-**How to use it.** The cleaned datasets of Phase 2 and the files in `karma_input/` still have the old ids. They are replaced when the bridge tables (4) and the files for Karma (2) are written, with these rules: a plain replacement of the ids would make the ontology inconsistent.
+**How to use it.** The cleaned datasets of Phase 2 and the files in `karma_input/` still have the old ids. They are replaced in the bridge tables (4, `bridge_tables.py`) and, for the columns with one value, in the files for Karma (2), with these rules: a plain replacement of the ids would make the ontology inconsistent.
 
 | Data | Rule | Without it |
 |---|---|---|
 | `startsAt`, `endsAt`, `passesThrough` | `replace()` in `entity_matching.py` | the path is not linked to the hut or the pass |
-| `isNear.csv`, `passesNear.csv` | `replace_links()`: 37 and 23 rows less | 6 parkings near themselves (`isNear` is irreflexive) |
+| `isNear.csv`, `passesNear.csv` | `replace_links()`: 37 and 41 rows less | 6 parkings near themselves (`isNear` is irreflexive) |
 | `hasWeatherPoint_Place.csv` | the rows of the replaced ids are left out | 3 places with two Weather Points (the property is functional) |
 | `connectsTo.csv` | computed again on the trails after `replace()`: 1631 pairs, the 1607 of now and 24 more | 24 pairs of trails that meet at the same hut or pass are not connected |
 | the other files in `karma_input/` | nothing to do, the rows do not change | – |
-| place that stays | its own `placeId`, position and `locatedIn`; `elevation` as in section 7 | two values for functional properties (255 elevations, 14 municipalities) |
-| hut that is also a restaurant (6) | both types, Shelter and FoodPlace, and both `kind` values | the restaurant is lost |
+| place that stays | its own `placeId`, position and `locatedIn`; `elevation` as in section 7 | two values for functional properties (257 elevations, 14 municipalities) |
+| place twice in OSM | the types and the `kind` values of both: the 10 huts that are also a restaurant are Shelter and FoodPlace | the restaurant is lost |
 
 For the queries:
 - A trail that connects to other trails (CQ35) is found with `connectsTo` (two trails share a Place) and not with `kind` junction: 300 of the junctions are now huts, passes or other places. With the junctions only, 995 trails instead of 1052.
@@ -115,7 +115,7 @@ For the queries:
 | Via Ferrata: all | SAT, OSM only for the 45 that SAT does not have | official grade, length and altitude | applied |
 | Place: `latitude`, `longitude` | OSM | the SAT point is the end of the track, not the building or the pass (14 m away, median) | applied in `place_matches.csv` |
 | Place: `name` | OSM, SAT if OSM has none (1 pass) | mixed case and both languages | **to confirm**, applied with the files for Karma |
-| Place: `elevation` | SAT (nearest trail point) for the 337 matched places that have it, OSM for the others | where they differ by more than 20 m, SAT is closer to the terrain model in 20 cases of 23; 47 places have no elevation in OSM | **to confirm**, applied with the files for Karma |
+| Place: `elevation` | SAT (nearest trail point) for the 337 matched places that have it, OSM for the others | where they differ by more than 20 m, SAT is closer to the terrain model in 20 cases of 23; 46 places have no elevation in OSM | **to confirm**, applied with the files for Karma |
 | Agriturismo: `placeId` and being a food place | official list | register of the Province | applied |
 | Agriturismo: name and position | OSM, the list if not in OSM | the list has a position for half of the farms, sometimes wrong by some km | applied |
 | Municipality: `name` | current name, as in OSM | after the mergers | applied |

@@ -1,0 +1,1740 @@
+pathId,municipality
+sat:E101,Trambileno
+sat:E102,Trambileno
+sat:E102,Vallarsa
+sat:E102A,Trambileno
+sat:E102A,Vallarsa
+sat:E102B,Trambileno
+sat:E103,Rovereto
+sat:E104,Folgaria
+sat:E104,Rovereto
+sat:E104,Terragnolo
+sat:E104B,Folgaria
+sat:E104B,Terragnolo
+sat:E105,Trambileno
+sat:E106,Ala
+sat:E107,Rovereto
+sat:E107,Terragnolo
+sat:E108,Ala
+sat:E108,Vallarsa
+sat:E108B,Ala
+sat:E109,Ala
+sat:E110,Ala
+sat:E111,Ala
+sat:E112,Ala
+sat:E113,Ala
+sat:E114,Ala
+sat:E114B,Ala
+sat:E115,Ala
+sat:E115,Rovereto
+sat:E115,Vallarsa
+sat:E116,Ala
+sat:E117,Ala
+sat:E117,Vallarsa
+sat:E118,Rovereto
+sat:E118,Vallarsa
+sat:E119,Trambileno
+sat:E119B,Trambileno
+sat:E119B,Vallarsa
+sat:E120,Trambileno
+sat:E121,Trambileno
+sat:E122,Trambileno
+sat:E122,Vallarsa
+sat:E122A,Vallarsa
+sat:E122B,Vallarsa
+sat:E122C,Vallarsa
+sat:E123,Trambileno
+sat:E123,Vallarsa
+sat:E124,Folgaria
+sat:E124,Terragnolo
+sat:E131,Trambileno
+sat:E131A,Trambileno
+sat:E132,Trambileno
+sat:E132B,Trambileno
+sat:E133,Trambileno
+sat:E133A,Trambileno
+sat:E134,Trambileno
+sat:E135,Trambileno
+sat:E135,Vallarsa
+sat:E136,Folgaria
+sat:E136,Terragnolo
+sat:E137,Folgaria
+sat:E137,Terragnolo
+sat:E138,Terragnolo
+sat:E139,Folgaria
+sat:E139,Terragnolo
+sat:E140,Folgaria
+sat:E140,Terragnolo
+sat:E141,Vallarsa
+sat:E142,Trambileno
+sat:E142A,Trambileno
+sat:E143,Vallarsa
+sat:E144,Terragnolo
+sat:E144,Trambileno
+sat:E145,Vallarsa
+sat:E146,Ala
+sat:E146,Vallarsa
+sat:E147,Terragnolo
+sat:E147,Trambileno
+sat:E148,Terragnolo
+sat:E151,Vallarsa
+sat:E152,Vallarsa
+sat:E153,Vallarsa
+sat:E157,Ala
+sat:E157,Vallarsa
+sat:E157A,Vallarsa
+sat:E160,Vallarsa
+sat:E162,Ala
+sat:E162,Vallarsa
+sat:E170,Vallarsa
+sat:E173,Vallarsa
+sat:E175,Vallarsa
+sat:E176,Vallarsa
+sat:E177,Vallarsa
+sat:E179,Vallarsa
+sat:E201,Caldonazzo
+sat:E201,Levico Terme
+sat:E202,Caldonazzo
+sat:E203,Borgo Valsugana
+sat:E203,Levico Terme
+sat:E204,Borgo Valsugana
+sat:E204A,Borgo Valsugana
+sat:E205,Borgo Valsugana
+sat:E205,Levico Terme
+sat:E206,Borgo Valsugana
+sat:E206,Castelnuovo
+sat:E207,Borgo Valsugana
+sat:E207,Levico Terme
+sat:E207A,Borgo Valsugana
+sat:E208,Borgo Valsugana
+sat:E208A,Borgo Valsugana
+sat:E209,Borgo Valsugana
+sat:E210,Borgo Valsugana
+sat:E211,Borgo Valsugana
+sat:E217,Altopiano della Vigolana
+sat:E217,Caldonazzo
+sat:E217,Folgaria
+sat:E217,Lavarone
+sat:E218,Altopiano della Vigolana
+sat:E218,Caldonazzo
+sat:E218,Lavarone
+sat:E220,Caldonazzo
+sat:E220,Lavarone
+sat:E221,Folgaria
+sat:E221,Lavarone
+sat:E222,Caldonazzo
+sat:E222,Lavarone
+sat:E223,Lavarone
+sat:E224,Lavarone
+sat:E225,Caldonazzo
+sat:E226,Caldonazzo
+sat:E231,Borgo Valsugana
+sat:E233,Caldonazzo
+sat:E233,Levico Terme
+sat:E235,Lavarone
+sat:E235,Levico Terme
+sat:E235,Lusérn - Luserna
+sat:E242,Grigno
+sat:E295,Folgaria
+sat:E295,Lavarone
+sat:E297,Lavarone
+sat:E297A,Lavarone
+sat:E298,Lavarone
+sat:E299,Caldonazzo
+sat:E299,Lavarone
+sat:E301,Pieve Tesino
+sat:E301,Ziano di Fiemme
+sat:E302,Canal San Bovo
+sat:E302,Pieve Tesino
+sat:E302,Ziano di Fiemme
+sat:E303,Levico Terme
+sat:E303,Vignola Falesina
+sat:E305,Levico Terme
+sat:E308,Frassilongo - Garait
+sat:E308,Levico Terme
+sat:E308,Novaledo
+sat:E308,Pergine Valsugana
+sat:E309,Levico Terme
+sat:E309,Pergine Valsugana
+sat:E310,Castello-Molina di Fiemme
+sat:E310,Telve
+sat:E310A,Castello-Molina di Fiemme
+sat:E310A,Telve
+sat:E310B,Castello-Molina di Fiemme
+sat:E310B,Telve
+sat:E311,Palù del Fersina - Palai en Bersntol
+sat:E311,Torcegno
+sat:E312,Palù del Fersina - Palai en Bersntol
+sat:E312,Telve di Sopra
+sat:E312,Torcegno
+sat:E313,Pergine Valsugana
+sat:E313,Vignola Falesina
+sat:E314,Castello-Molina di Fiemme
+sat:E314,Palù del Fersina - Palai en Bersntol
+sat:E314,Telve
+sat:E314,Valfloriana
+sat:E314A,Castello-Molina di Fiemme
+sat:E315,Palù del Fersina - Palai en Bersntol
+sat:E315,Telve
+sat:E315,Telve di Sopra
+sat:E316,Pieve Tesino
+sat:E316,Scurelle
+sat:E316,Tesero
+sat:E317,Castello-Molina di Fiemme
+sat:E317,Cavalese
+sat:E317,Pieve Tesino
+sat:E317,Scurelle
+sat:E317A,Cavalese
+sat:E317B,Cavalese
+sat:E318,Castello-Molina di Fiemme
+sat:E318,Pieve Tesino
+sat:E319,Panchià
+sat:E319,Tesero
+sat:E319A,Tesero
+sat:E320,Pieve Tesino
+sat:E320,Ziano di Fiemme
+sat:E321,Castello-Molina di Fiemme
+sat:E321,Cavalese
+sat:E321,Panchià
+sat:E321,Pieve Tesino
+sat:E321,Tesero
+sat:E321,Ziano di Fiemme
+sat:E321A,Cavalese
+sat:E322,Castello-Molina di Fiemme
+sat:E322,Telve
+sat:E322A,Castello-Molina di Fiemme
+sat:E322B,Telve
+sat:E322C,Telve
+sat:E322D,Telve
+sat:E323,Palù del Fersina - Palai en Bersntol
+sat:E323,Roncegno Terme
+sat:E323,Ronchi Valsugana
+sat:E323,Torcegno
+sat:E323B,Ronchi Valsugana
+sat:E323B,Torcegno
+sat:E324,Fierozzo - Vlarotz
+sat:E324,Palù del Fersina - Palai en Bersntol
+sat:E324A,Fierozzo - Vlarotz
+sat:E325,Fierozzo - Vlarotz
+sat:E325,Frassilongo - Garait
+sat:E325,Palù del Fersina - Palai en Bersntol
+sat:E325,Pergine Valsugana
+sat:E325,Roncegno Terme
+sat:E325,Torcegno
+sat:E325A,Palù del Fersina - Palai en Bersntol
+sat:E326,Castello Tesino
+sat:E326,Pieve Tesino
+sat:E326,Scurelle
+sat:E327,Pieve Tesino
+sat:E327B,Pieve Tesino
+sat:E328,Bieno
+sat:E328,Pieve Tesino
+sat:E329,Castel Ivano
+sat:E330,Castel Ivano
+sat:E330,Pieve Tesino
+sat:E331,Pieve Tesino
+sat:E331A,Pieve Tesino
+sat:E331B,Pieve Tesino
+sat:E332,Bieno
+sat:E332,Castel Ivano
+sat:E332,Scurelle
+sat:E332B,Bieno
+sat:E332B,Castel Ivano
+sat:E333,Castel Ivano
+sat:E333,Scurelle
+sat:E334,Predazzo
+sat:E334,Ziano di Fiemme
+sat:E335,Canal San Bovo
+sat:E335,Pieve Tesino
+sat:E335,Predazzo
+sat:E335A,Canal San Bovo
+sat:E335B,Canal San Bovo
+sat:E336,Canal San Bovo
+sat:E336,Predazzo
+sat:E337,Predazzo
+sat:E337,Primiero San Martino di Castrozza
+sat:E338,Canal San Bovo
+sat:E338,Castello Tesino
+sat:E339,Canal San Bovo
+sat:E339,Predazzo
+sat:E339,Ziano di Fiemme
+sat:E340,Baselga di Piné
+sat:E340,Palù del Fersina - Palai en Bersntol
+sat:E340,Telve
+sat:E340A,Palù del Fersina - Palai en Bersntol
+sat:E340A,Telve
+sat:E340A,Telve di Sopra
+sat:E341,Predazzo
+sat:E341B,Predazzo
+sat:E342,Predazzo
+sat:E342B,Predazzo
+sat:E343,Palù del Fersina - Palai en Bersntol
+sat:E343,Torcegno
+sat:E343A,Palù del Fersina - Palai en Bersntol
+sat:E343A,Torcegno
+sat:E343B,Palù del Fersina - Palai en Bersntol
+sat:E344,Canal San Bovo
+sat:E345,Canal San Bovo
+sat:E345A,Canal San Bovo
+sat:E345B,Canal San Bovo
+sat:E346,Canal San Bovo
+sat:E346,Imer
+sat:E347,Canal San Bovo
+sat:E347,Mezzano
+sat:E347,Primiero San Martino di Castrozza
+sat:E348,Primiero San Martino di Castrozza
+sat:E349,Canal San Bovo
+sat:E349,Predazzo
+sat:E349,Primiero San Martino di Castrozza
+sat:E349,Ziano di Fiemme
+sat:E349B,Predazzo
+sat:E350,Imer
+sat:E350,Primiero San Martino di Castrozza
+sat:E350A,Primiero San Martino di Castrozza
+sat:E351,Primiero San Martino di Castrozza
+sat:E351A,Primiero San Martino di Castrozza
+sat:E352,Canal San Bovo
+sat:E352,Mezzano
+sat:E352,Primiero San Martino di Castrozza
+sat:E353,Cavalese
+sat:E353,Tesero
+sat:E353A,Cavalese
+sat:E353A,Tesero
+sat:E354,Panchià
+sat:E354,Ziano di Fiemme
+sat:E355,Primiero San Martino di Castrozza
+sat:E356,Mezzano
+sat:E356,Primiero San Martino di Castrozza
+sat:E358,Mezzano
+sat:E358,Primiero San Martino di Castrozza
+sat:E358B,Mezzano
+sat:E359,Primiero San Martino di Castrozza
+sat:E360,Pieve Tesino
+sat:E360,Scurelle
+sat:E361,Castello-Molina di Fiemme
+sat:E361,Telve
+sat:E362,Castello-Molina di Fiemme
+sat:E362,Scurelle
+sat:E362,Telve
+sat:E363,Canal San Bovo
+sat:E363,Castello Tesino
+sat:E364,Castello Tesino
+sat:E364,Pieve Tesino
+sat:E365,Bieno
+sat:E365,Castel Ivano
+sat:E365,Pieve Tesino
+sat:E365A,Bieno
+sat:E366,Bieno
+sat:E366,Castel Ivano
+sat:E366B,Bieno
+sat:E366B,Pieve Tesino
+sat:E367,Pieve Tesino
+sat:E368,Canal San Bovo
+sat:E368,Primiero San Martino di Castrozza
+sat:E368A,Canal San Bovo
+sat:E369,Bieno
+sat:E369,Pieve Tesino
+sat:E370,Palù del Fersina - Palai en Bersntol
+sat:E370,Telve
+sat:E371,Fierozzo - Vlarotz
+sat:E371,Roncegno Terme
+sat:E372,Frassilongo - Garait
+sat:E372,Novaledo
+sat:E372,Roncegno Terme
+sat:E372B,Frassilongo - Garait
+sat:E372B,Novaledo
+sat:E372B,Roncegno Terme
+sat:E373,Pieve Tesino
+sat:E373,Scurelle
+sat:E373A,Scurelle
+sat:E374,Telve
+sat:E374,Telve di Sopra
+sat:E375,Castello Tesino
+sat:E375,Pieve Tesino
+sat:E376,Predazzo
+sat:E376,Primiero San Martino di Castrozza
+sat:E377,Primiero San Martino di Castrozza
+sat:E377A,Primiero San Martino di Castrozza
+sat:E378,Imer
+sat:E378,Mezzano
+sat:E379,Mezzano
+sat:E380,Castello Tesino
+sat:E380,Pieve Tesino
+sat:E380B,Castello Tesino
+sat:E380B,Pieve Tesino
+sat:E381,Telve
+sat:E381,Telve di Sopra
+sat:E382,Castello Tesino
+sat:E382,Pieve Tesino
+sat:E383,Canal San Bovo
+sat:E383,Castello Tesino
+sat:E384,Castel Ivano
+sat:E384,Samone
+sat:E384,Scurelle
+sat:E386,Castello Tesino
+sat:E386,Pieve Tesino
+sat:E387,Castello Tesino
+sat:E388,Canal San Bovo
+sat:E390,Canal San Bovo
+sat:E390,Imer
+sat:E390,Mezzano
+sat:E391,Castello Tesino
+sat:E392,Castello Tesino
+sat:E392,Pieve Tesino
+sat:E393,Castello Tesino
+sat:E393,Cinte Tesino
+sat:E393A,Cinte Tesino
+sat:E394,Canal San Bovo
+sat:E394,Predazzo
+sat:E394,Primiero San Martino di Castrozza
+sat:E395,Cinte Tesino
+sat:E395,Ospedaletto
+sat:E396,Castello Tesino
+sat:E396A,Castello Tesino
+sat:E397,Castel Ivano
+sat:E397,Cinte Tesino
+sat:E397,Ospedaletto
+sat:E397,Pieve Tesino
+sat:E397A,Cinte Tesino
+sat:E397B,Cinte Tesino
+sat:E397B,Pieve Tesino
+sat:E398,Telve
+sat:E401,Trento
+sat:E401A,Trento
+sat:E402,Trento
+sat:E402B,Trento
+sat:E403,Civezzano
+sat:E403,Trento
+sat:E403A,Trento
+sat:E403B,Trento
+sat:E404,Baselga di Piné
+sat:E404,Bedollo
+sat:E404,Sant'Orsola Terme
+sat:E404A,Baselga di Piné
+sat:E405,Baselga di Piné
+sat:E405,Sant'Orsola Terme
+sat:E406,Bedollo
+sat:E406B,Bedollo
+sat:E406B,Segonzano
+sat:E407,Baselga di Piné
+sat:E407,Bedollo
+sat:E407,Lona-Lases
+sat:E407,Telve
+sat:E408,San Michele all'Adige
+sat:E408A,Giovo
+sat:E408A,San Michele all'Adige
+sat:E408B,San Michele all'Adige
+sat:E409,Altavalle
+sat:E409,Cembra Lisignago
+sat:E409,Giovo
+sat:E409,San Michele all'Adige
+sat:E409A,Cembra Lisignago
+sat:E409A,Giovo
+sat:E409B,Giovo
+sat:E410,Cembra Lisignago
+sat:E411,Altopiano della Vigolana
+sat:E411,Pergine Valsugana
+sat:E411,Trento
+sat:E411A,Altopiano della Vigolana
+sat:E411A,Pergine Valsugana
+sat:E411A,Trento
+sat:E412,Altopiano della Vigolana
+sat:E412,Trento
+sat:E412A,Altopiano della Vigolana
+sat:E412A,Trento
+sat:E412B,Trento
+sat:E413,Trento
+sat:E414,Cembra Lisignago
+sat:E414,Giovo
+sat:E414,San Michele all'Adige
+sat:E415,Altavalle
+sat:E415,Cembra Lisignago
+sat:E415A,Altavalle
+sat:E416,Cembra Lisignago
+sat:E416A,Cembra Lisignago
+sat:E417,Cembra Lisignago
+sat:E417,Giovo
+sat:E418,Trento
+sat:E419,Civezzano
+sat:E419,Trento
+sat:E419A,Civezzano
+sat:E419A,Trento
+sat:E420,Civezzano
+sat:E420,Trento
+sat:E420A,Civezzano
+sat:E421,Albiano
+sat:E421,Civezzano
+sat:E421,Fornace
+sat:E421,Trento
+sat:E421A,Trento
+sat:E422,Civezzano
+sat:E422,Trento
+sat:E423,Baselga di Piné
+sat:E423,Castello-Molina di Fiemme
+sat:E423,Valfloriana
+sat:E424,Civezzano
+sat:E424,Trento
+sat:E424B,Civezzano
+sat:E424B,Trento
+sat:E425,Altopiano della Vigolana
+sat:E425,Besenello
+sat:E425,Folgaria
+sat:E425B,Altopiano della Vigolana
+sat:E425B,Folgaria
+sat:E426,Trento
+sat:E427,Trento
+sat:E428,Altopiano della Vigolana
+sat:E428,Caldonazzo
+sat:E429,Altopiano della Vigolana
+sat:E429,Trento
+sat:E430,Trento
+sat:E431,Besenello
+sat:E431,Calliano
+sat:E431B,Besenello
+sat:E431B,Calliano
+sat:E431B,Trento
+sat:E432,Altopiano della Vigolana
+sat:E433,Altopiano della Vigolana
+sat:E433,Pergine Valsugana
+sat:E434,Altopiano della Vigolana
+sat:E434,Besenello
+sat:E434B,Besenello
+sat:E435,Altopiano della Vigolana
+sat:E435B,Altopiano della Vigolana
+sat:E436,Pergine Valsugana
+sat:E436,Trento
+sat:E437,Altopiano della Vigolana
+sat:E438,Altopiano della Vigolana
+sat:E439,Altopiano della Vigolana
+sat:E440,Altopiano della Vigolana
+sat:E441,Trento
+sat:E441A,Trento
+sat:E442,Altopiano della Vigolana
+sat:E442,Besenello
+sat:E442A,Altopiano della Vigolana
+sat:E443,Baselga di Piné
+sat:E443,Bedollo
+sat:E443A,Bedollo
+sat:E443B,Bedollo
+sat:E444,Altopiano della Vigolana
+sat:E445,Altopiano della Vigolana
+sat:E446,Altopiano della Vigolana
+sat:E446,Besenello
+sat:E446,Trento
+sat:E446A,Altopiano della Vigolana
+sat:E446A,Trento
+sat:E446B,Altopiano della Vigolana
+sat:E446B,Trento
+sat:E447,Besenello
+sat:E447,Trento
+sat:E447B,Trento
+sat:E448,Besenello
+sat:E449,Besenello
+sat:E450,Altopiano della Vigolana
+sat:E450,Besenello
+sat:E450B,Altopiano della Vigolana
+sat:E451,Folgaria
+sat:E452,Besenello
+sat:E453,Besenello
+sat:E453,Folgaria
+sat:E453A,Altopiano della Vigolana
+sat:E453A,Besenello
+sat:E454,Besenello
+sat:E454,Calliano
+sat:E455,Trento
+sat:E456,Trento
+sat:E457,Baselga di Piné
+sat:E457,Bedollo
+sat:E457A,Bedollo
+sat:E457A,Sant'Orsola Terme
+sat:E460,Baselga di Piné
+sat:E460,Telve
+sat:E460,Valfloriana
+sat:E460A,Baselga di Piné
+sat:E460A,Palù del Fersina - Palai en Bersntol
+sat:E460A,Telve
+sat:E461,Telve
+sat:E462,Bedollo
+sat:E462,Palù del Fersina - Palai en Bersntol
+sat:E463,Baselga di Piné
+sat:E463,Cembra Lisignago
+sat:E463,Lona-Lases
+sat:E464,Giovo
+sat:E464,Lavis
+sat:E468,Baselga di Piné
+sat:E468,Lona-Lases
+sat:E468,Sover
+sat:E468A,Baselga di Piné
+sat:E468A,Lona-Lases
+sat:E468B,Sover
+sat:E469,Sover
+sat:E469A,Lona-Lases
+sat:E469A,Sover
+sat:E470,Lona-Lases
+sat:E470,Valfloriana
+sat:E471,Civezzano
+sat:E471,Fornace
+sat:E472,Trento
+sat:E473,Albiano
+sat:E473,Civezzano
+sat:E473A,Albiano
+sat:E473A,Fornace
+sat:E474,Albiano
+sat:E474,Fornace
+sat:E474,Lona-Lases
+sat:E474A,Fornace
+sat:E474A,Lona-Lases
+sat:E480,Altavalle
+sat:E481,Altavalle
+sat:E481,Capriana
+sat:E481A,Capriana
+sat:E482,Capriana
+sat:E482A,Capriana
+sat:E483,Capriana
+sat:E489,San Michele all'Adige
+sat:E490,San Michele all'Adige
+sat:E490A,San Michele all'Adige
+sat:E502,Ville di Fiemme
+sat:E503,Tesero
+sat:E503,Ville di Fiemme
+sat:E503A,Tesero
+sat:E503A,Ville di Fiemme
+sat:E503B,Tesero
+sat:E503B,Ville di Fiemme
+sat:E504,Predazzo
+sat:E504,Tesero
+sat:E509,Panchià
+sat:E509,Tesero
+sat:E509,Ziano di Fiemme
+sat:E509A,Tesero
+sat:E510,Panchià
+sat:E510,Tesero
+sat:E510,Ziano di Fiemme
+sat:E511,Predazzo
+sat:E513,Panchià
+sat:E513,Tesero
+sat:E514,Tesero
+sat:E515,Predazzo
+sat:E515,Tesero
+sat:E515,Ziano di Fiemme
+sat:E515B,Predazzo
+sat:E515B,Ziano di Fiemme
+sat:E516,Moena
+sat:E516,Predazzo
+sat:E516,Tesero
+sat:E516B,Predazzo
+sat:E517,Moena
+sat:E517,San Giovanni di Fassa - Sèn Jan
+sat:E517B,San Giovanni di Fassa - Sèn Jan
+sat:E518,Panchià
+sat:E518,Tesero
+sat:E518A,Tesero
+sat:E519,Moena
+sat:E519,San Giovanni di Fassa - Sèn Jan
+sat:E519A,Moena
+sat:E520,Moena
+sat:E520,San Giovanni di Fassa - Sèn Jan
+sat:E520,Soraga di Fassa
+sat:E521,Moena
+sat:E521,San Giovanni di Fassa - Sèn Jan
+sat:E521A,Moena
+sat:E521B,Moena
+sat:E522,Panchià
+sat:E522,Predazzo
+sat:E522,Tesero
+sat:E522,Ziano di Fiemme
+sat:E523,Tesero
+sat:E524,Moena
+sat:E524,San Giovanni di Fassa - Sèn Jan
+sat:E525,Tesero
+sat:E528,Campitello di Fassa
+sat:E529,Campitello di Fassa
+sat:E530,Campitello di Fassa
+sat:E530,Canazei
+sat:E532,Campitello di Fassa
+sat:E533,Campitello di Fassa
+sat:E533A,Campitello di Fassa
+sat:E539,San Giovanni di Fassa - Sèn Jan
+sat:E540,San Giovanni di Fassa - Sèn Jan
+sat:E541,San Giovanni di Fassa - Sèn Jan
+sat:E542,San Giovanni di Fassa - Sèn Jan
+sat:E543,San Giovanni di Fassa - Sèn Jan
+sat:E543B,San Giovanni di Fassa - Sèn Jan
+sat:E544,San Giovanni di Fassa - Sèn Jan
+sat:E544B,San Giovanni di Fassa - Sèn Jan
+sat:E545,San Giovanni di Fassa - Sèn Jan
+sat:E546,San Giovanni di Fassa - Sèn Jan
+sat:E547,San Giovanni di Fassa - Sèn Jan
+sat:E548,San Giovanni di Fassa - Sèn Jan
+sat:E549,San Giovanni di Fassa - Sèn Jan
+sat:E550,San Giovanni di Fassa - Sèn Jan
+sat:E551,San Giovanni di Fassa - Sèn Jan
+sat:E552,San Giovanni di Fassa - Sèn Jan
+sat:E555,Campitello di Fassa
+sat:E556,San Giovanni di Fassa - Sèn Jan
+sat:E556,Soraga di Fassa
+sat:E556B,San Giovanni di Fassa - Sèn Jan
+sat:E556B,Soraga di Fassa
+sat:E557,Campitello di Fassa
+sat:E557,Canazei
+sat:E571,Soraga di Fassa
+sat:E572,Ville di Fiemme
+sat:E573,Ville di Fiemme
+sat:E574,Tesero
+sat:E574,Ville di Fiemme
+sat:E577,Mazzin
+sat:E578,Campitello di Fassa
+sat:E578,Mazzin
+sat:E579,Mazzin
+sat:E579,San Giovanni di Fassa - Sèn Jan
+sat:E580,Mazzin
+sat:E583,Mazzin
+sat:E583,San Giovanni di Fassa - Sèn Jan
+sat:E583B,Mazzin
+sat:E583B,San Giovanni di Fassa - Sèn Jan
+sat:E584,Mazzin
+sat:E584,San Giovanni di Fassa - Sèn Jan
+sat:E585,Mazzin
+sat:E585,San Giovanni di Fassa - Sèn Jan
+sat:E594,Campitello di Fassa
+sat:E601,Canazei
+sat:E601A,Canazei
+sat:E602,Canazei
+sat:E602,San Giovanni di Fassa - Sèn Jan
+sat:E602A,Canazei
+sat:E603,San Giovanni di Fassa - Sèn Jan
+sat:E603A,San Giovanni di Fassa - Sèn Jan
+sat:E603B,San Giovanni di Fassa - Sèn Jan
+sat:E604,Moena
+sat:E604,San Giovanni di Fassa - Sèn Jan
+sat:E604A,Moena
+sat:E604B,Moena
+sat:E605,Canazei
+sat:E606,Canazei
+sat:E606,San Giovanni di Fassa - Sèn Jan
+sat:E607,Moena
+sat:E607,San Giovanni di Fassa - Sèn Jan
+sat:E607,Soraga di Fassa
+sat:E608,San Giovanni di Fassa - Sèn Jan
+sat:E609,San Giovanni di Fassa - Sèn Jan
+sat:E610,San Giovanni di Fassa - Sèn Jan
+sat:E612,San Giovanni di Fassa - Sèn Jan
+sat:E612B,San Giovanni di Fassa - Sèn Jan
+sat:E613,Canazei
+sat:E613,San Giovanni di Fassa - Sèn Jan
+sat:E613B,Canazei
+sat:E613B,San Giovanni di Fassa - Sèn Jan
+sat:E614,Moena
+sat:E614,Predazzo
+sat:E615,San Giovanni di Fassa - Sèn Jan
+sat:E615B,San Giovanni di Fassa - Sèn Jan
+sat:E616,Moena
+sat:E616,Soraga di Fassa
+sat:E616A,Moena
+sat:E616A,San Giovanni di Fassa - Sèn Jan
+sat:E616B,Moena
+sat:E616B,San Giovanni di Fassa - Sèn Jan
+sat:E617,San Giovanni di Fassa - Sèn Jan
+sat:E618,Canazei
+sat:E619,Canazei
+sat:E620,Moena
+sat:E621,Moena
+sat:E622,Moena
+sat:E623,Moena
+sat:E623,Predazzo
+sat:E623,Primiero San Martino di Castrozza
+sat:E624,Moena
+sat:E624,San Giovanni di Fassa - Sèn Jan
+sat:E624B,Moena
+sat:E625,Moena
+sat:E626,Moena
+sat:E626,Predazzo
+sat:E626,Primiero San Martino di Castrozza
+sat:E627,Canazei
+sat:E627A,Canazei
+sat:E628,Moena
+sat:E628,Primiero San Martino di Castrozza
+sat:E628A,Moena
+sat:E629,Primiero San Martino di Castrozza
+sat:E630,San Giovanni di Fassa - Sèn Jan
+sat:E630A,Moena
+sat:E630A,San Giovanni di Fassa - Sèn Jan
+sat:E630A,Soraga di Fassa
+sat:E631,Primiero San Martino di Castrozza
+sat:E632,Moena
+sat:E632,Predazzo
+sat:E633,Moena
+sat:E633,Predazzo
+sat:E633,Primiero San Martino di Castrozza
+sat:E634,Moena
+sat:E634A,Moena
+sat:E635,San Giovanni di Fassa - Sèn Jan
+sat:E636,San Giovanni di Fassa - Sèn Jan
+sat:E636A,San Giovanni di Fassa - Sèn Jan
+sat:E637,Moena
+sat:E637,San Giovanni di Fassa - Sèn Jan
+sat:E637B,San Giovanni di Fassa - Sèn Jan
+sat:E638,Canazei
+sat:E639,San Giovanni di Fassa - Sèn Jan
+sat:E639,Soraga di Fassa
+sat:E640,San Giovanni di Fassa - Sèn Jan
+sat:E640A,San Giovanni di Fassa - Sèn Jan
+sat:E641,San Giovanni di Fassa - Sèn Jan
+sat:E642,San Giovanni di Fassa - Sèn Jan
+sat:E642,Soraga di Fassa
+sat:E643,San Giovanni di Fassa - Sèn Jan
+sat:E644,Canazei
+sat:E644,San Giovanni di Fassa - Sèn Jan
+sat:E644B,San Giovanni di Fassa - Sèn Jan
+sat:E645,Canazei
+sat:E645,Mazzin
+sat:E646,Canazei
+sat:E647,Canazei
+sat:E647A,Canazei
+sat:E648,Canazei
+sat:E648,San Giovanni di Fassa - Sèn Jan
+sat:E649,Canazei
+sat:E650,San Giovanni di Fassa - Sèn Jan
+sat:E655,Canazei
+sat:E656,Canazei
+sat:E658,Moena
+sat:E658,Primiero San Martino di Castrozza
+sat:E658,Soraga di Fassa
+sat:E659,Predazzo
+sat:E660,Predazzo
+sat:E666,Canazei
+sat:E680,Canazei
+sat:E680A,Canazei
+sat:E695,Moena
+sat:E695,Primiero San Martino di Castrozza
+sat:E698,Canazei
+sat:E698A,Canazei
+sat:E701A,Primiero San Martino di Castrozza
+sat:E703,Primiero San Martino di Castrozza
+sat:E707,Primiero San Martino di Castrozza
+sat:E708,Primiero San Martino di Castrozza
+sat:E709,Primiero San Martino di Castrozza
+sat:E709A,Primiero San Martino di Castrozza
+sat:E710,Primiero San Martino di Castrozza
+sat:E710A,Primiero San Martino di Castrozza
+sat:E711,Primiero San Martino di Castrozza
+sat:E711A,Primiero San Martino di Castrozza
+sat:E711B,Primiero San Martino di Castrozza
+sat:E712,Primiero San Martino di Castrozza
+sat:E713,Primiero San Martino di Castrozza
+sat:E714,Primiero San Martino di Castrozza
+sat:E715,Primiero San Martino di Castrozza
+sat:E716,Primiero San Martino di Castrozza
+sat:E717,Primiero San Martino di Castrozza
+sat:E718,Primiero San Martino di Castrozza
+sat:E718,Sagron Mis
+sat:E719,Primiero San Martino di Castrozza
+sat:E720,Primiero San Martino di Castrozza
+sat:E721,Primiero San Martino di Castrozza
+sat:E723,Primiero San Martino di Castrozza
+sat:E725,Primiero San Martino di Castrozza
+sat:E726,Mezzano
+sat:E727,Mezzano
+sat:E727,Primiero San Martino di Castrozza
+sat:E727A,Mezzano
+sat:E728,Mezzano
+sat:E728A,Mezzano
+sat:E729,Mezzano
+sat:E729,Primiero San Martino di Castrozza
+sat:E731,Primiero San Martino di Castrozza
+sat:E732,Primiero San Martino di Castrozza
+sat:E733,Imer
+sat:E733,Mezzano
+sat:E734,Primiero San Martino di Castrozza
+sat:E734A,Primiero San Martino di Castrozza
+sat:E735,Mezzano
+sat:E736,Imer
+sat:E738,Primiero San Martino di Castrozza
+sat:E739,Primiero San Martino di Castrozza
+sat:E739A,Primiero San Martino di Castrozza
+sat:E739B,Primiero San Martino di Castrozza
+sat:E742,Primiero San Martino di Castrozza
+sat:E743,Mezzano
+sat:E743,Primiero San Martino di Castrozza
+sat:E744,Primiero San Martino di Castrozza
+sat:E744A,Primiero San Martino di Castrozza
+sat:E745,Primiero San Martino di Castrozza
+sat:E747,Primiero San Martino di Castrozza
+sat:E748,Mezzano
+sat:E748,Primiero San Martino di Castrozza
+sat:E749,Primiero San Martino di Castrozza
+sat:E801,Primiero San Martino di Castrozza
+sat:E801,Sagron Mis
+sat:E801A,Sagron Mis
+sat:E801B,Sagron Mis
+sat:O101,Rabbi
+sat:O102,Peio
+sat:O103,Peio
+sat:O104,Peio
+sat:O104,Rabbi
+sat:O104A,Peio
+sat:O104A,Rabbi
+sat:O105,Peio
+sat:O105A,Peio
+sat:O106,Rabbi
+sat:O107,Rabbi
+sat:O108,Rabbi
+sat:O109,Peio
+sat:O109,Rabbi
+sat:O109B,Peio
+sat:O110,Peio
+sat:O110,Pellizzano
+sat:O110B,Peio
+sat:O111,Peio
+sat:O111,Vermiglio
+sat:O111A,Vermiglio
+sat:O111B,Peio
+sat:O112,Bresimo
+sat:O113,Rumo
+sat:O113A,Rumo
+sat:O113B,Rumo
+sat:O114,Borgo d'Anaunia
+sat:O114,Novella
+sat:O115,Bresimo
+sat:O115A,Bresimo
+sat:O115B,Bresimo
+sat:O116,Rabbi
+sat:O117,Bresimo
+sat:O117,Malé
+sat:O117A,Caldes
+sat:O117A,Malé
+sat:O117A,Terzolas
+sat:O117B,Malé
+sat:O118,Bresimo
+sat:O118,Malé
+sat:O118,Rabbi
+sat:O118A,Bresimo
+sat:O119,Commezzadura
+sat:O119,Malé
+sat:O119,Rabbi
+sat:O119B,Malé
+sat:O120,Commezzadura
+sat:O120,Dimaro Folgarida
+sat:O120,Malé
+sat:O120,Rabbi
+sat:O121,Mezzana
+sat:O121,Rabbi
+sat:O121A,Mezzana
+sat:O122,Peio
+sat:O122,Pellizzano
+sat:O122B,Pellizzano
+sat:O123,Peio
+sat:O124,Peio
+sat:O124,Pellizzano
+sat:O124B,Peio
+sat:O125,Peio
+sat:O125,Pellizzano
+sat:O126,Peio
+sat:O126,Vermiglio
+sat:O126B,Vermiglio
+sat:O127,Peio
+sat:O128,Rabbi
+sat:O129,Peio
+sat:O129,Pellizzano
+sat:O129B,Pellizzano
+sat:O130,Rabbi
+sat:O131,Bresimo
+sat:O131,Livo
+sat:O131,Rumo
+sat:O131B,Bresimo
+sat:O132,Peio
+sat:O132,Rabbi
+sat:O133,Borgo d'Anaunia
+sat:O133,Bresimo
+sat:O133,Rabbi
+sat:O133,Rumo
+sat:O133A,Rabbi
+sat:O133B,Bresimo
+sat:O133B,Caldes
+sat:O133B,Cis
+sat:O133B,Malé
+sat:O134,Rumo
+sat:O135,Bresimo
+sat:O135,Rabbi
+sat:O136,Bresimo
+sat:O137,Peio
+sat:O137,Vermiglio
+sat:O137A,Vermiglio
+sat:O137B,Vermiglio
+sat:O138,Peio
+sat:O139,Peio
+sat:O139,Pellizzano
+sat:O139B,Pellizzano
+sat:O140,Peio
+sat:O140B,Peio
+sat:O141,Peio
+sat:O141A,Peio
+sat:O142,Rumo
+sat:O144,Peio
+sat:O144,Vermiglio
+sat:O144A,Peio
+sat:O145,Rabbi
+sat:O146,Peio
+sat:O147,Rumo
+sat:O148,Rumo
+sat:O149,Bresimo
+sat:O149,Livo
+sat:O149,Rumo
+sat:O152,Ossana
+sat:O152,Peio
+sat:O152,Pellizzano
+sat:O157,Borgo d'Anaunia
+sat:O158,Borgo d'Anaunia
+sat:O160,Vermiglio
+sat:O161,Vermiglio
+sat:O171,Rabbi
+sat:O171A,Rabbi
+sat:O172,Rabbi
+sat:O172A,Rabbi
+sat:O201,Commezzadura
+sat:O201,Mezzana
+sat:O201,Pinzolo
+sat:O202,Commezzadura
+sat:O202,Mezzana
+sat:O202,Pinzolo
+sat:O202A,Pinzolo
+sat:O203,Pellizzano
+sat:O203,Pinzolo
+sat:O204,Ossana
+sat:O204,Vermiglio
+sat:O205,Vermiglio
+sat:O206,Vermiglio
+sat:O207,Spiazzo
+sat:O207,Strembo
+sat:O209,Spiazzo
+sat:O209,Vermiglio
+sat:O209A,Spiazzo
+sat:O209A,Vermiglio
+sat:O210,Carisolo
+sat:O210,Giustino
+sat:O211,Carisolo
+sat:O211,Giustino
+sat:O211,Pinzolo
+sat:O211B,Giustino
+sat:O212,Spiazzo
+sat:O213,Pelugo
+sat:O213,Spiazzo
+sat:O213A,Pelugo
+sat:O214,Massimeno
+sat:O214,Pelugo
+sat:O214,Strembo
+sat:O215,Giustino
+sat:O215,Pelugo
+sat:O215,Spiazzo
+sat:O215B,Pelugo
+sat:O215B,Spiazzo
+sat:O216,Carisolo
+sat:O216,Giustino
+sat:O216,Ossana
+sat:O216A,Ossana
+sat:O216B,Ossana
+sat:O217,Carisolo
+sat:O217,Pinzolo
+sat:O217A,Pinzolo
+sat:O218,Pelugo
+sat:O218A,Pelugo
+sat:O219,Giustino
+sat:O220,Spiazzo
+sat:O220,Strembo
+sat:O220,Vermiglio
+sat:O221,Caderzone Terme
+sat:O221,Spiazzo
+sat:O222,Pelugo
+sat:O222,Porte di Rendena
+sat:O222,Valdaone
+sat:O222A,Valdaone
+sat:O223,Sella Giudicarie
+sat:O223,Valdaone
+sat:O223A,Sella Giudicarie
+sat:O223B,Sella Giudicarie
+sat:O224,Porte di Rendena
+sat:O225,Porte di Rendena
+sat:O225,Tione di Trento
+sat:O225A,Tione di Trento
+sat:O225B,Tione di Trento
+sat:O225C,Tione di Trento
+sat:O226,Pinzolo
+sat:O226B,Pinzolo
+sat:O227,Strembo
+sat:O228,Carisolo
+sat:O229,Carisolo
+sat:O229,Giustino
+sat:O230,Caderzone Terme
+sat:O230,Carisolo
+sat:O230,Pinzolo
+sat:O231,Spiazzo
+sat:O232,Pinzolo
+sat:O233,Vermiglio
+sat:O234,Vermiglio
+sat:O235,Sella Giudicarie
+sat:O235,Tione di Trento
+sat:O235A,Sella Giudicarie
+sat:O235A,Tione di Trento
+sat:O236,Spiazzo
+sat:O238,Carisolo
+sat:O239,Carisolo
+sat:O239,Pinzolo
+sat:O239A,Carisolo
+sat:O240,Valdaone
+sat:O241,Spiazzo
+sat:O242,Valdaone
+sat:O243,Pellizzano
+sat:O244,Spiazzo
+sat:O245,Valdaone
+sat:O245A,Valdaone
+sat:O246,Valdaone
+sat:O247,Valdaone
+sat:O248,Porte di Rendena
+sat:O248,Valdaone
+sat:O248B,Valdaone
+sat:O249,Sella Giudicarie
+sat:O249,Valdaone
+sat:O249B,Valdaone
+sat:O250,Borgo Chiese
+sat:O250,Valdaone
+sat:O250A,Valdaone
+sat:O250B,Valdaone
+sat:O251,Borgo Chiese
+sat:O251,Castel Condino
+sat:O251,Valdaone
+sat:O252,Borgo Chiese
+sat:O252,Castel Condino
+sat:O252,Valdaone
+sat:O253,Porte di Rendena
+sat:O253,Sella Giudicarie
+sat:O253A,Sella Giudicarie
+sat:O254,Sella Giudicarie
+sat:O254A,Sella Giudicarie
+sat:O257,Borgo Chiese
+sat:O257B,Borgo Chiese
+sat:O257B,Valdaone
+sat:O258,Borgo Chiese
+sat:O258,Storo
+sat:O258,Valdaone
+sat:O258A,Borgo Chiese
+sat:O259,Storo
+sat:O259B,Storo
+sat:O260,Sella Giudicarie
+sat:O260,Tione di Trento
+sat:O261,Porte di Rendena
+sat:O261,Sella Giudicarie
+sat:O261A,Sella Giudicarie
+sat:O262,Sella Giudicarie
+sat:O262,Valdaone
+sat:O262B,Sella Giudicarie
+sat:O263,Porte di Rendena
+sat:O263,Tione di Trento
+sat:O264,Sella Giudicarie
+sat:O264,Tione di Trento
+sat:O264A,Sella Giudicarie
+sat:O265,Dimaro Folgarida
+sat:O265,Pinzolo
+sat:O266,Pinzolo
+sat:O266A,Pinzolo
+sat:O267,Pinzolo
+sat:O267A,Pinzolo
+sat:O267B,Pinzolo
+sat:O268,Vermiglio
+sat:O269,Pinzolo
+sat:O270,Sella Giudicarie
+sat:O270,Valdaone
+sat:O277,Pinzolo
+sat:O278,Pinzolo
+sat:O278B,Pinzolo
+sat:O281,Vermiglio
+sat:O300,Bocenago
+sat:O300,Caderzone Terme
+sat:O300,Carisolo
+sat:O300,Pelugo
+sat:O300,Pinzolo
+sat:O300,Porte di Rendena
+sat:O300,San Lorenzo Dorsino
+sat:O300,Spiazzo
+sat:O300,Stenico
+sat:O300,Tre Ville
+sat:O300A,Tre Ville
+sat:O301,Andalo
+sat:O301,Cavedago
+sat:O301,Spormaggiore
+sat:O301,Tre Ville
+sat:O301,Ville d'Anaunia
+sat:O302,Cavedago
+sat:O302,Spormaggiore
+sat:O303,Molveno
+sat:O303,Tre Ville
+sat:O304,San Lorenzo Dorsino
+sat:O304,Stenico
+sat:O305,Molveno
+sat:O305,Tre Ville
+sat:O305,Ville d'Anaunia
+sat:O305A,Molveno
+sat:O305A,Tre Ville
+sat:O305B,Tre Ville
+sat:O305C,Molveno
+sat:O305C,Tre Ville
+sat:O306,Cles
+sat:O306,Ville d'Anaunia
+sat:O307,Comano Terme
+sat:O307,Giustino
+sat:O307,Stenico
+sat:O307B,Giustino
+sat:O307B,Pinzolo
+sat:O308,Cles
+sat:O308,Croviana
+sat:O308,Dimaro Folgarida
+sat:O308,Malé
+sat:O308B,Croviana
+sat:O308B,Malé
+sat:O309,Ville d'Anaunia
+sat:O310,Ville d'Anaunia
+sat:O311,Cles
+sat:O311,Ville d'Anaunia
+sat:O312,Ville d'Anaunia
+sat:O313,Cles
+sat:O313,Ville d'Anaunia
+sat:O313A,Cles
+sat:O313B,Cles
+sat:O313B,Ville d'Anaunia
+sat:O314,Molveno
+sat:O314,Ville d'Anaunia
+sat:O315,Tre Ville
+sat:O316,Tre Ville
+sat:O316,Ville d'Anaunia
+sat:O317,Tre Ville
+sat:O317B,Tre Ville
+sat:O318,Tre Ville
+sat:O318A,Molveno
+sat:O318A,San Lorenzo Dorsino
+sat:O318A,Tre Ville
+sat:O319,Molveno
+sat:O319,San Lorenzo Dorsino
+sat:O320,San Lorenzo Dorsino
+sat:O320B,San Lorenzo Dorsino
+sat:O321,Comano Terme
+sat:O321,San Lorenzo Dorsino
+sat:O321,Stenico
+sat:O322,Molveno
+sat:O323,Tre Ville
+sat:O324,Stenico
+sat:O324,Tre Ville
+sat:O325,San Lorenzo Dorsino
+sat:O325B,San Lorenzo Dorsino
+sat:O326,San Lorenzo Dorsino
+sat:O327,Stenico
+sat:O327,Tre Ville
+sat:O328,Tre Ville
+sat:O329,Dimaro Folgarida
+sat:O329,Ville d'Anaunia
+sat:O329B,Dimaro Folgarida
+sat:O330,Campodenno
+sat:O330,Denno
+sat:O330,Ville d'Anaunia
+sat:O330A,Campodenno
+sat:O331,Pinzolo
+sat:O331,Tre Ville
+sat:O331,Ville d'Anaunia
+sat:O332,Molveno
+sat:O332,San Lorenzo Dorsino
+sat:O332A,Molveno
+sat:O332A,San Lorenzo Dorsino
+sat:O333,Comano Terme
+sat:O334,Tre Ville
+sat:O334,Ville d'Anaunia
+sat:O335,Cles
+sat:O335,Dimaro Folgarida
+sat:O336,Cles
+sat:O336,Dimaro Folgarida
+sat:O336,Tre Ville
+sat:O336,Ville d'Anaunia
+sat:O336A,Cles
+sat:O336A,Dimaro Folgarida
+sat:O337,Cles
+sat:O337,Ville d'Anaunia
+sat:O338,Campodenno
+sat:O338,Spormaggiore
+sat:O339,Ville d'Anaunia
+sat:O340,Molveno
+sat:O340B,Molveno
+sat:O341,Comano Terme
+sat:O341,Stenico
+sat:O341A,Stenico
+sat:O341B,Comano Terme
+sat:O342,San Lorenzo Dorsino
+sat:O344,Molveno
+sat:O344,Spormaggiore
+sat:O344B,Molveno
+sat:O344B,Spormaggiore
+sat:O345,San Lorenzo Dorsino
+sat:O345A,San Lorenzo Dorsino
+sat:O345B,San Lorenzo Dorsino
+sat:O346,Comano Terme
+sat:O346,Stenico
+sat:O346A,Stenico
+sat:O346B,Stenico
+sat:O347,Stenico
+sat:O348,San Lorenzo Dorsino
+sat:O348,Stenico
+sat:O349,San Lorenzo Dorsino
+sat:O349B,Comano Terme
+sat:O349B,San Lorenzo Dorsino
+sat:O349B,Stenico
+sat:O350,Bocenago
+sat:O350,Comano Terme
+sat:O350,Massimeno
+sat:O350,Tre Ville
+sat:O351,San Lorenzo Dorsino
+sat:O351B,San Lorenzo Dorsino
+sat:O352,Cavedago
+sat:O352,Molveno
+sat:O352A,Molveno
+sat:O352B,Molveno
+sat:O353,Cavedago
+sat:O353,Spormaggiore
+sat:O354,Comano Terme
+sat:O354,Massimeno
+sat:O354,Stenico
+sat:O355,Dimaro Folgarida
+sat:O355,Pinzolo
+sat:O355,Tre Ville
+sat:O356,Bocenago
+sat:O356,Spiazzo
+sat:O356,Tre Ville
+sat:O356A,Tre Ville
+sat:O356B,Spiazzo
+sat:O356B,Tre Ville
+sat:O357,Giustino
+sat:O357,Pinzolo
+sat:O357,Stenico
+sat:O358,San Lorenzo Dorsino
+sat:O358,Tre Ville
+sat:O360,Campodenno
+sat:O360,Spormaggiore
+sat:O360,Sporminore
+sat:O361,Campodenno
+sat:O361,Sporminore
+sat:O361A,Campodenno
+sat:O362,Campodenno
+sat:O363,Campodenno
+sat:O363,Sporminore
+sat:O365,Dimaro Folgarida
+sat:O365B,Dimaro Folgarida
+sat:O368,Contà
+sat:O368,Denno
+sat:O369,Campodenno
+sat:O369,Ville d'Anaunia
+sat:O370,Campodenno
+sat:O370,Denno
+sat:O371,Ville d'Anaunia
+sat:O371B,Ville d'Anaunia
+sat:O373,Cles
+sat:O373,Ville d'Anaunia
+sat:O374,Cles
+sat:O374,Malé
+sat:O374,Terzolas
+sat:O380,Ville d'Anaunia
+sat:O382,Tre Ville
+sat:O390,Tre Ville
+sat:O390,Ville d'Anaunia
+sat:O391,Tre Ville
+sat:O391A,Tre Ville
+sat:O396,Molveno
+sat:O396,Tre Ville
+sat:O401,Arco
+sat:O401,Riva del Garda
+sat:O401,Tenno
+sat:O402,Ledro
+sat:O402,Riva del Garda
+sat:O403,Ledro
+sat:O403,Riva del Garda
+sat:O404,Ledro
+sat:O404,Riva del Garda
+sat:O404A,Riva del Garda
+sat:O404B,Riva del Garda
+sat:O405,Ledro
+sat:O405,Riva del Garda
+sat:O405B,Ledro
+sat:O406,Fiavé
+sat:O406,Tenno
+sat:O406A,Tenno
+sat:O406B,Tenno
+sat:O407,Arco
+sat:O407A,Arco
+sat:O408,Arco
+sat:O408,Comano Terme
+sat:O408,Dro
+sat:O408B,Arco
+sat:O408B,Comano Terme
+sat:O408B,Dro
+sat:O409,Arco
+sat:O409,Tenno
+sat:O409B,Arco
+sat:O410,Comano Terme
+sat:O410,Tenno
+sat:O411,Comano Terme
+sat:O412,Tenno
+sat:O413,Ledro
+sat:O413,Riva del Garda
+sat:O414,Borgo Lares
+sat:O414,Ledro
+sat:O414B,Ledro
+sat:O415,Ledro
+sat:O416,Ledro
+sat:O417,Ledro
+sat:O417,Riva del Garda
+sat:O417A,Ledro
+sat:O417A,Riva del Garda
+sat:O418,Riva del Garda
+sat:O419,Ledro
+sat:O420,Fiavé
+sat:O420,Ledro
+sat:O420,Riva del Garda
+sat:O420,Tenno
+sat:O420A,Ledro
+sat:O420A,Riva del Garda
+sat:O421,Ledro
+sat:O422,Ledro
+sat:O422,Riva del Garda
+sat:O422A,Riva del Garda
+sat:O422B,Riva del Garda
+sat:O423,Ledro
+sat:O423,Pieve di Bono-Prezzo
+sat:O424,Ledro
+sat:O425,Arco
+sat:O425,Comano Terme
+sat:O425,Dro
+sat:O426,Comano Terme
+sat:O426,Dro
+sat:O426A,Comano Terme
+sat:O427,Comano Terme
+sat:O427,Dro
+sat:O427,Madruzzo
+sat:O427B,Madruzzo
+sat:O428,Arco
+sat:O428,Dro
+sat:O428B,Dro
+sat:O429,Ledro
+sat:O429,Riva del Garda
+sat:O429A,Ledro
+sat:O429A,Riva del Garda
+sat:O430,Ledro
+sat:O430,Riva del Garda
+sat:O430A,Ledro
+sat:O430A,Riva del Garda
+sat:O430B,Ledro
+sat:O430B,Riva del Garda
+sat:O431,Arco
+sat:O431,Dro
+sat:O431B,Arco
+sat:O432,Fiavé
+sat:O433,Comano Terme
+sat:O433,Fiavé
+sat:O433,Tenno
+sat:O434,Riva del Garda
+sat:O435,Ledro
+sat:O436,Pieve di Bono-Prezzo
+sat:O443,Storo
+sat:O444,Bondone
+sat:O444,Ledro
+sat:O444,Storo
+sat:O445,Riva del Garda
+sat:O445,Tenno
+sat:O448,Ledro
+sat:O448,Pieve di Bono-Prezzo
+sat:O449,Borgo Chiese
+sat:O449,Ledro
+sat:O449A,Ledro
+sat:O450,Borgo Chiese
+sat:O450,Ledro
+sat:O450,Pieve di Bono-Prezzo
+sat:O451,Ledro
+sat:O451,Riva del Garda
+sat:O452,Ledro
+sat:O452B,Ledro
+sat:O453,Ledro
+sat:O454,Ledro
+sat:O454,Riva del Garda
+sat:O455,Bleggio Superiore
+sat:O455,Borgo Lares
+sat:O455,Fiavé
+sat:O455,Ledro
+sat:O455,Pieve di Bono-Prezzo
+sat:O455,Tenno
+sat:O455,Tione di Trento
+sat:O456,Ledro
+sat:O456B,Ledro
+sat:O457,Ledro
+sat:O457B,Ledro
+sat:O458,Borgo Chiese
+sat:O458,Ledro
+sat:O459,Ledro
+sat:O459B,Ledro
+sat:O460,Ledro
+sat:O460B,Ledro
+sat:O461,Bleggio Superiore
+sat:O461,Fiavé
+sat:O462,Bleggio Superiore
+sat:O462,Fiavé
+sat:O462B,Bleggio Superiore
+sat:O462B,Fiavé
+sat:O463,Bleggio Superiore
+sat:O463,Borgo Lares
+sat:O463,Tione di Trento
+sat:O464,Bleggio Superiore
+sat:O464,Fiavé
+sat:O465,Bleggio Superiore
+sat:O465,Comano Terme
+sat:O465B,Comano Terme
+sat:O466,Borgo Lares
+sat:O467,Ledro
+sat:O467,Storo
+sat:O470,Ledro
+sat:O471,Ledro
+sat:O471A,Ledro
+sat:O472,Ledro
+sat:O480,Tenno
+sat:O480A,Tenno
+sat:O500,Amblar-Don
+sat:O500,Borgo d'Anaunia
+sat:O500,Cavareno
+sat:O500,Mezzocorona
+sat:O500,Predaia
+sat:O500,Ronzone
+sat:O500,Roveré della Luna
+sat:O500,Ruffré-Mendola
+sat:O500,Sarnonico
+sat:O500,Sfruz
+sat:O500,Ton
+sat:O501,Predaia
+sat:O501,Sfruz
+sat:O502,Roveré della Luna
+sat:O502A,Roveré della Luna
+sat:O502B,Roveré della Luna
+sat:O503,Predaia
+sat:O503A,Predaia
+sat:O504,Predaia
+sat:O504,Sanzeno
+sat:O505,Mezzocorona
+sat:O505A,Mezzocorona
+sat:O506,Mezzocorona
+sat:O507,Mezzocorona
+sat:O507,Roveré della Luna
+sat:O508,Borgo d'Anaunia
+sat:O508,Ruffré-Mendola
+sat:O508,Sarnonico
+sat:O509,Ton
+sat:O509A,Ton
+sat:O509B,Ton
+sat:O510,Ton
+sat:O511,Borgo d'Anaunia
+sat:O511A,Borgo d'Anaunia
+sat:O511B,Borgo d'Anaunia
+sat:O512,Borgo d'Anaunia
+sat:O513,Borgo d'Anaunia
+sat:O514,Borgo d'Anaunia
+sat:O514,Ronzone
+sat:O514,Ruffré-Mendola
+sat:O514,Sarnonico
+sat:O515,Ronzone
+sat:O515,Ruffré-Mendola
+sat:O515,Sarnonico
+sat:O516,Mezzocorona
+sat:O516,Ton
+sat:O516A,Ton
+sat:O516B,Ton
+sat:O517,Borgo d'Anaunia
+sat:O518,Mezzocorona
+sat:O518,Roveré della Luna
+sat:O522,Borgo d'Anaunia
+sat:O524,Predaia
+sat:O525,Predaia
+sat:O526,Predaia
+sat:O527,Cavareno
+sat:O527,Ruffré-Mendola
+sat:O528,Amblar-Don
+sat:O528,Predaia
+sat:O528,Sfruz
+sat:O528A,Amblar-Don
+sat:O528A,Predaia
+sat:O528A,Sfruz
+sat:O529,Predaia
+sat:O529,Ville d'Anaunia
+sat:O530,Predaia
+sat:O531,Amblar-Don
+sat:O533,Predaia
+sat:O535,Predaia
+sat:O535,Romeno
+sat:O537,Amblar-Don
+sat:O537,Predaia
+sat:O539,Amblar-Don
+sat:O539,Predaia
+sat:O539,Romeno
+sat:O541,Borgo d'Anaunia
+sat:O541A,Borgo d'Anaunia
+sat:O542,Borgo d'Anaunia
+sat:O543,Borgo d'Anaunia
+sat:O601,Brentonico
+sat:O601,Nago-Torbole
+sat:O601A,Nago-Torbole
+sat:O601B,Brentonico
+sat:O601B,Mori
+sat:O601B,Nago-Torbole
+sat:O601C,Brentonico
+sat:O601C,Nago-Torbole
+sat:O602,Vallelaghi
+sat:O602B,Fai della Paganella
+sat:O602B,Mezzolombardo
+sat:O602C,Mezzolombardo
+sat:O603,Fai della Paganella
+sat:O603,Mezzolombardo
+sat:O603,Spormaggiore
+sat:O603A,Fai della Paganella
+sat:O603A,Spormaggiore
+sat:O603B,Mezzolombardo
+sat:O603B,Spormaggiore
+sat:O604,Fai della Paganella
+sat:O604,Mezzolombardo
+sat:O604A,Fai della Paganella
+sat:O606,Vallelaghi
+sat:O607,Cavedine
+sat:O607,Trento
+sat:O608,Arco
+sat:O608B,Arco
+sat:O608B,Ronzo-Chienis
+sat:O609,Arco
+sat:O610,Vallelaghi
+sat:O611,Trento
+sat:O611,Vallelaghi
+sat:O612,Molveno
+sat:O612,Vallelaghi
+sat:O612B,Vallelaghi
+sat:O613,Madruzzo
+sat:O613,San Lorenzo Dorsino
+sat:O613,Vallelaghi
+sat:O614,Garniga Terme
+sat:O614,Trento
+sat:O615,Vallelaghi
+sat:O617,Arco
+sat:O617,Cavedine
+sat:O617,Drena
+sat:O617,Ronzo-Chienis
+sat:O617,Villa Lagarina
+sat:O617B,Arco
+sat:O617B,Ronzo-Chienis
+sat:O618,Cavedine
+sat:O618,Madruzzo
+sat:O618,Trento
+sat:O618,Vallelaghi
+sat:O619,Madruzzo
+sat:O619B,Madruzzo
+sat:O619B,Vallelaghi
+sat:O621,Trento
+sat:O622,Brentonico
+sat:O623,Arco
+sat:O623,Isera
+sat:O623,Ronzo-Chienis
+sat:O623,Villa Lagarina
+sat:O623B,Villa Lagarina
+sat:O624,Brentonico
+sat:O624,Nago-Torbole
+sat:O624B,Brentonico
+sat:O625,Trento
+sat:O626,Garniga Terme
+sat:O626,Trento
+sat:O627,Trento
+sat:O627,Vallelaghi
+sat:O627B,Vallelaghi
+sat:O628,Trento
+sat:O629,Aldeno
+sat:O630,Aldeno
+sat:O630,Cimone
+sat:O630,Garniga Terme
+sat:O630,Trento
+sat:O630A,Cimone
+sat:O630A,Garniga Terme
+sat:O630B,Garniga Terme
+sat:O631,Aldeno
+sat:O631,Garniga Terme
+sat:O633,Brentonico
+sat:O633,Nago-Torbole
+sat:O635,Cavedine
+sat:O636,Cavedine
+sat:O636,Cimone
+sat:O636,Garniga Terme
+sat:O636,Trento
+sat:O636A,Trento
+sat:O637,Arco
+sat:O637,Mori
+sat:O637,Nago-Torbole
+sat:O637,Ronzo-Chienis
+sat:O638,Cimone
+sat:O638,Trento
+sat:O638A,Cimone
+sat:O638A,Trento
+sat:O640,Cavedine
+sat:O640,Villa Lagarina
+sat:O642,Isera
+sat:O642,Mori
+sat:O642,Ronzo-Chienis
+sat:O643,Andalo
+sat:O643,Molveno
+sat:O643,Vallelaghi
+sat:O644,Molveno
+sat:O644,San Lorenzo Dorsino
+sat:O644,Vallelaghi
+sat:O645,Trento
+sat:O648,Trento
+sat:O649,Avio
+sat:O650,Brentonico
+sat:O651,Brentonico
+sat:O651,Nago-Torbole
+sat:O652,Avio
+sat:O653,Avio
+sat:O653,Brentonico
+sat:O653B,Avio
+sat:O653B,Brentonico
+sat:O654,Brentonico
+sat:O661,Avio
+sat:O666,Arco
+sat:O666B,Arco
+sat:O667,Arco
+sat:O667,Dro
+sat:O668,Arco
+sat:O669,Arco
+sat:O670,Mori
+sat:O671,Mori
+sat:O671,Ronzo-Chienis
+sat:O672,Ronzo-Chienis
+sat:O673,Mori
+sat:O673,Ronzo-Chienis
+sat:O675,Mori
+sat:O678,Ronzo-Chienis
+sat:O680,Fai della Paganella
+sat:O680,Terre d'Adige
+sat:O680A,Terre d'Adige
+sat:O681,Terre d'Adige
+sat:O681,Vallelaghi
+sat:O682,Fai della Paganella
+sat:O682,Terre d'Adige
+sat:O682,Vallelaghi
+sat:O683,Avio
+sat:O683,Brentonico
+sat:O684,Avio
+sat:O685,Avio
+sat:O686,Avio
+sat:O686,Brentonico
+sat:O687,Avio
+sat:O687,Brentonico
+sat:O689,Ala
+sat:O689,Avio
+sat:O689,Brentonico
+sat:O691,Trento
+sat:O692,Garniga Terme
+sat:O693,Garniga Terme
+sat:O693,Trento
+sat:O693B,Garniga Terme
+sat:O693B,Trento
