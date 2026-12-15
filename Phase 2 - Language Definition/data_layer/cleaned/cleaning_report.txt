@@ -50,7 +50,12 @@
   kept: {'Restaurant': 1378, 'Malga': 159, 'MountainHut': 185, 'Bivouac': 157, 'Agriturismo': 41}
   filtered out: {"named 'Malga', tagged as place (not a food place)": 253, "named 'Malga', tagged as other tags (not a food place)": 64, "named 'Malga', tagged as tourism (not a food place)": 92, "named 'Malga', tagged as amenity (not a food place)": 14, "shop=farm not named 'Malga' (farm shop, not a malga)": 45, "named 'Malga', tagged as building (not a food place)": 520, "named 'Malga', tagged as landuse (not a food place)": 4}
   -> shelters.csv: 342 rows
-  -> food_places.csv: 1578 rows
+  agriturismi of the list: 503 active, 205 serve meals to passers-by: {'only in the list, with its position': 45, 'in OSM as malga;restaurant': 27, 'in OSM as malga': 9, 'in OSM as agriturismo;restaurant': 46, 'not in OSM and without a valid position (left out)': 41, 'in OSM as restaurant': 16, 'in OSM as a Malga that is not a food place': 8, 'in OSM as agriturismo': 11, 'in OSM as agriturismo;malga;restaurant': 2}
+    same farm, but list and OSM positions more than 250 m apart (OSM kept): ['Malga Bocche (1136 m)', 'Agriturismo Simoni (325 m)', 'Il Favo (875 m)', 'Malga Zocchi (3405 m)']
+    left out, no position: ['MASO S. ROCCO', 'BELLA VISTA', 'LA TRISA', 'MASO VAL AVERTA', 'DA VALENTINO', 'AGRITUR MASO OLIVA', 'IL GALLO', 'BIOAGRITUR LE MILLEMELE', 'AGRITUR PRIMO FIORE', 'AGRITUR TENNO BIO NATURA', "SOCIETA' AGRICOLA MASO DELLO SPECK", 'PIANRESTEL', 'AGRITUR AI SERCI', 'LA PERGOLA', 'LA FONTE AZIENDA AGRICOLA E FATTORIA DIDATTICA DI MONTI ELISABETTA E SARA S.S.A.', 'AGRITUR MASO GREZI', 'AGRITUR LA GEMMA', 'AGRITUR RUATTI', 'AGRITUR SOLE LEVANTE', 'MALGA VERNERA', 'AGRITUR MAJON DA MONT', 'AGRITUR COBEI', 'AGRITUR MALGA COREDO ZUOL', 'AGRITUR CONCETTA', 'AGRITUR LE CAVADE', 'MALGA GIUMELLA BASSA', 'AGRITUR MAS DEL SARO', 'MASO NELLO', 'AL BAITO', 'TROTICOLTURA VINANTE', 'I DO LUMAZI', 'AGRITUR IL RITORNO', 'AGRITURISMO AZIENDA AGRICOLA FILANDA DE BORON', 'AGRITURISMO MASO MIRI’', 'MASO LIMARO’ AGRICUCINA', 'AGRITUR ALLO STESSO CAMPO', 'AGRITURISMO SICHER', 'AGRITURISMO RORE', 'LA BAITA DEL TRETT', 'MALGA DAIANO', 'AGRITUR PICCOLO FIORE']
+    OSM agriturismi without meals for passers-by in the list, filtered out: 20 ['8 Grappoli Agritur', 'Agritur Belsogno', 'Agritur Giovanazzi', 'Agritur Girasole', 'Agritur Masi Brenta', 'Agritur Maso Grener', 'Agritur Maso Rover', 'Agritur Pisani', 'Agritur Planchenstainer', 'Agritur Verderame', 'Agritur Vin e Amor', 'Agriturismo Il Melograno', 'Agriturismo Linda', 'Al Cermolo', "Ca' de Mel", 'Casa di Campagna', 'La Casa Gialla', 'La Dolce Mela', 'Maso San Bartolomeo', 'O-Live Agriresort']
+  food places, kind: {'restaurant': 1297, 'malga': 77, 'agriturismo;restaurant': 72, 'agriturismo': 60, 'malga;restaurant': 44, 'agriturismo;malga;restaurant': 40, 'agriturismo;malga': 21}
+  -> food_places.csv: 1611 rows
   -> landforms.csv: 2713 rows
   water bodies: {'lake: lake': 254, 'no water tag: lake': 116, 'no water tag: not a lake (name)': 33, 'no water tag: not a lake (no name)': 705, 'pond: lake': 12, 'pond: not a lake (name)': 9, 'pond: not a lake (no name)': 204, 'reservoir: lake': 22, 'reservoir: not a lake (name)': 30, 'reservoir: not a lake (no name)': 239}
   -> scenic_spots.csv: 1343 rows
@@ -66,11 +71,28 @@
 
 == Weather points (snow fields) and snow observations (Meteotrentino)
   UTM check on 208 stations: median error 0.0 m; 4 stations where UTM and lat/lon disagree by more than 100 m in the source itself
-  -> weather_points.csv: 55 rows
+  weather points: 55 snow fields, 996 model points
+  -> weather_points.csv: 1051 rows
   observations from fields not in the field list (no coordinates), filtered out: {'10AG': 95}
   field-days with more than one observation: 19 (latest of the day kept)
   observations: {'snow depth': 3594, 'new snow': 2591}; field-days without new snow ('///' or empty in HN, no row): 1003
   -> weather_observations_snow.csv: 6185 rows
+
+== Weather observations at the weather points (Open-Meteo)
+  precipitation: 0 to 71.1 mm
+  -> weather_observations_precipitation.csv: 383615 rows
+  rain: 0 to 71.1 mm
+  -> weather_observations_rain.csv: 383615 rows
+  snowfall: 0 to 25.55 cm
+  -> weather_observations_snowfall.csv: 383615 rows
+  snow depth: 0 to 166 cm; 3594 point-days left out (measured by Meteotrentino)
+  -> weather_observations_snow_depth.csv: 380021 rows
+  cloud cover: 0 to 100 %
+  -> weather_observations_cloud_cover.csv: 383615 rows
+  maximum wind gust: 7.2 to 119.2 km/h
+  -> weather_observations_wind_gust.csv: 383615 rows
+  weather code: 0 to 99 WMO code
+  -> weather_observations_weather_code.csv: 85410 rows
 
 == Car journeys (OSRM, osrm_car_journeys.json): municipality -> parking near a via ferrata
   166 municipalities x 1037 parkings within 1000 m of a via ferrata; parkings farther than 500 m from a road open to cars, not kept: 4 ['way/125330145', 'way/618271365', 'way/1225428334', 'way/1552361148']
@@ -81,8 +103,8 @@
   municipalities -> valley: 166, grid points every 0.003° (80391 in all, at least 21 per municipality, Carzano); points in the same valley: lowest share 100.0% (Carzano)
   municipalities per valley: {'Comunità delle Giudicarie': 25, 'Comunità della Val di Non': 23, 'Comunità Valsugana e Tesino': 18, 'Comunità della Vallagarina': 17, 'Comunità Alta Valsugana e Bersntol': 15, 'Comunità della Valle di Sole': 13, 'Comunità territoriale della Val di Fiemme': 9, 'Comunità Alto Garda e Ledro': 7, 'Comunità della Valle di Cembra': 7, 'Comunità Rotaliana-Königsberg': 6, 'Comun General de Fascia': 6, 'Comunità di Primiero': 5, 'Comunità della Paganella': 5, "Territorio Val d'Adige": 4, 'Magnifica Comunità degli Altipiani Cimbri': 3, 'Comunità della Valle dei Laghi': 3}
   -> municipalities.csv: 166 rows
-  -> weather_points.csv: 55 rows
-    isInValley: {'outside': 2, 'inside': 53}; not inside: ['PAMPEAGO - MONSORNO (outside)', 'PASSO VALLES (outside)']
+  -> weather_points.csv: 1051 rows
+    isInValley: {'outside': 2, 'inside': 1049}; not inside: ['PAMPEAGO - MONSORNO (outside)', 'PASSO VALLES (outside)']
   -> trail_points.csv: 2428 rows
     locatedIn: {'outside': 50, 'inside': 2364, 'border': 14}
   -> landforms.csv: 2713 rows
@@ -91,8 +113,8 @@
     locatedIn: {'inside': 1340, 'outside': 3}; not inside: ['Lago di Stramentizzo (outside)', 'Lago di Garda (outside)', "Lago d'Idro (outside)"]
   -> shelters.csv: 342 rows
     locatedIn: {'inside': 340, 'outside': 1, 'border': 1}; not inside: ['Rifugio Flora Alpina (outside)', 'Capanna Lagoscuro (border)']
-  -> food_places.csv: 1578 rows
-    locatedIn: {'inside': 1578}
+  -> food_places.csv: 1611 rows
+    locatedIn: {'inside': 1611}
   -> parkings.csv: 10857 rows
     locatedIn: {'inside': 10855, 'outside': 1, 'border': 1}; not inside: ['osm:way/129475939 (outside)', 'osm:way/233233513 (border)']
   -> public_transport_stops.csv: 4027 rows

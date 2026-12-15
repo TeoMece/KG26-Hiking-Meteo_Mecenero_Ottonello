@@ -2,7 +2,7 @@ placeId,osmId,name,latitude,longitude,elevation,kind,locatedIn
 osm:node/247887464,node/247887464,Dal Boccia,46.0718261,11.1404686,,restaurant,Trento
 osm:node/258441546,node/258441546,Ristorante Pizzeria Alle Palme,45.9171651,11.0531014,,restaurant,Volano
 osm:node/259973562,node/259973562,Il bosco incantato,46.1096102,11.1402622,,restaurant,Trento
-osm:node/261081683,node/261081683,Agritur,46.2789911,11.4354671,,restaurant,Castello-Molina di Fiemme
+osm:node/261081683,node/261081683,Agritur,46.2789911,11.4354671,,agriturismo;restaurant,Castello-Molina di Fiemme
 osm:node/261086637,node/261086637,Pizzeria La Ruota,46.2712502,11.417343,,restaurant,Castello-Molina di Fiemme
 osm:node/267649391,node/267649391,Crown,46.2148653,11.1168418,,restaurant,Mezzocorona
 osm:node/268421250,node/268421250,Ristorante Argentino ¨Sapori di Patagonia¨,46.0856765,11.2153436,,restaurant,Pergine Valsugana
@@ -10,7 +10,7 @@ osm:node/268430904,node/268430904,Dalla Sora Giovanna,46.0674055,11.1243864,,res
 osm:node/268432521,node/268432521,Trattoria Al Tino,46.066267,11.1229923,,restaurant,Trento
 osm:node/268435080,node/268435080,Trattoria Al Mercato,46.0659754,11.1238802,,restaurant,Trento
 osm:node/268435081,node/268435081,Borgo Nuovo Trento,46.0658302,11.1236344,,restaurant,Trento
-osm:node/268803099,node/268803099,Agritur Maso Sorte,46.2779665,11.4452067,,restaurant,Castello-Molina di Fiemme
+odt:363,node/268803099,Agritur Maso Sorte,46.2779665,11.4452067,,agriturismo;restaurant,Castello-Molina di Fiemme
 osm:node/269145543,node/269145543,Alla Grotta,45.8949163,10.8702292,,restaurant,Arco
 osm:node/269193687,node/269193687,Al Vesuvio,46.0752383,11.1251318,,restaurant,Trento
 osm:node/269193730,node/269193730,Birreria Pizzeria Pedavena,46.0647702,11.123413,,restaurant,Trento
@@ -24,7 +24,7 @@ osm:node/276923561,node/276923561,New Lido - Ristorante Pinseria,46.1339585,11.2
 osm:node/277697218,node/277697218,Dia Luna cafè pizzeria,46.0848853,11.2100564,,restaurant,Pergine Valsugana
 osm:node/288938675,node/288938675,Pizzeria OroStube,46.0647594,11.1504525,,restaurant,Trento
 osm:node/289225782,node/289225782,La Botte,46.0661234,11.1548195,,restaurant,Trento
-osm:node/290998952,node/290998952,Agriturismo Ai molini,46.1929312,11.1566275,,restaurant,San Michele all'Adige
+odt:42,node/290998952,Agriturismo Ai molini,46.1929312,11.1566275,595,agriturismo;restaurant,San Michele all'Adige
 osm:node/292021580,node/292021580,Pizzeria Quattro Stagioni,46.0753126,11.1378543,,restaurant,Trento
 osm:node/292258759,node/292258759,Victor,46.3381184,11.0633214,,restaurant,Predaia
 osm:node/293866039,node/293866039,Turismo,46.060124,11.237059,,restaurant,Pergine Valsugana
@@ -36,7 +36,7 @@ osm:node/303832096,node/303832096,Majestic,46.3065591,11.5985512,,restaurant,Pre
 osm:node/304632628,node/304632628,Pizzeria Ristorante Belvedere,46.2320688,10.8274323,,restaurant,Pinzolo
 osm:node/304632837,node/304632837,Ristorante Pizzeria Le Roi,46.2325953,10.8254299,,restaurant,Pinzolo
 osm:node/317526677,node/317526677,Paoli Hotel - Antica Trattoria alla Vedova,45.9886994,11.3006401,,restaurant,Caldonazzo
-osm:node/319917018,node/319917018,Agritur Le Vallene,46.1121336,11.0470198,,restaurant,Vallelaghi
+osm:node/319917018,node/319917018,Agritur Le Vallene,46.1121336,11.0470198,,agriturismo;restaurant,Vallelaghi
 osm:node/322895287,node/322895287,La Trattoria,46.2825141,11.5229928,,restaurant,Tesero
 osm:node/333783337,node/333783337,Al cervo,46.3149326,10.8125093,,restaurant,Mezzana
 osm:node/333791569,node/333791569,La Cantina di Suisse,46.230922,10.8265841,,restaurant,Pinzolo
@@ -44,11 +44,11 @@ osm:node/335596730,node/335596730,Tana del Barba,46.3525109,10.912659,,restauran
 osm:node/341091742,node/341091742,Osteria Al Travaion,46.2155184,11.0870302,,restaurant,Mezzolombardo
 osm:node/355968440,node/355968440,Capriccio,46.1891991,11.1287253,,restaurant,San Michele all'Adige
 osm:node/363578299,node/363578299,Pizzeria Credai,46.3426856,11.1276835,,restaurant,Sfruz
-osm:node/363579455,node/363579455,Agritur Agostini,46.364743,11.1000197,,restaurant,Predaia
+odt:43,node/363579455,Agritur Agostini,46.364743,11.1000197,830,agriturismo;restaurant,Predaia
 osm:node/365499674,node/365499674,NoFormat,46.0882875,11.1211946,,restaurant,Trento
-osm:node/369568235,node/369568235,Agritur Calvola,45.9256591,10.8322504,,restaurant,Tenno
+odt:454,node/369568235,Agritur Calvola,45.9256591,10.8322504,,agriturismo;restaurant,Tenno
 osm:node/388930801,node/388930801,La Lanterna,46.3001554,11.4475121,,restaurant,Ville di Fiemme
-osm:node/388981198,node/388981198,Agritur Zanon,46.2965692,11.4994485,,restaurant,Tesero
+osm:node/388981198,node/388981198,Agritur Zanon,46.2965692,11.4994485,,agriturismo;restaurant,Tesero
 osm:node/415504641,node/415504641,Dolomiti,46.3256919,10.8611651,,restaurant,Dimaro Folgarida
 osm:node/416983481,node/416983481,Al Mas,46.1231693,11.2595873,,restaurant,Baselga di Piné
 osm:node/417409269,node/417409269,,45.8903566,11.043829,,restaurant,Rovereto
@@ -80,7 +80,7 @@ osm:node/457521149,node/457521149,La Svolta,45.7949703,11.0960875,,restaurant,Va
 osm:node/457551203,node/457551203,Pizzeria Bavaria,45.8803073,10.8556849,,restaurant,Riva del Garda
 osm:node/459656419,node/459656419,Taverna La Botte,46.1431234,10.9660326,,restaurant,Molveno
 osm:node/459656425,node/459656425,Al Caminetto,46.1406246,10.9619447,,restaurant,Molveno
-osm:node/462127221,node/462127221,Baite di Prà,46.0992927,10.6953547,,restaurant,Spiazzo
+odt:262,node/462127221,Baite di Prà,46.0992927,10.6953547,1000,agriturismo;restaurant,Spiazzo
 osm:node/463189395,node/463189395,Ai Vicoli,46.0675785,11.1202669,,restaurant,Trento
 osm:node/468069349,node/468069349,Ristorante Pizzeria Nuova Castelli,46.0760979,11.1240728,,restaurant,Trento
 osm:node/471114151,node/471114151,Aquila Nera,46.0736674,11.3016006,,restaurant,Frassilongo - Garait
@@ -92,11 +92,11 @@ osm:node/482018936,node/482018936,La scardola,46.1291452,11.2447454,,restaurant,
 osm:node/482531366,node/482531366,Osteria Al Moro,46.0613829,11.2428217,,restaurant,Pergine Valsugana
 osm:node/482716381,node/482716381,Alla Rotonda,46.0587504,11.2373901,,restaurant,Pergine Valsugana
 osm:node/482849666,node/482849666,Cristallo,46.0618088,11.2417648,,restaurant,Pergine Valsugana
-osm:node/484919953,node/484919953,Agritur Malga Stramaiolo,46.1589433,11.3282197,,restaurant,Bedollo
+odt:497,node/484919953,Agritur Malga Stramaiolo,46.1589433,11.3282197,,agriturismo;malga;restaurant,Bedollo
 osm:node/489680926,node/489680926,Pizzeria Baitella,46.0503024,11.2568822,,restaurant,Pergine Valsugana
 osm:node/489869145,node/489869145,Casa Beust,45.8687443,10.8755678,,restaurant,Nago-Torbole
 osm:node/491426469,node/491426469,Ristorante Pizzeria NAZIONALE,45.8838758,10.8387996,,restaurant,Riva del Garda
-osm:node/497059302,node/497059302,Agritur Tinglerhof,46.0676326,11.31628,,restaurant,Frassilongo - Garait
+odt:206,node/497059302,Agritur Tinglerhof,46.0676326,11.31628,,agriturismo;restaurant,Frassilongo - Garait
 osm:node/497065140,node/497065140,Al Sole,46.0056784,11.2726206,,restaurant,Caldonazzo
 osm:node/497092919,node/497092919,Ristorante Valcanover,46.0270136,11.2296822,,restaurant,Pergine Valsugana
 osm:node/497092958,node/497092958,Giropizza VIP,46.0319673,11.2297645,,restaurant,Pergine Valsugana
@@ -107,7 +107,7 @@ osm:node/510963459,node/510963459,Trattoria Sant'Alessandro,45.8903019,10.862437
 osm:node/511197998,node/511197998,Ristorante Castello,45.9168932,10.832553,,restaurant,Tenno
 osm:node/511198005,node/511198005,Hotel ristorante Antica Croce,45.9174613,10.8328756,,restaurant,Tenno
 osm:node/537513269,node/537513269,La Vecchia Segheria,46.1335973,11.2474976,,restaurant,Baselga di Piné
-osm:node/546185076,node/546185076,Agriturismo Simoni,46.1582629,11.1405538,,restaurant,Giovo
+odt:309,node/546185076,Agriturismo Simoni,46.1582629,11.1405538,,agriturismo;restaurant,Giovo
 osm:node/556679612,node/556679612,Milli Eat & drink,46.071873,11.1249148,,restaurant,Trento
 osm:node/556679636,node/556679636,Ristorante Pizzeria Green Tower,46.0719552,11.1244405,,restaurant,Trento
 osm:node/557149998,node/557149998,Ristorante Pizzeria Chistè,46.0688418,11.1215699,,restaurant,Trento
@@ -121,7 +121,7 @@ osm:node/563754421,node/563754421,Il posto di Ste,46.0685089,11.1234058,,restaur
 osm:node/563754485,node/563754485,Alla Grotta,46.0697703,11.1254356,,restaurant,Trento
 osm:node/563754506,node/563754506,Alla Mostra,46.0710994,11.1258433,,restaurant,Trento
 osm:node/564884219,node/564884219,Wald,46.0127302,11.2985019,,restaurant,Levico Terme
-osm:node/568433875,node/568433875,Agritur Maso Rosso,46.0174296,11.3344358,,restaurant,Levico Terme
+osm:node/568433875,node/568433875,Agritur Maso Rosso,46.0174296,11.3344358,,agriturismo;restaurant,Levico Terme
 osm:node/570699433,node/570699433,Meridiana,46.0396592,11.2424562,,restaurant,Pergine Valsugana
 osm:node/570818625,node/570818625,Ca' dei Gobj - Ristorante Birreria,46.0685346,11.123725,,restaurant,Trento
 osm:node/583378546,node/583378546,Pizzeria Ristorante Centrale,45.9200846,10.8701365,,restaurant,Arco
@@ -147,7 +147,7 @@ osm:node/702859059,node/702859059,Posta,46.0349105,10.8719622,,restaurant,Comano
 osm:node/722739712,node/722739712,Dismoni,46.2169468,11.8076764,,restaurant,Primiero San Martino di Castrozza
 osm:node/725564126,node/725564126,Bellavita,45.8694719,10.8756162,,restaurant,Nago-Torbole
 osm:node/734201620,node/734201620,Pizzeria Valmaria,45.8699429,10.7453614,,restaurant,Ledro
-osm:node/739687306,node/739687306,Le Vale,46.1543646,11.8482203,,restaurant,Primiero San Martino di Castrozza
+odt:17,node/739687306,Le Vale,46.1543646,11.8482203,746,agriturismo;restaurant,Primiero San Martino di Castrozza
 osm:node/748752268,node/748752268,Ristorante Pizzeria Passo Gobbera,46.1475426,11.7582162,,restaurant,Canal San Bovo
 osm:node/748789582,node/748789582,Le Strie,45.9121093,11.023236,,restaurant,Nogaredo
 osm:node/758777435,node/758777435,Sass Maor,46.2604516,11.8014262,,restaurant,Primiero San Martino di Castrozza
@@ -186,7 +186,7 @@ osm:node/877075854,node/877075854,Hosteria Toblino,46.0452626,10.9522386,,restau
 osm:node/877075855,node/877075855,Al convento,46.0482585,10.9540783,,restaurant,Madruzzo
 osm:node/877620656,node/877620656,Ristorante Patelli,46.06542,11.1231685,,restaurant,Trento
 osm:node/877621024,node/877621024,Bouganville,46.0732669,11.1243103,,restaurant,Trento
-osm:node/883476784,node/883476784,Agritur Martinelli,45.9620739,11.2313769,,restaurant,Altopiano della Vigolana
+odt:16,node/883476784,Agritur Martinelli,45.9620739,11.2313769,832,agriturismo;restaurant,Altopiano della Vigolana
 osm:node/885669886,node/885669886,Osteria il Cappello,46.0694744,11.1252167,,restaurant,Trento
 osm:node/885669909,node/885669909,Antico Pozzo,46.0704721,11.1231435,,restaurant,Trento
 osm:node/885670117,node/885670117,Ristorante Pizzeria Anfiteatro,46.0692243,11.1255339,,restaurant,Trento
@@ -257,7 +257,7 @@ osm:node/1167979632,node/1167979632,Duà Pizza & Drink,46.0638082,11.1217157,,re
 osm:node/1211136673,node/1211136673,Tàstiko,46.0684053,11.1188143,,restaurant,Trento
 osm:node/1212207472,node/1212207472,La Vecchia Zambana,46.1560805,11.0803946,,restaurant,Terre d'Adige
 osm:node/1227194701,node/1227194701,Ristorante Nardelli,46.2379438,11.0300918,,restaurant,Sporminore
-osm:node/1227195165,node/1227195165,Agritur Sandro,46.2380978,11.0306302,,restaurant,Sporminore
+odt:135,node/1227195165,Agritur Sandro,46.2380978,11.0306302,,agriturismo;restaurant,Sporminore
 osm:node/1228464461,node/1228464461,,46.4294616,11.6854527,,restaurant,San Giovanni di Fassa - Sèn Jan
 osm:node/1229166759,node/1229166759,Pizza Asporto,46.4300746,11.6887936,,restaurant,San Giovanni di Fassa - Sèn Jan
 osm:node/1230287511,node/1230287511,Pizzeria Da Salin,46.435889,11.69011,,restaurant,San Giovanni di Fassa - Sèn Jan
@@ -273,13 +273,13 @@ osm:node/1293801967,node/1293801967,Ristorante Pizzeria Il Barone,45.9287295,11.
 osm:node/1302018429,node/1302018429,Pizzeria La Leonessa,45.8852002,10.8397078,,restaurant,Riva del Garda
 osm:node/1308041322,node/1308041322,"Ristorante Birreria ""Al Giardino""",45.8771102,10.9338068,,restaurant,Mori
 osm:node/1312818573,node/1312818573,Tre garofani,46.0657958,11.1230007,,restaurant,Trento
-osm:node/1326291299,node/1326291299,ristorante Malga valpiana,46.2866322,10.739933,,restaurant,Ossana
+odt:256,node/1326291299,ristorante Malga valpiana,46.2866322,10.739933,,agriturismo;malga;restaurant,Ossana
 osm:node/1331577082,node/1331577082,Ristorante Pizzeria Rosalpina,46.0213467,11.1498623,,restaurant,Trento
 osm:node/1336725512,node/1336725512,Fogajard,46.2058725,10.8186606,,restaurant,Pinzolo
 osm:node/1350658039,node/1350658039,Officina Gambrinus,46.1278938,11.1094114,,restaurant,Trento
 osm:node/1350658043,node/1350658043,Ristorante lounge bar Indovino,45.8574232,11.0014772,,restaurant,Rovereto
 osm:node/1357187709,node/1357187709,Asterix,46.0560137,10.883583,,restaurant,Stenico
-osm:node/1362647005,node/1362647005,Agritur Alpino,46.1846342,11.0297118,,restaurant,Cavedago
+odt:29,node/1362647005,Agritur Alpino,46.1846342,11.0297118,864,agriturismo;restaurant,Cavedago
 osm:node/1362647037,node/1362647037,Ristorante Viola,46.1862383,11.0311268,,restaurant,Cavedago
 osm:node/1364971578,node/1364971578,Bond One,46.0392766,11.0570246,,restaurant,Trento
 osm:node/1366734642,node/1366734642,La Ciacera,45.8898086,11.039705,,restaurant,Rovereto
@@ -299,7 +299,7 @@ osm:node/1449166720,node/1449166720,Panorama,46.3171673,11.0687412,,restaurant,P
 osm:node/1462796976,node/1462796976,Sushi Zen,46.0688102,11.1231582,,restaurant,Trento
 osm:node/1468552659,node/1468552659,"Ristorante ""Le Càore""",46.3195952,11.5027384,,restaurant,Tesero
 osm:node/1477270680,node/1477270680,Aroma,46.0560464,11.1202614,,restaurant,Trento
-osm:node/1487741040,node/1487741040,Agritur Bagolin,46.2656194,11.0895174,,restaurant,Ton
+odt:14,node/1487741040,Agritur Bagolin,46.2656194,11.0895174,452,agriturismo;restaurant,Ton
 osm:node/1488553673,node/1488553673,Villa Aranci,45.8834251,10.8524966,,restaurant,Riva del Garda
 osm:node/1493571353,node/1493571353,Saporoso,46.0629892,11.1275774,,restaurant,Trento
 osm:node/1503398796,node/1503398796,Pizzeria Chef,46.0683972,11.1248674,,restaurant,Trento
@@ -328,7 +328,7 @@ osm:node/1657651946,node/1657651946,La Casa del Vino,45.8849033,11.0093981,,rest
 osm:node/1660847434,node/1660847434,Bar Ristorante Pizzeria Da Romano,46.3371156,11.1151363,,restaurant,Sfruz
 osm:node/1668977193,node/1668977193,Taverna da Giovanni,45.9162514,11.0298545,,restaurant,Villa Lagarina
 osm:node/1668978967,node/1668978967,To New York,45.8958902,11.015234,,restaurant,Isera
-osm:node/1706749989,node/1706749989,Agritur Galeno,45.9198423,11.3284843,,restaurant,Lusérn - Luserna
+odt:248,node/1706749989,Agritur Galeno,45.9198423,11.3284843,,agriturismo;restaurant,Lusérn - Luserna
 osm:node/1706915650,node/1706915650,Ristorante Pizzeria Corsaro,45.8853148,10.8435768,,restaurant,Riva del Garda
 osm:node/1717104002,node/1717104002,Pizza Granda,46.3926085,11.1178255,,restaurant,Romeno
 osm:node/1728872277,node/1728872277,Pizzeria Al Porto,45.8694247,10.8764618,,restaurant,Nago-Torbole
@@ -345,7 +345,7 @@ osm:node/1806514148,node/1806514148,La Sgeva,45.9168784,11.168811,,restaurant,Fo
 osm:node/1815133390,node/1815133390,Osteria dei Magasì,45.8656358,10.8054919,,restaurant,Ledro
 osm:node/1821220620,node/1821220620,Osteria Palazan,46.3651749,11.0355005,,restaurant,Cles
 osm:node/1838686233,node/1838686233,4 Stagioni,45.8427434,11.0075746,,restaurant,Rovereto
-osm:node/1872610698,node/1872610698,Agritur Bellaria,45.9575341,11.033134,,restaurant,Villa Lagarina
+odt:219,node/1872610698,Agritur Bellaria,45.9575341,11.033134,950,agriturismo;restaurant,Villa Lagarina
 osm:node/1886935426,node/1886935426,Rifugio Viote,46.0232713,11.0377754,,restaurant,Trento
 osm:node/1889561976,node/1889561976,Sushoku,45.8876603,10.8439069,,restaurant,Riva del Garda
 osm:node/1889564709,node/1889564709,PizzaExpress,45.8909775,10.8456847,,restaurant,Riva del Garda
@@ -362,7 +362,7 @@ osm:node/1905543727,node/1905543727,Antica Stella,46.0054795,11.1267956,,restaur
 osm:node/1915825371,node/1915825371,La Grotta,46.4210171,11.6737903,,restaurant,San Giovanni di Fassa - Sèn Jan
 osm:node/1916510766,node/1916510766,La Botte,46.1524755,10.7666085,,restaurant,Giustino
 osm:node/1934722400,node/1934722400,Il Cantuccio del gusto,46.3551647,10.6618079,,restaurant,Peio
-osm:node/1952320243,node/1952320243,Agriturismo Broch,46.1934559,11.9068262,,restaurant,Primiero San Martino di Castrozza
+odt:360,node/1952320243,Agriturismo Broch,46.1934559,11.9068262,,agriturismo;restaurant,Primiero San Martino di Castrozza
 osm:node/1977210081,node/1977210081,Alla Stella,46.0695816,11.2062878,,restaurant,Pergine Valsugana
 osm:node/1979796467,node/1979796467,Terminal Ro.La.,46.1032926,11.0970986,,restaurant,Trento
 osm:node/1984418523,node/1984418523,L'Alpe,45.91755,11.1913987,,restaurant,Folgaria
@@ -411,9 +411,9 @@ osm:node/2416095112,node/2416095112,,45.8547529,10.5707095,,restaurant,Storo
 osm:node/2422074148,node/2422074148,Pizzeria Al Cardo,46.1586363,10.7627012,,restaurant,Pinzolo
 osm:node/2425758524,node/2425758524,Daniel pub & pizza,46.303221,10.808986,,restaurant,Mezzana
 osm:node/2425758525,node/2425758525,dai Angioi,46.3034875,10.8097078,,restaurant,Mezzana
-osm:node/2430536739,node/2430536739,Agritur Maso alle Rose,46.0135665,10.8212288,,restaurant,Bleggio Superiore
+odt:62,node/2430536739,Agritur Maso alle Rose,46.0135665,10.8212288,669,agriturismo;restaurant,Bleggio Superiore
 osm:node/2437416069,node/2437416069,Palla di Neve,46.2624241,10.5895788,,restaurant,Vermiglio
-osm:node/2437695832,node/2437695832,Agritur Malga Secine,46.3992816,11.6097006,,restaurant,San Giovanni di Fassa - Sèn Jan
+osm:node/2437695832,node/2437695832,Agritur Malga Secine,46.3992816,11.6097006,,agriturismo;restaurant,San Giovanni di Fassa - Sèn Jan
 osm:node/2443359624,node/2443359624,Albergo Ristorante Aurora,45.7768117,11.1233211,,restaurant,Vallarsa
 osm:node/2458634962,node/2458634962,,45.8063956,10.5507276,,restaurant,Bondone
 osm:node/2468231682,node/2468231682,La Vecchia Signora 2.0,46.1570726,11.1529912,,restaurant,Giovo
@@ -429,7 +429,7 @@ osm:node/2573595819,node/2573595819,Pizzeria Ristorante Marosi,45.9147346,10.905
 osm:node/2578549614,node/2578549614,Hi Poke,46.0622349,11.1150025,,restaurant,Trento
 osm:node/2589666378,node/2589666378,Wok For You,46.0885229,11.1175801,,restaurant,Trento
 osm:node/2598641850,node/2598641850,Ski Bar,46.1602069,11.0013525,,restaurant,Andalo
-osm:node/2621304850,node/2621304850,Agritur alle Gorghe,46.1317785,11.1394211,,restaurant,Trento
+osm:node/2621304850,node/2621304850,Agritur alle Gorghe,46.1317785,11.1394211,,agriturismo;restaurant,Trento
 osm:node/2637298757,node/2637298757,Zushi,46.075184,11.1249367,,restaurant,Trento
 osm:node/2638148201,node/2638148201,Biang Biang Ramen,45.9077164,11.0409848,,restaurant,Rovereto
 osm:node/2638148558,node/2638148558,SushyAmo,45.8890493,11.0335328,,restaurant,Rovereto
@@ -456,7 +456,7 @@ osm:node/2929050449,node/2929050449,,46.1382338,10.9587549,,restaurant,Molveno
 osm:node/2932894308,node/2932894308,Da Neni,45.8540687,10.9680409,,restaurant,Mori
 osm:node/2946662243,node/2946662243,La Pintadera,45.8880018,11.0446311,,restaurant,Rovereto
 osm:node/2946662248,node/2946662248,Locanda al Castello,45.8877772,11.0445568,,restaurant,Rovereto
-osm:node/2967327998,node/2967327998,Agriturismo la Stropaia,46.1283409,11.2585894,,restaurant,Baselga di Piné
+odt:124,node/2967327998,Agriturismo la Stropaia,46.1283409,11.2585894,,agriturismo;restaurant,Baselga di Piné
 osm:node/2967453836,node/2967453836,Pizzeria da Sergio,46.135143,11.249319,,restaurant,Baselga di Piné
 osm:node/2967472283,node/2967472283,Alpino,46.1320162,11.2435173,,restaurant,Baselga di Piné
 osm:node/2991891922,node/2991891922,Osteria Heidi,46.4762847,11.7418012,,restaurant,Campitello di Fassa
@@ -505,7 +505,7 @@ osm:node/3718861628,node/3718861628,Le Rose - Ristorante Bed & Breakfast,46.0712
 osm:node/3730996108,node/3730996108,Aurora al l'isteiat,46.039492,11.3000494,,restaurant,Vignola Falesina
 osm:node/3734579885,node/3734579885,Stube Valzurg,46.0438957,11.2788817,,restaurant,Vignola Falesina
 osm:node/3737813836,node/3737813836,Old Wild West,46.0600953,11.1148284,,restaurant,Trento
-osm:node/3741391076,node/3741391076,Agritur Malga Bassa,46.295029,10.7647844,,restaurant,Pellizzano
+osm:node/3741391076,node/3741391076,Agritur Malga Bassa,46.295029,10.7647844,,agriturismo;restaurant,Pellizzano
 osm:node/3752066674,node/3752066674,Dall'Ersilia,46.0028797,11.3690372,,restaurant,Borgo Valsugana
 osm:node/3753296635,node/3753296635,Piccola Stube - Ristorante Pizzeria,46.1789039,11.0695364,,restaurant,Fai della Paganella
 osm:node/3755956939,node/3755956939,Sopra la Panca,46.0890341,11.1208851,,restaurant,Trento
@@ -519,7 +519,7 @@ osm:node/3833840613,node/3833840613,Mister Pizza Caffè,46.0598499,11.1198522,,r
 osm:node/3849792216,node/3849792216,Golden India,46.0776269,11.1162394,,restaurant,Trento
 osm:node/3907919130,node/3907919130,Albergo Lago Santo,46.1971425,11.2055669,,restaurant,Cembra Lisignago
 osm:node/3910683995,node/3910683995,Ristorante Pizzeria Al Torchio,46.0668107,11.5219365,,restaurant,Castel Ivano
-osm:node/3922184631,node/3922184631,Agriturismo Ai Castioni,46.1469764,10.9743769,975,restaurant,Molveno
+odt:178,node/3922184631,Agriturismo Ai Castioni,46.1469764,10.9743769,975,agriturismo;restaurant,Molveno
 osm:node/3922201250,node/3922201250,Rifugio Dosson,46.1535033,11.0159703,,restaurant,Andalo
 osm:node/3922251347,node/3922251347,Rifugio Meriz,46.1638058,11.0506327,,restaurant,Fai della Paganella
 osm:node/3927432374,node/3927432374,La Taverna,46.0150478,11.2865162,,restaurant,Levico Terme
@@ -544,7 +544,7 @@ osm:node/4147661851,node/4147661851,Pizzeria Crosara,46.0650309,11.6334656,,rest
 osm:node/4165217023,node/4165217023,Panem,45.8867104,10.8420347,,restaurant,Riva del Garda
 osm:node/4185694012,node/4185694012,Sottovento,45.8687266,10.8776327,,restaurant,Nago-Torbole
 osm:node/4185984948,node/4185984948,Al Volto,46.0509082,11.4109013,,restaurant,Roncegno Terme
-osm:node/4187766091,node/4187766091,Madonna delle Vittorie,45.8801723,10.8749659,,restaurant,Arco
+odt:235,node/4187766091,Madonna delle Vittorie,45.8801723,10.8749659,90,agriturismo;restaurant,Arco
 osm:node/4198929699,node/4198929699,Centrale,45.8693364,10.8766261,,restaurant,Nago-Torbole
 osm:node/4202838209,node/4202838209,,46.06252,11.5155508,,restaurant,Scurelle
 osm:node/4202862135,node/4202862135,Chardonnay,46.0648051,11.5066355,,restaurant,Scurelle
@@ -564,7 +564,7 @@ osm:node/4336804632,node/4336804632,Pizzeria La Vecchia fornace,46.2630641,11.80
 osm:node/4340348765,node/4340348765,Albergo ai Laghi,46.1115246,11.0458218,,restaurant,Vallelaghi
 osm:node/4356605691,node/4356605691,Vecchia Canonica,46.351222,10.9123086,,restaurant,Malé
 osm:node/4379398022,node/4379398022,L'Anfora,46.0982231,11.1161873,,restaurant,Trento
-osm:node/4390451735,node/4390451735,Agriturismo Bontempelli,46.3131199,10.7846341,,restaurant,Pellizzano
+odt:203,node/4390451735,Agriturismo Bontempelli,46.3131199,10.7846341,925,agriturismo;restaurant,Pellizzano
 osm:node/4394168358,node/4394168358,Caminetto,46.3517077,10.911614,,restaurant,Malé
 osm:node/4401061892,node/4401061892,Baita Cianci,46.4349984,11.8062459,,restaurant,Canazei
 osm:node/4401791570,node/4401791570,Ristorante pizzeria Al Lago,45.8737157,10.7648135,,restaurant,Ledro
@@ -598,7 +598,7 @@ osm:node/4986953954,node/4986953954,Trento Alta,46.0653954,11.1020722,,restauran
 osm:node/5000794683,node/5000794683,Ristorante Da Bianca,45.972831,10.5601534,,restaurant,Valdaone
 osm:node/5001243075,node/5001243075,Ristorante Boazzo,46.005518,10.5176426,,restaurant,Valdaone
 osm:node/5004880452,node/5004880452,Trattoria Castelbarco,45.740081,10.9527518,,restaurant,Avio
-osm:node/5013934509,node/5013934509,Agritur el Mas,46.3829421,11.6622268,,restaurant,Moena
+odt:241,node/5013934509,Agritur el Mas,46.3829421,11.6622268,,agriturismo;restaurant,Moena
 osm:node/5017837055,node/5017837055,Al Portico,46.098221,11.0453847,,restaurant,Vallelaghi
 osm:node/5026846255,node/5026846255,Locanda Margon,46.0245772,11.1087943,,restaurant,Trento
 osm:node/5069371904,node/5069371904,Il Doge,45.8875765,11.0450566,,restaurant,Rovereto
@@ -609,7 +609,7 @@ osm:node/5216237021,node/5216237021,Fabbrica di Pedavena,46.008438,11.291992,,re
 osm:node/5239187880,node/5239187880,Sushiland,46.0858544,11.1170965,,restaurant,Trento
 osm:node/5243991946,node/5243991946,IL Catenaccio,46.0187145,10.8111218,,restaurant,Bleggio Superiore
 osm:node/5277775867,node/5277775867,Top di gamma,45.899568,10.8550389,,restaurant,Riva del Garda
-osm:node/5282499545,node/5282499545,Agritur Mirella,46.4352737,11.0300039,,restaurant,Rumo
+odt:11,node/5282499545,Agritur Mirella,46.4352737,11.0300039,939,agriturismo;restaurant,Rumo
 osm:node/5300784172,node/5300784172,Osteria del tempo perso,46.0104028,11.3013112,,restaurant,Levico Terme
 osm:node/5306526859,node/5306526859,Bioessere,45.9124687,10.8756088,,restaurant,Arco
 osm:node/5306731417,node/5306731417,Salsamenteria Capolini,45.8849165,10.8405329,,restaurant,Riva del Garda
@@ -617,7 +617,7 @@ osm:node/5325769522,node/5325769522,Lume17,46.2319335,10.8277169,,restaurant,Pin
 osm:node/5330541921,node/5330541921,Bucaneve,46.3202338,10.8358557,,restaurant,Commezzadura
 osm:node/5330542021,node/5330542021,Rifugio Alpe Daolasa 2045,46.2807686,10.832525,,restaurant,Commezzadura
 osm:node/5352766113,node/5352766113,Pizzeria Ristorante La Cantinetta,46.3029796,11.4544453,,restaurant,Ville di Fiemme
-osm:node/5376806032,node/5376806032,Agritur La Dasa,45.8978114,10.7080598,,restaurant,Ledro
+odt:271,node/5376806032,Agritur La Dasa,45.8978114,10.7080598,,agriturismo;restaurant,Ledro
 osm:node/5377859075,node/5377859075,Peter Brunel,45.8873217,10.8789638,,restaurant,Arco
 osm:node/5377859209,node/5377859209,Garda Stube,45.8994402,10.8362678,,restaurant,Riva del Garda
 osm:node/5377870215,node/5377870215,Al Fortino,45.878252,10.8865031,,restaurant,Nago-Torbole
@@ -627,13 +627,13 @@ osm:node/5398730625,node/5398730625,Ristorante Bellavista,46.0466414,10.8879882,
 osm:node/5411852730,node/5411852730,El Pael,46.476819,11.7685177,,restaurant,Canazei
 osm:node/5446414999,node/5446414999,C'era una volta,46.0362246,10.728761,,restaurant,Tione di Trento
 osm:node/5506653050,node/5506653050,,46.4124615,11.1854836,,restaurant,Ruffré-Mendola
-osm:node/5525429531,node/5525429531,Ca dei Veli,45.9851348,11.0722336,,restaurant,Cimone
+odt:136,node/5525429531,Ca dei Veli,45.9851348,11.0722336,,agriturismo;restaurant,Cimone
 osm:node/5624428609,node/5624428609,La Roda,46.1590439,10.7639145,,restaurant,Pinzolo
 osm:node/5625483108,node/5625483108,,46.457565,11.700638,,restaurant,Mazzin
 osm:node/5658295404,node/5658295404,Rifugio al Faggio,45.9440777,10.7428628,,restaurant,Ledro
 osm:node/5662788361,node/5662788361,,45.9919842,11.2619734,,restaurant,Caldonazzo
 osm:node/5724991017,node/5724991017,Gilda Ristorante Pizzeria,45.9955902,11.2673839,,restaurant,Caldonazzo
-osm:node/5731330243,node/5731330243,"Agriturismo ""Le Mandre""",46.1685851,11.298157,,restaurant,Bedollo
+odt:289,node/5731330243,"Agriturismo ""Le Mandre""",46.1685851,11.298157,,agriturismo;restaurant,Bedollo
 osm:node/5754402154,node/5754402154,Trattoria del Montanaro Esigente,46.4387009,11.1385321,,restaurant,Borgo d'Anaunia
 osm:node/5763039553,node/5763039553,Doria,45.8779734,10.8913483,,restaurant,Nago-Torbole
 osm:node/5768217118,node/5768217118,Albergo Alpino,45.7371773,10.8818648,,restaurant,Avio
@@ -657,7 +657,7 @@ osm:node/5939650514,node/5939650514,Rododendro,46.3107356,10.7561227,,restaurant
 osm:node/5942552135,node/5942552135,Albergo Cascata di Nardis,46.1677492,10.7137996,,restaurant,Caderzone Terme
 osm:node/6031965474,node/6031965474,BaldoStube,45.817544,10.9569491,,restaurant,Brentonico
 osm:node/6038788911,node/6038788911,Hotel Pace 1954,45.9198022,10.8837856,,restaurant,Arco
-osm:node/6040757885,node/6040757885,Il Bosc del Meneghì,45.8628032,10.7476248,,restaurant,Ledro
+odt:367,node/6040757885,Il Bosc del Meneghì,45.8628032,10.7476248,,agriturismo;restaurant,Ledro
 osm:node/6044816338,node/6044816338,"Ristorante-pizzeria ""La Presef""",46.3512594,10.6934714,,restaurant,Peio
 osm:node/6044973868,node/6044973868,Hotel Sport,45.889375,10.7311652,,restaurant,Ledro
 osm:node/6096089813,node/6096089813,Spaghetteria moderna,45.9196749,10.8875809,,restaurant,Arco
@@ -666,7 +666,7 @@ osm:node/6110585344,node/6110585344,Il Focolare,46.2599996,10.5849951,,restauran
 osm:node/6184192658,node/6184192658,La Tana dell'Orso Yoghi,46.3734939,11.0681516,,restaurant,Sanzeno
 osm:node/6203284000,node/6203284000,La stalla del nonno,46.4774961,11.7408017,,restaurant,Campitello di Fassa
 osm:node/6256572712,node/6256572712,L'Ostaria da Besic,46.477307,11.7702986,,restaurant,Canazei
-osm:node/6285603913,node/6285603913,Agritur Calcaiol,46.0834468,11.144134,,restaurant,Trento
+odt:259,node/6285603913,Agritur Calcaiol,46.0834468,11.144134,,agriturismo;restaurant,Trento
 osm:node/6341344169,node/6341344169,L'Olimpo,46.3485537,10.9095281,,restaurant,Malé
 osm:node/6341426156,node/6341426156,,46.236962,10.8360842,,restaurant,Pinzolo
 osm:node/6419411186,node/6419411186,Pronto Pizza,45.8518049,10.9794142,,restaurant,Mori
@@ -691,7 +691,7 @@ osm:node/6736161992,node/6736161992,,46.2589513,10.5836776,,restaurant,Vermiglio
 osm:node/6739988301,node/6739988301,tobià,46.4765359,11.7406188,,restaurant,Campitello di Fassa
 osm:node/6769686080,node/6769686080,Baita Zeni,46.1811024,11.8185459,,restaurant,Primiero San Martino di Castrozza
 osm:node/6771742809,node/6771742809,Taverna Clara,45.9207916,11.2589288,,restaurant,Lavarone
-osm:node/6778892588,node/6778892588,Maso Naranch,45.8863838,10.917537,,restaurant,Mori
+odt:213,node/6778892588,Maso Naranch,45.8863838,10.917537,,agriturismo;restaurant,Mori
 osm:node/6818200786,node/6818200786,Ristorante Sud Cucina e Pizza Napoletana,45.8846751,10.8404197,,restaurant,Riva del Garda
 osm:node/6856716373,node/6856716373,La Scala Bistrò /=\,45.883007,10.8542315,,restaurant,Riva del Garda
 osm:node/6895631721,node/6895631721,La Pineta,45.9833467,11.2662987,,restaurant,Caldonazzo
@@ -739,7 +739,7 @@ osm:node/8986484117,node/8986484117,Orologeria M. Groppa,46.0686162,11.1247684,,
 osm:node/8998454403,node/8998454403,Pizzeria Miravalli,46.205505,11.9274965,,restaurant,Sagron Mis
 osm:node/8998586414,node/8998586414,Bike Farm Linfano,45.8863145,10.8829486,,restaurant,Arco
 osm:node/9019234103,node/9019234103,Taproom Riva del Garda,45.8875668,10.8406894,,restaurant,Riva del Garda
-osm:node/9024229317,node/9024229317,Agriturismo Verdecrudo,45.9927438,11.2490468,,restaurant,Calceranica al Lago
+odt:297,node/9024229317,Agriturismo Verdecrudo,45.9927438,11.2490468,480,agriturismo;restaurant,Calceranica al Lago
 osm:node/9025170168,node/9025170168,Lanterna Verde,46.1807047,11.8417486,,restaurant,Primiero San Martino di Castrozza
 osm:node/9025816144,node/9025816144,Dolce Pizza,45.8877794,10.84576,,restaurant,Riva del Garda
 osm:node/9032802946,node/9032802946,Bar Sport,45.9180727,11.0196282,,restaurant,Villa Lagarina
@@ -890,7 +890,7 @@ osm:node/12620278935,node/12620278935,Virgin Pub e Pizza,46.3562296,10.6906278,,
 osm:node/12638364707,node/12638364707,La Ruina,45.8363792,11.0110852,,restaurant,Rovereto
 osm:node/12655703958,node/12655703958,,46.1916599,11.2593609,,restaurant,Segonzano
 osm:node/12673376360,node/12673376360,Trattoria Bar Alpino,46.1867893,11.2606414,,restaurant,Segonzano
-osm:node/12730450958,node/12730450958,Dalaip dei Pape,46.1880607,11.8746434,,restaurant,Primiero San Martino di Castrozza
+odt:92,node/12730450958,Dalaip dei Pape,46.1880607,11.8746434,750,agriturismo;restaurant,Primiero San Martino di Castrozza
 osm:node/12737596348,node/12737596348,Pasta Fresco Bistro,45.8850721,10.8404361,,restaurant,Riva del Garda
 osm:node/12827982430,node/12827982430,Perbene - Burger o quasi,46.0658667,11.1197438,,restaurant,Trento
 osm:node/12833129939,node/12833129939,Camping Restaurant Lagorai,46.0888489,11.5985496,,restaurant,Pieve Tesino
@@ -968,10 +968,10 @@ osm:way/37811920,way/37811920,Ristorante TEX,45.9915968,11.2157433,,restaurant,A
 osm:way/37832976,way/37832976,Ristorante Vindimian,46.1391508,11.1013823,,restaurant,Lavis
 osm:way/40223444,way/40223444,Hotel al Pian Bar Restaurant Pizzeria,45.9792911,11.2376104,878,restaurant,Altopiano della Vigolana
 osm:way/41772401,way/41772401,Pizzeria Boccon d'Oro,45.905511,10.8671491,,restaurant,Arco
-osm:way/44030265,way/44030265,Agriturismo Santa Barbara,45.8358687,10.5417874,,restaurant,Storo
+osm:way/44030265,way/44030265,Agriturismo Santa Barbara,45.8358687,10.5417874,,agriturismo;restaurant,Storo
 osm:way/44030961,way/44030961,Barambana,45.8494777,10.5592853,,restaurant,Storo
 osm:way/44031083,way/44031083,Firi,45.8444125,10.5836219,,restaurant,Storo
-osm:way/48459402,way/48459402,Maso Carpenè,45.8777001,11.0000907,,restaurant,Isera
+odt:397,way/48459402,Maso Carpenè,45.8777001,11.0000907,,agriturismo;restaurant,Isera
 osm:way/50240170,way/50240170,Cogola,45.8878907,11.1541896,,restaurant,Folgaria
 osm:way/51681929,way/51681929,Rifugio Mezzavia - Halbweghütte,46.391191,11.2063015,,restaurant,Cavareno
 osm:way/54175290,way/54175290,Albergo Lago Santa Colomba,46.1243704,11.1798598,,restaurant,Civezzano
@@ -985,7 +985,7 @@ osm:way/58737467,way/58737467,Dal Barba,45.9177278,11.0342912,,restaurant,Villa 
 osm:way/58963022,way/58963022,Ponale Alto Belvedere,45.8618873,10.8312358,,restaurant,Ledro
 osm:way/59132096,way/59132096,Il Giardino delle Spezie,46.0582989,10.980536,,restaurant,Vallelaghi
 osm:way/59180626,way/59180626,Ristorante La Berlera,45.9092984,10.8513636,,restaurant,Riva del Garda
-osm:way/59190635,way/59190635,Eden Marone,45.9004637,10.8350848,,restaurant,Riva del Garda
+odt:40,way/59190635,Eden Marone,45.9004637,10.8350848,73,agriturismo;restaurant,Riva del Garda
 osm:way/59276375,way/59276375,Baita Al Parco,46.475509,11.7686255,,restaurant,Canazei
 osm:way/59296576,way/59296576,,46.4621537,11.7827674,,restaurant,Canazei
 osm:way/59298311,way/59298311,Pizzeria Ristorante El Resole',46.4604599,11.7833023,,restaurant,Canazei
@@ -1010,7 +1010,7 @@ osm:way/62283377,way/62283377,Cà Briosi,45.9152726,10.8418091,,restaurant,Tenno
 osm:way/62323714,way/62323714,Baita Santa Lucia da Fritz,45.8878204,10.6997636,,restaurant,Ledro
 osm:way/64199563,way/64199563,Pizzeria Bar Al Lago,46.2667419,11.4067939,,restaurant,Castello-Molina di Fiemme
 osm:way/64392934,way/64392934,Ristorante Pizzeria Pineta,46.2680093,11.417791,,restaurant,Castello-Molina di Fiemme
-osm:way/64392979,way/64392979,Agritur Malga Arodolo,46.2617131,11.4269023,,restaurant,Castello-Molina di Fiemme
+odt:123,way/64392979,Agritur Malga Arodolo,46.2617131,11.4269023,965,agriturismo;malga;restaurant,Castello-Molina di Fiemme
 osm:way/64659542,way/64659542,Pizza da Baffo,46.2882149,11.427516,,restaurant,Ville di Fiemme
 osm:way/65425151,way/65425151,Ristorante Bar Vecchia Stazione,46.2872504,11.4212674,,restaurant,Castello-Molina di Fiemme
 osm:way/65608560,way/65608560,Ristorante Prime Rose,46.0162085,11.2899617,,restaurant,Levico Terme
@@ -1027,7 +1027,7 @@ osm:way/69991072,way/69991072,I Sapori,45.909461,10.8709155,,restaurant,Arco
 osm:way/70007944,way/70007944,Albergo Al Ponte,45.9130847,11.037271,,restaurant,Villa Lagarina
 osm:way/70037769,way/70037769,Ristorante All'Amicizia,45.9166065,11.0306856,,restaurant,Villa Lagarina
 osm:way/70144237,way/70144237,Rifugio Crucolo,46.1189616,11.4985713,1105,restaurant,Scurelle
-osm:way/70288364,way/70288364,Agriturismo La Pergola,45.9268266,11.0289472,,restaurant,Villa Lagarina
+osm:way/70288364,way/70288364,Agriturismo La Pergola,45.9268266,11.0289472,,agriturismo;restaurant,Villa Lagarina
 osm:way/70439832,way/70439832,Laghetto,46.0017476,11.0852898,,restaurant,Garniga Terme
 osm:way/70439885,way/70439885,Miramonti,46.0019505,11.0851147,,restaurant,Garniga Terme
 osm:way/71336735,way/71336735,Bait del Germano,46.1126498,10.9961131,,restaurant,Vallelaghi
@@ -1064,19 +1064,19 @@ osm:way/78361649,way/78361649,Hotel Ciclamino,46.012127,10.9358207,,restaurant,D
 osm:way/79384396,way/79384396,La Gnoccata,46.0737274,11.1507782,,restaurant,Trento
 osm:way/79815978,way/79815978,Pizzeria Meeting,45.8759392,10.8706815,,restaurant,Arco
 osm:way/79816673,way/79816673,Trattoria Linfano,45.8795425,10.874519,,restaurant,Arco
-osm:way/79885576,way/79885576,Fior di Bosco,46.2287654,11.3625631,,restaurant,Valfloriana
+odt:361,way/79885576,Fior di Bosco,46.2287654,11.3625631,852,agriturismo;restaurant,Valfloriana
 osm:way/81106872,way/81106872,Ristorante Posta Vecchia,45.949891,11.1070103,,restaurant,Besenello
 osm:way/81238051,way/81238051,Al Bersaglio,46.3680274,11.0203225,,restaurant,Cles
-osm:way/81246072,way/81246072,Agritur Malga Venegia,46.3222121,11.7960411,1778,restaurant,Primiero San Martino di Castrozza
+odt:221,way/81246072,Agritur Malga Venegia,46.3222121,11.7960411,1778,agriturismo;malga;restaurant,Primiero San Martino di Castrozza
 osm:way/81276183,way/81276183,,45.9402705,11.1098972,,restaurant,Besenello
 osm:way/81294979,way/81294979,Trattoria dal Bacon,45.9346949,10.8117407,,restaurant,Tenno
 osm:way/81304119,way/81304119,Maso Trapp,45.9309107,11.1117961,,restaurant,Besenello
 osm:way/81304124,way/81304124,Maso Trapp,45.9307928,11.1119817,,restaurant,Besenello
-osm:way/81548268,way/81548268,"Trattoria ""La vineria"" de Tarczal",45.8956284,11.0169206,,restaurant,Isera
+odt:44,way/81548268,"Trattoria ""La vineria"" de Tarczal",45.8956284,11.0169206,240,agriturismo;restaurant,Isera
 osm:way/81550228,way/81550228,,45.8958808,11.0151517,,restaurant,Isera
 osm:way/81972799,way/81972799,La Cantinota,45.8809921,10.8746506,,restaurant,Arco
 osm:way/81972844,way/81972844,Pizzeria Villa Emma,45.8730416,10.8784079,,restaurant,Nago-Torbole
-osm:way/81987869,way/81987869,Mas dei Chini,46.0867107,11.1254478,,restaurant,Trento
+odt:338,way/81987869,Mas dei Chini,46.0867107,11.1254478,,agriturismo;restaurant,Trento
 osm:way/82591509,way/82591509,St. Sebastian,45.9448898,10.631779,,restaurant,Valdaone
 osm:way/82967086,way/82967086,Baita Penne Nere,45.9403914,11.059488,,restaurant,Pomarolo
 osm:way/83813427,way/83813427,Osteria da Gio,45.9980727,10.954257,,restaurant,Cavedine
@@ -1088,12 +1088,12 @@ osm:way/84345910,way/84345910,Maso Palù,45.811912,10.9402137,,restaurant,Brento
 osm:way/84653321,way/84653321,Bar Ristorante Crepa Neigra,46.4467035,11.7719432,,restaurant,Canazei
 osm:way/84653329,way/84653329,Baita Valeruz,46.4467227,11.7709932,,restaurant,Canazei
 osm:way/84695057,way/84695057,Pizzeria Marina,45.8939073,10.6834451,,restaurant,Ledro
-osm:way/84695058,way/84695058,Agritur al Marter,45.8757281,10.6573616,,restaurant,Ledro
+odt:39,way/84695058,Agritur al Marter,45.8757281,10.6573616,744,agriturismo;restaurant,Ledro
 osm:way/85405208,way/85405208,Ristorante Bel Bait,46.1625806,11.1306846,,restaurant,Giovo
 osm:way/85541113,way/85541113,Antiche Contrade,46.0549589,11.23635,,restaurant,Pergine Valsugana
 osm:way/85739247,way/85739247,alla Segheria,45.9115673,11.181453,,restaurant,Folgaria
 osm:way/87054865,way/87054865,La Contea Pizzeria Ristorante Snow Pub,46.0308135,10.7332394,,restaurant,Borgo Lares
-osm:way/87513890,way/87513890,Agritur Maso Pan,46.1462761,10.7600846,,restaurant,Caderzone Terme
+odt:69,way/87513890,Agritur Maso Pan,46.1462761,10.7600846,723,agriturismo;restaurant,Caderzone Terme
 osm:way/87555295,way/87555295,,45.9340323,11.0951494,,restaurant,Calliano
 osm:way/87600885,way/87600885,Albergo Centrale,45.7392464,11.0661474,,restaurant,Ala
 osm:way/87959579,way/87959579,Pappagallo,46.2252766,10.8235278,,restaurant,Pinzolo
@@ -1102,21 +1102,21 @@ osm:way/88039283,way/88039283,Albergo Ai Spiazzi,46.2251914,11.1196227,,restaura
 osm:way/88060196,way/88060196,Palù della Fava,46.2481035,10.8433272,,restaurant,Pinzolo
 osm:way/88060217,way/88060217,Ristorante Cascina Zeledria,46.2453207,10.8354269,,restaurant,Pinzolo
 osm:way/88060272,way/88060272,Il Ristoro di Carlo Magno,46.2456404,10.8451851,,restaurant,Tre Ville
-osm:way/88088608,way/88088608,Agriturismo Maso Rocca,45.7466739,11.03507,,restaurant,Ala
+osm:way/88088608,way/88088608,Agriturismo Maso Rocca,45.7466739,11.03507,,agriturismo;restaurant,Ala
 osm:way/88096534,way/88096534,La Pineta,45.7563025,10.9983807,,restaurant,Ala
 osm:way/88223910,way/88223910,Baita Costa Pelada,45.7850005,10.9253744,,restaurant,Brentonico
 osm:way/88227726,way/88227726,Chalet Dahù,45.7797838,10.9395634,,restaurant,Brentonico
 osm:way/88227797,way/88227797,Ristorante Pizzeria Camping Polsa,45.780118,10.9442332,,restaurant,Brentonico
 osm:way/88511927,way/88511927,Albergo Alpino,45.7594456,11.1446366,,restaurant,Vallarsa
 osm:way/88518135,way/88518135,Ortesino,45.9014189,11.2068279,,restaurant,Folgaria
-osm:way/88535822,way/88535822,Agritur Mortigola,45.8065048,10.9259826,,restaurant,Brentonico
+odt:58,way/88535822,Agritur Mortigola,45.8065048,10.9259826,1200,agriturismo;malga;restaurant,Brentonico
 osm:way/88681629,way/88681629,Passo Buole,45.7795291,11.1051285,,restaurant,Vallarsa
 osm:way/89723503,way/89723503,Lo Scoiattolo,46.0370566,10.8668757,,restaurant,Comano Terme
 osm:way/90576364,way/90576364,Chalet Paganella 2,46.1413642,11.0150027,,restaurant,Vallelaghi
 osm:way/92289735,way/92289735,Chalet Heidi,46.1156831,11.660853,,restaurant,Castello Tesino
 osm:way/93462452,way/93462452,,45.7808242,10.9411906,,restaurant,Brentonico
 osm:way/93462479,way/93462479,Polsa,45.781632,10.9412086,,restaurant,Brentonico
-osm:way/93732932,way/93732932,Agritur Malga Brigolina,46.0574017,11.0605804,998,restaurant,Trento
+odt:494,way/93732932,Agritur Malga Brigolina,46.0574017,11.0605804,998,agriturismo;malga;restaurant,Trento
 osm:way/93812202,way/93812202,Costa Salici,46.2961159,11.4524104,,restaurant,Cavalese
 osm:way/95282973,way/95282973,Ristorante Kristiania,46.4825907,11.8018014,,restaurant,Canazei
 osm:way/95420745,way/95420745,Baita Gherdeccia,46.4808948,11.800062,,restaurant,Canazei
@@ -1126,25 +1126,25 @@ osm:way/96081135,way/96081135,Bar Ristorante Malga Ritorto,46.213775,10.8063127,
 osm:way/96579225,way/96579225,Tana Incantata,45.9502254,11.2759931,,restaurant,Lavarone
 osm:way/96829016,way/96829016,Vecchia Osteria,46.2929216,11.4570699,,restaurant,Cavalese
 osm:way/96892308,way/96892308,Ristorante Al Doss da Armando,46.1824359,11.0206077,,restaurant,Cavedago
-osm:way/97116424,way/97116424,Agritur della Gens Paolazzi,46.2050437,11.231128,,restaurant,Altavalle
+odt:24,way/97116424,Agritur della Gens Paolazzi,46.2050437,11.231128,673,agriturismo;restaurant,Altavalle
 osm:way/97240655,way/97240655,Albergo Ristorante Rampanelli,46.2216236,11.0498672,,restaurant,Spormaggiore
-osm:way/97251615,way/97251615,Agritur Maso Dorech,46.1835982,11.0311914,,restaurant,Cavedago
+odt:325,way/97251615,Agritur Maso Dorech,46.1835982,11.0311914,,agriturismo;restaurant,Cavedago
 osm:way/97251678,way/97251678,Albergo Bellavista,46.1836443,11.0218017,,restaurant,Cavedago
-osm:way/97851358,way/97851358,Agritur Malga Juribello,46.3119965,11.775132,1868,restaurant,Primiero San Martino di Castrozza
+odt:6,way/97851358,Agritur Malga Juribello,46.3119965,11.775132,1868,agriturismo;malga;restaurant,Primiero San Martino di Castrozza
 osm:way/98121730,way/98121730,Fontana Bona,46.1652052,10.6793668,,restaurant,Giustino
-osm:way/98290165,way/98290165,"Agritur ""Malga Cadinel""",46.1812658,11.4385703,,restaurant,Castello-Molina di Fiemme
+osm:way/98290165,way/98290165,"Agritur ""Malga Cadinel""",46.1812658,11.4385703,,agriturismo;restaurant,Castello-Molina di Fiemme
 osm:way/98290167,way/98290167,Baita Manghen Hütte,46.1744066,11.4402973,,restaurant,Castello-Molina di Fiemme
 osm:way/101164735,way/101164735,Bar Trattoria alla Lepre,46.0515122,10.7762351,,restaurant,Tre Ville
 osm:way/102779821,way/102779821,Panorama,46.0043964,11.2588936,,restaurant,Calceranica al Lago
 osm:way/102779829,way/102779829,Biba's,46.0016524,11.2530551,,restaurant,Calceranica al Lago
-osm:way/103961662,way/103961662,Maso Mongidori,46.0146434,10.9898989,,restaurant,Madruzzo
+odt:87,way/103961662,Maso Mongidori,46.0146434,10.9898989,468,agriturismo;restaurant,Madruzzo
 osm:way/104248467,way/104248467,Spaghettihaus Village,45.9272273,10.8919448,,restaurant,Arco
-osm:way/105481834,way/105481834,Agritur Malga Sass,46.2014935,11.3793229,,restaurant,Valfloriana
+odt:329,way/105481834,Agritur Malga Sass,46.2014935,11.3793229,,agriturismo;malga;restaurant,Valfloriana
 osm:way/105602356,way/105602356,La corte sul lago,46.0016799,11.2486697,,restaurant,Calceranica al Lago
 osm:way/105642284,way/105642284,Binario 79 - Da Ciolda,46.024727,11.2300424,,restaurant,Pergine Valsugana
 osm:way/106688080,way/106688080,Lo Scoiattolo,46.2395326,11.0220924,,restaurant,Sporminore
 osm:way/107050297,way/107050297,Jausenstation,46.3558518,11.4957838,,restaurant,Ville di Fiemme
-osm:way/107240474,way/107240474,Agritur Torboli,45.9069026,10.934616,,restaurant,Arco
+osm:way/107240474,way/107240474,Agritur Torboli,45.9069026,10.934616,,agriturismo;restaurant,Arco
 osm:way/108737909,way/108737909,Ristorante Al Pescatore,46.0023051,11.2547589,,restaurant,Calceranica al Lago
 osm:way/108737910,way/108737910,Ristorante Europa,46.0026805,11.2549658,,restaurant,Calceranica al Lago
 osm:way/111544561,way/111544561,Nerina,46.3802651,11.0932498,,restaurant,Romeno
@@ -1153,7 +1153,7 @@ osm:way/113870062,way/113870062,La Cacciatora,46.2065904,11.1412635,,restaurant,
 osm:way/115093678,way/115093678,Trattoria Anselmi,46.4543756,11.1084639,,restaurant,Novella
 osm:way/115117950,way/115117950,Rifugio le Regole,46.4419589,11.1751382,,restaurant,Sarnonico
 osm:way/115118009,way/115118009,La Monteson,46.4412929,11.1799551,,restaurant,Sarnonico
-osm:way/115849758,way/115849758,Agritur Darial,46.2917509,11.5175112,,restaurant,Tesero
+osm:way/115849758,way/115849758,Agritur Darial,46.2917509,11.5175112,,agriturismo;restaurant,Tesero
 osm:way/116535418,way/116535418,Baita Ciamp de le Strie,46.3360708,11.7012266,,restaurant,Predazzo
 osm:way/116535436,way/116535436,Baita Bucaneve,46.3217856,11.6967373,,restaurant,Predazzo
 osm:way/116535441,way/116535441,Baita La Morea 3.0,46.3289891,11.7043603,,restaurant,Predazzo
@@ -1164,7 +1164,7 @@ osm:way/120195041,way/120195041,Chalet Valbona,46.3576882,11.6845315,,restaurant
 osm:way/120805516,way/120805516,Maso Plaz,46.4328606,11.0871915,,restaurant,Novella
 osm:way/120987091,way/120987091,Bar Trattoria Alla Stua,46.0781905,11.412835,,restaurant,Ronchi Valsugana
 osm:way/120987393,way/120987393,Ristorante alle Pozze,46.0683949,11.3806038,,restaurant,Roncegno Terme
-osm:way/120987473,way/120987473,Agritur Paradiso,46.0806838,11.4014212,,restaurant,Roncegno Terme
+odt:242,way/120987473,Agritur Paradiso,46.0806838,11.4014212,,agriturismo;restaurant,Roncegno Terme
 osm:way/121382586,way/121382586,Pizzeria il Picchio,46.0497154,11.4109074,,restaurant,Roncegno Terme
 osm:way/121433187,way/121433187,Alla Stazione,46.0367405,11.3981983,,restaurant,Roncegno Terme
 osm:way/121789062,way/121789062,Baita Pineta,46.1565212,10.9665973,,restaurant,Molveno
@@ -1180,17 +1180,17 @@ osm:way/123731350,way/123731350,Pizzeria Keller,46.1835123,11.0720242,,restauran
 osm:way/126102188,way/126102188,Chalet Passo Sommo,45.9194596,11.2064628,,restaurant,Folgaria
 osm:way/126261128,way/126261128,Al Lago,46.1440258,11.219143,,restaurant,Lona-Lases
 osm:way/127102539,way/127102539,,46.1929472,11.1565776,,restaurant,San Michele all'Adige
-osm:way/127204307,way/127204307,Agritur Malga Venegiota,46.3135242,11.8149198,1824,restaurant,Primiero San Martino di Castrozza
+odt:5,way/127204307,Agritur Malga Venegiota,46.3135242,11.8149198,1824,agriturismo;malga;restaurant,Primiero San Martino di Castrozza
 osm:way/127551992,way/127551992,Albergo Ristorante Boniprati,45.9351181,10.6013374,,restaurant,Pieve di Bono-Prezzo
 osm:way/128328157,way/128328157,Al Laghetto,46.0945634,11.4796389,,restaurant,Telve
 osm:way/128328218,way/128328218,La Ruscoletta,46.1003514,11.4875949,,restaurant,Telve
 osm:way/137046871,way/137046871,Trattoria bar Grotta di Bort Nadia,46.0464273,11.1514626,,restaurant,Trento
 osm:way/139501762,way/139501762,Cima 12,46.0430343,11.46074,,restaurant,Borgo Valsugana
-osm:way/139516174,way/139516174,Maso Valli Agritur,46.0580305,11.4648155,,restaurant,Borgo Valsugana
+osm:way/139516174,way/139516174,Maso Valli Agritur,46.0580305,11.4648155,,agriturismo;restaurant,Borgo Valsugana
 osm:way/139516769,way/139516769,Shi Ra Yuki Sushi Wok,46.0533054,11.4547832,,restaurant,Borgo Valsugana
 osm:way/142048873,way/142048873,Alla Diga Polygon,46.3462669,11.0593759,,restaurant,Ville d'Anaunia
-osm:way/143222277,way/143222277,Agritur Erta,45.7430665,10.968418,,restaurant,Avio
-osm:way/143763831,way/143763831,Agritur La Sabbionara,46.0110139,11.1989352,,restaurant,Altopiano della Vigolana
+osm:way/143222277,way/143222277,Agritur Erta,45.7430665,10.968418,,agriturismo;restaurant,Avio
+osm:way/143763831,way/143763831,Agritur La Sabbionara,46.0110139,11.1989352,,agriturismo;restaurant,Altopiano della Vigolana
 osm:way/144884236,way/144884236,Baita Tonda Cermis,46.2646387,11.4803273,,restaurant,Cavalese
 osm:way/144908866,way/144908866,Trattoria Biancospino,46.1227284,11.09079,,restaurant,Trento
 osm:way/147587253,way/147587253,Ristorante Bar Pra' Rodont,46.1665802,10.7863757,,restaurant,Pinzolo
@@ -1208,18 +1208,18 @@ osm:way/168485335,way/168485335,Tre larici,46.3579459,10.6549772,,restaurant,Pei
 osm:way/168628123,way/168628123,Rifugio Orti,46.2902189,10.813172,,restaurant,Mezzana
 osm:way/168652767,way/168652767,Albergo Pont'Arnò,46.0275679,10.6509894,,restaurant,Sella Giudicarie
 osm:way/168652805,way/168652805,Albergo Bar Ristorante Limes,46.0136843,10.6692093,,restaurant,Sella Giudicarie
-osm:way/168707777,way/168707777,Agritur Ta Ciajaa,46.4248285,11.7452229,,restaurant,San Giovanni di Fassa - Sèn Jan
+osm:way/168707777,way/168707777,Agritur Ta Ciajaa,46.4248285,11.7452229,,agriturismo;restaurant,San Giovanni di Fassa - Sèn Jan
 osm:way/168707785,way/168707785,Baita Ciampiè,46.4215573,11.761704,,restaurant,San Giovanni di Fassa - Sèn Jan
 osm:way/169826246,way/169826246,Ristorante Carlon,46.0061737,11.380114,,restaurant,Borgo Valsugana
 osm:way/170278594,way/170278594,Baita Fraines,46.487952,11.7274551,,restaurant,Campitello di Fassa
 osm:way/172219934,way/172219934,Al Folon,46.4454966,11.1453201,,restaurant,Borgo d'Anaunia
 osm:way/172896396,way/172896396,Baita Locia Contrin,46.4504077,11.7907566,1736,restaurant,Canazei
 osm:way/173152822,way/173152822,Ranch dei Lupi,46.0715484,11.5436347,,restaurant,Castel Ivano
-osm:way/176180177,way/176180177,Agritur Malga Arpaco,46.1149551,11.6983993,,restaurant,Cinte Tesino
+osm:way/176180177,way/176180177,Agritur Malga Arpaco,46.1149551,11.6983993,,agriturismo;restaurant,Cinte Tesino
 osm:way/177004837,way/177004837,Dal Birbante,46.1078887,11.1098753,,restaurant,Trento
 osm:way/179370424,way/179370424,ristorante Al Prà,46.1775295,11.842208,,restaurant,Primiero San Martino di Castrozza
 osm:way/181199400,way/181199400,Rifugio Stella Alpina,46.190158,10.6282298,1450,restaurant,Strembo
-osm:way/182736417,way/182736417,Agritur dai Menegheti,45.7417542,10.9579775,,restaurant,Avio
+odt:207,way/182736417,Agritur dai Menegheti,45.7417542,10.9579775,101,agriturismo;restaurant,Avio
 osm:way/184475982,way/184475982,Scoiattolo,46.4833503,11.1479078,,restaurant,Borgo d'Anaunia
 osm:way/184476031,way/184476031,Le Ciaspole,46.4801071,11.1426755,,restaurant,Borgo d'Anaunia
 osm:way/184476035,way/184476035,Aurora,46.4787758,11.1358593,,restaurant,Borgo d'Anaunia
@@ -1248,8 +1248,8 @@ osm:way/231420615,way/231420615,Paradiso,46.4245791,11.1781053,,restaurant,Sarno
 osm:way/232580438,way/232580438,Hotel Cristo d'Oro,46.0840223,11.5190355,,restaurant,Samone
 osm:way/232973841,way/232973841,Ristorante Pizzeria Le Fontane,46.0730681,10.7210719,,restaurant,Porte di Rendena
 osm:way/234087529,way/234087529,Rifugio El Zedron,46.4339943,11.7357212,,restaurant,San Giovanni di Fassa - Sèn Jan
-osm:way/235514173,way/235514173,Agritur Malga Secine,46.3993895,11.6095277,,restaurant,San Giovanni di Fassa - Sèn Jan
-osm:way/240983135,way/240983135,Il Favo,46.0642077,10.7147395,,restaurant,Porte di Rendena
+osm:way/235514173,way/235514173,Agritur Malga Secine,46.3993895,11.6095277,,agriturismo;restaurant,San Giovanni di Fassa - Sèn Jan
+odt:464,way/240983135,Il Favo,46.0642077,10.7147395,,agriturismo;restaurant,Porte di Rendena
 osm:way/241891323,way/241891323,Albergo Ristorante Moleta,46.0987744,10.7345335,,restaurant,Spiazzo
 osm:way/244091809,way/244091809,Albergo Rifugio Gorck,46.0792909,10.6667267,,restaurant,Porte di Rendena
 osm:way/244423388,way/244423388,Trattoria Castelbarco,45.7400313,10.9523785,,restaurant,Avio
@@ -1264,13 +1264,13 @@ osm:way/255404032,way/255404032,Bar Ristorante Rossi,45.921674,11.3240282,,resta
 osm:way/255405172,way/255405172,Bar Ristorante da Ferdy,45.9211512,11.3247522,,restaurant,Lusérn - Luserna
 osm:way/255410491,way/255410491,Pizzeria da Mario,45.9201476,11.327587,,restaurant,Lusérn - Luserna
 osm:way/255443503,way/255443503,BARaonda,46.0687408,11.4825016,,restaurant,Telve
-osm:way/255840627,way/255840627,Agritur Agua Biencia,46.4406302,11.6986822,,restaurant,San Giovanni di Fassa - Sèn Jan
+odt:237,way/255840627,Agritur Agua Biencia,46.4406302,11.6986822,,agriturismo;restaurant,San Giovanni di Fassa - Sèn Jan
 osm:way/259537211,way/259537211,"Maso ""La vecchia Quercia""",46.1442969,11.2552867,,restaurant,Baselga di Piné
 osm:way/266008316,way/266008316,Ristorante al Mulino,46.0382265,11.5563859,,restaurant,Ospedaletto
 osm:way/266024331,way/266024331,Rifugio Cascate di Mezzo,46.2078118,10.8463698,,restaurant,Tre Ville
 osm:way/266126021,way/266126021,Hotel Vallesinella,46.2068697,10.8516247,1513,restaurant,Tre Ville
 osm:way/266158481,way/266158481,Ristorante Faloria,46.3767784,11.6602442,,restaurant,Moena
-osm:way/266299031,way/266299031,agritur maso Chemela,46.2906316,11.4877684,,restaurant,Cavalese
+osm:way/266299031,way/266299031,agritur maso Chemela,46.2906316,11.4877684,,agriturismo;restaurant,Cavalese
 osm:way/267106475,way/267106475,Ristorante pizzeria all'Isolotto,46.0268551,11.5887521,,restaurant,Ospedaletto
 osm:way/267968544,way/267968544,da Ugo,45.9143309,11.1763317,,restaurant,Folgaria
 osm:way/267991882,way/267991882,Trattoria al Fogolar,45.9144561,11.1758571,,restaurant,Folgaria
@@ -1282,7 +1282,7 @@ osm:way/278003888,way/278003888,Baita del Neff,45.9548188,11.3173814,,restaurant
 osm:way/278008215,way/278008215,Ristorante Rivetta,45.9595968,11.3130802,,restaurant,Lusérn - Luserna
 osm:way/286640705,way/286640705,Bar Centrale,46.3070673,11.118638,,restaurant,Predaia
 osm:way/286961709,way/286961709,Al Cipriani,46.0153203,11.4450759,,restaurant,Borgo Valsugana
-osm:way/287641421,way/287641421,Agritur Cazzuffi,46.3649398,10.6902529,,restaurant,Peio
+odt:154,way/287641421,Agritur Cazzuffi,46.3649398,10.6902529,,agriturismo;restaurant,Peio
 osm:way/289037954,way/289037954,Bar Ristorante Dolomites,46.4972942,11.7650362,,restaurant,Canazei
 osm:way/295394101,way/295394101,Bar Tulot,46.1762973,10.770863,,restaurant,Pinzolo
 osm:way/297443140,way/297443140,Baita Passo Feudo Hütte,46.3471785,11.5594756,,restaurant,Predazzo
@@ -1290,7 +1290,7 @@ osm:way/299963433,way/299963433,Pizzeria ristorante Casteltesino Camping,46.0677
 osm:way/303193372,way/303193372,Al Bus,46.1409377,11.7737092,,restaurant,Imer
 osm:way/303463272,way/303463272,Trattoria Bar Centrale,45.6944423,10.9752258,,restaurant,Ala
 osm:way/307400975,way/307400975,Osteria Fiore,46.0284357,10.8785593,,restaurant,Comano Terme
-osm:way/307449589,way/307449589,Maso Maròc,46.0251563,10.8878782,,restaurant,Comano Terme
+odt:111,way/307449589,Maso Maròc,46.0251563,10.8878782,700,agriturismo;restaurant,Comano Terme
 osm:way/316660828,way/316660828,Ristorante La Baita,46.3146613,11.4713783,,restaurant,Ville di Fiemme
 osm:way/319776052,way/319776052,Tre Faggi,46.0086311,11.4315466,,restaurant,Borgo Valsugana
 osm:way/320282405,way/320282405,Al Tastavin,46.0669078,11.6519539,,restaurant,Castello Tesino
@@ -1301,7 +1301,7 @@ osm:way/327322455,way/327322455,Ristorante Al Capriolo,46.0965978,11.2618093,,re
 osm:way/331045899,way/331045899,Osteria al Rabies,46.4008725,10.8459123,,restaurant,Rabbi
 osm:way/331155754,way/331155754,Albergo Vittoria,46.0512226,11.4096432,,restaurant,Roncegno Terme
 osm:way/336929393,way/336929393,Ristorante ai Larici,46.0509183,11.6543597,,restaurant,Castello Tesino
-osm:way/361715942,way/361715942,Agritur Malga Sadole,46.2603345,11.5979899,,restaurant,Ziano di Fiemme
+odt:170,way/361715942,Agritur Malga Sadole,46.2603345,11.5979899,,agriturismo;malga;restaurant,Ziano di Fiemme
 osm:way/362363665,way/362363665,Hotel Aurai,46.1344157,11.4765818,,restaurant,Telve
 osm:way/365552069,way/365552069,Miramonti - La Pozza,45.9856135,10.6615419,,restaurant,Sella Giudicarie
 osm:way/368209215,way/368209215,,45.7346333,10.9418909,,restaurant,Avio
@@ -1315,9 +1315,9 @@ osm:way/395524072,way/395524072,Il Caminetto,46.1798835,11.839004,,restaurant,Pr
 osm:way/396222407,way/396222407,Pizzeria La Marisana,46.305371,11.4626139,,restaurant,Ville di Fiemme
 osm:way/404413967,way/404413967,BikeBreak - Bicigrill Faedo,46.2127949,11.1481444,,restaurant,San Michele all'Adige
 osm:way/404969237,way/404969237,Ristorante Pizzeria Bar Centrale,46.1610688,11.3024096,,restaurant,Bedollo
-osm:way/411716099,way/411716099,Agritur Malgola,46.2781448,10.6549732,,restaurant,Vermiglio
-osm:way/411716123,way/411716123,Agriturismo Volpaia,46.2859333,10.6730825,,restaurant,Vermiglio
-osm:way/421829960,way/421829960,Agritur Al Paradis,46.3026079,11.0603765,,restaurant,Ville d'Anaunia
+odt:380,way/411716099,Agritur Malgola,46.2781448,10.6549732,,agriturismo;malga;restaurant,Vermiglio
+odt:10,way/411716123,Agriturismo Volpaia,46.2859333,10.6730825,1270,agriturismo;restaurant,Vermiglio
+osm:way/421829960,way/421829960,Agritur Al Paradis,46.3026079,11.0603765,,agriturismo;restaurant,Ville d'Anaunia
 osm:way/423844091,way/423844091,Albergo Passo Brocon,46.11847,11.6882069,,restaurant,Castello Tesino
 osm:way/423844092,way/423844092,Hotel Pizzo degli Uccelli,46.1189055,11.6883385,,restaurant,Castello Tesino
 osm:way/430645851,way/430645851,Baita Miara Hütte,46.5017104,11.749994,,restaurant,Canazei
@@ -1335,7 +1335,7 @@ osm:way/491909836,way/491909836,,45.6982949,10.9272516,,restaurant,Avio
 osm:way/499482793,way/499482793,La Bolp,46.4297614,11.7219512,,restaurant,San Giovanni di Fassa - Sèn Jan
 osm:way/508095908,way/508095908,Baita Enrosadira,46.4468783,11.6401256,,restaurant,San Giovanni di Fassa - Sèn Jan
 osm:way/511337508,way/511337508,Ristorante Scaranò,46.0161348,11.3156451,,restaurant,Levico Terme
-osm:way/518731748,way/518731748,Agritur Solasna,46.3789855,10.9629579,,restaurant,Caldes
+odt:22,way/518731748,Agritur Solasna,46.3789855,10.9629579,697,agriturismo;restaurant,Caldes
 osm:way/552234234,way/552234234,Alfiero,46.2252589,10.8282783,,restaurant,Tre Ville
 osm:way/557813326,way/557813326,Bici Grill Rovereto,45.8803855,11.0216469,,restaurant,Rovereto
 osm:way/557944128,way/557944128,Tema,45.8946215,11.0438941,,restaurant,Rovereto
@@ -1346,7 +1346,7 @@ osm:way/658992395,way/658992395,Lo Chalet,46.2371159,11.5023809,2170,restaurant,
 osm:way/666737895,way/666737895,Casa dell'Orsetto,45.9189901,11.1937447,,restaurant,Folgaria
 osm:way/666737944,way/666737944,ristorante da giorgio,45.914239,11.1751509,,restaurant,Folgaria
 osm:way/681808230,way/681808230,Ristorante bar Miola,46.297979,11.606647,,restaurant,Predazzo
-osm:way/681808393,way/681808393,Agritur Maso Lena,46.2982524,11.6022645,,restaurant,Predazzo
+odt:250,way/681808393,Agritur Maso Lena,46.2982524,11.6022645,,agriturismo;restaurant,Predazzo
 osm:way/690380723,way/690380723,El Casèl dei Masi,46.2221584,11.271801,,restaurant,Altavalle
 osm:way/700206987,way/700206987,Piccolo Fiore,45.8908225,11.0425318,,restaurant,Rovereto
 osm:way/721714716,way/721714716,El Raminel,45.8914748,11.0440752,,restaurant,Rovereto
@@ -1377,82 +1377,82 @@ osm:way/1283288690,way/1283288690,,45.9121862,11.0232984,,restaurant,Nogaredo
 osm:way/1342631032,way/1342631032,Rifugio SunBait,46.4844449,11.795642,,restaurant,Canazei
 osm:way/1434887326,way/1434887326,Zoo Bar,45.9324793,10.8931238,,restaurant,Arco
 osm:relation/1388190,relation/1388190,Cantina De Tarczal,45.8947785,11.0163445,,restaurant,Isera
-osm:node/281692703,node/281692703,Malga Salanzada,46.272539,11.4638938,,malga,Cavalese
-osm:node/285976123,node/285976123,Malga Cambroncoi,46.1360828,11.3065372,1705,malga,Sant'Orsola Terme
-osm:node/463547596,node/463547596,Malga Canali,46.2232952,11.8884108,,malga,Primiero San Martino di Castrozza
-osm:node/623894359,node/623894359,Malga Aloch,46.4231412,11.688932,,malga,San Giovanni di Fassa - Sèn Jan
-osm:node/721666676,node/721666676,Malga Tognòla,46.2442519,11.7674447,1988,malga,Primiero San Martino di Castrozza
-osm:node/722738557,node/722738557,Malga Valcigolera,46.2613758,11.7608256,1880,malga,Primiero San Martino di Castrozza
-osm:node/722739772,node/722739772,Malga Ces,46.2706958,11.7732329,1670,malga,Primiero San Martino di Castrozza
-osm:node/1103418478,node/1103418478,Malga Pletzn,46.1172063,11.3632082,,malga,Fierozzo - Vlarotz
-osm:node/1230861638,node/1230861638,Malga Varena,46.3525463,11.4840643,,malga,Ville di Fiemme
+odt:34,node/281692703,Malga Salanzada,46.272539,11.4638938,1000,agriturismo;malga;restaurant,Cavalese
+odt:486,node/285976123,Malga Cambroncoi,46.1360828,11.3065372,1705,agriturismo;malga;restaurant,Sant'Orsola Terme
+odt:308,node/463547596,Malga Canali,46.2232952,11.8884108,,agriturismo;malga;restaurant,Primiero San Martino di Castrozza
+osm:node/623894359,node/623894359,Malga Aloch,46.4231412,11.688932,,malga;restaurant,San Giovanni di Fassa - Sèn Jan
+osm:node/721666676,node/721666676,Malga Tognòla,46.2442519,11.7674447,1988,malga;restaurant,Primiero San Martino di Castrozza
+osm:node/722738557,node/722738557,Malga Valcigolera,46.2613758,11.7608256,1880,malga;restaurant,Primiero San Martino di Castrozza
+osm:node/722739772,node/722739772,Malga Ces,46.2706958,11.7732329,1670,malga;restaurant,Primiero San Martino di Castrozza
+odt:334,node/1103418478,Malga Pletzn,46.1172063,11.3632082,,agriturismo;malga;restaurant,Fierozzo - Vlarotz
+osm:node/1230861638,node/1230861638,Malga Varena,46.3525463,11.4840643,,malga;restaurant,Ville di Fiemme
 osm:node/1411029986,node/1411029986,Malga Kraun,46.2513352,11.1412315,1222,malga,Mezzocorona
-osm:node/1584766272,node/1584766272,Malga Pozza,46.3537542,11.6824337,,malga,Moena
+osm:node/1584766272,node/1584766272,Malga Pozza,46.3537542,11.6824337,,malga;restaurant,Moena
 osm:node/1615509924,node/1615509924,Malga Zoccolo di Sotto,46.4031875,10.8671752,1657,malga,Rabbi
-osm:node/1836979545,node/1836979545,Malga Vael,46.4245333,11.6366551,2028,malga,San Giovanni di Fassa - Sèn Jan
-osm:node/1865600396,node/1865600396,Malga Valfontane - Agriturismo,46.1046888,11.6657079,,malga,Castello Tesino
-osm:node/2957454881,node/2957454881,Malga Roncac,46.3821423,11.6511042,,malga,Moena
-osm:node/3002405388,node/3002405388,Malga Campo,45.8109862,10.9098849,,malga,Brentonico
+odt:485,node/1836979545,Malga Vael,46.4245333,11.6366551,2028,agriturismo;malga,San Giovanni di Fassa - Sèn Jan
+odt:162,node/1865600396,Malga Valfontane - Agriturismo,46.1046888,11.6657079,,agriturismo;malga;restaurant,Castello Tesino
+osm:node/2957454881,node/2957454881,Malga Roncac,46.3821423,11.6511042,,malga;restaurant,Moena
+osm:node/3002405388,node/3002405388,Malga Campo,45.8109862,10.9098849,,malga;restaurant,Brentonico
 osm:node/3138146062,node/3138146062,Malga Bassa di Presson,46.2854337,10.8678652,,malga,Dimaro Folgarida
 osm:node/3138470379,node/3138470379,Malga Alta di Presson,46.2810552,10.8571771,,malga,Dimaro Folgarida
-osm:node/4226761906,node/4226761906,Malga Vallazza Agritur,46.3413748,11.7904642,1935,malga,Primiero San Martino di Castrozza
-osm:node/4742370821,node/4742370821,Malga Nambi,46.1360805,10.8092102,,malga,Comano Terme
+odt:270,node/4226761906,Malga Vallazza Agritur,46.3413748,11.7904642,1935,agriturismo;malga;restaurant,Primiero San Martino di Castrozza
+odt:351,node/4742370821,Malga Nambi,46.1360805,10.8092102,,agriturismo;malga;restaurant,Comano Terme
 osm:node/4967943605,node/4967943605,Malga Viosa Bassa,46.1549439,11.6615279,,malga,Castello Tesino
 osm:node/4967947755,node/4967947755,Malga Viosa Alta,46.1491931,11.6561179,,malga,Castello Tesino
 osm:node/5302481518,node/5302481518,Malga Gelo Bivacco Invernale,46.0000071,10.4966788,,malga,Valdaone
 osm:node/5827307719,node/5827307719,Malga Fornasa Alta,46.1774345,11.4091857,,malga,Valfloriana
-osm:node/7778313903,node/7778313903,Malga Baessa,46.1476067,11.459201,,malga,Telve
+osm:node/7778313903,node/7778313903,Malga Baessa,46.1476067,11.459201,,malga;restaurant,Telve
 osm:node/7858386423,node/7858386423,Malga Mondent alta,46.3906833,10.893344,1913,malga,Malé
 osm:node/9759198506,node/9759198506,Malga Stabio,46.017372,10.773625,,malga,Tione di Trento
 osm:node/9759263122,node/9759263122,Malga Solvia,46.0038114,10.7526598,,malga,Tione di Trento
 osm:node/11132224043,node/11132224043,Malga Campostril,46.1370082,10.7271972,,malga,Caderzone Terme
-osm:node/12084031000,node/12084031000,Malga Zochi,45.9639724,11.3138141,,malga,Caldonazzo
-osm:node/12084033843,node/12084033843,Malga Melegna Zonta,45.8663017,11.2286406,,malga,Folgaria
-osm:node/12112765937,node/12112765937,Malga San Giovanni al Monte,45.9725228,10.8894541,,malga,Arco
-osm:node/12141677535,node/12141677535,Malga Cime,45.7036873,10.9602783,,malga,Avio
-osm:node/13124802366,node/13124802366,Malga Cengledino,46.0439928,10.6801227,,malga,Tione di Trento
-osm:way/29334896,way/29334896,Malga Stablasolo,46.4300312,10.7688055,1539,malga,Rabbi
-osm:way/30286551,way/30286551,Malga Panciana,46.2855152,10.821162,,malga,Commezzadura
-osm:way/35212334,way/35212334,Malga Roncher/ Malga Cavedine,45.9979084,11.0250474,,malga,Cavedine
+odt:491,node/12084031000,Malga Zochi,45.9639724,11.3138141,,agriturismo;malga;restaurant,Caldonazzo
+osm:node/12084033843,node/12084033843,Malga Melegna Zonta,45.8663017,11.2286406,,malga;restaurant,Folgaria
+osm:node/12112765937,node/12112765937,Malga San Giovanni al Monte,45.9725228,10.8894541,,malga;restaurant,Arco
+odt:467,node/12141677535,Malga Cime,45.7036873,10.9602783,,agriturismo;malga;restaurant,Avio
+odt:436,node/13124802366,Malga Cengledino,46.0439928,10.6801227,,agriturismo;malga;restaurant,Tione di Trento
+osm:way/29334896,way/29334896,Malga Stablasolo,46.4300312,10.7688055,1539,malga;restaurant,Rabbi
+osm:way/30286551,way/30286551,Malga Panciana,46.2855152,10.821162,,malga;restaurant,Commezzadura
+odt:468,way/35212334,Malga Roncher/ Malga Cavedine,45.9979084,11.0250474,,agriturismo;malga,Cavedine
 osm:way/38778241,way/38778241,Malga Termoncello,46.2513421,10.9664233,1856,malga,Campodenno
-osm:way/41989569,way/41989569,Malga Cimana,45.949854,11.0444473,,malga,Villa Lagarina
+osm:way/41989569,way/41989569,Malga Cimana,45.949854,11.0444473,,malga;restaurant,Villa Lagarina
 osm:way/44031807,way/44031807,Malga Monsur,45.8588157,10.6191834,,malga,Storo
-osm:way/59326765,way/59326765,Malga Romeno,46.3727172,11.1960773,1773,malga,Amblar-Don
-osm:way/59475042,way/59475042,Malga Borcola,45.8319927,11.2040549,,malga,Terragnolo
+osm:way/59326765,way/59326765,Malga Romeno,46.3727172,11.1960773,1773,malga;restaurant,Amblar-Don
+osm:way/59475042,way/59475042,Malga Borcola,45.8319927,11.2040549,,malga;restaurant,Terragnolo
 osm:way/60133602,way/60133602,Malga Nardis,45.9702962,10.7785898,1784,malga,Fiavé
 osm:way/60133604,way/60133604,malga Cogorna,45.9841479,10.7973558,1667,malga,Fiavé
 osm:way/60133605,way/60133605,Malga Casint,45.9723545,10.7418139,,malga,Borgo Lares
 osm:way/60133606,way/60133606,Malga Gavardina,45.9793207,10.7348855,1387,malga,Borgo Lares
-osm:way/60682445,way/60682445,Malga Bocche,46.3240752,11.7454075,1939,malga,Moena
+odt:251,way/60682445,Malga Bocche,46.3240752,11.7454075,1939,agriturismo;malga;restaurant,Moena
 osm:way/61319179,way/61319179,Malga di Amblar,46.3711808,11.1795326,1730,malga,Amblar-Don
 osm:way/66390582,way/66390582,Malga Monte Corno - Trudner Horn Alm,46.287755,11.3273621,1710,malga,Capriana
-osm:way/66403609,way/66403609,Malga Rolle,46.2961204,11.777017,,malga,Primiero San Martino di Castrozza
-osm:way/67334218,way/67334218,Malga Dossioli,45.7578183,10.8804136,,malga,Avio
-osm:way/69623842,way/69623842,Malga Susine,45.7754931,10.9390718,,malga,Brentonico
+odt:3,way/66403609,Malga Rolle,46.2961204,11.777017,2000,agriturismo;malga;restaurant,Primiero San Martino di Castrozza
+odt:409,way/67334218,Malga Dossioli,45.7578183,10.8804136,,agriturismo;malga;restaurant,Avio
+odt:330,way/69623842,Malga Susine,45.7754931,10.9390718,,agriturismo;malga;restaurant,Brentonico
 osm:way/70085323,way/70085323,Malga Nassere,46.1520232,11.5346806,1763,malga,Scurelle
-osm:way/70693571,way/70693571,Malga Baessa,46.1476457,11.4593558,,malga,Telve
+osm:way/70693571,way/70693571,Malga Baessa,46.1476457,11.4593558,,malga;restaurant,Telve
 osm:way/71055698,way/71055698,Malga Valsorda,46.2092484,11.7428348,,malga,Mezzano
-osm:way/71152400,way/71152400,Malga Cere,46.1425921,11.4830985,1713,malga,Telve
-osm:way/71394350,way/71394350,Malga Zambana,46.1502717,11.0283673,1792,malga,Terre d'Adige
+osm:way/71152400,way/71152400,Malga Cere,46.1425921,11.4830985,1713,malga;restaurant,Telve
+osm:way/71394350,way/71394350,Malga Zambana,46.1502717,11.0283673,1792,malga;restaurant,Terre d'Adige
 osm:way/72785842,way/72785842,Malga Fornasa Alta,46.1774347,11.409186,1892,malga,Valfloriana
-osm:way/74864827,way/74864827,Malga Spora,46.1901583,10.9519518,1855,malga,Spormaggiore
+odt:459,way/74864827,Malga Spora,46.1901583,10.9519518,1855,agriturismo;malga,Spormaggiore
 osm:way/75093426,way/75093426,Malga Sanzeno,46.3666133,11.1647488,1614,malga,Predaia
 osm:way/75093447,way/75093447,Malga di Don,46.3680288,11.1698622,1662,malga,Amblar-Don
-osm:way/76829171,way/76829171,Malga di Fondo,46.4886649,11.1775672,,malga,Borgo d'Anaunia
-osm:way/78610772,way/78610772,Malga Zanga,45.9062261,10.9391609,,malga,Arco
-osm:way/84658997,way/84658997,Malga Jumela,46.4401661,11.7190152,,malga,San Giovanni di Fassa - Sèn Jan
-osm:way/87793185,way/87793185,Malga Campobrun,45.7107992,11.1344162,,malga,Ala
-osm:way/88073967,way/88073967,Malga Montagnoli,46.2327499,10.8464356,,malga,Tre Ville
-osm:way/94715997,way/94715997,Malga Vigo,46.2643351,10.8333897,,malga,Pinzolo
-osm:way/94716003,way/94716003,Malga Folgarida di Dimaro,46.2753139,10.8504935,1662,malga,Dimaro Folgarida
+odt:59,way/76829171,Malga di Fondo,46.4886649,11.1775672,987,agriturismo;malga,Borgo d'Anaunia
+osm:way/78610772,way/78610772,Malga Zanga,45.9062261,10.9391609,,malga;restaurant,Arco
+osm:way/84658997,way/84658997,Malga Jumela,46.4401661,11.7190152,,malga;restaurant,San Giovanni di Fassa - Sèn Jan
+osm:way/87793185,way/87793185,Malga Campobrun,45.7107992,11.1344162,,malga;restaurant,Ala
+osm:way/88073967,way/88073967,Malga Montagnoli,46.2327499,10.8464356,,malga;restaurant,Tre Ville
+osm:way/94715997,way/94715997,Malga Vigo,46.2643351,10.8333897,,malga;restaurant,Pinzolo
+osm:way/94716003,way/94716003,Malga Folgarida di Dimaro,46.2753139,10.8504935,1662,malga;restaurant,Dimaro Folgarida
 osm:way/94716007,way/94716007,Malga di Sadron,46.3014867,10.8931084,,malga,Dimaro Folgarida
-osm:way/95122690,way/95122690,Malga Bordolona di Sotto,46.4322733,10.8892079,1806,malga,Bresimo
+odt:246,way/95122690,Malga Bordolona di Sotto,46.4322733,10.8892079,1806,agriturismo;malga;restaurant,Bresimo
 osm:way/95166086,way/95166086,Malga Binasia di Sopra,46.4408241,10.9443323,2138,malga,Bresimo
 osm:way/95467400,way/95467400,Malga Lavazzè,46.4565506,10.9628692,1639,malga,Rumo
 osm:way/95467411,way/95467411,Malga Masa Murada,46.4569902,10.9491884,2046,malga,Rumo
-osm:way/95540841,way/95540841,Malga Monte Sole Alta,46.3926477,10.7714579,2048,malga,Rabbi
-osm:way/95545961,way/95545961,Malga Stablaz alta,46.4095091,10.7481277,2000,malga,Rabbi
-osm:way/95592028,way/95592028,Malga Frattasecca,46.3521509,10.6465299,,malga,Pellizzano
+osm:way/95540841,way/95540841,Malga Monte Sole Alta,46.3926477,10.7714579,2048,malga;restaurant,Rabbi
+odt:331,way/95545961,Malga Stablaz alta,46.4095091,10.7481277,2000,agriturismo;malga,Rabbi
+osm:way/95592028,way/95592028,Malga Frattasecca,46.3521509,10.6465299,,malga;restaurant,Pellizzano
 osm:way/95877506,way/95877506,Malga Artuic,46.2768237,10.7793543,1976,malga,Pellizzano
 osm:way/95878043,way/95878043,Malga Sarodül,46.1872613,10.735542,1955,malga,Carisolo
 osm:way/96109066,way/96109066,Malga Selva Nera di Carciato,46.2958257,10.8897047,,malga,Dimaro Folgarida
@@ -1460,120 +1460,153 @@ osm:way/98121727,way/98121727,Malga Geridol,46.1831671,10.7356041,,malga,Carisol
 osm:way/98182035,way/98182035,Malga Valsorda di Verdesina,46.0615384,10.6607634,,malga,Porte di Rendena
 osm:way/102027360,way/102027360,Malga Leno,46.000011,10.4967503,,malga,Valdaone
 osm:way/105622539,way/105622539,Malga Nuova Coredo,46.323566,11.1741665,1562,malga,Predaia
-osm:way/106612449,way/106612449,Malga Lozen,46.1908373,11.785307,1487,malga,Mezzano
-osm:way/109731262,way/109731262,Malga Stabli,46.3363502,10.7811389,1814,malga,Mezzana
-osm:way/109918465,way/109918465,Malga Zocchi,45.821277,11.1252348,,malga,Trambileno
+odt:89,way/106612449,Malga Lozen,46.1908373,11.785307,1487,agriturismo;malga;restaurant,Mezzano
+osm:way/109731262,way/109731262,Malga Stabli,46.3363502,10.7811389,1814,malga;restaurant,Mezzana
+odt:489,way/109918465,Malga Zocchi,45.821277,11.1252348,,agriturismo;malga;restaurant,Trambileno
 osm:way/120306219,way/120306219,Malga Monte Alto,46.2180283,11.1868164,1080,malga,Giovo
-osm:way/121789066,way/121789066,Malga Tovre,46.155045,10.9588126,1450,malga,Molveno
-osm:way/122054743,way/122054743,Malga Alta di Pellizzano,46.2937626,10.776461,1558,malga,Pellizzano
-osm:way/122118919,way/122118919,Malga Couler,46.4447301,11.6436823,,malga,San Giovanni di Fassa - Sèn Jan
-osm:way/123034735,way/123034735,Malga Preghena di Sotto,46.4248722,10.9044897,1911,malga,Bresimo
-osm:way/124085340,way/124085340,Malga Val dei Brenzi,46.2017648,11.0592083,,malga,Spormaggiore
+odt:318,way/121789066,Malga Tovre,46.155045,10.9588126,1450,agriturismo;malga,Molveno
+odt:437,way/122054743,Malga Alta di Pellizzano,46.2937626,10.776461,1558,agriturismo;malga;restaurant,Pellizzano
+odt:479,way/122118919,Malga Couler,46.4447301,11.6436823,,agriturismo;malga;restaurant,San Giovanni di Fassa - Sèn Jan
+odt:311,way/123034735,Malga Preghena di Sotto,46.4248722,10.9044897,1911,agriturismo;malga;restaurant,Bresimo
+odt:376,way/124085340,Malga Val dei Brenzi,46.2017648,11.0592083,,agriturismo;malga,Spormaggiore
 osm:way/126997248,way/126997248,Malga Mendana,46.1171019,11.4244206,1847,malga,Telve di Sopra
-osm:way/128400106,way/128400106,Malga Pradont,46.5191716,11.0771623,1905,malga,Borgo d'Anaunia
-osm:way/128957129,way/128957129,Malga Montagna Granda,46.0569708,11.3126166,,malga,Pergine Valsugana
-osm:way/133213812,way/133213812,Malga di Fai,46.1523242,11.049755,1650,malga,Fai della Paganella
+osm:way/128400106,way/128400106,Malga Pradont,46.5191716,11.0771623,1905,malga;restaurant,Borgo d'Anaunia
+osm:way/128957129,way/128957129,Malga Montagna Granda,46.0569708,11.3126166,,malga;restaurant,Pergine Valsugana
+odt:469,way/133213812,Malga di Fai,46.1523242,11.049755,1650,agriturismo;malga;restaurant,Fai della Paganella
 osm:way/134580009,way/134580009,Malga Fierollo di Sopra,46.1036727,11.5811141,1747,malga,Bieno
 osm:way/138998505,way/138998505,Malga Pegol,45.8398102,10.6551234,,malga,Ledro
-osm:way/150649517,way/150649517,Malga Castrin - Aler Alm,46.515779,11.0541615,1814,malga,Borgo d'Anaunia
+odt:391,way/150649517,Malga Castrin - Aler Alm,46.515779,11.0541615,1814,agriturismo;malga;restaurant,Borgo d'Anaunia
 osm:way/153152058,way/153152058,Malga Belem,45.962238,11.2774096,,malga,Lavarone
-osm:way/154553303,way/154553303,Malga Pletzn,46.1172439,11.3634803,1600,malga,Fierozzo - Vlarotz
-osm:way/162602634,way/162602634,Malga Cioca,46.1744767,10.8003792,,malga,Pinzolo
-osm:way/162607233,way/162607233,Malga Mondifrà,46.2465915,10.8561872,,malga,Tre Ville
-osm:way/165309354,way/165309354,Malga Fratte,45.9487649,11.3497526,,malga,Levico Terme
+osm:way/154553303,way/154553303,Malga Pletzn,46.1172439,11.3634803,1600,malga;restaurant,Fierozzo - Vlarotz
+osm:way/162602634,way/162602634,Malga Cioca,46.1744767,10.8003792,,malga;restaurant,Pinzolo
+odt:2,way/162607233,Malga Mondifrà,46.2465915,10.8561872,782,agriturismo;malga;restaurant,Tre Ville
+osm:way/165309354,way/165309354,Malga Fratte,45.9487649,11.3497526,,malga;restaurant,Levico Terme
 osm:way/166745999,way/166745999,Malga Broi,46.0422362,11.3563277,,malga,Novaledo
-osm:way/168707810,way/168707810,Malga Mezzaselva,46.4246243,11.7557053,,malga,San Giovanni di Fassa - Sèn Jan
-osm:way/168921354,way/168921354,Malga Crocifisso,46.4165178,11.7193331,1526,malga,San Giovanni di Fassa - Sèn Jan
+osm:way/168707810,way/168707810,Malga Mezzaselva,46.4246243,11.7557053,,malga;restaurant,San Giovanni di Fassa - Sèn Jan
+osm:way/168921354,way/168921354,Malga Crocifisso,46.4165178,11.7193331,1526,malga;restaurant,San Giovanni di Fassa - Sèn Jan
 osm:way/169086996,way/169086996,Malga Cornisello,46.2232767,10.7238746,,malga,Carisolo
-osm:way/169282493,way/169282493,Malga Polinar,46.397416,10.8278184,1766,malga,Rabbi
+odt:428,way/169282493,Malga Polinar,46.397416,10.8278184,1766,agriturismo;malga;restaurant,Rabbi
 osm:way/170799073,way/170799073,Malga Casera (Soprasasso di sotto),46.3818617,10.8263638,1945,malga,Rabbi
 osm:way/170799074,way/170799074,Malga Soprasasso Alta,46.3780363,10.8229816,2207,malga,Rabbi
 osm:way/170983128,way/170983128,Malga Valletta Alta,46.1862528,11.3952711,1794,malga,Valfloriana
 osm:way/174578099,way/174578099,Malga Sassa,46.350121,10.7179077,2042,malga,Peio
-osm:way/175498756,way/175498756,Malga Fossetta,46.1880629,11.9044191,,malga,Primiero San Martino di Castrozza
+odt:438,way/175498756,Malga Fossetta,46.1880629,11.9044191,,agriturismo;malga;restaurant,Primiero San Martino di Castrozza
 osm:way/176936117,way/176936117,Malga di Brez,46.4879043,11.0684934,1845,malga,Novella
 osm:way/180727296,way/180727296,Malga Scanaiol,46.2223831,11.7881051,1745,malga,Imer
 osm:way/181479853,way/181479853,Malga Faé -Malga Doss del Bue,45.9830652,11.2047519,1031,malga,Altopiano della Vigolana
 osm:way/183406899,way/183406899,Malga Rava di Sopra,46.113042,11.5612135,2030,malga,Bieno
 osm:way/183407453,way/183407453,Malga Ravetta di Sopra,46.1144909,11.5531551,,malga,Castel Ivano
-osm:way/187931866,way/187931866,Malga Caino,45.9016678,10.6243234,,malga,Borgo Chiese
-osm:way/189445798,way/189445798,Malga Tuena,46.2714363,10.9319044,,malga,Ville d'Anaunia
+osm:way/187931866,way/187931866,Malga Caino,45.9016678,10.6243234,,malga;restaurant,Borgo Chiese
+odt:371,way/189445798,Malga Tuena,46.2714363,10.9319044,,agriturismo;malga,Ville d'Anaunia
 osm:way/191588222,way/191588222,Malga Quarazza,46.1164991,11.5965827,1604,malga,Pieve Tesino
-osm:way/200145885,way/200145885,Malga Pra' Alpesina,45.7634295,10.8785533,,malga,Avio
-osm:way/203393481,way/203393481,Malga Millegrobbe,45.9364631,11.3203542,,malga,Lavarone
-osm:way/211170709,way/211170709,Malga Sasso Piatto,46.5054128,11.7070745,2250,malga,Campitello di Fassa
-osm:way/225333422,way/225333422,Malga Ortesino,45.8983366,11.20532,1425,malga,Folgaria
-osm:way/229447409,way/229447409,Malga Fratazza,46.254416,11.7951376,,malga,Primiero San Martino di Castrozza
+osm:way/200145885,way/200145885,Malga Pra' Alpesina,45.7634295,10.8785533,,malga;restaurant,Avio
+osm:way/203393481,way/203393481,Malga Millegrobbe,45.9364631,11.3203542,,malga;restaurant,Lavarone
+odt:186,way/211170709,Malga Sasso Piatto,46.5054128,11.7070745,2250,agriturismo;malga;restaurant,Campitello di Fassa
+osm:way/225333422,way/225333422,Malga Ortesino,45.8983366,11.20532,1425,malga;restaurant,Folgaria
+osm:way/229447409,way/229447409,Malga Fratazza,46.254416,11.7951376,,malga;restaurant,Primiero San Martino di Castrozza
 osm:way/243494812,way/243494812,Malga Miesnotta di Mezzo,46.245857,11.6986666,,malga,Canal San Bovo
 osm:way/243494815,way/243494815,Malga Miesnotta di Sopra,46.2492346,11.6973018,,malga,Canal San Bovo
 osm:way/249332479,way/249332479,Malga Ai Piani,46.2271267,11.699651,,malga,Canal San Bovo
 osm:way/249332945,way/249332945,Malga Ai Piani,46.2273389,11.7001785,,malga,Canal San Bovo
 osm:way/255119471,way/255119471,Malga Vallazza,46.3414506,11.7906397,1947,malga,Primiero San Martino di Castrozza
 osm:way/259199862,way/259199862,Malga Meda,45.9939308,10.745629,1658,malga,Borgo Lares
-osm:way/291746077,way/291746077,Malga Contrin,46.4289663,11.8176837,,malga,San Giovanni di Fassa - Sèn Jan
+odt:374,way/291746077,Malga Contrin,46.4289663,11.8176837,,agriturismo;malga;restaurant,San Giovanni di Fassa - Sèn Jan
 osm:way/318974365,way/318974365,Malga Arzon,46.2242347,11.7548343,,malga,Imer
-osm:way/338525442,way/338525442,Malga Boer,46.3804417,11.8187881,,malga,Soraga di Fassa
+osm:way/338525442,way/338525442,Malga Boer,46.3804417,11.8187881,,malga;restaurant,Soraga di Fassa
 osm:way/363605931,way/363605931,Malga Cupolà di Sotto,46.2114954,11.5844826,1544,malga,Pieve Tesino
 osm:way/365827453,way/365827453,Malga Campa,46.23367,10.9730983,1978,malga,Campodenno
-osm:way/378749292,way/378749292,Malga Fossernica di dentro,46.2249542,11.6429582,1785,malga,Canal San Bovo
+odt:4,way/378749292,Malga Fossernica di dentro,46.2249542,11.6429582,1785,agriturismo;malga,Canal San Bovo
 osm:way/378750332,way/378750332,Malga Fiamena,46.1942494,11.7053003,,malga,Canal San Bovo
 osm:way/378750825,way/378750825,Malga Boalon,46.1866644,11.7299211,,malga,Canal San Bovo
 osm:way/378750826,way/378750826,Malga Boalon,46.1871537,11.7292829,,malga,Canal San Bovo
 osm:way/435854700,way/435854700,Malga Fiamena,46.194457,11.7048745,,malga,Canal San Bovo
-osm:way/438163683,way/438163683,Malga Fratte Bassa,46.4117217,10.7794002,1482,malga,Rabbi
+osm:way/438163683,way/438163683,Malga Fratte Bassa,46.4117217,10.7794002,1482,malga;restaurant,Rabbi
 osm:way/441520112,way/441520112,Malga Niscli,46.1149354,10.6379314,,malga,Pelugo
-osm:way/454726498,way/454726498,Malga Stableti,46.3925393,10.7879943,1598,malga,Rabbi
+odt:426,way/454726498,Malga Stableti,46.3925393,10.7879943,1598,agriturismo;malga;restaurant,Rabbi
 osm:way/479218878,way/479218878,Malga Tognola di san Vittore,46.2315277,11.7461738,,malga,Canal San Bovo
 osm:way/490919066,way/490919066,Malga Rava di Sotto,46.102463,11.5613527,1671,malga,Bieno
 osm:way/614045045,way/614045045,Malga Brenta Alta,46.1822716,10.8575633,,malga,Tre Ville
-osm:way/625772047,way/625772047,Malga Pala,46.2719618,11.8143147,1897,malga,Primiero San Martino di Castrozza
-osm:way/765413904,way/765413904,Malga Crel,46.2415273,11.7963261,1577,malga,Primiero San Martino di Castrozza
+odt:332,way/625772047,Malga Pala,46.2719618,11.8143147,1897,agriturismo;malga;restaurant,Primiero San Martino di Castrozza
+osm:way/765413904,way/765413904,Malga Crel,46.2415273,11.7963261,1577,malga;restaurant,Primiero San Martino di Castrozza
 osm:way/871558724,way/871558724,Malga Cupolà di Sopra,46.2108916,11.5656212,1827,malga,Pieve Tesino
-osm:relation/9813083,relation/9813083,Malga Valli,45.8517699,11.129004,1514,malga,Trambileno
+osm:relation/9813083,relation/9813083,Malga Valli,45.8517699,11.129004,1514,malga;restaurant,Trambileno
 osm:node/12297239249,node/12297239249,Malga Soler,46.4094052,11.6293003,,malga,San Giovanni di Fassa - Sèn Jan
 osm:way/67493500,way/67493500,Malga Sorgazza,46.1336293,11.5981674,,malga,Pieve Tesino
 osm:way/93282666,way/93282666,Malga Flavona,46.2252074,10.9306867,1858,malga,Ville d'Anaunia
 osm:way/140515976,way/140515976,Malga Cima Verle,45.9659241,11.3272852,1507,malga,Levico Terme
 osm:way/432923591,way/432923591,Malga Nambrone,46.2069278,10.7552169,1357,malga,Pinzolo
 osm:way/438244395,way/438244395,Malga Caldesa bassa,46.4228503,10.8199867,1835,malga,Rabbi
-osm:node/2079120735,node/2079120735,Agritur La Lanterna,46.1721967,11.1286295,,agriturismo,Lavis
-osm:way/432120248,way/432120248,Maso Santa Romina,46.1686656,11.7618164,,agriturismo,Canal San Bovo
-osm:node/943772764,node/943772764,Al Cermolo,46.3594694,11.039789,,agriturismo,Cles
+odt:36,node/2079120735,Agritur La Lanterna,46.1721967,11.1286295,238,agriturismo;restaurant,Lavis
+odt:20,way/432120248,Maso Santa Romina,46.1686656,11.7618164,757,agriturismo;restaurant,Canal San Bovo
 osm:node/6796837006,node/6796837006,B&B Airone,46.007459,11.3339173,,agriturismo,Levico Terme
-osm:node/7177341249,node/7177341249,La Dolce Mela,46.0888242,11.0132425,,agriturismo,Vallelaghi
-osm:node/7810372313,node/7810372313,Agritur Klopfhof,46.1084942,11.33237,1450,agriturismo,Fierozzo - Vlarotz
-osm:node/9142136107,node/9142136107,Agritur Maso Rover,46.1620049,11.1129425,,agriturismo,Lavis
-osm:node/9466134695,node/9466134695,Agritur Vin e Amor,45.9562769,10.9038432,,agriturismo,Dro
+odt:201,node/7810372313,Agritur Klopfhof,46.1084942,11.33237,1450,agriturismo,Fierozzo - Vlarotz
 osm:node/9835241702,node/9835241702,Arcolive,45.9215157,10.8767916,,agriturismo,Arco
-osm:node/9836676659,node/9836676659,Agriturismo Il Melograno,45.9104747,10.8775792,,agriturismo,Arco
 osm:node/9845827818,node/9845827818,Cantina Madonna delle Vittorie;Frantoio Madonna delle Vittorie,45.880404,10.8748965,,agriturismo,Arco
-osm:node/9855283925,node/9855283925,O-Live Agriresort,45.8969673,10.8671147,,agriturismo,Arco
-osm:node/9858434789,node/9858434789,Agriturismo Linda,45.9057051,10.868103,,agriturismo,Arco
-osm:node/9861891621,node/9861891621,Casa di Campagna,45.8957594,10.85715,,agriturismo,Riva del Garda
-osm:node/9869823111,node/9869823111,Agritur Planchenstainer,45.8910964,10.8598394,,agriturismo,Riva del Garda
-osm:node/9882505766,node/9882505766,Agritur Giovanazzi,45.8988826,10.8689627,,agriturismo,Arco
-osm:node/10945682231,node/10945682231,Agritur Maso Tratta,46.1588351,11.1152477,,agriturismo,Lavis
-osm:node/10945682232,node/10945682232,Agritur Maso Grener,46.158038,11.1142663,,agriturismo,Lavis
+odt:427,node/10945682231,Agritur Maso Tratta,46.1588351,11.1152477,,agriturismo,Lavis
 osm:node/11510438368,node/11510438368,Azienda agricola Pinabel,45.8924321,10.7009959,,agriturismo,Ledro
-osm:node/13568322844,node/13568322844,Ca' de Mel,46.0080216,10.8501561,,agriturismo,Fiavé
-osm:way/39690597,way/39690597,Agritur Masi Brenta,45.877986,11.086114,,agriturismo,Rovereto
-osm:way/69063454,way/69063454,Agritur Girasole,45.8996409,10.86932,,agriturismo,Arco
-osm:way/87537714,way/87537714,Chalet Fogajard,46.2058464,10.8186393,,agriturismo,Pinzolo
-osm:way/88062515,way/88062515,La Caigola,45.7494194,10.9968379,,agriturismo,Ala
-osm:way/93739003,way/93739003,Agritur Malga Candriai,46.0669322,11.0820927,,agriturismo,Trento
-osm:way/111436094,way/111436094,Agriturismo La Val,45.9972709,11.1911009,,agriturismo,Altopiano della Vigolana
+odt:191,way/87537714,Chalet Fogajard,46.2058464,10.8186393,,agriturismo,Pinzolo
+odt:377,way/88062515,La Caigola,45.7494194,10.9968379,,agriturismo,Ala
+odt:460,way/93739003,Agritur Malga Candriai,46.0669322,11.0820927,,agriturismo;malga,Trento
+odt:233,way/111436094,Agriturismo La Val,45.9972709,11.1911009,,agriturismo,Altopiano della Vigolana
 osm:way/118714287,way/118714287,Athabaska,46.0799671,10.9275484,,agriturismo,San Lorenzo Dorsino
-osm:way/127541072,way/127541072,La Casa Gialla,46.0099079,11.1078652,,agriturismo,Trento
 osm:way/208489885,way/208489885,Agrituorismo La Torretta,46.2089013,11.1127229,,agriturismo,Mezzocorona
-osm:way/218010425,way/218010425,Maso San Bartolomeo,46.3943434,11.1090915,,agriturismo,Romeno
-osm:way/255811693,way/255811693,Agritur Maso al Sole,46.0936075,11.2011831,,agriturismo,Civezzano
+odt:342,way/255811693,Agritur Maso al Sole,46.0936075,11.2011831,,agriturismo,Civezzano
 osm:way/255840628,way/255840628,,46.4406145,11.6985874,,agriturismo,San Giovanni di Fassa - Sèn Jan
 osm:way/288266963,way/288266963,Maso Naranch,45.8865267,10.9173813,,agriturismo,Mori
-osm:way/373933670,way/373933670,Agritur Malga Riondera,45.7245739,10.9668738,,agriturismo,Ala
-osm:way/437249664,way/437249664,Agritur Pisani,46.4529031,11.108484,,agriturismo,Novella
-osm:way/437249665,way/437249665,Agritur Belsogno,46.452868,11.1091409,,agriturismo,Novella
-osm:way/439355498,way/439355498,Agritur Maso Forcola,46.4435271,11.108791,,agriturismo,Novella
-osm:way/506505145,way/506505145,Agritur Berry House,46.0030571,11.1773993,,agriturismo,Altopiano della Vigolana
-osm:way/562069894,way/562069894,Agritur Verderame,46.0778394,11.1695844,,agriturismo,Trento
-osm:way/770869614,way/770869614,8 Grappoli Agritur,46.0621806,11.1483652,,agriturismo,Trento
-osm:way/1162543897,way/1162543897,Agritur Ponte Alto,46.0727068,11.1525044,,agriturismo,Trento
+odt:197,way/373933670,Agritur Malga Riondera,45.7245739,10.9668738,800,agriturismo;malga,Ala
+odt:384,way/439355498,Agritur Maso Forcola,46.4435271,11.108791,,agriturismo,Novella
+odt:249,way/506505145,Agritur Berry House,46.0030571,11.1773993,,agriturismo,Altopiano della Vigolana
+odt:122,way/1162543897,Agritur Ponte Alto,46.0727068,11.1525044,,agriturismo,Trento
+odt:1,,MONTIBELLER,46.04747,11.41183,535,agriturismo,Roncegno Terme
+odt:21,,MAS DALA VAL,46.41859,11.20189,1175,agriturismo,Ruffré-Mendola
+odt:41,,MASO CORRADINI,46.28047,11.43261,960,agriturismo,Castello-Molina di Fiemme
+odt:56,way/199553718,Malga S Pellegrino,46.3770966,11.7925709,1184,agriturismo;malga,Moena
+odt:61,,MASO POMAROLLI,46.15849,11.13217,630,agriturismo,Giovo
+odt:78,,LA CA' SUL LAGO,46.14024,11.25632,800,agriturismo,Baselga di Piné
+odt:95,,MASO LE 4 STAGIONI,45.92239,10.85769,,agriturismo,Arco
+odt:107,,MASO PERTICA,46.28268,11.42524,,agriturismo,Castello-Molina di Fiemme
+odt:120,,AGRITUR BEATRICI,46.06325,10.94442,,agriturismo,Vallelaghi
+odt:172,,IL FILO D'ERBA,46.18066,11.07487,,agriturismo,Fai della Paganella
+odt:183,node/4980463522,Malga Boffetàl,45.7455302,11.1674577,,agriturismo;malga,Vallarsa
+odt:194,,AGRITUR ANSELMI,46.35945,10.92329,750,agriturismo,Terzolas
+odt:195,,LA POLENTERA,45.85999,10.56803,500,agriturismo,Storo
+odt:196,,LA REGINA DEI PRATI,46.27948,11.47794,,agriturismo,Cavalese
+odt:214,,AGRITUR IL TEMPO DELLE MELE,46.36801,10.93863,800,agriturismo,Caldes
+odt:243,way/363011870,Malga Casapinello,46.0961506,11.4028391,1706,agriturismo;malga,Ronchi Valsugana
+odt:252,,AGRITUR DAL PEROTIN,46.00104,11.27053,,agriturismo,Caldonazzo
+odt:273,,AGRITUR AI STORTI,45.90859,11.00423,200,agriturismo,Isera
+odt:291,,NESTALP MALGA CAMPO,46.37327,10.73135,,agriturismo;malga,Peio
+odt:294,,ACETAIA DEL BALSAMICO TRENTINO,45.91994,10.84354,290,agriturismo,Tenno
+odt:304,,AGRITURISMO VALLAROM,45.72583,10.94887,,agriturismo,Avio
+odt:306,,AGRITUR CAMPO FIORITO,45.97627,10.98057,,agriturismo,Cavedine
+odt:323,,AGRITUR MALGA PIE’,46.38787,11.66045,,agriturismo,Soraga di Fassa
+odt:326,,AGRITURISMO FLORANDONOLE,46.17829,11.07325,,agriturismo,Fai della Paganella
+odt:327,,AGRITUR LA BETULLA,45.96379,10.96061,,agriturismo,Drena
+odt:337,,AGRITUR WEISS,46.40617,11.65662,,agriturismo,San Giovanni di Fassa - Sèn Jan
+odt:346,,MASO PERTENER,45.99805,10.87063,,agriturismo,Comano Terme
+odt:350,,AGRITUR SOREIE,46.40808,11.67421,,agriturismo,San Giovanni di Fassa - Sèn Jan
+odt:354,,MASO BERGAMINI,46.08473,11.1426,550,agriturismo,Trento
+odt:359,,AGRITURISMO FATTORIA FAMIGLIA DALCASTAGNE’,46.0718,11.4557,,agriturismo,Torcegno
+odt:382,,AGRITUR MASO FLONKERI,46.00023,11.21892,,agriturismo,Altopiano della Vigolana
+odt:393,way/122374772,Malga Monzoni,46.4008907,11.7373042,1820,agriturismo;malga,San Giovanni di Fassa - Sèn Jan
+odt:402,,AGRITUR SEDICI,46.02123,11.25641,,agriturismo,Tenna
+odt:410,,AGRITUR MASO ROMAN,46.13103,11.36483,,agriturismo,Palù del Fersina - Palai en Bersntol
+odt:419,,AGRITUR AL GALLO NERO,45.92087,10.83186,,agriturismo,Tenno
+odt:421,,AGRITURISMO BLUM,46.07546,11.53412,,agriturismo,Castel Ivano
+odt:422,,AGRITUR MASO LIBRAR,46.1132,11.13452,,agriturismo,Trento
+odt:425,,AGRITURISMO LE TERRE DI GU,45.92492,10.81841,,agriturismo,Tenno
+odt:433,,EL MALGET (MALGA PRADEDONT),46.33197,11.00434,,agriturismo;malga,Ville d'Anaunia
+odt:434,way/79635369,Malga Tassulla,46.3090318,10.9419496,2090,agriturismo;malga,Ville d'Anaunia
+odt:449,,AGRITUR AL RANCH,46.41543,11.17727,1200,agriturismo,Ruffré-Mendola
+odt:453,,AGRITURISMO MARGONE,46.03299,11.10377,,agriturismo,Trento
+odt:456,,AGRITUR CIASA DE PARE’,46.39946,11.66822,,agriturismo,Soraga di Fassa
+odt:457,way/70085317,Malga Caserina di Dentro,46.1558483,11.5271799,,agriturismo;malga,Scurelle
+odt:461,,BIOAGRITUR LA CASA DEI TRAJERI,46.1815,11.07312,,agriturismo,Fai della Paganella
+odt:471,,APICOLTURA GOCCE D’ORO,46.15786,11.28275,,agriturismo,Bedollo
+odt:472,,AGRI GRILL,46.28527,11.50873,,agriturismo,Tesero
+odt:473,,AGRITUR L’ORTO DI LAURA,46.08976,11.00354,,agriturismo,Vallelaghi
+odt:478,,AGRITUR LA CORTE DEI CILIEGI,46.07042,11.06,,agriturismo,Trento
+odt:487,node/330950415,Malga Rodeza,46.3082547,11.1729846,1570,agriturismo;malga,Predaia
+odt:488,node/1328656742,Malga Pontevecchio,46.4052277,10.6980284,,agriturismo;malga,Peio
+odt:499,,AGRITUR MASC ALOCH,46.42578,11.69119,,agriturismo,San Giovanni di Fassa - Sèn Jan
+odt:500,,AGRITUR MASO IL GIOCO,46.01583,10.81234,,agriturismo,Bleggio Superiore

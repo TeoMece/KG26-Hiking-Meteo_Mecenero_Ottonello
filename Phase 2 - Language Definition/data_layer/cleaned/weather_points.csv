@@ -54,3 +54,999 @@ pointId,latitude,longitude,elevation,kind,snowFieldCode,snowFieldName,isInValley
 7PVA,46.3394699,11.8012323,2045,snow field,7PVA,PASSO VALLES,
 8PAN,46.3095203,11.7475026,1535,snow field,8PAN,PANEVEGGIO,Comunità territoriale della Val di Fiemme
 9PTA,46.0501787,11.3198895,1775,snow field,9PTA,PANAROTTA,Comunità Alta Valsugana e Bersntol
+G000-014,45.684096,10.921853,352,model point,,,Comunità della Vallagarina
+G001-014,45.706554,10.921853,146,model point,,,Comunità della Vallagarina
+G001-015,45.706554,10.954243,967,model point,,,Comunità della Vallagarina
+G001-016,45.706554,10.986633,1347,model point,,,Comunità della Vallagarina
+G001-017,45.706554,11.019022,1690,model point,,,Comunità della Vallagarina
+G001-019,45.706554,11.083801,1144,model point,,,Comunità della Vallagarina
+G001-020,45.706554,11.116191,1377,model point,,,Comunità della Vallagarina
+G002-012,45.729011,10.857074,1632,model point,,,Comunità della Vallagarina
+G002-013,45.729011,10.889464,1104,model point,,,Comunità della Vallagarina
+G002-014,45.729011,10.921853,615,model point,,,Comunità della Vallagarina
+G002-015,45.729011,10.954243,197,model point,,,Comunità della Vallagarina
+G002-016,45.729011,10.986633,881,model point,,,Comunità della Vallagarina
+G002-017,45.729011,11.019022,1223,model point,,,Comunità della Vallagarina
+G002-018,45.729011,11.051412,868,model point,,,Comunità della Vallagarina
+G002-019,45.729011,11.083801,1029,model point,,,Comunità della Vallagarina
+G002-020,45.729011,11.116191,1937,model point,,,Comunità della Vallagarina
+G002-021,45.729011,11.14858,1461,model point,,,Comunità della Vallagarina
+G003-013,45.751469,10.889464,1280,model point,,,Comunità della Vallagarina
+G003-014,45.751469,10.921853,458,model point,,,Comunità della Vallagarina
+G003-015,45.751469,10.954243,653,model point,,,Comunità della Vallagarina
+G003-016,45.751469,10.986633,135,model point,,,Comunità della Vallagarina
+G003-017,45.751469,11.019022,345,model point,,,Comunità della Vallagarina
+G003-018,45.751469,11.051412,891,model point,,,Comunità della Vallagarina
+G003-019,45.751469,11.083801,1617,model point,,,Comunità della Vallagarina
+G003-020,45.751469,11.116191,1167,model point,,,Comunità della Vallagarina
+G003-021,45.751469,11.14858,1127,model point,,,Comunità della Vallagarina
+G004-013,45.773927,10.889464,1134,model point,,,Comunità della Vallagarina
+G004-014,45.773927,10.921853,1443,model point,,,Comunità della Vallagarina
+G004-015,45.773927,10.954243,1384,model point,,,Comunità della Vallagarina
+G004-016,45.773927,10.986633,638,model point,,,Comunità della Vallagarina
+G004-017,45.773927,11.019022,290,model point,,,Comunità della Vallagarina
+G004-018,45.773927,11.051412,592,model point,,,Comunità della Vallagarina
+G004-019,45.773927,11.083801,1451,model point,,,Comunità della Vallagarina
+G004-020,45.773927,11.116191,738,model point,,,Comunità della Vallagarina
+G004-021,45.773927,11.14858,1286,model point,,,Comunità della Vallagarina
+G005-002,45.796385,10.533179,459,model point,,,Comunità delle Giudicarie
+G005-003,45.796385,10.565568,951,model point,,,Comunità delle Giudicarie
+G005-013,45.796385,10.889464,1566,model point,,,Comunità della Vallagarina
+G005-014,45.796385,10.921853,1178,model point,,,Comunità della Vallagarina
+G005-015,45.796385,10.954243,836,model point,,,Comunità della Vallagarina
+G005-016,45.796385,10.986633,820,model point,,,Comunità della Vallagarina
+G005-017,45.796385,11.019022,151,model point,,,Comunità della Vallagarina
+G005-018,45.796385,11.051412,890,model point,,,Comunità della Vallagarina
+G005-019,45.796385,11.083801,1131,model point,,,Comunità della Vallagarina
+G005-020,45.796385,11.116191,914,model point,,,Comunità della Vallagarina
+G005-021,45.796385,11.14858,1683,model point,,,Comunità della Vallagarina
+G005-022,45.796385,11.18097,2108,model point,,,Comunità della Vallagarina
+G006-003,45.818842,10.565568,1034,model point,,,Comunità delle Giudicarie
+G006-004,45.818842,10.597958,1466,model point,,,Comunità delle Giudicarie
+G006-005,45.818842,10.630347,1219,model point,,,Comunità delle Giudicarie
+G006-013,45.818842,10.889464,1848,model point,,,Comunità Alto Garda e Ledro
+G006-014,45.818842,10.921853,1289,model point,,,Comunità della Vallagarina
+G006-015,45.818842,10.954243,709,model point,,,Comunità della Vallagarina
+G006-016,45.818842,10.986633,534,model point,,,Comunità della Vallagarina
+G006-017,45.818842,11.019022,582,model point,,,Comunità della Vallagarina
+G006-018,45.818842,11.051412,1458,model point,,,Comunità della Vallagarina
+G006-019,45.818842,11.083801,645,model point,,,Comunità della Vallagarina
+G006-020,45.818842,11.116191,1507,model point,,,Comunità della Vallagarina
+G006-021,45.818842,11.14858,1870,model point,,,Comunità della Vallagarina
+G006-022,45.818842,11.18097,1598,model point,,,Comunità della Vallagarina
+G007-002,45.8413,10.533179,851,model point,,,Comunità delle Giudicarie
+G007-003,45.8413,10.565568,385,model point,,,Comunità delle Giudicarie
+G007-004,45.8413,10.597958,636,model point,,,Comunità delle Giudicarie
+G007-005,45.8413,10.630347,922,model point,,,Comunità delle Giudicarie
+G007-006,45.8413,10.662737,1348,model point,,,Comunità Alto Garda e Ledro
+G007-007,45.8413,10.695127,1856,model point,,,Comunità Alto Garda e Ledro
+G007-009,45.8413,10.759906,1249,model point,,,Comunità Alto Garda e Ledro
+G007-010,45.8413,10.792295,1225,model point,,,Comunità Alto Garda e Ledro
+G007-011,45.8413,10.824685,250,model point,,,Comunità Alto Garda e Ledro
+G007-012,45.8413,10.857074,65,model point,,,Comunità Alto Garda e Ledro
+G007-013,45.8413,10.889464,1069,model point,,,Comunità Alto Garda e Ledro
+G007-014,45.8413,10.921853,850,model point,,,Comunità della Vallagarina
+G007-015,45.8413,10.954243,377,model point,,,Comunità della Vallagarina
+G007-016,45.8413,10.986633,311,model point,,,Comunità della Vallagarina
+G007-017,45.8413,11.019022,256,model point,,,Comunità della Vallagarina
+G007-018,45.8413,11.051412,1164,model point,,,Comunità della Vallagarina
+G007-019,45.8413,11.083801,854,model point,,,Comunità della Vallagarina
+G007-020,45.8413,11.116191,1637,model point,,,Comunità della Vallagarina
+G007-021,45.8413,11.14858,1807,model point,,,Comunità della Vallagarina
+G007-022,45.8413,11.18097,1423,model point,,,Comunità della Vallagarina
+G007-023,45.8413,11.21336,1531,model point,,,Comunità della Vallagarina
+G008-002,45.863758,10.533179,1672,model point,,,Comunità delle Giudicarie
+G008-003,45.863758,10.565568,607,model point,,,Comunità delle Giudicarie
+G008-004,45.863758,10.597958,1287,model point,,,Comunità delle Giudicarie
+G008-005,45.863758,10.630347,1288,model point,,,Comunità Alto Garda e Ledro
+G008-006,45.863758,10.662737,1242,model point,,,Comunità Alto Garda e Ledro
+G008-007,45.863758,10.695127,1632,model point,,,Comunità Alto Garda e Ledro
+G008-008,45.863758,10.727516,934,model point,,,Comunità Alto Garda e Ledro
+G008-009,45.863758,10.759906,860,model point,,,Comunità Alto Garda e Ledro
+G008-010,45.863758,10.792295,506,model point,,,Comunità Alto Garda e Ledro
+G008-011,45.863758,10.824685,326,model point,,,Comunità Alto Garda e Ledro
+G008-012,45.863758,10.857074,65,model point,,,Comunità Alto Garda e Ledro
+G008-013,45.863758,10.889464,330,model point,,,Comunità Alto Garda e Ledro
+G008-014,45.863758,10.921853,216,model point,,,Comunità della Vallagarina
+G008-015,45.863758,10.954243,666,model point,,,Comunità della Vallagarina
+G008-016,45.863758,10.986633,569,model point,,,Comunità della Vallagarina
+G008-017,45.863758,11.019022,174,model point,,,Comunità della Vallagarina
+G008-018,45.863758,11.051412,534,model point,,,Comunità della Vallagarina
+G008-019,45.863758,11.083801,695,model point,,,Comunità della Vallagarina
+G008-020,45.863758,11.116191,769,model point,,,Comunità della Vallagarina
+G008-021,45.863758,11.14858,1278,model point,,,Comunità della Vallagarina
+G008-022,45.863758,11.18097,696,model point,,,Comunità della Vallagarina
+G008-023,45.863758,11.21336,1587,model point,,,Comunità della Vallagarina
+G009-001,45.886216,10.500789,1837,model point,,,Comunità delle Giudicarie
+G009-002,45.886216,10.533179,1595,model point,,,Comunità delle Giudicarie
+G009-003,45.886216,10.565568,1632,model point,,,Comunità delle Giudicarie
+G009-004,45.886216,10.597958,446,model point,,,Comunità delle Giudicarie
+G009-005,45.886216,10.630347,1156,model point,,,Comunità Alto Garda e Ledro
+G009-006,45.886216,10.662737,914,model point,,,Comunità Alto Garda e Ledro
+G009-007,45.886216,10.695127,771,model point,,,Comunità Alto Garda e Ledro
+G009-008,45.886216,10.727516,666,model point,,,Comunità Alto Garda e Ledro
+G009-009,45.886216,10.759906,748,model point,,,Comunità Alto Garda e Ledro
+G009-010,45.886216,10.792295,1562,model point,,,Comunità Alto Garda e Ledro
+G009-011,45.886216,10.824685,1107,model point,,,Comunità Alto Garda e Ledro
+G009-012,45.886216,10.857074,71,model point,,,Comunità Alto Garda e Ledro
+G009-013,45.886216,10.889464,302,model point,,,Comunità Alto Garda e Ledro
+G009-014,45.886216,10.921853,962,model point,,,Comunità della Vallagarina
+G009-015,45.886216,10.954243,1029,model point,,,Comunità della Vallagarina
+G009-016,45.886216,10.986633,1062,model point,,,Comunità della Vallagarina
+G009-017,45.886216,11.019022,180,model point,,,Comunità della Vallagarina
+G009-018,45.886216,11.051412,222,model point,,,Comunità della Vallagarina
+G009-019,45.886216,11.083801,896,model point,,,Comunità della Vallagarina
+G009-020,45.886216,11.116191,1322,model point,,,Comunità della Vallagarina
+G009-021,45.886216,11.14858,1250,model point,,,Comunità della Vallagarina
+G009-022,45.886216,11.18097,1593,model point,,,Comunità della Vallagarina
+G009-023,45.886216,11.21336,1550,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G009-024,45.886216,11.245749,1634,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G010-002,45.908674,10.533179,1614,model point,,,Comunità delle Giudicarie
+G010-003,45.908674,10.565568,1205,model point,,,Comunità delle Giudicarie
+G010-004,45.908674,10.597958,1012,model point,,,Comunità delle Giudicarie
+G010-005,45.908674,10.630347,832,model point,,,Comunità delle Giudicarie
+G010-006,45.908674,10.662737,1151,model point,,,Comunità Alto Garda e Ledro
+G010-007,45.908674,10.695127,1096,model point,,,Comunità Alto Garda e Ledro
+G010-008,45.908674,10.727516,767,model point,,,Comunità Alto Garda e Ledro
+G010-009,45.908674,10.759906,1694,model point,,,Comunità Alto Garda e Ledro
+G010-010,45.908674,10.792295,1138,model point,,,Comunità Alto Garda e Ledro
+G010-011,45.908674,10.824685,847,model point,,,Comunità Alto Garda e Ledro
+G010-012,45.908674,10.857074,79,model point,,,Comunità Alto Garda e Ledro
+G010-013,45.908674,10.889464,89,model point,,,Comunità Alto Garda e Ledro
+G010-014,45.908674,10.921853,577,model point,,,Comunità Alto Garda e Ledro
+G010-015,45.908674,10.954243,1445,model point,,,Comunità della Vallagarina
+G010-016,45.908674,10.986633,1192,model point,,,Comunità della Vallagarina
+G010-017,45.908674,11.019022,252,model point,,,Comunità della Vallagarina
+G010-018,45.908674,11.051412,352,model point,,,Comunità della Vallagarina
+G010-019,45.908674,11.083801,474,model point,,,Comunità della Vallagarina
+G010-020,45.908674,11.116191,1085,model point,,,Comunità della Vallagarina
+G010-021,45.908674,11.14858,725,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G010-022,45.908674,11.18097,1162,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G010-023,45.908674,11.21336,1224,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G010-024,45.908674,11.245749,1410,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G011-001,45.931131,10.500789,2217,model point,,,Comunità delle Giudicarie
+G011-002,45.931131,10.533179,1806,model point,,,Comunità delle Giudicarie
+G011-003,45.931131,10.565568,1980,model point,,,Comunità delle Giudicarie
+G011-004,45.931131,10.597958,1267,model point,,,Comunità delle Giudicarie
+G011-005,45.931131,10.630347,736,model point,,,Comunità delle Giudicarie
+G011-006,45.931131,10.662737,1461,model point,,,Comunità delle Giudicarie
+G011-007,45.931131,10.695127,2024,model point,,,Comunità Alto Garda e Ledro
+G011-008,45.931131,10.727516,1095,model point,,,Comunità Alto Garda e Ledro
+G011-009,45.931131,10.759906,1577,model point,,,Comunità Alto Garda e Ledro
+G011-010,45.931131,10.792295,1170,model point,,,Comunità Alto Garda e Ledro
+G011-011,45.931131,10.824685,582,model point,,,Comunità Alto Garda e Ledro
+G011-012,45.931131,10.857074,661,model point,,,Comunità Alto Garda e Ledro
+G011-013,45.931131,10.889464,231,model point,,,Comunità Alto Garda e Ledro
+G011-014,45.931131,10.921853,656,model point,,,Comunità Alto Garda e Ledro
+G011-015,45.931131,10.954243,1699,model point,,,Comunità Alto Garda e Ledro
+G011-016,45.931131,10.986633,1567,model point,,,Comunità della Vallagarina
+G011-017,45.931131,11.019022,706,model point,,,Comunità della Vallagarina
+G011-018,45.931131,11.051412,292,model point,,,Comunità della Vallagarina
+G011-019,45.931131,11.083801,186,model point,,,Comunità della Vallagarina
+G011-020,45.931131,11.116191,378,model point,,,Comunità della Vallagarina
+G011-021,45.931131,11.14858,677,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G011-022,45.931131,11.18097,1679,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G011-023,45.931131,11.21336,1329,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G011-024,45.931131,11.245749,1015,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G011-025,45.931131,11.278139,1182,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G011-026,45.931131,11.310528,1108,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G011-027,45.931131,11.342918,1451,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G012-001,45.953589,10.500789,2281,model point,,,Comunità delle Giudicarie
+G012-002,45.953589,10.533179,1766,model point,,,Comunità delle Giudicarie
+G012-003,45.953589,10.565568,1691,model point,,,Comunità delle Giudicarie
+G012-004,45.953589,10.597958,1066,model point,,,Comunità delle Giudicarie
+G012-005,45.953589,10.630347,1031,model point,,,Comunità delle Giudicarie
+G012-006,45.953589,10.662737,972,model point,,,Comunità delle Giudicarie
+G012-007,45.953589,10.695127,1525,model point,,,Comunità delle Giudicarie
+G012-008,45.953589,10.727516,1560,model point,,,Comunità Alto Garda e Ledro
+G012-009,45.953589,10.759906,1682,model point,,,Comunità Alto Garda e Ledro
+G012-010,45.953589,10.792295,1351,model point,,,Comunità Alto Garda e Ledro
+G012-011,45.953589,10.824685,1355,model point,,,Comunità Alto Garda e Ledro
+G012-012,45.953589,10.857074,746,model point,,,Comunità Alto Garda e Ledro
+G012-013,45.953589,10.889464,697,model point,,,Comunità Alto Garda e Ledro
+G012-014,45.953589,10.921853,334,model point,,,Comunità Alto Garda e Ledro
+G012-015,45.953589,10.954243,780,model point,,,Comunità Alto Garda e Ledro
+G012-016,45.953589,10.986633,1093,model point,,,Comunità della Valle dei Laghi
+G012-017,45.953589,11.019022,995,model point,,,Comunità della Vallagarina
+G012-018,45.953589,11.051412,1270,model point,,,Comunità della Vallagarina
+G012-019,45.953589,11.083801,685,model point,,,Comunità della Vallagarina
+G012-020,45.953589,11.116191,500,model point,,,Comunità della Vallagarina
+G012-021,45.953589,11.14858,1392,model point,,,Comunità della Vallagarina
+G012-022,45.953589,11.18097,1860,model point,,,Comunità della Vallagarina
+G012-023,45.953589,11.21336,1126,model point,,,Comunità Alta Valsugana e Bersntol
+G012-024,45.953589,11.245749,1200,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G012-025,45.953589,11.278139,1361,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G012-026,45.953589,11.310528,1415,model point,,,Magnifica Comunità degli Altipiani Cimbri
+G012-027,45.953589,11.342918,1402,model point,,,Comunità Alta Valsugana e Bersntol
+G012-028,45.953589,11.375307,1507,model point,,,Comunità Alta Valsugana e Bersntol
+G013-000,45.976047,10.4684,2203,model point,,,Comunità delle Giudicarie
+G013-001,45.976047,10.500789,2328,model point,,,Comunità delle Giudicarie
+G013-002,45.976047,10.533179,1131,model point,,,Comunità delle Giudicarie
+G013-003,45.976047,10.565568,1336,model point,,,Comunità delle Giudicarie
+G013-004,45.976047,10.597958,1960,model point,,,Comunità delle Giudicarie
+G013-005,45.976047,10.630347,1598,model point,,,Comunità delle Giudicarie
+G013-006,45.976047,10.662737,784,model point,,,Comunità delle Giudicarie
+G013-007,45.976047,10.695127,1534,model point,,,Comunità delle Giudicarie
+G013-008,45.976047,10.727516,1418,model point,,,Comunità delle Giudicarie
+G013-009,45.976047,10.759906,1602,model point,,,Comunità delle Giudicarie
+G013-010,45.976047,10.792295,1829,model point,,,Comunità delle Giudicarie
+G013-011,45.976047,10.824685,796,model point,,,Comunità delle Giudicarie
+G013-012,45.976047,10.857074,704,model point,,,Comunità delle Giudicarie
+G013-013,45.976047,10.889464,1211,model point,,,Comunità Alto Garda e Ledro
+G013-014,45.976047,10.921853,227,model point,,,Comunità Alto Garda e Ledro
+G013-015,45.976047,10.954243,687,model point,,,Comunità della Valle dei Laghi
+G013-016,45.976047,10.986633,665,model point,,,Comunità della Valle dei Laghi
+G013-017,45.976047,11.019022,1439,model point,,,Comunità della Valle dei Laghi
+G013-018,45.976047,11.051412,827,model point,,,Territorio Val d'Adige
+G013-019,45.976047,11.083801,379,model point,,,Territorio Val d'Adige
+G013-020,45.976047,11.116191,249,model point,,,Comunità della Vallagarina
+G013-021,45.976047,11.14858,1596,model point,,,Territorio Val d'Adige
+G013-022,45.976047,11.18097,1683,model point,,,Comunità Alta Valsugana e Bersntol
+G013-023,45.976047,11.21336,991,model point,,,Comunità Alta Valsugana e Bersntol
+G013-024,45.976047,11.245749,596,model point,,,Comunità Alta Valsugana e Bersntol
+G013-025,45.976047,11.278139,739,model point,,,Comunità Alta Valsugana e Bersntol
+G013-026,45.976047,11.310528,1243,model point,,,Comunità Alta Valsugana e Bersntol
+G013-027,45.976047,11.342918,1795,model point,,,Comunità Alta Valsugana e Bersntol
+G013-035,45.976047,11.602034,1357,model point,,,Comunità Valsugana e Tesino
+G013-036,45.976047,11.634424,1439,model point,,,Comunità Valsugana e Tesino
+G013-037,45.976047,11.666813,885,model point,,,Comunità Valsugana e Tesino
+G014-000,45.998505,10.4684,2247,model point,,,Comunità delle Giudicarie
+G014-001,45.998505,10.500789,1521,model point,,,Comunità delle Giudicarie
+G014-002,45.998505,10.533179,1597,model point,,,Comunità delle Giudicarie
+G014-003,45.998505,10.565568,1722,model point,,,Comunità delle Giudicarie
+G014-004,45.998505,10.597958,2320,model point,,,Comunità delle Giudicarie
+G014-005,45.998505,10.630347,1629,model point,,,Comunità delle Giudicarie
+G014-006,45.998505,10.662737,1281,model point,,,Comunità delle Giudicarie
+G014-007,45.998505,10.695127,804,model point,,,Comunità delle Giudicarie
+G014-008,45.998505,10.727516,1611,model point,,,Comunità delle Giudicarie
+G014-009,45.998505,10.759906,1727,model point,,,Comunità delle Giudicarie
+G014-010,45.998505,10.792295,1029,model point,,,Comunità delle Giudicarie
+G014-011,45.998505,10.824685,694,model point,,,Comunità delle Giudicarie
+G014-012,45.998505,10.857074,701,model point,,,Comunità delle Giudicarie
+G014-013,45.998505,10.889464,1189,model point,,,Comunità delle Giudicarie
+G014-014,45.998505,10.921853,275,model point,,,Comunità Alto Garda e Ledro
+G014-015,45.998505,10.954243,243,model point,,,Comunità della Valle dei Laghi
+G014-016,45.998505,10.986633,550,model point,,,Comunità della Valle dei Laghi
+G014-017,45.998505,11.019022,1501,model point,,,Comunità della Valle dei Laghi
+G014-018,45.998505,11.051412,1742,model point,,,Territorio Val d'Adige
+G014-019,45.998505,11.083801,951,model point,,,Territorio Val d'Adige
+G014-020,45.998505,11.116191,183,model point,,,Territorio Val d'Adige
+G014-021,45.998505,11.14858,746,model point,,,Territorio Val d'Adige
+G014-022,45.998505,11.18097,710,model point,,,Comunità Alta Valsugana e Bersntol
+G014-023,45.998505,11.21336,647,model point,,,Comunità Alta Valsugana e Bersntol
+G014-024,45.998505,11.245749,520,model point,,,Comunità Alta Valsugana e Bersntol
+G014-025,45.998505,11.278139,460,model point,,,Comunità Alta Valsugana e Bersntol
+G014-026,45.998505,11.310528,437,model point,,,Comunità Alta Valsugana e Bersntol
+G014-027,45.998505,11.342918,613,model point,,,Comunità Alta Valsugana e Bersntol
+G014-028,45.998505,11.375307,1105,model point,,,Comunità Valsugana e Tesino
+G014-029,45.998505,11.407697,1006,model point,,,Comunità Valsugana e Tesino
+G014-030,45.998505,11.440086,1196,model point,,,Comunità Valsugana e Tesino
+G014-031,45.998505,11.472476,2159,model point,,,Comunità Valsugana e Tesino
+G014-035,45.998505,11.602034,1196,model point,,,Comunità Valsugana e Tesino
+G014-036,45.998505,11.634424,919,model point,,,Comunità Valsugana e Tesino
+G014-037,45.998505,11.666813,238,model point,,,Comunità Valsugana e Tesino
+G015-001,46.020962,10.500789,2089,model point,,,Comunità delle Giudicarie
+G015-002,46.020962,10.533179,1827,model point,,,Comunità delle Giudicarie
+G015-003,46.020962,10.565568,2676,model point,,,Comunità delle Giudicarie
+G015-004,46.020962,10.597958,1708,model point,,,Comunità delle Giudicarie
+G015-005,46.020962,10.630347,1477,model point,,,Comunità delle Giudicarie
+G015-006,46.020962,10.662737,1164,model point,,,Comunità delle Giudicarie
+G015-007,46.020962,10.695127,1354,model point,,,Comunità delle Giudicarie
+G015-008,46.020962,10.727516,790,model point,,,Comunità delle Giudicarie
+G015-009,46.020962,10.759906,1193,model point,,,Comunità delle Giudicarie
+G015-010,46.020962,10.792295,1743,model point,,,Comunità delle Giudicarie
+G015-011,46.020962,10.824685,714,model point,,,Comunità delle Giudicarie
+G015-012,46.020962,10.857074,453,model point,,,Comunità delle Giudicarie
+G015-013,46.020962,10.889464,715,model point,,,Comunità delle Giudicarie
+G015-014,46.020962,10.921853,964,model point,,,Comunità Alto Garda e Ledro
+G015-015,46.020962,10.954243,250,model point,,,Comunità della Valle dei Laghi
+G015-016,46.020962,10.986633,488,model point,,,Comunità della Valle dei Laghi
+G015-017,46.020962,11.019022,1614,model point,,,Comunità della Valle dei Laghi
+G015-018,46.020962,11.051412,1666,model point,,,Territorio Val d'Adige
+G015-019,46.020962,11.083801,1178,model point,,,Territorio Val d'Adige
+G015-020,46.020962,11.116191,185,model point,,,Territorio Val d'Adige
+G015-021,46.020962,11.14858,489,model point,,,Territorio Val d'Adige
+G015-022,46.020962,11.18097,1496,model point,,,Comunità Alta Valsugana e Bersntol
+G015-023,46.020962,11.21336,979,model point,,,Comunità Alta Valsugana e Bersntol
+G015-024,46.020962,11.245749,446,model point,,,Comunità Alta Valsugana e Bersntol
+G015-025,46.020962,11.278139,587,model point,,,Comunità Alta Valsugana e Bersntol
+G015-026,46.020962,11.310528,684,model point,,,Comunità Alta Valsugana e Bersntol
+G015-027,46.020962,11.342918,577,model point,,,Comunità Alta Valsugana e Bersntol
+G015-028,46.020962,11.375307,423,model point,,,Comunità Valsugana e Tesino
+G015-029,46.020962,11.407697,818,model point,,,Comunità Valsugana e Tesino
+G015-030,46.020962,11.440086,961,model point,,,Comunità Valsugana e Tesino
+G015-031,46.020962,11.472476,888,model point,,,Comunità Valsugana e Tesino
+G015-032,46.020962,11.504866,1388,model point,,,Comunità Valsugana e Tesino
+G015-033,46.020962,11.537255,1233,model point,,,Comunità Valsugana e Tesino
+G015-034,46.020962,11.569645,698,model point,,,Comunità Valsugana e Tesino
+G015-035,46.020962,11.602034,294,model point,,,Comunità Valsugana e Tesino
+G015-036,46.020962,11.634424,514,model point,,,Comunità Valsugana e Tesino
+G015-037,46.020962,11.666813,1329,model point,,,Comunità Valsugana e Tesino
+G016-001,46.04342,10.500789,2098,model point,,,Comunità delle Giudicarie
+G016-002,46.04342,10.533179,2384,model point,,,Comunità delle Giudicarie
+G016-003,46.04342,10.565568,2741,model point,,,Comunità delle Giudicarie
+G016-004,46.04342,10.597958,2257,model point,,,Comunità delle Giudicarie
+G016-005,46.04342,10.630347,1409,model point,,,Comunità delle Giudicarie
+G016-006,46.04342,10.662737,2007,model point,,,Comunità delle Giudicarie
+G016-007,46.04342,10.695127,1272,model point,,,Comunità delle Giudicarie
+G016-008,46.04342,10.727516,555,model point,,,Comunità delle Giudicarie
+G016-009,46.04342,10.759906,501,model point,,,Comunità delle Giudicarie
+G016-010,46.04342,10.792295,1036,model point,,,Comunità delle Giudicarie
+G016-011,46.04342,10.824685,1139,model point,,,Comunità delle Giudicarie
+G016-012,46.04342,10.857074,541,model point,,,Comunità delle Giudicarie
+G016-013,46.04342,10.889464,417,model point,,,Comunità delle Giudicarie
+G016-014,46.04342,10.921853,1245,model point,,,Comunità delle Giudicarie
+G016-015,46.04342,10.954243,249,model point,,,Comunità della Valle dei Laghi
+G016-016,46.04342,10.986633,422,model point,,,Comunità della Valle dei Laghi
+G016-017,46.04342,11.019022,1427,model point,,,Comunità della Valle dei Laghi
+G016-018,46.04342,11.051412,1369,model point,,,Territorio Val d'Adige
+G016-019,46.04342,11.083801,1311,model point,,,Territorio Val d'Adige
+G016-020,46.04342,11.116191,182,model point,,,Territorio Val d'Adige
+G016-021,46.04342,11.14858,424,model point,,,Territorio Val d'Adige
+G016-022,46.04342,11.18097,1128,model point,,,Territorio Val d'Adige
+G016-023,46.04342,11.21336,716,model point,,,Comunità Alta Valsugana e Bersntol
+G016-024,46.04342,11.245749,599,model point,,,Comunità Alta Valsugana e Bersntol
+G016-025,46.04342,11.278139,999,model point,,,Comunità Alta Valsugana e Bersntol
+G016-026,46.04342,11.310528,1602,model point,,,Comunità Alta Valsugana e Bersntol
+G016-027,46.04342,11.342918,1569,model point,,,Comunità Alta Valsugana e Bersntol
+G016-028,46.04342,11.375307,1041,model point,,,Comunità Valsugana e Tesino
+G016-029,46.04342,11.407697,458,model point,,,Comunità Valsugana e Tesino
+G016-030,46.04342,11.440086,437,model point,,,Comunità Valsugana e Tesino
+G016-031,46.04342,11.472476,430,model point,,,Comunità Valsugana e Tesino
+G016-032,46.04342,11.504866,428,model point,,,Comunità Valsugana e Tesino
+G016-033,46.04342,11.537255,313,model point,,,Comunità Valsugana e Tesino
+G016-034,46.04342,11.569645,753,model point,,,Comunità Valsugana e Tesino
+G016-035,46.04342,11.602034,1123,model point,,,Comunità Valsugana e Tesino
+G016-036,46.04342,11.634424,717,model point,,,Comunità Valsugana e Tesino
+G016-037,46.04342,11.666813,1076,model point,,,Comunità Valsugana e Tesino
+G017-001,46.065878,10.500789,2430,model point,,,Comunità delle Giudicarie
+G017-002,46.065878,10.533179,1763,model point,,,Comunità delle Giudicarie
+G017-003,46.065878,10.565568,2570,model point,,,Comunità delle Giudicarie
+G017-004,46.065878,10.597958,2741,model point,,,Comunità delle Giudicarie
+G017-005,46.065878,10.630347,2256,model point,,,Comunità delle Giudicarie
+G017-006,46.065878,10.662737,1893,model point,,,Comunità delle Giudicarie
+G017-007,46.065878,10.695127,1075,model point,,,Comunità delle Giudicarie
+G017-008,46.065878,10.727516,886,model point,,,Comunità delle Giudicarie
+G017-009,46.065878,10.759906,1057,model point,,,Comunità delle Giudicarie
+G017-010,46.065878,10.792295,1228,model point,,,Comunità delle Giudicarie
+G017-011,46.065878,10.824685,938,model point,,,Comunità delle Giudicarie
+G017-012,46.065878,10.857074,1585,model point,,,Comunità delle Giudicarie
+G017-013,46.065878,10.889464,639,model point,,,Comunità delle Giudicarie
+G017-014,46.065878,10.921853,623,model point,,,Comunità delle Giudicarie
+G017-015,46.065878,10.954243,868,model point,,,Comunità della Valle dei Laghi
+G017-016,46.065878,10.986633,247,model point,,,Comunità della Valle dei Laghi
+G017-017,46.065878,11.019022,911,model point,,,Comunità della Valle dei Laghi
+G017-018,46.065878,11.051412,700,model point,,,Territorio Val d'Adige
+G017-019,46.065878,11.083801,966,model point,,,Territorio Val d'Adige
+G017-020,46.065878,11.116191,193,model point,,,Territorio Val d'Adige
+G017-021,46.065878,11.14858,364,model point,,,Territorio Val d'Adige
+G017-022,46.065878,11.18097,704,model point,,,Territorio Val d'Adige
+G017-023,46.065878,11.21336,439,model point,,,Comunità Alta Valsugana e Bersntol
+G017-024,46.065878,11.245749,491,model point,,,Comunità Alta Valsugana e Bersntol
+G017-025,46.065878,11.278139,1099,model point,,,Comunità Alta Valsugana e Bersntol
+G017-026,46.065878,11.310528,1195,model point,,,Comunità Alta Valsugana e Bersntol
+G017-027,46.065878,11.342918,2025,model point,,,Comunità Valsugana e Tesino
+G017-028,46.065878,11.375307,1407,model point,,,Comunità Valsugana e Tesino
+G017-029,46.065878,11.407697,1035,model point,,,Comunità Valsugana e Tesino
+G017-030,46.065878,11.440086,650,model point,,,Comunità Valsugana e Tesino
+G017-031,46.065878,11.472476,577,model point,,,Comunità Valsugana e Tesino
+G017-032,46.065878,11.504866,410,model point,,,Comunità Valsugana e Tesino
+G017-033,46.065878,11.537255,522,model point,,,Comunità Valsugana e Tesino
+G017-034,46.065878,11.569645,1276,model point,,,Comunità Valsugana e Tesino
+G017-035,46.065878,11.602034,821,model point,,,Comunità Valsugana e Tesino
+G017-036,46.065878,11.634424,836,model point,,,Comunità Valsugana e Tesino
+G017-037,46.065878,11.666813,1077,model point,,,Comunità Valsugana e Tesino
+G018-002,46.088336,10.533179,2562,model point,,,Comunità delle Giudicarie
+G018-003,46.088336,10.565568,1891,model point,,,Comunità delle Giudicarie
+G018-004,46.088336,10.597958,2584,model point,,,Comunità delle Giudicarie
+G018-005,46.088336,10.630347,2160,model point,,,Comunità delle Giudicarie
+G018-006,46.088336,10.662737,1788,model point,,,Comunità delle Giudicarie
+G018-007,46.088336,10.695127,1425,model point,,,Comunità delle Giudicarie
+G018-008,46.088336,10.727516,648,model point,,,Comunità delle Giudicarie
+G018-009,46.088336,10.759906,1498,model point,,,Comunità delle Giudicarie
+G018-010,46.088336,10.792295,1490,model point,,,Comunità delle Giudicarie
+G018-011,46.088336,10.824685,1675,model point,,,Comunità delle Giudicarie
+G018-012,46.088336,10.857074,1886,model point,,,Comunità delle Giudicarie
+G018-013,46.088336,10.889464,1106,model point,,,Comunità delle Giudicarie
+G018-014,46.088336,10.921853,827,model point,,,Comunità delle Giudicarie
+G018-015,46.088336,10.954243,1360,model point,,,Comunità delle Giudicarie
+G018-016,46.088336,10.986633,896,model point,,,Comunità della Valle dei Laghi
+G018-017,46.088336,11.019022,574,model point,,,Comunità della Valle dei Laghi
+G018-018,46.088336,11.051412,423,model point,,,Territorio Val d'Adige
+G018-019,46.088336,11.083801,702,model point,,,Territorio Val d'Adige
+G018-020,46.088336,11.116191,197,model point,,,Territorio Val d'Adige
+G018-021,46.088336,11.14858,714,model point,,,Territorio Val d'Adige
+G018-022,46.088336,11.18097,460,model point,,,Comunità Alta Valsugana e Bersntol
+G018-023,46.088336,11.21336,578,model point,,,Comunità Alta Valsugana e Bersntol
+G018-024,46.088336,11.245749,911,model point,,,Comunità Alta Valsugana e Bersntol
+G018-025,46.088336,11.278139,831,model point,,,Comunità Alta Valsugana e Bersntol
+G018-026,46.088336,11.310528,1235,model point,,,Comunità Alta Valsugana e Bersntol
+G018-027,46.088336,11.342918,1712,model point,,,Comunità Alta Valsugana e Bersntol
+G018-028,46.088336,11.375307,2201,model point,,,Comunità Valsugana e Tesino
+G018-029,46.088336,11.407697,1692,model point,,,Comunità Valsugana e Tesino
+G018-030,46.088336,11.440086,1009,model point,,,Comunità Valsugana e Tesino
+G018-031,46.088336,11.472476,1398,model point,,,Comunità Valsugana e Tesino
+G018-032,46.088336,11.504866,560,model point,,,Comunità Valsugana e Tesino
+G018-033,46.088336,11.537255,1199,model point,,,Comunità Valsugana e Tesino
+G018-034,46.088336,11.569645,1140,model point,,,Comunità Valsugana e Tesino
+G018-035,46.088336,11.602034,1287,model point,,,Comunità Valsugana e Tesino
+G018-036,46.088336,11.634424,1222,model point,,,Comunità Valsugana e Tesino
+G018-037,46.088336,11.666813,1632,model point,,,Comunità Valsugana e Tesino
+G019-003,46.110794,10.565568,2089,model point,,,Comunità delle Giudicarie
+G019-004,46.110794,10.597958,3246,model point,,,Comunità delle Giudicarie
+G019-005,46.110794,10.630347,2220,model point,,,Comunità delle Giudicarie
+G019-006,46.110794,10.662737,1834,model point,,,Comunità delle Giudicarie
+G019-007,46.110794,10.695127,1815,model point,,,Comunità delle Giudicarie
+G019-008,46.110794,10.727516,1254,model point,,,Comunità delle Giudicarie
+G019-009,46.110794,10.759906,948,model point,,,Comunità delle Giudicarie
+G019-010,46.110794,10.792295,1796,model point,,,Comunità delle Giudicarie
+G019-011,46.110794,10.824685,1531,model point,,,Comunità delle Giudicarie
+G019-012,46.110794,10.857074,2425,model point,,,Comunità delle Giudicarie
+G019-013,46.110794,10.889464,1419,model point,,,Comunità delle Giudicarie
+G019-014,46.110794,10.921853,1772,model point,,,Comunità delle Giudicarie
+G019-015,46.110794,10.954243,932,model point,,,Comunità delle Giudicarie
+G019-016,46.110794,10.986633,1642,model point,,,Comunità della Valle dei Laghi
+G019-017,46.110794,11.019022,1205,model point,,,Comunità della Valle dei Laghi
+G019-018,46.110794,11.051412,762,model point,,,Comunità della Valle dei Laghi
+G019-019,46.110794,11.083801,245,model point,,,Territorio Val d'Adige
+G019-020,46.110794,11.116191,356,model point,,,Territorio Val d'Adige
+G019-021,46.110794,11.14858,778,model point,,,Territorio Val d'Adige
+G019-022,46.110794,11.18097,731,model point,,,Comunità Alta Valsugana e Bersntol
+G019-023,46.110794,11.21336,674,model point,,,Comunità Alta Valsugana e Bersntol
+G019-024,46.110794,11.245749,952,model point,,,Comunità Alta Valsugana e Bersntol
+G019-025,46.110794,11.278139,1413,model point,,,Comunità Alta Valsugana e Bersntol
+G019-026,46.110794,11.310528,914,model point,,,Comunità Alta Valsugana e Bersntol
+G019-027,46.110794,11.342918,1555,model point,,,Comunità Alta Valsugana e Bersntol
+G019-028,46.110794,11.375307,2017,model point,,,Comunità Alta Valsugana e Bersntol
+G019-029,46.110794,11.407697,1944,model point,,,Comunità Valsugana e Tesino
+G019-030,46.110794,11.440086,1973,model point,,,Comunità Valsugana e Tesino
+G019-031,46.110794,11.472476,1638,model point,,,Comunità Valsugana e Tesino
+G019-032,46.110794,11.504866,994,model point,,,Comunità Valsugana e Tesino
+G019-033,46.110794,11.537255,2019,model point,,,Comunità Valsugana e Tesino
+G019-034,46.110794,11.569645,2317,model point,,,Comunità Valsugana e Tesino
+G019-035,46.110794,11.602034,1636,model point,,,Comunità Valsugana e Tesino
+G019-036,46.110794,11.634424,1393,model point,,,Comunità Valsugana e Tesino
+G019-037,46.110794,11.666813,1668,model point,,,Comunità Valsugana e Tesino
+G019-038,46.110794,11.699203,1617,model point,,,Comunità Valsugana e Tesino
+G019-039,46.110794,11.731593,1228,model point,,,Comunità Valsugana e Tesino
+G019-040,46.110794,11.763982,1258,model point,,,Comunità di Primiero
+G019-041,46.110794,11.796372,1466,model point,,,Comunità di Primiero
+G019-042,46.110794,11.828761,1883,model point,,,Comunità di Primiero
+G020-003,46.133251,10.565568,2331,model point,,,Comunità delle Giudicarie
+G020-004,46.133251,10.597958,2991,model point,,,Comunità delle Giudicarie
+G020-005,46.133251,10.630347,2364,model point,,,Comunità delle Giudicarie
+G020-006,46.133251,10.662737,2191,model point,,,Comunità delle Giudicarie
+G020-007,46.133251,10.695127,1976,model point,,,Comunità delle Giudicarie
+G020-008,46.133251,10.727516,1943,model point,,,Comunità delle Giudicarie
+G020-009,46.133251,10.759906,725,model point,,,Comunità delle Giudicarie
+G020-010,46.133251,10.792295,1489,model point,,,Comunità delle Giudicarie
+G020-011,46.133251,10.824685,1971,model point,,,Comunità delle Giudicarie
+G020-012,46.133251,10.857074,2476,model point,,,Comunità delle Giudicarie
+G020-013,46.133251,10.889464,2032,model point,,,Comunità delle Giudicarie
+G020-014,46.133251,10.921853,1677,model point,,,Comunità delle Giudicarie
+G020-015,46.133251,10.954243,827,model point,,,Comunità delle Giudicarie
+G020-016,46.133251,10.986633,1477,model point,,,Comunità della Valle dei Laghi
+G020-017,46.133251,11.019022,1932,model point,,,Comunità della Valle dei Laghi
+G020-018,46.133251,11.051412,1077,model point,,,Comunità della Valle dei Laghi
+G020-019,46.133251,11.083801,204,model point,,,Comunità Rotaliana-Königsberg
+G020-020,46.133251,11.116191,284,model point,,,Territorio Val d'Adige
+G020-021,46.133251,11.14858,691,model point,,,Territorio Val d'Adige
+G020-022,46.133251,11.18097,860,model point,,,Comunità della Valle di Cembra
+G020-023,46.133251,11.21336,809,model point,,,Comunità Alta Valsugana e Bersntol
+G020-024,46.133251,11.245749,967,model point,,,Comunità Alta Valsugana e Bersntol
+G020-025,46.133251,11.278139,1501,model point,,,Comunità Alta Valsugana e Bersntol
+G020-026,46.133251,11.310528,1642,model point,,,Comunità Alta Valsugana e Bersntol
+G020-027,46.133251,11.342918,1429,model point,,,Comunità Alta Valsugana e Bersntol
+G020-028,46.133251,11.375307,1778,model point,,,Comunità Alta Valsugana e Bersntol
+G020-029,46.133251,11.407697,2122,model point,,,Comunità Valsugana e Tesino
+G020-030,46.133251,11.440086,1998,model point,,,Comunità Valsugana e Tesino
+G020-031,46.133251,11.472476,1298,model point,,,Comunità Valsugana e Tesino
+G020-032,46.133251,11.504866,1254,model point,,,Comunità Valsugana e Tesino
+G020-033,46.133251,11.537255,1988,model point,,,Comunità Valsugana e Tesino
+G020-034,46.133251,11.569645,2292,model point,,,Comunità Valsugana e Tesino
+G020-035,46.133251,11.602034,1416,model point,,,Comunità Valsugana e Tesino
+G020-036,46.133251,11.634424,1798,model point,,,Comunità Valsugana e Tesino
+G020-037,46.133251,11.666813,1953,model point,,,Comunità Valsugana e Tesino
+G020-038,46.133251,11.699203,1298,model point,,,Comunità Valsugana e Tesino
+G020-039,46.133251,11.731593,597,model point,,,Comunità di Primiero
+G020-040,46.133251,11.763982,898,model point,,,Comunità di Primiero
+G020-041,46.133251,11.796372,1432,model point,,,Comunità di Primiero
+G020-042,46.133251,11.828761,933,model point,,,Comunità di Primiero
+G020-043,46.133251,11.861151,1241,model point,,,Comunità di Primiero
+G020-044,46.133251,11.89354,1424,model point,,,Comunità di Primiero
+G021-003,46.155709,10.565568,3031,model point,,,Comunità delle Giudicarie
+G021-004,46.155709,10.597958,2699,model point,,,Comunità delle Giudicarie
+G021-005,46.155709,10.630347,2204,model point,,,Comunità delle Giudicarie
+G021-006,46.155709,10.662737,1755,model point,,,Comunità delle Giudicarie
+G021-007,46.155709,10.695127,1553,model point,,,Comunità delle Giudicarie
+G021-008,46.155709,10.727516,1831,model point,,,Comunità delle Giudicarie
+G021-009,46.155709,10.759906,758,model point,,,Comunità delle Giudicarie
+G021-010,46.155709,10.792295,1315,model point,,,Comunità delle Giudicarie
+G021-011,46.155709,10.824685,1916,model point,,,Comunità delle Giudicarie
+G021-012,46.155709,10.857074,2682,model point,,,Comunità delle Giudicarie
+G021-013,46.155709,10.889464,2513,model point,,,Comunità delle Giudicarie
+G021-014,46.155709,10.921853,2113,model point,,,Comunità della Paganella
+G021-015,46.155709,10.954243,1470,model point,,,Comunità della Paganella
+G021-016,46.155709,10.986633,1113,model point,,,Comunità della Paganella
+G021-017,46.155709,11.019022,1405,model point,,,Comunità della Paganella
+G021-018,46.155709,11.051412,1576,model point,,,Comunità della Paganella
+G021-019,46.155709,11.083801,201,model point,,,Comunità Rotaliana-Königsberg
+G021-020,46.155709,11.116191,364,model point,,,Comunità Rotaliana-Königsberg
+G021-021,46.155709,11.14858,382,model point,,,Comunità della Valle di Cembra
+G021-022,46.155709,11.18097,383,model point,,,Comunità della Valle di Cembra
+G021-023,46.155709,11.21336,377,model point,,,Comunità della Valle di Cembra
+G021-024,46.155709,11.245749,1129,model point,,,Comunità Alta Valsugana e Bersntol
+G021-025,46.155709,11.278139,1053,model point,,,Comunità Alta Valsugana e Bersntol
+G021-026,46.155709,11.310528,1220,model point,,,Comunità Alta Valsugana e Bersntol
+G021-027,46.155709,11.342918,1927,model point,,,Comunità Alta Valsugana e Bersntol
+G021-028,46.155709,11.375307,2226,model point,,,Comunità Alta Valsugana e Bersntol
+G021-029,46.155709,11.407697,1781,model point,,,Comunità Valsugana e Tesino
+G021-030,46.155709,11.440086,1542,model point,,,Comunità Valsugana e Tesino
+G021-031,46.155709,11.472476,2069,model point,,,Comunità Valsugana e Tesino
+G021-032,46.155709,11.504866,1846,model point,,,Comunità Valsugana e Tesino
+G021-033,46.155709,11.537255,1841,model point,,,Comunità Valsugana e Tesino
+G021-034,46.155709,11.569645,2275,model point,,,Comunità Valsugana e Tesino
+G021-035,46.155709,11.602034,2156,model point,,,Comunità Valsugana e Tesino
+G021-036,46.155709,11.634424,2131,model point,,,Comunità Valsugana e Tesino
+G021-037,46.155709,11.666813,1512,model point,,,Comunità Valsugana e Tesino
+G021-038,46.155709,11.699203,1243,model point,,,Comunità di Primiero
+G021-039,46.155709,11.731593,731,model point,,,Comunità di Primiero
+G021-040,46.155709,11.763982,1380,model point,,,Comunità di Primiero
+G021-041,46.155709,11.796372,820,model point,,,Comunità di Primiero
+G021-042,46.155709,11.828761,1047,model point,,,Comunità di Primiero
+G021-043,46.155709,11.861151,1342,model point,,,Comunità di Primiero
+G021-044,46.155709,11.89354,1394,model point,,,Comunità di Primiero
+G022-003,46.178167,10.565568,2744,model point,,,Comunità delle Giudicarie
+G022-004,46.178167,10.597958,2456,model point,,,Comunità delle Giudicarie
+G022-005,46.178167,10.630347,1552,model point,,,Comunità delle Giudicarie
+G022-006,46.178167,10.662737,2182,model point,,,Comunità delle Giudicarie
+G022-007,46.178167,10.695127,2166,model point,,,Comunità delle Giudicarie
+G022-008,46.178167,10.727516,1611,model point,,,Comunità delle Giudicarie
+G022-009,46.178167,10.759906,1239,model point,,,Comunità delle Giudicarie
+G022-010,46.178167,10.792295,1409,model point,,,Comunità delle Giudicarie
+G022-011,46.178167,10.824685,1618,model point,,,Comunità delle Giudicarie
+G022-012,46.178167,10.857074,1780,model point,,,Comunità delle Giudicarie
+G022-013,46.178167,10.889464,2535,model point,,,Comunità delle Giudicarie
+G022-014,46.178167,10.921853,2042,model point,,,Comunità della Paganella
+G022-015,46.178167,10.954243,2205,model point,,,Comunità della Paganella
+G022-016,46.178167,10.986633,1570,model point,,,Comunità della Paganella
+G022-017,46.178167,11.019022,1024,model point,,,Comunità della Paganella
+G022-018,46.178167,11.051412,997,model point,,,Comunità della Paganella
+G022-019,46.178167,11.083801,838,model point,,,Comunità della Paganella
+G022-020,46.178167,11.116191,203,model point,,,Comunità Rotaliana-Königsberg
+G022-021,46.178167,11.14858,818,model point,,,Comunità della Valle di Cembra
+G022-022,46.178167,11.18097,917,model point,,,Comunità della Valle di Cembra
+G022-023,46.178167,11.21336,835,model point,,,Comunità della Valle di Cembra
+G022-024,46.178167,11.245749,453,model point,,,Comunità della Valle di Cembra
+G022-025,46.178167,11.278139,852,model point,,,Comunità della Valle di Cembra
+G022-026,46.178167,11.310528,1534,model point,,,Comunità Alta Valsugana e Bersntol
+G022-027,46.178167,11.342918,1382,model point,,,Comunità Alta Valsugana e Bersntol
+G022-028,46.178167,11.375307,1988,model point,,,Comunità Alta Valsugana e Bersntol
+G022-029,46.178167,11.407697,1903,model point,,,Comunità territoriale della Val di Fiemme
+G022-030,46.178167,11.440086,1899,model point,,,Comunità territoriale della Val di Fiemme
+G022-031,46.178167,11.472476,2306,model point,,,Comunità territoriale della Val di Fiemme
+G022-032,46.178167,11.504866,2196,model point,,,Comunità Valsugana e Tesino
+G022-033,46.178167,11.537255,2136,model point,,,Comunità Valsugana e Tesino
+G022-034,46.178167,11.569645,1935,model point,,,Comunità Valsugana e Tesino
+G022-035,46.178167,11.602034,2570,model point,,,Comunità Valsugana e Tesino
+G022-036,46.178167,11.634424,1662,model point,,,Comunità Valsugana e Tesino
+G022-037,46.178167,11.666813,1685,model point,,,Comunità di Primiero
+G022-038,46.178167,11.699203,843,model point,,,Comunità di Primiero
+G022-039,46.178167,11.731593,1744,model point,,,Comunità di Primiero
+G022-040,46.178167,11.763982,1659,model point,,,Comunità di Primiero
+G022-041,46.178167,11.796372,1738,model point,,,Comunità di Primiero
+G022-042,46.178167,11.828761,738,model point,,,Comunità di Primiero
+G022-043,46.178167,11.861151,1321,model point,,,Comunità di Primiero
+G022-044,46.178167,11.89354,1730,model point,,,Comunità di Primiero
+G022-045,46.178167,11.92593,2033,model point,,,Comunità di Primiero
+G023-003,46.200625,10.565568,2398,model point,,,Comunità delle Giudicarie
+G023-004,46.200625,10.597958,1814,model point,,,Comunità delle Giudicarie
+G023-005,46.200625,10.630347,2055,model point,,,Comunità delle Giudicarie
+G023-006,46.200625,10.662737,2875,model point,,,Comunità delle Giudicarie
+G023-007,46.200625,10.695127,2553,model point,,,Comunità delle Giudicarie
+G023-008,46.200625,10.727516,2143,model point,,,Comunità delle Giudicarie
+G023-009,46.200625,10.759906,1349,model point,,,Comunità delle Giudicarie
+G023-010,46.200625,10.792295,1417,model point,,,Comunità delle Giudicarie
+G023-011,46.200625,10.824685,1181,model point,,,Comunità delle Giudicarie
+G023-012,46.200625,10.857074,1784,model point,,,Comunità delle Giudicarie
+G023-013,46.200625,10.889464,2295,model point,,,Comunità delle Giudicarie
+G023-014,46.200625,10.921853,2416,model point,,,Comunità della Val di Non
+G023-015,46.200625,10.954243,2625,model point,,,Comunità della Paganella
+G023-016,46.200625,10.986633,1610,model point,,,Comunità della Paganella
+G023-017,46.200625,11.019022,783,model point,,,Comunità della Paganella
+G023-018,46.200625,11.051412,1095,model point,,,Comunità della Paganella
+G023-019,46.200625,11.083801,763,model point,,,Comunità della Paganella
+G023-020,46.200625,11.116191,211,model point,,,Comunità Rotaliana-Königsberg
+G023-021,46.200625,11.14858,331,model point,,,Comunità Rotaliana-Königsberg
+G023-022,46.200625,11.18097,929,model point,,,Comunità della Valle di Cembra
+G023-023,46.200625,11.21336,1250,model point,,,Comunità della Valle di Cembra
+G023-024,46.200625,11.245749,848,model point,,,Comunità della Valle di Cembra
+G023-025,46.200625,11.278139,836,model point,,,Comunità della Valle di Cembra
+G023-026,46.200625,11.310528,1112,model point,,,Comunità della Valle di Cembra
+G023-027,46.200625,11.342918,1507,model point,,,Comunità della Valle di Cembra
+G023-028,46.200625,11.375307,1917,model point,,,Comunità territoriale della Val di Fiemme
+G023-029,46.200625,11.407697,1871,model point,,,Comunità territoriale della Val di Fiemme
+G023-030,46.200625,11.440086,1445,model point,,,Comunità territoriale della Val di Fiemme
+G023-031,46.200625,11.472476,2072,model point,,,Comunità territoriale della Val di Fiemme
+G023-032,46.200625,11.504866,2296,model point,,,Comunità territoriale della Val di Fiemme
+G023-033,46.200625,11.537255,2289,model point,,,Comunità Valsugana e Tesino
+G023-034,46.200625,11.569645,1853,model point,,,Comunità Valsugana e Tesino
+G023-035,46.200625,11.602034,1552,model point,,,Comunità Valsugana e Tesino
+G023-036,46.200625,11.634424,1474,model point,,,Comunità Valsugana e Tesino
+G023-037,46.200625,11.666813,879,model point,,,Comunità di Primiero
+G023-038,46.200625,11.699203,1448,model point,,,Comunità di Primiero
+G023-039,46.200625,11.731593,2091,model point,,,Comunità di Primiero
+G023-040,46.200625,11.763982,2228,model point,,,Comunità di Primiero
+G023-041,46.200625,11.796372,1678,model point,,,Comunità di Primiero
+G023-042,46.200625,11.828761,1071,model point,,,Comunità di Primiero
+G023-043,46.200625,11.861151,1204,model point,,,Comunità di Primiero
+G023-044,46.200625,11.89354,1921,model point,,,Comunità di Primiero
+G023-045,46.200625,11.92593,1096,model point,,,Comunità di Primiero
+G024-004,46.223082,10.597958,2742,model point,,,Comunità della Valle di Sole
+G024-005,46.223082,10.630347,3226,model point,,,Comunità delle Giudicarie
+G024-006,46.223082,10.662737,3116,model point,,,Comunità della Valle di Sole
+G024-007,46.223082,10.695127,2880,model point,,,Comunità delle Giudicarie
+G024-008,46.223082,10.727516,2133,model point,,,Comunità delle Giudicarie
+G024-009,46.223082,10.759906,2005,model point,,,Comunità delle Giudicarie
+G024-010,46.223082,10.792295,1980,model point,,,Comunità delle Giudicarie
+G024-011,46.223082,10.824685,1495,model point,,,Comunità delle Giudicarie
+G024-012,46.223082,10.857074,2030,model point,,,Comunità delle Giudicarie
+G024-013,46.223082,10.889464,2284,model point,,,Comunità delle Giudicarie
+G024-014,46.223082,10.921853,2022,model point,,,Comunità della Val di Non
+G024-015,46.223082,10.954243,2410,model point,,,Comunità della Val di Non
+G024-016,46.223082,10.986633,1991,model point,,,Comunità della Val di Non
+G024-017,46.223082,11.019022,816,model point,,,Comunità della Val di Non
+G024-018,46.223082,11.051412,557,model point,,,Comunità della Paganella
+G024-019,46.223082,11.083801,234,model point,,,Comunità Rotaliana-Königsberg
+G024-020,46.223082,11.116191,727,model point,,,Comunità Rotaliana-Königsberg
+G024-021,46.223082,11.14858,206,model point,,,Comunità Rotaliana-Königsberg
+G024-022,46.223082,11.18097,1028,model point,,,Comunità della Valle di Cembra
+G024-024,46.223082,11.245749,1392,model point,,,Comunità della Valle di Cembra
+G024-025,46.223082,11.278139,1206,model point,,,Comunità della Valle di Cembra
+G024-026,46.223082,11.310528,729,model point,,,Comunità della Valle di Cembra
+G024-027,46.223082,11.342918,1462,model point,,,Comunità della Valle di Cembra
+G024-028,46.223082,11.375307,1666,model point,,,Comunità territoriale della Val di Fiemme
+G024-029,46.223082,11.407697,1492,model point,,,Comunità territoriale della Val di Fiemme
+G024-030,46.223082,11.440086,1986,model point,,,Comunità territoriale della Val di Fiemme
+G024-031,46.223082,11.472476,2113,model point,,,Comunità territoriale della Val di Fiemme
+G024-032,46.223082,11.504866,2344,model point,,,Comunità territoriale della Val di Fiemme
+G024-033,46.223082,11.537255,2301,model point,,,Comunità territoriale della Val di Fiemme
+G024-034,46.223082,11.569645,1999,model point,,,Comunità territoriale della Val di Fiemme
+G024-035,46.223082,11.602034,1686,model point,,,Comunità Valsugana e Tesino
+G024-036,46.223082,11.634424,1589,model point,,,Comunità di Primiero
+G024-037,46.223082,11.666813,1934,model point,,,Comunità di Primiero
+G024-038,46.223082,11.699203,1511,model point,,,Comunità di Primiero
+G024-039,46.223082,11.731593,1548,model point,,,Comunità di Primiero
+G024-040,46.223082,11.763982,1984,model point,,,Comunità di Primiero
+G024-041,46.223082,11.796372,1525,model point,,,Comunità di Primiero
+G024-042,46.223082,11.828761,1469,model point,,,Comunità di Primiero
+G024-043,46.223082,11.861151,1606,model point,,,Comunità di Primiero
+G024-044,46.223082,11.89354,1433,model point,,,Comunità di Primiero
+G025-004,46.24554,10.597958,2245,model point,,,Comunità della Valle di Sole
+G025-005,46.24554,10.630347,2509,model point,,,Comunità della Valle di Sole
+G025-006,46.24554,10.662737,2029,model point,,,Comunità della Valle di Sole
+G025-007,46.24554,10.695127,2611,model point,,,Comunità della Valle di Sole
+G025-008,46.24554,10.727516,2633,model point,,,Comunità della Valle di Sole
+G025-009,46.24554,10.759906,2432,model point,,,Comunità delle Giudicarie
+G025-010,46.24554,10.792295,2125,model point,,,Comunità delle Giudicarie
+G025-011,46.24554,10.824685,1948,model point,,,Comunità delle Giudicarie
+G025-012,46.24554,10.857074,1661,model point,,,Comunità delle Giudicarie
+G025-013,46.24554,10.889464,2660,model point,,,Comunità della Val di Non
+G025-014,46.24554,10.921853,1544,model point,,,Comunità della Val di Non
+G025-015,46.24554,10.954243,1704,model point,,,Comunità della Val di Non
+G025-016,46.24554,10.986633,1405,model point,,,Comunità della Val di Non
+G025-017,46.24554,11.019022,550,model point,,,Comunità della Val di Non
+G025-018,46.24554,11.051412,353,model point,,,Comunità della Val di Non
+G025-019,46.24554,11.083801,851,model point,,,Comunità della Val di Non
+G025-020,46.24554,11.116191,1744,model point,,,Comunità della Val di Non
+G025-021,46.24554,11.14858,1148,model point,,,Comunità Rotaliana-Königsberg
+G025-022,46.24554,11.18097,207,model point,,,Comunità Rotaliana-Königsberg
+G025-025,46.24554,11.278139,1534,model point,,,Comunità della Valle di Cembra
+G025-026,46.24554,11.310528,1102,model point,,,Comunità della Valle di Cembra
+G025-027,46.24554,11.342918,830,model point,,,Comunità territoriale della Val di Fiemme
+G025-028,46.24554,11.375307,1516,model point,,,Comunità territoriale della Val di Fiemme
+G025-029,46.24554,11.407697,1143,model point,,,Comunità territoriale della Val di Fiemme
+G025-030,46.24554,11.440086,1741,model point,,,Comunità territoriale della Val di Fiemme
+G025-031,46.24554,11.472476,1709,model point,,,Comunità territoriale della Val di Fiemme
+G025-032,46.24554,11.504866,2158,model point,,,Comunità territoriale della Val di Fiemme
+G025-033,46.24554,11.537255,2050,model point,,,Comunità territoriale della Val di Fiemme
+G025-034,46.24554,11.569645,2093,model point,,,Comunità territoriale della Val di Fiemme
+G025-035,46.24554,11.602034,2267,model point,,,Comunità territoriale della Val di Fiemme
+G025-036,46.24554,11.634424,1812,model point,,,Comunità di Primiero
+G025-037,46.24554,11.666813,1909,model point,,,Comunità di Primiero
+G025-038,46.24554,11.699203,1767,model point,,,Comunità di Primiero
+G025-039,46.24554,11.731593,2012,model point,,,Comunità di Primiero
+G025-040,46.24554,11.763982,2040,model point,,,Comunità di Primiero
+G025-041,46.24554,11.796372,1649,model point,,,Comunità di Primiero
+G025-042,46.24554,11.828761,1837,model point,,,Comunità di Primiero
+G025-043,46.24554,11.861151,2355,model point,,,Comunità di Primiero
+G025-044,46.24554,11.89354,2488,model point,,,Comunità di Primiero
+G025-045,46.24554,11.92593,2485,model point,,,Comunità di Primiero
+G026-004,46.267998,10.597958,1959,model point,,,Comunità della Valle di Sole
+G026-005,46.267998,10.630347,1422,model point,,,Comunità della Valle di Sole
+G026-006,46.267998,10.662737,1444,model point,,,Comunità della Valle di Sole
+G026-007,46.267998,10.695127,2126,model point,,,Comunità della Valle di Sole
+G026-008,46.267998,10.727516,2121,model point,,,Comunità della Valle di Sole
+G026-009,46.267998,10.759906,1994,model point,,,Comunità della Valle di Sole
+G026-010,46.267998,10.792295,2495,model point,,,Comunità della Valle di Sole
+G026-011,46.267998,10.824685,1912,model point,,,Comunità delle Giudicarie
+G026-012,46.267998,10.857074,1581,model point,,,Comunità delle Giudicarie
+G026-013,46.267998,10.889464,2407,model point,,,Comunità della Valle di Sole
+G026-014,46.267998,10.921853,1877,model point,,,Comunità della Val di Non
+G026-015,46.267998,10.954243,1190,model point,,,Comunità della Val di Non
+G026-016,46.267998,10.986633,1527,model point,,,Comunità della Val di Non
+G026-017,46.267998,11.019022,912,model point,,,Comunità della Val di Non
+G026-018,46.267998,11.051412,378,model point,,,Comunità della Val di Non
+G026-019,46.267998,11.083801,529,model point,,,Comunità della Val di Non
+G026-020,46.267998,11.116191,873,model point,,,Comunità della Val di Non
+G026-021,46.267998,11.14858,792,model point,,,Comunità Rotaliana-Königsberg
+G026-026,46.267998,11.310528,1617,model point,,,Comunità territoriale della Val di Fiemme
+G026-027,46.267998,11.342918,926,model point,,,Comunità territoriale della Val di Fiemme
+G026-029,46.267998,11.407697,848,model point,,,Comunità territoriale della Val di Fiemme
+G026-030,46.267998,11.440086,1062,model point,,,Comunità territoriale della Val di Fiemme
+G026-031,46.267998,11.472476,1245,model point,,,Comunità territoriale della Val di Fiemme
+G026-032,46.267998,11.504866,1321,model point,,,Comunità territoriale della Val di Fiemme
+G026-033,46.267998,11.537255,1385,model point,,,Comunità territoriale della Val di Fiemme
+G026-034,46.267998,11.569645,1472,model point,,,Comunità territoriale della Val di Fiemme
+G026-035,46.267998,11.602034,1537,model point,,,Comunità territoriale della Val di Fiemme
+G026-036,46.267998,11.634424,2094,model point,,,Comunità territoriale della Val di Fiemme
+G026-037,46.267998,11.666813,2298,model point,,,Comunità territoriale della Val di Fiemme
+G026-038,46.267998,11.699203,2279,model point,,,Comunità territoriale della Val di Fiemme
+G026-039,46.267998,11.731593,2460,model point,,,Comunità di Primiero
+G026-040,46.267998,11.763982,2107,model point,,,Comunità di Primiero
+G026-041,46.267998,11.796372,1661,model point,,,Comunità di Primiero
+G026-042,46.267998,11.828761,2255,model point,,,Comunità di Primiero
+G026-043,46.267998,11.861151,2614,model point,,,Comunità di Primiero
+G027-004,46.290456,10.597958,2582,model point,,,Comunità della Valle di Sole
+G027-005,46.290456,10.630347,2263,model point,,,Comunità della Valle di Sole
+G027-006,46.290456,10.662737,1707,model point,,,Comunità della Valle di Sole
+G027-007,46.290456,10.695127,1412,model point,,,Comunità della Valle di Sole
+G027-008,46.290456,10.727516,1652,model point,,,Comunità della Valle di Sole
+G027-009,46.290456,10.759906,1541,model point,,,Comunità della Valle di Sole
+G027-010,46.290456,10.792295,1773,model point,,,Comunità della Valle di Sole
+G027-011,46.290456,10.824685,1896,model point,,,Comunità della Valle di Sole
+G027-012,46.290456,10.857074,1734,model point,,,Comunità della Valle di Sole
+G027-013,46.290456,10.889464,1652,model point,,,Comunità della Valle di Sole
+G027-014,46.290456,10.921853,2176,model point,,,Comunità della Val di Non
+G027-015,46.290456,10.954243,1420,model point,,,Comunità della Val di Non
+G027-016,46.290456,10.986633,1497,model point,,,Comunità della Val di Non
+G027-017,46.290456,11.019022,902,model point,,,Comunità della Val di Non
+G027-018,46.290456,11.051412,571,model point,,,Comunità della Val di Non
+G027-019,46.290456,11.083801,498,model point,,,Comunità della Val di Non
+G027-020,46.290456,11.116191,853,model point,,,Comunità della Val di Non
+G027-021,46.290456,11.14858,1504,model point,,,Comunità della Val di Non
+G027-029,46.290456,11.407697,1048,model point,,,Comunità territoriale della Val di Fiemme
+G027-030,46.290456,11.440086,1064,model point,,,Comunità territoriale della Val di Fiemme
+G027-031,46.290456,11.472476,986,model point,,,Comunità territoriale della Val di Fiemme
+G027-032,46.290456,11.504866,1066,model point,,,Comunità territoriale della Val di Fiemme
+G027-033,46.290456,11.537255,1087,model point,,,Comunità territoriale della Val di Fiemme
+G027-034,46.290456,11.569645,990,model point,,,Comunità territoriale della Val di Fiemme
+G027-035,46.290456,11.602034,1221,model point,,,Comunità territoriale della Val di Fiemme
+G027-036,46.290456,11.634424,1667,model point,,,Comunità territoriale della Val di Fiemme
+G027-037,46.290456,11.666813,1784,model point,,,Comunità territoriale della Val di Fiemme
+G027-038,46.290456,11.699203,1541,model point,,,Comunità territoriale della Val di Fiemme
+G027-039,46.290456,11.731593,1957,model point,,,Comunità di Primiero
+G027-040,46.290456,11.763982,1822,model point,,,Comunità di Primiero
+G027-041,46.290456,11.796372,1930,model point,,,Comunità di Primiero
+G027-042,46.290456,11.828761,2856,model point,,,Comunità di Primiero
+G028-003,46.312914,10.565568,2776,model point,,,Comunità della Valle di Sole
+G028-004,46.312914,10.597958,2401,model point,,,Comunità della Valle di Sole
+G028-005,46.312914,10.630347,2577,model point,,,Comunità della Valle di Sole
+G028-006,46.312914,10.662737,2266,model point,,,Comunità della Valle di Sole
+G028-007,46.312914,10.695127,1954,model point,,,Comunità della Valle di Sole
+G028-008,46.312914,10.727516,980,model point,,,Comunità della Valle di Sole
+G028-009,46.312914,10.759906,1025,model point,,,Comunità della Valle di Sole
+G028-010,46.312914,10.792295,912,model point,,,Comunità della Valle di Sole
+G028-011,46.312914,10.824685,1011,model point,,,Comunità della Valle di Sole
+G028-012,46.312914,10.857074,1068,model point,,,Comunità della Valle di Sole
+G028-013,46.312914,10.889464,1165,model point,,,Comunità della Valle di Sole
+G028-014,46.312914,10.921853,1904,model point,,,Comunità della Valle di Sole
+G028-015,46.312914,10.954243,2129,model point,,,Comunità della Val di Non
+G028-016,46.312914,10.986633,1037,model point,,,Comunità della Val di Non
+G028-017,46.312914,11.019022,608,model point,,,Comunità della Val di Non
+G028-018,46.312914,11.051412,517,model point,,,Comunità della Val di Non
+G028-019,46.312914,11.083801,714,model point,,,Comunità della Val di Non
+G028-020,46.312914,11.116191,908,model point,,,Comunità della Val di Non
+G028-021,46.312914,11.14858,1253,model point,,,Comunità della Val di Non
+G028-022,46.312914,11.18097,1604,model point,,,Comunità della Val di Non
+G028-029,46.312914,11.407697,1352,model point,,,Comunità territoriale della Val di Fiemme
+G028-030,46.312914,11.440086,1430,model point,,,Comunità territoriale della Val di Fiemme
+G028-031,46.312914,11.472476,1363,model point,,,Comunità territoriale della Val di Fiemme
+G028-032,46.312914,11.504866,1214,model point,,,Comunità territoriale della Val di Fiemme
+G028-033,46.312914,11.537255,1931,model point,,,Comunità territoriale della Val di Fiemme
+G028-034,46.312914,11.569645,2143,model point,,,Comunità territoriale della Val di Fiemme
+G028-035,46.312914,11.602034,1015,model point,,,Comunità territoriale della Val di Fiemme
+G028-036,46.312914,11.634424,1210,model point,,,Comunità territoriale della Val di Fiemme
+G028-037,46.312914,11.666813,1392,model point,,,Comunità territoriale della Val di Fiemme
+G028-038,46.312914,11.699203,1659,model point,,,Comunità territoriale della Val di Fiemme
+G028-039,46.312914,11.731593,1702,model point,,,Comunità territoriale della Val di Fiemme
+G028-040,46.312914,11.763982,1805,model point,,,Comunità di Primiero
+G028-041,46.312914,11.796372,2143,model point,,,Comunità di Primiero
+G028-042,46.312914,11.828761,2388,model point,,,Comunità di Primiero
+G029-003,46.335371,10.565568,2366,model point,,,Comunità della Valle di Sole
+G029-004,46.335371,10.597958,2034,model point,,,Comunità della Valle di Sole
+G029-005,46.335371,10.630347,2087,model point,,,Comunità della Valle di Sole
+G029-006,46.335371,10.662737,2181,model point,,,Comunità della Valle di Sole
+G029-007,46.335371,10.695127,1558,model point,,,Comunità della Valle di Sole
+G029-008,46.335371,10.727516,1672,model point,,,Comunità della Valle di Sole
+G029-009,46.335371,10.759906,1858,model point,,,Comunità della Valle di Sole
+G029-010,46.335371,10.792295,1937,model point,,,Comunità della Valle di Sole
+G029-011,46.335371,10.824685,1714,model point,,,Comunità della Valle di Sole
+G029-012,46.335371,10.857074,1377,model point,,,Comunità della Valle di Sole
+G029-013,46.335371,10.889464,746,model point,,,Comunità della Valle di Sole
+G029-014,46.335371,10.921853,1420,model point,,,Comunità della Valle di Sole
+G029-015,46.335371,10.954243,1711,model point,,,Comunità della Valle di Sole
+G029-016,46.335371,10.986633,1584,model point,,,Comunità della Val di Non
+G029-017,46.335371,11.019022,751,model point,,,Comunità della Val di Non
+G029-018,46.335371,11.051412,542,model point,,,Comunità della Val di Non
+G029-019,46.335371,11.083801,718,model point,,,Comunità della Val di Non
+G029-020,46.335371,11.116191,1000,model point,,,Comunità della Val di Non
+G029-021,46.335371,11.14858,1276,model point,,,Comunità della Val di Non
+G029-022,46.335371,11.18097,1353,model point,,,Comunità della Val di Non
+G029-031,46.335371,11.472476,1778,model point,,,Comunità territoriale della Val di Fiemme
+G029-032,46.335371,11.504866,1853,model point,,,Comunità territoriale della Val di Fiemme
+G029-033,46.335371,11.537255,1877,model point,,,Comunità territoriale della Val di Fiemme
+G029-034,46.335371,11.569645,1890,model point,,,Comunità territoriale della Val di Fiemme
+G029-035,46.335371,11.602034,1226,model point,,,Comunità territoriale della Val di Fiemme
+G029-036,46.335371,11.634424,1818,model point,,,Comunità territoriale della Val di Fiemme
+G029-037,46.335371,11.666813,2133,model point,,,Comunità territoriale della Val di Fiemme
+G029-038,46.335371,11.699203,1916,model point,,,Comunità territoriale della Val di Fiemme
+G029-039,46.335371,11.731593,2205,model point,,,Comun General de Fascia
+G029-040,46.335371,11.763982,2241,model point,,,Comunità di Primiero
+G029-041,46.335371,11.796372,1887,model point,,,Comunità di Primiero
+G030-003,46.357829,10.565568,2831,model point,,,Comunità della Valle di Sole
+G030-004,46.357829,10.597958,2781,model point,,,Comunità della Valle di Sole
+G030-005,46.357829,10.630347,2277,model point,,,Comunità della Valle di Sole
+G030-006,46.357829,10.662737,1482,model point,,,Comunità della Valle di Sole
+G030-007,46.357829,10.695127,1340,model point,,,Comunità della Valle di Sole
+G030-008,46.357829,10.727516,2556,model point,,,Comunità della Valle di Sole
+G030-009,46.357829,10.759906,2374,model point,,,Comunità della Valle di Sole
+G030-010,46.357829,10.792295,2393,model point,,,Comunità della Valle di Sole
+G030-011,46.357829,10.824685,2340,model point,,,Comunità della Valle di Sole
+G030-012,46.357829,10.857074,2177,model point,,,Comunità della Valle di Sole
+G030-013,46.357829,10.889464,1344,model point,,,Comunità della Valle di Sole
+G030-014,46.357829,10.921853,724,model point,,,Comunità della Valle di Sole
+G030-015,46.357829,10.954243,927,model point,,,Comunità della Valle di Sole
+G030-016,46.357829,10.986633,1704,model point,,,Comunità della Val di Non
+G030-017,46.357829,11.019022,749,model point,,,Comunità della Val di Non
+G030-018,46.357829,11.051412,514,model point,,,Comunità della Val di Non
+G030-019,46.357829,11.083801,735,model point,,,Comunità della Val di Non
+G030-020,46.357829,11.116191,1074,model point,,,Comunità della Val di Non
+G030-021,46.357829,11.14858,1389,model point,,,Comunità della Val di Non
+G030-022,46.357829,11.18097,1949,model point,,,Comunità della Val di Non
+G030-032,46.357829,11.504866,1870,model point,,,Comunità territoriale della Val di Fiemme
+G030-034,46.357829,11.569645,2612,model point,,,Comunità territoriale della Val di Fiemme
+G030-035,46.357829,11.602034,1752,model point,,,Comunità territoriale della Val di Fiemme
+G030-036,46.357829,11.634424,1332,model point,,,Comun General de Fascia
+G030-037,46.357829,11.666813,2054,model point,,,Comun General de Fascia
+G030-038,46.357829,11.699203,1879,model point,,,Comun General de Fascia
+G030-039,46.357829,11.731593,2010,model point,,,Comun General de Fascia
+G030-040,46.357829,11.763982,2531,model point,,,Comun General de Fascia
+G031-005,46.380287,10.630347,2744,model point,,,Comunità della Valle di Sole
+G031-006,46.380287,10.662737,2421,model point,,,Comunità della Valle di Sole
+G031-007,46.380287,10.695127,1365,model point,,,Comunità della Valle di Sole
+G031-008,46.380287,10.727516,2561,model point,,,Comunità della Valle di Sole
+G031-009,46.380287,10.759906,1860,model point,,,Comunità della Valle di Sole
+G031-010,46.380287,10.792295,2238,model point,,,Comunità della Valle di Sole
+G031-011,46.380287,10.824685,2061,model point,,,Comunità della Valle di Sole
+G031-012,46.380287,10.857074,1425,model point,,,Comunità della Valle di Sole
+G031-013,46.380287,10.889464,1409,model point,,,Comunità della Valle di Sole
+G031-014,46.380287,10.921853,1841,model point,,,Comunità della Valle di Sole
+G031-015,46.380287,10.954243,1001,model point,,,Comunità della Valle di Sole
+G031-016,46.380287,10.986633,758,model point,,,Comunità della Valle di Sole
+G031-017,46.380287,11.019022,950,model point,,,Comunità della Val di Non
+G031-018,46.380287,11.051412,595,model point,,,Comunità della Val di Non
+G031-019,46.380287,11.083801,759,model point,,,Comunità della Val di Non
+G031-020,46.380287,11.116191,945,model point,,,Comunità della Val di Non
+G031-021,46.380287,11.14858,1263,model point,,,Comunità della Val di Non
+G031-022,46.380287,11.18097,1548,model point,,,Comunità della Val di Non
+G031-034,46.380287,11.569645,2695,model point,,,Comunità territoriale della Val di Fiemme
+G031-035,46.380287,11.602034,2418,model point,,,Comun General de Fascia
+G031-036,46.380287,11.634424,1696,model point,,,Comun General de Fascia
+G031-037,46.380287,11.666813,1224,model point,,,Comun General de Fascia
+G031-038,46.380287,11.699203,2005,model point,,,Comun General de Fascia
+G031-039,46.380287,11.731593,2126,model point,,,Comun General de Fascia
+G031-040,46.380287,11.763982,1945,model point,,,Comun General de Fascia
+G031-041,46.380287,11.796372,1935,model point,,,Comun General de Fascia
+G031-042,46.380287,11.828761,1856,model point,,,Comun General de Fascia
+G032-005,46.402745,10.630347,3568,model point,,,Comunità della Valle di Sole
+G032-006,46.402745,10.662737,2454,model point,,,Comunità della Valle di Sole
+G032-007,46.402745,10.695127,1679,model point,,,Comunità della Valle di Sole
+G032-008,46.402745,10.727516,2649,model point,,,Comunità della Valle di Sole
+G032-009,46.402745,10.759906,2135,model point,,,Comunità della Valle di Sole
+G032-010,46.402745,10.792295,1543,model point,,,Comunità della Valle di Sole
+G032-011,46.402745,10.824685,1443,model point,,,Comunità della Valle di Sole
+G032-012,46.402745,10.857074,1392,model point,,,Comunità della Valle di Sole
+G032-013,46.402745,10.889464,2375,model point,,,Comunità della Valle di Sole
+G032-014,46.402745,10.921853,1929,model point,,,Comunità della Val di Non
+G032-015,46.402745,10.954243,1471,model point,,,Comunità della Val di Non
+G032-016,46.402745,10.986633,1379,model point,,,Comunità della Val di Non
+G032-017,46.402745,11.019022,731,model point,,,Comunità della Val di Non
+G032-018,46.402745,11.051412,1150,model point,,,Comunità della Val di Non
+G032-019,46.402745,11.083801,688,model point,,,Comunità della Val di Non
+G032-020,46.402745,11.116191,979,model point,,,Comunità della Val di Non
+G032-021,46.402745,11.14858,1071,model point,,,Comunità della Val di Non
+G032-022,46.402745,11.18097,1288,model point,,,Comunità della Val di Non
+G032-023,46.402745,11.21336,1462,model point,,,Comunità della Val di Non
+G032-036,46.402745,11.634424,1739,model point,,,Comun General de Fascia
+G032-037,46.402745,11.666813,1396,model point,,,Comun General de Fascia
+G032-038,46.402745,11.699203,2173,model point,,,Comun General de Fascia
+G032-039,46.402745,11.731593,2090,model point,,,Comun General de Fascia
+G032-040,46.402745,11.763982,2436,model point,,,Comun General de Fascia
+G032-041,46.402745,11.796372,2602,model point,,,Comun General de Fascia
+G032-042,46.402745,11.828761,2197,model point,,,Comun General de Fascia
+G033-005,46.425203,10.630347,3248,model point,,,Comunità della Valle di Sole
+G033-006,46.425203,10.662737,2596,model point,,,Comunità della Valle di Sole
+G033-007,46.425203,10.695127,2599,model point,,,Comunità della Valle di Sole
+G033-008,46.425203,10.727516,3108,model point,,,Comunità della Valle di Sole
+G033-009,46.425203,10.759906,1978,model point,,,Comunità della Valle di Sole
+G033-010,46.425203,10.792295,2250,model point,,,Comunità della Valle di Sole
+G033-011,46.425203,10.824685,1938,model point,,,Comunità della Valle di Sole
+G033-012,46.425203,10.857074,2353,model point,,,Comunità della Valle di Sole
+G033-013,46.425203,10.889464,2007,model point,,,Comunità della Val di Non
+G033-014,46.425203,10.921853,1636,model point,,,Comunità della Val di Non
+G033-015,46.425203,10.954243,1655,model point,,,Comunità della Val di Non
+G033-016,46.425203,10.986633,1315,model point,,,Comunità della Val di Non
+G033-017,46.425203,11.019022,938,model point,,,Comunità della Val di Non
+G033-018,46.425203,11.051412,1213,model point,,,Comunità della Val di Non
+G033-019,46.425203,11.083801,907,model point,,,Comunità della Val di Non
+G033-020,46.425203,11.116191,727,model point,,,Comunità della Val di Non
+G033-021,46.425203,11.14858,1046,model point,,,Comunità della Val di Non
+G033-022,46.425203,11.18097,1310,model point,,,Comunità della Val di Non
+G033-036,46.425203,11.634424,2098,model point,,,Comun General de Fascia
+G033-037,46.425203,11.666813,1538,model point,,,Comun General de Fascia
+G033-038,46.425203,11.699203,1355,model point,,,Comun General de Fascia
+G033-039,46.425203,11.731593,2031,model point,,,Comun General de Fascia
+G033-040,46.425203,11.763982,1960,model point,,,Comun General de Fascia
+G033-041,46.425203,11.796372,2237,model point,,,Comun General de Fascia
+G033-042,46.425203,11.828761,2516,model point,,,Comun General de Fascia
+G034-006,46.44766,10.662737,3046,model point,,,Comunità della Valle di Sole
+G034-007,46.44766,10.695127,3050,model point,,,Comunità della Valle di Sole
+G034-008,46.44766,10.727516,3168,model point,,,Comunità della Valle di Sole
+G034-009,46.44766,10.759906,2236,model point,,,Comunità della Valle di Sole
+G034-010,46.44766,10.792295,2715,model point,,,Comunità della Valle di Sole
+G034-014,46.44766,10.921853,2566,model point,,,Comunità della Val di Non
+G034-015,46.44766,10.954243,2061,model point,,,Comunità della Val di Non
+G034-016,46.44766,10.986633,1533,model point,,,Comunità della Val di Non
+G034-017,46.44766,11.019022,1128,model point,,,Comunità della Val di Non
+G034-018,46.44766,11.051412,935,model point,,,Comunità della Val di Non
+G034-019,46.44766,11.083801,1470,model point,,,Comunità della Val di Non
+G034-020,46.44766,11.116191,882,model point,,,Comunità della Val di Non
+G034-021,46.44766,11.14858,1154,model point,,,Comunità della Val di Non
+G034-022,46.44766,11.18097,1415,model point,,,Comunità della Val di Non
+G034-023,46.44766,11.21336,1628,model point,,,Comunità della Val di Non
+G034-036,46.44766,11.634424,2080,model point,,,Comun General de Fascia
+G034-037,46.44766,11.666813,1751,model point,,,Comun General de Fascia
+G034-038,46.44766,11.699203,1351,model point,,,Comun General de Fascia
+G034-039,46.44766,11.731593,2220,model point,,,Comun General de Fascia
+G034-040,46.44766,11.763982,2346,model point,,,Comun General de Fascia
+G034-041,46.44766,11.796372,1774,model point,,,Comun General de Fascia
+G034-042,46.44766,11.828761,2338,model point,,,Comun General de Fascia
+G034-043,46.44766,11.861151,2534,model point,,,Comun General de Fascia
+G035-008,46.470118,10.727516,2985,model point,,,Comunità della Valle di Sole
+G035-009,46.470118,10.759906,2774,model point,,,Comunità della Valle di Sole
+G035-016,46.470118,10.986633,2097,model point,,,Comunità della Val di Non
+G035-019,46.470118,11.083801,1604,model point,,,Comunità della Val di Non
+G035-020,46.470118,11.116191,1352,model point,,,Comunità della Val di Non
+G035-021,46.470118,11.14858,1207,model point,,,Comunità della Val di Non
+G035-022,46.470118,11.18097,1426,model point,,,Comunità della Val di Non
+G035-023,46.470118,11.21336,1650,model point,,,Comunità della Val di Non
+G035-036,46.470118,11.634424,2475,model point,,,Comun General de Fascia
+G035-037,46.470118,11.666813,2388,model point,,,Comun General de Fascia
+G035-038,46.470118,11.699203,1947,model point,,,Comun General de Fascia
+G035-039,46.470118,11.731593,1393,model point,,,Comun General de Fascia
+G035-040,46.470118,11.763982,1664,model point,,,Comun General de Fascia
+G035-041,46.470118,11.796372,2090,model point,,,Comun General de Fascia
+G035-042,46.470118,11.828761,2256,model point,,,Comun General de Fascia
+G035-043,46.470118,11.861151,2510,model point,,,Comun General de Fascia
+G036-019,46.492576,11.083801,1853,model point,,,Comunità della Val di Non
+G036-020,46.492576,11.116191,1144,model point,,,Comunità della Val di Non
+G036-022,46.492576,11.18097,1665,model point,,,Comunità della Val di Non
+G036-037,46.492576,11.666813,2003,model point,,,Comun General de Fascia
+G036-038,46.492576,11.699203,1915,model point,,,Comun General de Fascia
+G036-039,46.492576,11.731593,1895,model point,,,Comun General de Fascia
+G036-040,46.492576,11.763982,2058,model point,,,Comun General de Fascia
+G036-041,46.492576,11.796372,2074,model point,,,Comun General de Fascia
+G037-018,46.515034,11.051412,1780,model point,,,Comunità della Val di Non
+G037-019,46.515034,11.083801,1936,model point,,,Comunità della Val di Non
+G037-041,46.515034,11.796372,2754,model point,,,Comun General de Fascia

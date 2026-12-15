@@ -10,8 +10,9 @@ Table in this folder). For every source it:
 Linking entities to each other (spatial joins, weather point of a trail, journeys, ...) is NOT done
 here: that is Entity Definition (Phase 4). The exceptions are the links read from the sources
 themselves: trail points and junctions of the SAT tracks (startsAt, endsAt, passesThrough), the
-trails of an OSM route (composedOf), and the point in polygon on the OSM boundaries (locatedIn of
-the places, isInValley of the municipalities and of the weather points).
+trails of an OSM route (composedOf), the agriturismi of the official list found in OSM, and the point
+in polygon on the OSM boundaries (locatedIn of the places, isInValley of the municipalities and of the
+weather points).
 
 Run:  python3 clean_data.py        (Python >= 3.9, standard library only)
 """
@@ -22,6 +23,7 @@ import json
 import math
 import re
 import statistics
+import struct
 import unicodedata
 import zipfile
 from collections import Counter, defaultdict
@@ -864,13 +866,196 @@ def lake_name(name):
     return any(re.split(r"[\s'’]+", p)[0] in LAKE_WORDS for p in parts)
 
 
+# ---------------------------------------------------------------- agriturismi (Open Data Trentino)
+# names of the list "Agritur attivi" that are abbreviated or older than the OSM ones
+AGRITUR_TOWNS = {
+    "ALA/AVIO": "Ala", "CADERZONE": "Caderzone Terme", "CANAL S. BOVO": "Canal San Bovo",
+    "FAI D/PAGANELLA": "Fai della Paganella", "POZZA DI FASSA": "San Giovanni di Fassa - Sèn Jan",
+    "PREDAIA/SFRUZ": "Predaia", "PRIMIERO S. MARTINO DI CASTROZZA": "Primiero San Martino di Castrozza",
+    "RIVA D/GARDA": "Riva del Garda", "RONCEGNO": "Roncegno Terme", "ROVERE' D/LUNA": "Roveré della Luna",
+    "S. LORENZO DORSINO": "San Lorenzo Dorsino", "S. ORSOLA TERME": "Sant'Orsola Terme",
+    "SAN GIOVANNI DI FASSA – SEN JEAN": "San Giovanni di Fassa - Sèn Jan", "SAN MICHELE A/A": "San Michele all'Adige",
+    "SORAGA": "Soraga di Fassa", "TIONE": "Tione di Trento", "TORBOLE": "Nago-Torbole",
+    "VIGO DI FASSA": "San Giovanni di Fassa - Sèn Jan"}
+# same farm, checked by hand: N_prog -> OSM element. Mondifrà is in another municipality in OSM (an exclave of Tre
+# Ville), the other two are written differently (Klophof / Klopfhof, Tingler Hof / Tinglerhof)
+SAME_FARM = {"2": "osm:way/162607233", "201": "osm:node/7810372313", "206": "osm:node/497059302"}
+# words that do not tell one farm from another
+GENERIC = set("A AGRICOLA AGRITUR AGRITURISMO AGRITURISTICO AI AL ALL ALLA ALLE ALPE AZ AZIENDA BAITA BAR BIOAGRITUR DA DAI "
+              "DAL DE DEI DEL DELLA DELLE DELLO DI E ED EL I IL L LA LE LO LOCANDA MALGA MASO OSTERIA PIZZERIA RIFUGIO "
+              "RISTORANTE S SEMPLICE SOCIETA SUL TRATTORIA".split())
+
+
+def name_words(s):
+    """The words that identify a farm: no accents, no generic words, double letters = single ('Maso Marocc' in
+    the list is 'Maso Maròc' in OSM)."""
+    return {re.sub(r"(.)\1", r"\1", w) for w in set(re.findall(r"[A-Z0-9]+", norm_name(s))) - GENERIC}
+
+
+def read_xls(name):
+    """First sheet of an Excel 97-2003 file as a list of dicts (first row = field names). The standard library
+    has no .xls reader; this one reads text and number cells only and stops on anything else (formulas)."""
+    b = (RAW / name).read_bytes()
+    size = 1 << struct.unpack_from("<H", b, 30)[0]
+    sector = lambda n: b[(n + 1) * size:(n + 2) * size]
+    end = 0xFFFFFFFA  # sector numbers from here on are markers (free, end of chain)
+    fat = [x for n in struct.unpack_from("<109I", b, 76) if n < end for x in struct.unpack(f"<{size // 4}I", sector(n))]
+
+    def chain(n):
+        out = []
+        while n < end:
+            out.append(sector(n))
+            n = fat[n]
+        return b"".join(out)
+    directory = chain(struct.unpack_from("<I", b, 48)[0])
+    entry = next(directory[i:i + 128] for i in range(0, len(directory), 128)
+                 if directory[i:].startswith("Workbook".encode("utf-16le")))
+    book = chain(struct.unpack_from("<I", entry, 116)[0])
+    records, p = [], 0  # (position, type, content)
+    while p + 4 <= len(book):
+        kind, n = struct.unpack_from("<2H", book, p)
+        records.append((p, kind, book[p + 4:p + 4 + n]))
+        p += 4 + n
+
+    # shared strings: one SST record (0xFC) and its CONTINUE records (0x3C); a string can be cut between two
+    i = next(k for k, r in enumerate(records) if r[1] == 0xFC)
+    parts = [records[i][2]]
+    while records[i + 1][1] == 0x3C:
+        i += 1
+        parts.append(records[i][2])
+    strings, k, q = [], 0, 8
+    for _ in range(struct.unpack_from("<I", parts[0], 4)[0]):
+        if q >= len(parts[k]):
+            k, q = k + 1, 0
+        n, flags = struct.unpack_from("<HB", parts[k], q)
+        q += 3
+        extra = 0  # bytes of formatting after the text
+        if flags & 8:
+            extra += 4 * struct.unpack_from("<H", parts[k], q)[0]
+            q += 2
+        if flags & 4:
+            extra += struct.unpack_from("<I", parts[k], q)[0]
+            q += 4
+        s = ""
+        while True:
+            width = 1 + (flags & 1)
+            m = min(n - len(s), (len(parts[k]) - q) // width)
+            s += parts[k][q:q + m * width].decode("utf-16le" if width == 2 else "latin-1")
+            q += m * width
+            if len(s) == n:
+                break
+            k, q, flags = k + 1, 1, parts[k + 1][0]
+        while extra:
+            m = min(extra, len(parts[k]) - q)
+            q, extra = q + m, extra - m
+            if extra:
+                k, q = k + 1, 0
+        strings.append(s)
+
+    def rk(v):  # compressed number
+        x = struct.unpack("<i", struct.pack("<I", v))[0] >> 2 if v & 2 else struct.unpack("<d", struct.pack("<Q", (v & ~3) << 32))[0]
+        return x / 100 if v & 1 else x
+    start = next(struct.unpack_from("<I", r[2])[0] for r in records if r[1] == 0x85)  # first sheet
+    cells = {}
+    for pos, kind, r in records:
+        if pos < start:
+            continue
+        if kind == 0x0A:  # end of the sheet
+            break
+        assert kind not in (0x06, 0x204, 0x205), f"{name}: cell type {kind:#x} not supported"
+        if kind == 0xFD:
+            row, col, _, n = struct.unpack("<3HI", r)
+            cells[row, col] = strings[n]
+        elif kind == 0x203:
+            cells[struct.unpack_from("<2H", r)] = struct.unpack_from("<d", r, 6)[0]
+        elif kind == 0x27E:
+            cells[struct.unpack_from("<2H", r)] = rk(struct.unpack_from("<I", r, 6)[0])
+        elif kind == 0xBD:
+            row, col = struct.unpack_from("<2H", r)
+            for j in range((len(r) - 6) // 6):
+                cells[row, col + j] = rk(struct.unpack_from("<I", r, 6 + 6 * j)[0])
+    head = {c: text(str(v)) for (r, c), v in cells.items() if r == 0}
+    rows = [{h: text(str(cells.get((r, c), ""))) for c, h in head.items()} for r in range(1, max(r for r, _ in cells) + 1)]
+    return [r for r in rows if any(r.values())]
+
+
+def add_agriturismi(food, malghe):
+    """The official list of the agriturismi (Open Data Trentino, 2024) is the main source, OSM the fallback
+    (Purpose Formalization Sheet). A farm of the list that serves meals to passers-by is a food place:
+      - the same farm in OSM (same municipality and same name; or, for an OSM element called Agritur or Malga,
+        one name contained in the other apart from the words of the municipality, within 250 m when the list has
+        the position) keeps the OSM position,
+        name and osmId, gets placeId odt:<N_prog> and the kind `agriturismo` (`malga` too when the list says so).
+        The OSM food places come first, then the elements named Malga that OSM does not tag as a food place;
+      - a farm not found in OSM is added with the position of the list, if it has one in its municipality.
+    An OSM agriturismo that the list gives without meals for passers-by (rooms only) is not a food place."""
+    locate, areas = area_index("osm_municipality_boundaries.json")
+    towns = {norm_name(v): nm for nm, _, _ in areas for v in (nm, *re.split(r"\s+-\s+", nm))}
+    farms = [r for r in read_xls("pat_agritur_attivi.xls") if r["pubblicare"] in ("SÌ", "SI")]
+    serving = [r for r in farms if r["Servizio_Ristorante_per_passanti"] == "SI"]
+    candidates = [(tier, locate(r["latitude"], r["longitude"])[0], name_words(r["name"]), r)
+                  for tier, rows in enumerate((food, malghe)) for r in rows]
+
+    def find(farm):
+        town = towns[norm_name(AGRITUR_TOWNS.get(farm["Comune_Sede_Agriturismo"], farm["Comune_Sede_Agriturismo"]))]
+        lat, lon = number(farm["Latitudine"]), number(farm["Longitudine"])
+        here = (lat, lon) if lat and lon and locate(lat, lon)[0] == town else None
+        words, found, by_hand = name_words(farm["Denominazione_Agriturismo"]), [], SAME_FARM.get(farm["N_prog"])
+        for tier, t, w, r in candidates:
+            if by_hand == r["placeId"]:
+                return here, r, 0
+            if t == town and w and words and r["placeId"].startswith("osm:"):
+                d = haversine(here, (r["latitude"], r["longitude"])) if here else 0
+                a, b = words - name_words(town), w - name_words(town)
+                part = a and b and (a <= b or b <= a) and re.search("agrit|malga", r["name"], re.I) and d <= 250
+                if w == words or part:
+                    found.append((tier, w != words, d, r, w))
+        found.sort(key=lambda x: x[:3])
+        best = [x for x in found if x[:2] == found[0][:2]]
+        if found and found[0][1] and len({frozenset(x[4]) for x in best}) > 1:  # 'Malga X bassa' or 'alta'?
+            return here, None, 0
+        return here, (found[0][3] if found else None), (found[0][2] if found else 0)
+
+    how, far, lost, seen = Counter(), [], [], set()
+    for farm in serving:
+        here, r, d = find(farm)
+        kinds = {"agriturismo"} | ({"malga"} if farm["malga"].upper() == "SI" else set())
+        height = number(farm["Altitudine"])
+        new = {"placeId": f"odt:{farm['N_prog']}", "elevation": round(height) if height else None}
+        assert new["placeId"] not in seen
+        seen.add(new["placeId"])
+        if r is not None:
+            how["in OSM as " + (r.get("kind") or "a Malga that is not a food place")] += 1
+            if d > 250:
+                far.append(f"{r['name']} ({d:.0f} m)")
+            if "kind" not in r:
+                kinds.add("malga")
+                food.append(r)
+            r["kind"] = ";".join(sorted(kinds | set(filter(None, r.get("kind", "").split(";")))))
+            r["placeId"], r["elevation"] = new["placeId"], r["elevation"] or new["elevation"]
+        elif here:
+            how["only in the list, with its position"] += 1
+            food.append({**new, "osmId": "", "name": farm["Denominazione_Agriturismo"], "latitude": here[0],
+                         "longitude": here[1], "kind": ";".join(sorted(kinds))})
+        else:
+            how["not in OSM and without a valid position (left out)"] += 1
+            lost.append(farm["Denominazione_Agriturismo"])
+    rooms = {id(r): r["name"] for farm in farms if farm not in serving for r in [find(farm)[1]]
+             if r is not None and r.get("kind") == "agriturismo"}
+    food[:] = [r for r in food if id(r) not in rooms]
+    log(f"  agriturismi of the list: {len(farms)} active, {len(serving)} serve meals to passers-by: {dict(how)}")
+    log(f"    same farm, but list and OSM positions more than 250 m apart (OSM kept): {far}")
+    log(f"    left out, no position: {lost}")
+    log(f"    OSM agriturismi without meals for passers-by in the list, filtered out: {len(rooms)} {sorted(rooms.values())}")
+
+
 def clean_pois():
     log("\n== Points of interest (OSM)")
     merged = {}
     for f in ("osm_restaurants_huts.json", "osm_malghe_agriturismi.json"):
         for e in osm(f):
             merged.setdefault((e["type"], e["id"]), e)
-    classes, dropped = defaultdict(list), Counter()
+    classes, dropped, other_malghe = defaultdict(list), Counter(), []
     food = {"restaurant", "cafe", "fast_food", "bar", "biergarten"}
     for e in merged.values():
         t = e["tags"]
@@ -882,6 +1067,7 @@ def clean_pois():
             else:
                 main = next((k for k in ("place", "tourism", "building", "amenity", "landuse") if k in t), "other tags")
                 dropped[f"named 'Malga', tagged as {main} (not a food place)"] += 1
+                other_malghe.append(place_row(e))
                 continue
         elif t.get("tourism") == "alpine_hut":
             cls = "MountainHut"  # huts with amenity=restaurant stay huts (team rule, 20/11)
@@ -897,12 +1083,21 @@ def clean_pois():
         else:
             dropped["other"] += 1
             continue
-        classes[cls].append({**place_row(e), "kind": KIND[cls]})
+        kinds = {KIND[cls]}
+        if cls in ("Restaurant", "Malga", "Agriturismo"):  # a food place can be of several kinds
+            if t.get("amenity") == "restaurant":
+                kinds.add("restaurant")
+            if re.search("agritur", t.get("name", ""), re.I):
+                kinds.add("agriturismo")
+        classes[cls].append({**place_row(e), "kind": ";".join(sorted(kinds))})
     log("  kept:", {k: len(v) for k, v in classes.items()})
     log("  filtered out:", dict(dropped))
     # one file per entity type of the teleology, the subtype in `kind`
     write("shelters.csv", classes["MountainHut"] + classes["Bivouac"], PLACE + ["kind"])
-    write("food_places.csv", classes["Restaurant"] + classes["Malga"] + classes["Agriturismo"], PLACE + ["kind"])
+    food_places = classes["Restaurant"] + classes["Malga"] + classes["Agriturismo"]
+    add_agriturismi(food_places, other_malghe)
+    log("  food places, kind:", dict(Counter(r["kind"] for r in food_places).most_common()))
+    write("food_places.csv", food_places, PLACE + ["kind"])
 
     write("landforms.csv", [{**place_row(e), "kind": "peak" if e["tags"].get("natural") == "peak" else "mountain pass"}
                             for e in osm("osm_peaks_passes.json")], PLACE + ["kind"])
@@ -1075,7 +1270,12 @@ def clean_snow():
     lats = [p["latitude"] for p in points.values()]
     lons = [p["longitude"] for p in points.values()]
     assert 45.6 < min(lats) and max(lats) < 46.6 and 10.3 < min(lons) and max(lons) < 12.0, "snow fields outside Trentino"
-    write("weather_points.csv", sorted(points.values(), key=lambda p: p["pointId"]),
+    # the model points: grid of 2.5 km built in Phase 1, which also lists the same 55 snow fields
+    grid = json.loads((RAW / "weather_points.json").read_bytes())
+    assert {p["pointId"] for p in grid if p["kind"] == "snow field"} == set(points), "snow fields differ from weather_points.json"
+    model = [{**p, "elevation": round(p["elevation"])} for p in grid if p["kind"] == "model point"]
+    log(f"  weather points: {len(points)} snow fields, {len(model)} model points")
+    write("weather_points.csv", sorted([*points.values(), *model], key=lambda p: p["pointId"]),
           ["pointId", "latitude", "longitude", "elevation", "kind", "snowFieldCode", "snowFieldName"])
 
     raw = (RAW / "meteotrentino_snow_history.csv").read_bytes().decode("utf-8")
@@ -1109,25 +1309,42 @@ def clean_snow():
     write("weather_observations_snow.csv", obs, OBS)
 
 
-def clean_openmeteo(path, id_field, out_name):
-    """Open-Meteo daily values -> one row per point, day and variable (only the variables used by the CQs).
-    Not run yet: it waits for the Weather Points (see README)."""
-    # Open-Meteo variable -> (unit expected in the file, observationType, unit written, factor)
-    variables = {"precipitation_sum": ("mm", "precipitation", "mm", 1), "rain_sum": ("mm", "rain", "mm", 1),
-                 "snowfall_sum": ("cm", "snowfall", "cm", 1), "snow_depth_max": ("m", "snow depth", "cm", 100),
-                 "weather_code": ("wmo code", "weather code", "WMO code", 1),
-                 "cloud_cover_mean": ("%", "cloud cover", "%", 1),
-                 "wind_gusts_10m_max": ("km/h", "maximum wind gust", "km/h", 1)}
-    rows = []
-    for p in json.loads(Path(path).read_bytes()):
-        u, d = p["daily_units"], p["daily"]
-        for k, (unit_in, obs_type, unit_out, factor) in variables.items():
-            assert u[k] == unit_in, f"{k} is in {u[k]}, expected {unit_in}"
-            for day, v in zip(d["time"], d[k]):
-                if v is not None:
-                    rows.append({"observedAt": p[id_field], "date": f"{day}T00:00:00", "observationType": obs_type,
-                                 "value": round(v * factor, 1), "unit": unit_out, "source": "Open-Meteo"})
-    write(out_name, rows, OBS)
+# Open-Meteo variable -> (unit expected in the file, observationType, unit written, factor, output file)
+OPEN_METEO = {
+    "precipitation_sum": ("mm", "precipitation", "mm", 1, "precipitation"),
+    "rain_sum": ("mm", "rain", "mm", 1, "rain"),
+    "snowfall_sum": ("cm", "snowfall", "cm", 1, "snowfall"),
+    "snow_depth_max": ("m", "snow depth", "cm", 100, "snow_depth"),
+    "cloud_cover_mean": ("%", "cloud cover", "%", 1, "cloud_cover"),
+    "wind_gusts_10m_max": ("km/h", "maximum wind gust", "km/h", 1, "wind_gust"),
+    "weather_code": ("wmo code", "weather code", "WMO code", 1, "weather_code")}
+
+
+def clean_openmeteo():
+    """Open-Meteo daily values -> one row per point, day and variable (only the variables used by the CQs), one
+    file per variable: all together they would pass the 100 MB that GitHub accepts for a file."""
+    log("\n== Weather observations at the weather points (Open-Meteo)")
+    points = {r["pointId"] for r in read_csv("weather_points.csv")[1]}
+    # point + date + type is the key of an observation: where Meteotrentino measured the snow depth of a snow
+    # field on that day, the measure stays and the model value is left out
+    measured = {(r["observedAt"], r["date"], r["observationType"]) for r in read_csv("weather_observations_snow.csv")[1]}
+    archive, codes = (json.loads((RAW / f).read_bytes()) for f in ("openmeteo_weather_points.json", "openmeteo_weather_codes.json"))
+    assert {p["point_id"] for p in archive} == points and {p["point_id"] for p in codes} <= points, "weather points differ"
+    for k, (unit_in, obs_type, unit_out, factor, name) in OPEN_METEO.items():
+        rows, skipped, values = [], 0, []
+        for p in codes if k == "weather_code" else archive:
+            assert p["daily_units"][k] == unit_in, f"{k} is in {p['daily_units'][k]}, expected {unit_in}"
+            assert len(p["daily"]["time"]) == len(p["daily"][k])
+            for day, v in zip(p["daily"]["time"], p["daily"][k]):
+                key = (p["point_id"], f"{day}T00:00:00", obs_type)
+                if v is None or key in measured:
+                    skipped += 1
+                    continue
+                values.append(round(v * factor, 2))
+                rows.append(dict(zip(OBS, (*key, f"{values[-1]:g}", unit_out, "Open-Meteo"))))
+        log(f"  {obs_type}: {min(values):g} to {max(values):g} {unit_out}"
+            + (f"; {skipped} point-days left out (measured by Meteotrentino)" if skipped else ""))
+        write(f"weather_observations_{name}.csv", rows, OBS)
 
 
 # ---------------------------------------------------------------- car journeys
@@ -1233,6 +1450,7 @@ def main():
     clean_pois()
     clean_transport()
     clean_snow()
+    clean_openmeteo()
     clean_car_journeys()
     spatial_joins()
     (OUT / "cleaning_report.txt").write_text("\n".join(REPORT) + "\n", encoding="utf-8")

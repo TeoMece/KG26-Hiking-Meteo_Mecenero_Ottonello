@@ -29,12 +29,21 @@ What each file contains, which CQs it serves, and what we noticed in the data ar
 | `osm_valley_boundaries.json` | OpenStreetMap | Comunità di Valle boundaries (admin_level 7), with geometry | ODbL |
 | `osm_places.json` | OpenStreetMap | town and village centres | ODbL |
 | `sat_sentieri.kml.zip` | SAT, https://sentieri.sat.tn.it/download/ | SAT trail catalogue with track geometry | ODbL / DbCL |
-| `meteotrentino_stations.xml` | Meteotrentino `listaStazioni` | weather stations (provisional, see below) | CC-BY |
+| `meteotrentino_stations.xml` | Meteotrentino `listaStazioni` | weather stations (only to test the UTM conversion) | CC-BY |
 | `meteotrentino_snow_fields.xml` | Meteotrentino `listaCampiNeve` | snow observation fields | CC-BY |
 | `meteotrentino_snow_history.csv` | Meteotrentino `rilieviNeveDiUnGiornoCsv` | daily snow observations in the window | CC-BY |
-| `openmeteo_observations.json` | Open-Meteo Historical Weather API | daily observed weather at each active station (provisional, see below) | CC BY 4.0 |
+| `openmeteo_observations.json` | Open-Meteo Historical Weather API | daily observed weather at each active station (no longer used) | CC BY 4.0 |
+| `weather_points.json` | built by the script (2.5 km grid + Meteotrentino snow fields; elevation from the Open-Meteo elevation API) | the 1051 Weather Points: 996 model points, 55 snow fields | CC BY 4.0 / CC-BY |
+| `openmeteo_weather_points.json` | Open-Meteo Historical Weather API | daily weather at the 1051 Weather Points | CC BY 4.0 |
+| `openmeteo_weather_codes.json` | Open-Meteo Historical Forecast API | daily weather code at the 234 Weather Points within 2 km of a via ferrata | CC BY 4.0 |
+| `pat_agritur_attivi.xls` | Open Data Trentino "Agritur attivi", version of 26/03/2024 (Internet Archive copy, the original is no longer online) | official list of the agriturismi | CC BY 4.0 |
 | `gtfs_extraurbano.zip`, `gtfs_urbano.zip` | Trentino Trasporti (dati.trentino.it) | bus/rail stops, lines and timetables (GTFS) | CC-BY |
 | `osrm_car_journeys.json` | OSRM demo server (router.project-osrm.org, OpenStreetMap roads) | driving time (s) and distance (m) from the centre of each municipality to each parking within 1 km of a via ferrata | ODbL (OSM data) |
+
+## Changes of 14 December
+
+- **Added the weather at the Weather Points:** `weather_points.json`, `openmeteo_weather_points.json` and `openmeteo_weather_codes.json`, 365 days for every point, no missing value. `openmeteo_observations.json` (113 stations) is no longer used; of `meteotrentino_stations.xml` only the coordinates are, to test the UTM conversion in Phase 2.
+- **Added `pat_agritur_attivi.xls`**, the official list of the agriturismi: OSM is now only the fallback.
 
 ## Changes of 2 December
 
@@ -46,6 +55,4 @@ What each file contains, which CQs it serves, and what we noticed in the data ar
 
 - **Removed:** `openmeteo_forecasts.json` (Weather Forecast dropped on 22/11), `osm_admin_areas.json` (replaced by the two boundary files, which also carry `ref:ISTAT`).
 - **Changed:** `osm_hiking_routes.json` now keeps the relation members (needed for `composedOf`); `osm_restaurants_huts.json` adds `amenity=shelter` + `shelter_type=basic_hut` (Bivouac); `osm_malghe_agriturismi.json` adds `shop=farm`.
-- **Provisional:** `meteotrentino_stations.xml` and `openmeteo_observations.json`. On 22/11 the weather was moved from stations to **Weather Points** (`weather_points.json`, 1007 model points + 55 snow fields), but that file is not in the repository yet. The station data stays until the Weather Points are defined; then Open-Meteo is downloaded at those points.
-- **Not available:** the Open Data Trentino list "Agritur attivi" (the showcase page returns 404 and the catalogue search finds only statistics). Agriturismi come from OSM, the fallback in the Purpose Formalization Sheet.
 - **Not collected:** a terrain model (DEM); the team decided on 27/11 that `osmAscent` is enough.
