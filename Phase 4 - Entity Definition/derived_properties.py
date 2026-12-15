@@ -7,6 +7,11 @@ Reads the cleaned datasets of Phase 2 and writes in karma_input/ the properties 
   passesNear.csv      pathId, placeId      Trail -> Place
   accessedBy.csv      viaFerrata, trail    Via Ferrata -> Trail
   routes_derived.csv  pathId, maxAltitude, isMultiDay
+  isInValley.csv      pathId, valley       Trail, Route, Via Ferrata -> Valley
+  connectsTo.csv      trailA, trailB       Trail -> Trail (symmetric in the teleology: each pair is written once)
+  isInMountainGroup_HikingPath.csv  pathId, mountainGroup    Routes and the via ferratas only in OSM (the trails and
+                                                             the SAT via ferratas have it in Phase 2)
+  isInMountainGroup_Landform.csv    placeId, mountainGroup
 
 The rules are the modelling notes of Phase 3 (hmkg_teleology.owx). Distances are in metres, in EPSG:32632.
 The ids are the pathId / placeId of Phase 2: the uri column is added later, with the URI scheme.
@@ -14,13 +19,18 @@ The ids are the pathId / placeId of Phase 2: the uri column is added later, with
     pip install geopandas
     python3 derived_properties.py
 """
+import json
+from itertools import combinations
 from pathlib import Path
 
 import geopandas as gpd
 import pandas as pd
+import shapely
+import shapely.ops
 
 HERE = Path(__file__).resolve().parent
 CLEANED = HERE.parent / "Phase 2 - Language Definition" / "data_layer" / "cleaned"
+RAW = HERE.parent / "Phase 1 - Purpose Definition" / "information_gathering" / "raw"
 OUT = HERE / "karma_input"
 CRS = 32632
 
@@ -34,6 +44,17 @@ PASSES_NEAR_M = 200  # passesNear, Trail <-> Place
 # totalDuration, could be applied to 1 route of 146. In the data no route is between 29.8 and 42.2 km long, and the
 # 74 routes that are a single stage ("Tappa") are all below.
 MULTI_DAY_KM = 30
+
+VALLEY_MIN_M = 50  # isInValley: a path is in a valley when at least 50 m (or half) of its track is inside
+
+# isInMountainGroup (team decision of 15/12): no source gives the area of the mountain groups, only the group of
+# every SAT trail. A landform or via ferrata takes the group of the nearest SAT trail, within 1 km; farther it
+# stays empty. Check on the SAT trails themselves: see check_groups().
+GROUP_MAX_M = 1000
+# A route takes the groups of the trails in composedOf; without composedOf, those of the SAT trails it shares at
+# least 500 m of track with (the nearest trail would give a long route groups that it only touches).
+SHARED_TRACK_M = 50
+SHARED_MIN_M = 500
 
 # The place types the CQs use with passesNear. Parkings, stops and trail points are left out (no CQ asks for them).
 PASSES_NEAR_FILES = ["landforms", "scenic_spots", "shelters", "food_places"]
@@ -127,6 +148,93 @@ def routes_derived(trails, routes):
                                               "isMultiDay": multi.map({True: "true", False: "false"})}))
 
 
+def valley_areas():
+    """The 16 Comunità di Valle as polygons, from the member ways of the OSM boundaries."""
+    out = []
+    for e in json.loads((RAW / "osm_valley_boundaries.json").read_bytes())["elements"]:
+        area = {}
+        for role in ("outer", "inner"):
+            ways = [shapely.LineString([(p["lon"], p["lat"]) for p in m["geometry"]])
+                    for m in e["members"] if m["type"] == "way" and m["role"] == role and m.get("geometry")]
+            area[role] = shapely.union_all(list(shapely.ops.polygonize(shapely.union_all(ways)))) if ways else None
+        out.append((e["tags"]["name"], area["outer"].difference(area["inner"]) if area["inner"] else area["outer"]))
+    d = gpd.GeoDataFrame(out, columns=["valley", "geometry"], crs=4326).to_crs(CRS)
+    assert set(d.valley) == set(read("valleys").name), "valley names differ from valleys.csv"
+    return d
+
+
+def is_in_valley(**files):
+    areas, out = valley_areas(), []
+    for name, d in files.items():
+        parts = gpd.overlay(d[["pathId", "geometry"]], areas, how="intersection", keep_geom_type=True)
+        inside = parts.geometry.length.groupby([parts.pathId, parts.valley]).sum().rename("m").reset_index()
+        half = inside.pathId.map(d.set_index("pathId").geometry.length) / 2
+        inside = inside[(inside.m >= VALLEY_MIN_M) | (inside.m >= half)]
+        print(f"  isInValley {name}: {inside.pathId.nunique()} of {len(d)}; in more than one valley: "
+              f"{(inside.groupby('pathId').size() > 1).sum()}; outside the province: "
+              f"{d[~d.pathId.isin(inside.pathId)].name.tolist()}")
+        out.append(inside[["pathId", "valley"]])
+    write("isInValley.csv", pd.concat(out))
+
+
+def connects_to(trails):
+    """Two trails are connected when they share a trail point: start, end or a point they pass through."""
+    at = {}
+    for t in trails.itertuples():
+        for p in {t.startsAt, t.endsAt, *split(t.passesThrough)}:
+            at.setdefault(p, set()).add(t.pathId)
+    pairs = {c for ids in at.values() for c in combinations(sorted(ids), 2)}
+    print(f"  connectsTo: {len({t for c in pairs for t in c})} of {len(trails)} trails are connected to another")
+    write("connectsTo.csv", pd.DataFrame(sorted(pairs), columns=["trailA", "trailB"]))
+
+
+def nearest_group(trails, geometries):
+    """Mountain group of the nearest SAT trail within GROUP_MAX_M, else None."""
+    (i, j) = trails.sindex.nearest(geometries, return_all=False, max_distance=GROUP_MAX_M)
+    out = [None] * len(geometries)
+    for a, b in zip(i, j):
+        out[a] = trails.isInMountainGroup.iloc[b]
+    return out
+
+
+def check_groups(trails):
+    """Leave-one-out: the group of every trail is guessed from the nearest other trail to its middle point."""
+    middle, ok, n = trails.geometry.interpolate(0.5, normalized=True), 0, 0
+    for i in trails.index:
+        d = trails.geometry.drop(i).distance(middle[i])
+        if d.min() <= GROUP_MAX_M:
+            n, ok = n + 1, ok + (trails.isInMountainGroup[d.idxmin()] == trails.isInMountainGroup[i])
+    print(f"  check on the SAT trails: the nearest other trail within {GROUP_MAX_M} m has the same group for "
+          f"{ok} of {n} trails ({ok / n:.0%})")
+
+
+def mountain_groups(trails, routes, ferratas):
+    check_groups(trails)
+    osm_only = ferratas[ferratas.isInMountainGroup.isna()]
+    rows = [(p, g) for p, g in zip(osm_only.pathId, nearest_group(trails, osm_only.geometry.values)) if g]
+    print(f"  via ferratas only in OSM: {len(rows)} of {len(osm_only)}")
+    group, with_parts, shared, without = trails.set_index("pathId").isInMountainGroup, 0, 0, 0
+    for r in routes.itertuples():
+        if parts := split(r.composedOf):
+            found, with_parts = {group[p] for p in parts}, with_parts + 1
+        else:
+            near = r.geometry.buffer(SHARED_TRACK_M)
+            t = trails.iloc[trails.sindex.query(near, predicate="intersects")]
+            metres = t.geometry.intersection(near).length.groupby(t.isInMountainGroup).sum()
+            found, without = set(metres[metres >= SHARED_MIN_M].index), without + 1
+            shared += bool(found)
+        rows += [(r.pathId, g) for g in found]
+    print(f"  routes: {with_parts} from composedOf, {shared} of the other {without} from the shared track")
+    paths_ = write("isInMountainGroup_HikingPath.csv", pd.DataFrame(rows, columns=["pathId", "mountainGroup"]))
+
+    landforms = places("landforms")
+    landforms["mountainGroup"] = nearest_group(trails, landforms.geometry.values)
+    for kind, d in landforms.groupby("kind"):
+        print(f"  landforms, {kind}: {d.mountainGroup.notna().sum()} of {len(d)}")
+    marks = write("isInMountainGroup_Landform.csv", landforms[["placeId", "mountainGroup"]].dropna())
+    assert set(paths_.mountainGroup) | set(marks.mountainGroup) <= set(read("mountain_groups").name)
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     trails, routes, ferratas = paths("trails"), paths("routes"), paths("via_ferratas")
@@ -134,6 +242,9 @@ def main():
     print("== passesNear"); passes_near(trails)
     print("== accessedBy"); accessed_by(trails, ferratas)
     print("== routes: maxAltitude, isMultiDay"); routes_derived(trails, routes)
+    print("== isInValley"); is_in_valley(trails=trails, routes=routes, via_ferratas=ferratas)
+    print("== connectsTo"); connects_to(trails)
+    print("== isInMountainGroup"); mountain_groups(trails, routes, ferratas)
 
 
 if __name__ == "__main__":
