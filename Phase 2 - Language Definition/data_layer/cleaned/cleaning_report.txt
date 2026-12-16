@@ -10,7 +10,8 @@
   unit check, SAT lun_planim (m) vs length of the track: 1080 of 1080 agree (within 15% or 200 m)
   unit check, OSM distance (km→m) / SAT length (m): median 1.032, 99% of 1059 pairs within 0.7–1.4
   unit check, OSM ascent (m) >= 0.8 × (maxAltitude − minAltitude): 89% of 1034 trails
-  trails with an OSM relation: 1078 of 1080; with osmAscent: 1034; ascent conflicts left empty: []
+  trails with an OSM relation: 1078 of 1080; with osmAscent: 1015; ascent conflicts left empty: []
+  osmAscent lower than the climb from the start to the end, left empty: 19: E111 (1154 m for 1483), E121 (147 m for 186), E310B (0 m for 179), E358 (449 m for 938), E377A (95 m for 129), E408A (73 m for 106), E482A (219 m for 376), E516 (2 m for 992), E521B (2 m for 107), E734 (613 m for 794), O111B (42 m for 114), O114 (5 m for 786), O239A (0 m for 45), O264 (219 m for 465), O320B (96 m for 142), O332A (94 m for 131), O365B (150 m for 195), O612B (100 m for 195), O617B (50 m for 204)
   durationReturn missing ('00:00' in SAT): ['E490', 'O505', 'O505A', 'O675', 'O685']
   empty name: 689
   municipality names not found in OSM (kept as written): none

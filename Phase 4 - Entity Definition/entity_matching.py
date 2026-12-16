@@ -5,7 +5,8 @@ A trail of the SAT catalogue starts at, ends at or passes through a trail point 
 that point is a place we already have from OpenStreetMap or from the list of the agriturismi (a hut, a malga, a
 pass, a peak, a lake, a parking), the two are the same entity: the specific place stays and the trail point goes
 (Purpose Formalization Sheet: "the specific POI when the endpoint is one, otherwise a TrailPoint"). The same holds
-for a place that is twice in OpenStreetMap. Reads the cleaned datasets of Phase 2 and writes
+for a place that is twice in OpenStreetMap, and for a trail point that is twice in the SAT catalogue. Reads the
+cleaned datasets of Phase 2 and writes
 
   matching/place_matches.csv   placeId (to replace), samePlaceAs (the one that stays), rule, metres, names, type
 
@@ -34,6 +35,7 @@ SAME_NAME_M = 250   # the whole name, only for passes and lakes: they are wide, 
 POSITION_M = 15     # the position: huts, passes and peaks only. On the named points, the nearest hut, pass or peak
 #                     within 15 m has a word of the name in common in 155 cases of 165
 DUPLICATE_M = 50    # the same name twice in OpenStreetMap
+TWIN_M = 60         # the same name and elevation on two trail points: 28 pairs up to 58 m, the next one is at 119 m
 
 # Same place, checked by hand (70 m at most, the same type of place, written in another way or in another language)
 BY_HAND = {"tp:46.40456,11.60828": "osm:node/29540123",     # Passo Carezza - Jouf de Ciareja = Passo di Costalunga
@@ -178,16 +180,39 @@ def duplicates(places):
     return out
 
 
+def twins(points, matched):
+    """The same trail point twice: SAT gives the same name and the same elevation to the ends of tracks that do not touch
+    ('SERRADA', on the two sides of a road). One stays: the one that is already a place, or else a junction."""
+    by_name, out = defaultdict(list), {}
+    for t in points:
+        if t["name"] and t["elevation"]:
+            by_name[tuple(words(t["name"]))].append(t)
+    for t in sorted(points, key=lambda t: (t["placeId"] not in matched, "junction" not in t["kind"], t["placeId"])):
+        if t["placeId"] not in out:
+            for s in by_name[tuple(words(t["name"]))]:
+                if (s is not t and s["placeId"] not in matched and s["placeId"] not in out and haversine(s["p"], t["p"]) <= TWIN_M
+                        and abs(int(s["elevation"]) - int(t["elevation"])) <= 5):
+                    out[s["placeId"]] = (s, t)
+    return out
+
+
 def match():
     places = Places()
     same = duplicates(places)
     rows = [{"placeId": s["placeId"], "samePlaceAs": r["placeId"], "rule": "twice in OpenStreetMap", "metres": round(d),
              "name": s["name"], "sameName": r["name"], "sameType": r["kind"], "elevation": s["elevation"],
              "sameElevation": r["elevation"]} for s, r, d in same.values()]
-    for t in read_csv("trail_points.csv")[1]:
+    points, matched = read_csv("trail_points.csv")[1], {}
+
+    def add(t, r, rule):
+        rows.append({"placeId": t["placeId"], "samePlaceAs": r["placeId"], "rule": rule, "metres": round(haversine(t["p"], r["p"])),
+                     "name": t["name"], "sameName": r["name"], "elevation": t["elevation"], "sameElevation": r["elevation"],
+                     "sameType": r["kind"] or r["file"]})
+
+    for t in points:
+        t["p"] = (float(t["latitude"]), float(t["longitude"]))
         if t["placeId"] in NOT_SAME:
             continue
-        t["p"] = (float(t["latitude"]), float(t["longitude"]))
         rule, found = "name", match_name(t, places) if t["name"] else None
         if t["placeId"] in BY_HAND:
             r = places.by_id[BY_HAND[t["placeId"]]]
@@ -195,13 +220,11 @@ def match():
         if not found:
             rule, found = "position", match_position(t, places)
         if found:
-            r, d = found
-            if r["placeId"] in same:
-                r = same[r["placeId"]][1]
-                d = haversine(t["p"], r["p"])
-            rows.append({"placeId": t["placeId"], "samePlaceAs": r["placeId"], "rule": rule, "metres": round(d),
-                         "name": t["name"], "sameName": r["name"], "elevation": t["elevation"], "sameElevation": r["elevation"],
-                         "sameType": r["kind"] or r["file"]})
+            r = found[0]
+            matched[t["placeId"]] = same[r["placeId"]][1] if r["placeId"] in same else r
+            add(t, matched[t["placeId"]], rule)
+    for s, t in twins(points, matched).values():
+        add(s, matched.get(t["placeId"], t), "twice in SAT")
     return sorted(rows, key=lambda r: (r["rule"], r["placeId"]))
 
 

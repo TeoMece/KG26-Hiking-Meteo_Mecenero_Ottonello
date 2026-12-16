@@ -8,7 +8,7 @@ Downloaded with `download_data.py` on 20 Nov 2026; the files changed after the t
 **In short**
 - 24 raw files from 7 sources: SAT, OpenStreetMap, Meteotrentino, Open-Meteo, Trentino Trasporti, Open Data Trentino, OSRM.
 - Against the current CQs (CQ1–CQ40), 30 can be answered with these data and 10 only in part (updated on 15 Dec, with the links of Phase 4). See section 2.
-- Section 3 lists the data problems found; they are handled in Phase 2. Section 4 lists the decisions taken and the ones still open.
+- Section 3 lists the data problems found; they are handled in Phase 2. Section 4 lists the decisions taken.
 
 **Contents:** 1. Resources · 2. CQ coverage · 3. Data problems (handled in Phase 2) · 4. Decisions
 
@@ -105,7 +105,7 @@ Legend:
 | CQ1 | SAT geometry; OSM peaks, restaurants, huts | ✅ | spatial |
 | CQ2 | SAT `comuni_toc`, `t_andata` + `t_ritorno` | ✅ | |
 | CQ3 | SAT `quota_max`; valleys | ✅ | spatial |
-| CQ4 | SAT `difficolta`; OSM `ascent` | ✅ | `ascent` for 1034 of the 1080 SAT trails |
+| CQ4 | SAT `difficolta`; OSM `ascent` | ✅ | `ascent` for 1034 of the 1080 SAT trails, 19 of them impossible and left out in Phase 2 |
 | CQ5 | valleys; weather `rain_sum` | ✅ | at the Weather Point of the trail |
 | CQ6 | valleys; weather `cloud_cover_mean` | ✅ | |
 | CQ7 | SAT EEA `gr_mont`; OSM via ferratas | ✅ | for the 45 OSM-only via ferratas, mountain group by a spatial join |
@@ -119,8 +119,8 @@ Legend:
 | CQ15 | OSM peaks `ele`; SAT `gr_mont`; snow | ✅ | the mountain group of a peak is the one of the nearest trail |
 | CQ16 | routes; weather `snowfall_sum` | ⚠️ | only the 91 routes of 146 made of SAT trails: the others have no trail to read it from |
 | CQ17 | places with altitude; weather | ✅ | |
-| CQ18 | routes | ⚠️ | `duration` on 1 route only |
-| CQ19 | routes | ⚠️ | `ascent` on 14 routes only |
+| CQ18 | routes | ⚠️ | `totalDuration` on 10 routes of 146: 1 from OSM, 9 from their SAT trails |
+| CQ19 | routes | ⚠️ | `elevationGain` on 16 routes of 146: 14 from OSM, 2 from their SAT trails |
 | CQ20 | routes; lakes, viewpoints; weather | ⚠️ | only the 91 routes of 146 made of SAT trails: the others have no trail to read it from |
 | CQ21 | SAT `quota_max`; OSM peaks | ⚠️ | only the 91 routes of 146 made of SAT trails: the others have no trail to read it from |
 | CQ22 | OSM parking, huts; SAT start point | ✅ | spatial |
@@ -158,8 +158,7 @@ Nothing has been changed in `raw/`. How each problem is handled is in `Phase 2 -
 
 ## 4. Decisions
 
-Still open:
-- **Routes:** `totalDuration` (CQ18) is on 1 route and `elevationGain` (CQ19) on 14 of 146. Either they are computed from the trails of the route, or the two CQs stay answerable only in part.
+Decided on 16/12: `totalDuration` (CQ18) and `elevationGain` (CQ19), which OSM has for 1 and 14 routes of 146, are computed only for the routes made of whole SAT trails (9 and 2 more); the two CQs stay answerable only in part. Only the weather observations that the CQs use go in the graph (`Phase 4 - Entity Definition/prepare_karma.md`).
 
 Decided after the first version of this document: the Weather Points are a 2.5 km grid plus the snow fields; the areas are the 16 Comunità di Valle (EType Valley); Car Journey, Public Transport Journey and Agriturismo are kept; the 16 SAT trails without a name that have one in OSM take it from there (Phase 4).
 

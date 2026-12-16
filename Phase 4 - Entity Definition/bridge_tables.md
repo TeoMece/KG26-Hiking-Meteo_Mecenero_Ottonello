@@ -7,16 +7,16 @@ These tables have the ids of Phase 2. The files to map in Karma, with the uris, 
 | File | Link | Rows | From |
 |---|---|---|---|
 | `composedOf.csv` | Route → Trail | 224 | Phase 2, `routes.csv` |
-| `passesThrough.csv` | Trail → Place (intermediate points only) | 1946 | Phase 2, `trails.csv`, with the places of the entity matching |
+| `passesThrough.csv` | Trail → Place (intermediate points only) | 1922 | Phase 2, `trails.csv`, with the places of the entity matching |
 | `crosses.csv` | Trail → Municipality | 1739 | Phase 2, `trails.csv` |
-| `connectsTo.csv` | Trail → Trail (each pair once) | 1631 | computed here: two trails that share a Place (start, end or intermediate point) |
-| `accessedBy.csv` | Via Ferrata → Trail | 77 | `karma_input/`, the same |
-| `isNear.csv` | Place → Place (each pair once) | 5602 | `karma_input/`, with the places of the entity matching |
+| `connectsTo.csv` | Trail → Trail (each pair once) | 1647 | computed here: two trails that share a Place (start, end or intermediate point) |
+| `accessedBy.csv` | Via Ferrata → Trail | 78 | computed here with the rule of `derived_properties.py`, on the places of the entity matching: the 77 of `karma_input/` and one more |
+| `isNear.csv` | Place → Place (each pair once) | 5474 | `karma_input/`, with the places of the entity matching |
 | `passesNear.csv` | Trail → Place | 3501 | `karma_input/`, with the places of the entity matching |
 | `isInValley.csv` | HikingPath → Valley | 1533 | `karma_input/`, the same |
 | `isInMountainGroup_HikingPath.csv` | HikingPath → Mountain Group | 1369 | Phase 2 (trails, SAT via ferratas) + `karma_input/` (routes, OSM via ferratas) |
 | `isInMountainGroup_Landform.csv` | Landform → Mountain Group | 2409 | `karma_input/`, with the places of the entity matching, one group per row |
-| `kind_Place.csv` | Place, `kind` | 13312 | Phase 2; a cell such as "junction;named point" is not a value of the ontology |
+| `kind_Place.csv` | Place, `kind` | 13274 | Phase 2; a cell such as "junction;named point" is not a value of the ontology |
 | `osmId_Place.csv` | Place, `osmId` | 17009 | Phase 2; a place that was twice in OSM keeps both ids |
 | `osmId_HikingPath.csv` | HikingPath, `osmId` | 1368 | Phase 2 |
 
@@ -29,7 +29,7 @@ These tables have the ids of Phase 2. The files to map in Karma, with the uris, 
 
 - **In the bridge tables it is solved:** one row per group. It concerns 33 trails (2 of them via ferratas), and in the files of `karma_input/` 29 rows of routes and OSM via ferratas and 132 landforms.
 - **Also in the file of the entities:** `karma/csv/MountainGroup.csv` (point 2) has the 66 groups.
-- **To confirm:** a landform whose nearest trail is in two groups is now in both.
+- **Landforms:** a landform whose nearest trail is in two groups is in both (confirmed on 16/12).
 - The names in Phase 2 are not changed: `derived_properties.py` reads them, and its last check would stop.
 
 ## Checks

@@ -10421,8 +10421,6 @@ osm:way/99498213,train station
 "tp:45.83533,11.08247",named point
 "tp:45.83568,11.11310",junction
 "tp:45.83568,11.11310",named point
-"tp:45.83613,11.11295",junction
-"tp:45.83613,11.11295",named point
 "tp:45.83667,11.11277",junction
 "tp:45.83674,10.69080",named point
 "tp:45.83824,10.74731",junction
@@ -10580,16 +10578,13 @@ osm:way/99498213,train station
 "tp:45.88720,11.15619",named point
 "tp:45.88842,11.15355",named point
 "tp:45.88858,10.73108",named point
-"tp:45.88881,10.73128",named point
 "tp:45.88886,10.94901",named point
 "tp:45.88904,10.64381",named point
 "tp:45.88921,10.49155",junction
 "tp:45.88921,10.49155",named point
 "tp:45.89045,11.15378",named point
-"tp:45.89061,11.15393",named point
 "tp:45.89204,11.13443",junction
 "tp:45.89204,11.13443",named point
-"tp:45.89307,10.98065",named point
 "tp:45.89312,10.98068",junction
 "tp:45.89312,10.98068",named point
 "tp:45.89359,10.82628",junction
@@ -10660,8 +10655,6 @@ osm:way/99498213,train station
 "tp:45.92312,10.69917",junction
 "tp:45.92312,10.69917",named point
 "tp:45.92313,10.69886",junction
-"tp:45.92313,10.69925",junction
-"tp:45.92313,10.69925",named point
 "tp:45.92316,10.69746",junction
 "tp:45.92353,10.54272",junction
 "tp:45.92353,10.54272",named point
@@ -10769,7 +10762,6 @@ osm:way/99498213,train station
 "tp:45.94798,11.20569",named point
 "tp:45.95003,10.89812",junction
 "tp:45.95003,10.89812",named point
-"tp:45.95005,10.89818",named point
 "tp:45.95106,11.26220",named point
 "tp:45.95262,11.10923",named point
 "tp:45.95346,10.52312",junction
@@ -10787,8 +10779,6 @@ osm:way/99498213,train station
 "tp:45.95717,11.15212",junction
 "tp:45.95717,11.15212",named point
 "tp:45.95720,11.15201",junction
-"tp:45.95730,11.15181",junction
-"tp:45.95730,11.15181",named point
 "tp:45.95732,10.89316",junction
 "tp:45.95732,10.89316",named point
 "tp:45.95735,11.15179",junction
@@ -10856,7 +10846,6 @@ osm:way/99498213,train station
 "tp:45.97067,10.81561",named point
 "tp:45.97069,11.22285",junction
 "tp:45.97069,11.22285",named point
-"tp:45.97101,11.22314",named point
 "tp:45.97116,10.90915",junction
 "tp:45.97116,10.90915",named point
 "tp:45.97249,11.17337",junction
@@ -10881,7 +10870,6 @@ osm:way/99498213,train station
 "tp:45.97683,11.15104",named point
 "tp:45.97694,11.09120",junction
 "tp:45.97694,11.09120",named point
-"tp:45.97694,11.09156",named point
 "tp:45.97695,10.54044",named point
 "tp:45.97721,10.88784",junction
 "tp:45.97721,10.88784",named point
@@ -11073,7 +11061,6 @@ osm:way/99498213,train station
 "tp:46.03719,10.83077",junction
 "tp:46.03719,10.83077",named point
 "tp:46.03759,11.10748",named point
-"tp:46.03761,11.10740",named point
 "tp:46.03915,10.71924",junction
 "tp:46.03915,10.71924",named point
 "tp:46.03917,10.62104",junction
@@ -11082,8 +11069,6 @@ osm:way/99498213,train station
 "tp:46.03988,11.15896",junction
 "tp:46.03988,11.15896",named point
 "tp:46.03993,10.63197",named point
-"tp:46.03999,10.63206",named point
-"tp:46.04000,10.63242",named point
 "tp:46.04054,11.15482",junction
 "tp:46.04054,11.15482",named point
 "tp:46.04056,11.46467",named point
@@ -11165,7 +11150,6 @@ osm:way/99498213,train station
 "tp:46.05138,10.51134",named point
 "tp:46.05138,10.84589",junction
 "tp:46.05138,10.84589",named point
-"tp:46.05140,11.07356",named point
 "tp:46.05143,10.51144",junction
 "tp:46.05153,10.90229",junction
 "tp:46.05153,10.90229",named point
@@ -11192,8 +11176,6 @@ osm:way/99498213,train station
 "tp:46.05370,10.60002",named point
 "tp:46.05485,11.60178",junction
 "tp:46.05485,11.60178",named point
-"tp:46.05513,11.60176",junction
-"tp:46.05513,11.60176",named point
 "tp:46.05518,10.85310",junction
 "tp:46.05537,10.64402",junction
 "tp:46.05537,10.64402",named point
@@ -11235,8 +11217,6 @@ osm:way/99498213,train station
 "tp:46.06107,10.75184",named point
 "tp:46.06147,10.54565",junction
 "tp:46.06147,10.54565",named point
-"tp:46.06154,10.54558",junction
-"tp:46.06154,10.54558",named point
 "tp:46.06284,11.24270",named point
 "tp:46.06296,11.18471",junction
 "tp:46.06298,10.99970",junction
@@ -11648,7 +11628,6 @@ osm:way/99498213,train station
 "tp:46.14721,11.84612",junction
 "tp:46.14721,11.84612",named point
 "tp:46.14760,11.75791",named point
-"tp:46.14761,11.75804",named point
 "tp:46.14778,11.84579",junction
 "tp:46.14830,11.73507",named point
 "tp:46.14872,10.68225",junction
@@ -11759,7 +11738,6 @@ osm:way/99498213,train station
 "tp:46.16685,11.63058",named point
 "tp:46.16694,10.66621",named point
 "tp:46.16698,11.43554",named point
-"tp:46.16732,11.43610",named point
 "tp:46.16735,10.78645",named point
 "tp:46.16737,11.79427",junction
 "tp:46.16737,11.79427",named point
@@ -11934,8 +11912,6 @@ osm:way/99498213,train station
 "tp:46.19113,11.90834",junction
 "tp:46.19113,11.90834",named point
 "tp:46.19122,11.36654",junction
-"tp:46.19123,10.88851",junction
-"tp:46.19123,10.88851",named point
 "tp:46.19129,11.92922",junction
 "tp:46.19129,11.92922",named point
 "tp:46.19169,11.06540",junction
@@ -11971,7 +11947,6 @@ osm:way/99498213,train station
 "tp:46.19687,11.20558",junction
 "tp:46.19701,11.50367",junction
 "tp:46.19722,11.68089",named point
-"tp:46.19723,11.20525",named point
 "tp:46.19782,11.16844",junction
 "tp:46.19782,11.16844",named point
 "tp:46.19782,11.67028",named point
@@ -12343,7 +12318,6 @@ osm:way/99498213,train station
 "tp:46.25846,11.72237",named point
 "tp:46.25853,11.87227",junction
 "tp:46.25917,10.58435",named point
-"tp:46.25923,10.58448",named point
 "tp:46.25952,11.78734",junction
 "tp:46.25952,11.78734",named point
 "tp:46.26018,11.54970",named point
@@ -12377,8 +12351,6 @@ osm:way/99498213,train station
 "tp:46.26470,11.83307",named point
 "tp:46.26484,10.95431",junction
 "tp:46.26495,11.08666",named point
-"tp:46.26498,10.95440",junction
-"tp:46.26498,10.95440",named point
 "tp:46.26502,11.72309",junction
 "tp:46.26502,11.72309",named point
 "tp:46.26523,10.73372",junction
@@ -12388,8 +12360,6 @@ osm:way/99498213,train station
 "tp:46.26576,11.81749",named point
 "tp:46.26633,11.09494",junction
 "tp:46.26633,11.09494",named point
-"tp:46.26640,11.09488",junction
-"tp:46.26640,11.09488",named point
 "tp:46.26641,10.80401",junction
 "tp:46.26641,10.80401",named point
 "tp:46.26647,11.09480",junction
@@ -12547,7 +12517,6 @@ osm:way/99498213,train station
 "tp:46.30885,11.47835",named point
 "tp:46.30885,11.49228",junction
 "tp:46.30885,11.49228",named point
-"tp:46.30929,11.63613",named point
 "tp:46.30932,11.63636",junction
 "tp:46.30932,11.63636",named point
 "tp:46.30954,11.81922",junction
@@ -12593,8 +12562,6 @@ osm:way/99498213,train station
 "tp:46.31662,11.47779",named point
 "tp:46.31687,11.56674",junction
 "tp:46.31687,11.56674",named point
-"tp:46.31703,11.56679",junction
-"tp:46.31703,11.56679",named point
 "tp:46.31736,11.56204",junction
 "tp:46.31772,11.53554",junction
 "tp:46.31781,11.53383",junction
@@ -12713,7 +12680,6 @@ osm:way/99498213,train station
 "tp:46.34841,10.62777",junction
 "tp:46.34841,10.62777",named point
 "tp:46.34857,10.84404",junction
-"tp:46.34877,11.08881",named point
 "tp:46.34882,10.84164",junction
 "tp:46.34884,10.84142",junction
 "tp:46.34884,10.84142",named point
@@ -12726,8 +12692,6 @@ osm:way/99498213,train station
 "tp:46.35058,10.64680",junction
 "tp:46.35058,10.64680",named point
 "tp:46.35077,10.64677",junction
-"tp:46.35083,10.64679",junction
-"tp:46.35083,10.64679",named point
 "tp:46.35109,10.62396",junction
 "tp:46.35116,11.54512",named point
 "tp:46.35118,11.68274",junction
@@ -12960,8 +12924,6 @@ osm:way/99498213,train station
 "tp:46.40820,11.61344",junction
 "tp:46.40959,11.75133",junction
 "tp:46.40959,11.75133",named point
-"tp:46.40964,11.75162",junction
-"tp:46.40964,11.75162",named point
 "tp:46.40974,10.92861",junction
 "tp:46.40974,10.92861",named point
 "tp:46.40989,11.70922",junction

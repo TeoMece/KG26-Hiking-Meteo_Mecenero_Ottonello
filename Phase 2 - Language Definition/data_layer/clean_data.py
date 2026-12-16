@@ -449,7 +449,7 @@ def clean_trails(municipality_by_key):
 
     trails, points, names_at, tracks = [], {}, defaultdict(Counter), {}
     unmatched_mun, merged_used, ascent_conflicts, ret_missing = Counter(), Counter(), [], []
-    ratio_len, ratio_asc = [], []
+    ratio_len, ratio_asc, ascent_low = [], [], []
     for d in sorted(kept, key=lambda x: x["numero"]):
         code = d["numero"]
         matches = by_regref.get(code, [])
@@ -463,6 +463,11 @@ def clean_trails(municipality_by_key):
                 ratio_len.append(km / length)
         if len(ascents) == 1:
             ratio_asc.append((next(iter(ascents)), int(d["quota_max"]) - int(d["quota_min"])))
+        # impossible: the ascent cannot be less than the climb from the start to the end (tolerance 20% and 30 m)
+        climb = int(d["quota_fine"]) - int(d["quota_iniz"])
+        if len(ascents) == 1 and next(iter(ascents)) < min(0.8 * climb, climb - 30):
+            ascent_low.append(f"{code} ({next(iter(ascents))} m for {climb})")
+            ascents = set()
         crosses = []
         for c in d["comuni_toc"].split(","):
             if not text(c):
@@ -505,6 +510,7 @@ def clean_trails(municipality_by_key):
     log(f"  unit check, OSM ascent (m) >= 0.8 × (maxAltitude − minAltitude): {ok_asc:.0%} of {len(ratio_asc)} trails")
     log(f"  trails with an OSM relation: {sum(1 for t in trails if t['osmId'])} of {len(trails)}; "
         f"with osmAscent: {sum(1 for t in trails if t['osmAscent'] is not None)}; ascent conflicts left empty: {ascent_conflicts}")
+    log(f"  osmAscent lower than the climb from the start to the end, left empty: {len(ascent_low)}: {', '.join(ascent_low)}")
     log(f"  durationReturn missing ('00:00' in SAT): {ret_missing}")
     log(f"  empty name: {sum(1 for t in trails if not t['name'])}")
     log(f"  municipality names not found in OSM (kept as written): {dict(unmatched_mun) or 'none'}")

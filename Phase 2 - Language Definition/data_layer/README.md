@@ -32,7 +32,7 @@ How the units were checked (numbers in `cleaned/cleaning_report.txt`):
 - **Lengths are map lengths everywhere:** SAT `lun_planim`, OSM `distance`, lengths computed on OSM geometries. SAT also has `lun_inclin` (length along the slope, a few % longer), not used, so that SAT and OSM lengths can be compared.
 - **SAT `lun_planim` (m) against the track:** the length measured on the track geometry agrees for 1080 of 1080 trails (within 15% or 200 m); the script stops if more than 1% disagree.
 - **OSM `distance` (km) against the SAT length (m):** for every SAT trail with an OSM relation, the OSM distance converted to metres is divided by the SAT length: median 1.032, 99% of 1059 pairs within 0.7–1.4; the script stops if the median is not between 0.9 and 1.1.
-- **OSM `ascent` (m):** at least 0.8 × (`maxAltitude − minAltitude`) of the same SAT trail for 89% of 1034 trails.
+- **OSM `ascent` (m):** at least 0.8 × (`maxAltitude − minAltitude`) of the same SAT trail for 89% of 1034 trails. On 19 trails it is impossible, lower than the climb from the start to the end (`quota_fine − quota_iniz`, with a tolerance of 20% and 30 m): for example 2 m on E516, which climbs 992 m. There `osmAscent` is left empty, otherwise 12 T and E trails would wrongly be under 200 m of ascent (CQ4).
 - **SAT lengths:** the inclined length is never shorter than the planimetric one.
 - **SAT track direction:** on 25 trails with more than 400 m of difference, the first point of the track matches `quota_iniz` and the last `quota_fine` (checked once with the Open-Meteo elevation API, 25 of 25).
 - **UTM → WGS84:** the conversion is tested on the 208 Meteotrentino stations, which have both; the script stops if the median error is above 20 m.
@@ -54,7 +54,7 @@ The numbers come from `cleaned/cleaning_report.txt` (run of 15 Dec 2026).
 | `difficolta` | `difficulty` | unchanged (T, E, EE, EEA-F/PD/D/MD) |
 | `t_andata`, `t_ritorno` | `durationOutbound`, `durationReturn` | `hh:mm` → minutes; `00:00` (5 trails: E490, O505, O505A, O675, O685) → empty |
 | `lun_planim` | `length` | metres (map length) |
-| OSM `ascent` | `osmAscent` | metres (1034 trails) |
+| OSM `ascent` | `osmAscent` | metres (1015 trails: OSM has it for 1034, 19 values are impossible) |
 | `quota_min`, `quota_max` | `minAltitude`, `maxAltitude` | metres |
 | `gr_mont` | `isInMountainGroup` | unchanged (name of the mountain group) |
 | `comuni_toc` | `crosses` | one name per municipality, written as in OSM (`;`-separated); see below |

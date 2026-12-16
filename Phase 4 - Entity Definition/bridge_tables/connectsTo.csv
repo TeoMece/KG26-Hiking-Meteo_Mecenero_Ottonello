@@ -20,6 +20,7 @@ sat:E103,sat:E104
 sat:E103,sat:E107
 sat:E104,sat:E104B
 sat:E104,sat:E107
+sat:E104,sat:E136
 sat:E105,sat:E120
 sat:E105,sat:E131
 sat:E105,sat:E132
@@ -50,6 +51,7 @@ sat:E115,sat:E118
 sat:E115,sat:E146
 sat:E119,sat:E119B
 sat:E119,sat:E122
+sat:E119,sat:E132B
 sat:E119B,sat:E122
 sat:E119B,sat:E122C
 sat:E119B,sat:E123
@@ -144,6 +146,7 @@ sat:E310,sat:E322C
 sat:E310,sat:E461
 sat:E310A,sat:E310B
 sat:E310A,sat:E314A
+sat:E310A,sat:E322C
 sat:E310A,sat:E361
 sat:E310B,sat:E361
 sat:E311,sat:E343
@@ -284,6 +287,7 @@ sat:E343,sat:E343A
 sat:E344,sat:E347
 sat:E345,sat:E345A
 sat:E345,sat:E345B
+sat:E345,sat:E346
 sat:E345A,sat:E345B
 sat:E347,sat:E350
 sat:E347,sat:E358
@@ -391,6 +395,7 @@ sat:E409,sat:E414
 sat:E409,sat:E415
 sat:E409,sat:E415A
 sat:E409A,sat:E414
+sat:E410,sat:E414
 sat:E410,sat:E415
 sat:E410,sat:E417
 sat:E411,sat:E411A
@@ -418,6 +423,7 @@ sat:E413,sat:E426
 sat:E413,sat:E427
 sat:E413,sat:E455
 sat:E413,sat:E456
+sat:E414,sat:E415
 sat:E414,sat:E417
 sat:E415,sat:E415A
 sat:E415,sat:E417
@@ -465,6 +471,7 @@ sat:E431,sat:E446
 sat:E431,sat:E448
 sat:E431,sat:E449
 sat:E431,sat:E450
+sat:E431,sat:E452
 sat:E431B,sat:E454
 sat:E432,sat:E442
 sat:E432,sat:E444
@@ -538,6 +545,7 @@ sat:E509,sat:E525
 sat:E509A,sat:E514
 sat:E510,sat:E514
 sat:E510,sat:E515
+sat:E510,sat:E515B
 sat:E510,sat:E522
 sat:E513,sat:E514
 sat:E513,sat:E518
@@ -1029,7 +1037,9 @@ sat:O223,sat:O254
 sat:O223,sat:O260
 sat:O223,sat:O261
 sat:O223,sat:O261A
+sat:O223,sat:O264A
 sat:O223B,sat:O254A
+sat:O223B,sat:O264A
 sat:O224,sat:O225
 sat:O224,sat:O248
 sat:O225,sat:O225A
@@ -1069,6 +1079,7 @@ sat:O242,sat:O245
 sat:O245,sat:O245A
 sat:O248,sat:O248B
 sat:O248,sat:O253
+sat:O248B,sat:O249
 sat:O249,sat:O249B
 sat:O249,sat:O262
 sat:O250,sat:O250A
@@ -1146,6 +1157,7 @@ sat:O305,sat:O390
 sat:O305A,sat:O305C
 sat:O305A,sat:O323
 sat:O305A,sat:O396
+sat:O305B,sat:O315
 sat:O305B,sat:O323
 sat:O305C,sat:O318A
 sat:O305C,sat:O323
@@ -1379,6 +1391,7 @@ sat:O414B,sat:O452
 sat:O415,sat:O416
 sat:O415,sat:O423
 sat:O415,sat:O424
+sat:O415,sat:O459
 sat:O416,sat:O419
 sat:O416,sat:O456B
 sat:O417,sat:O417A
@@ -1430,6 +1443,7 @@ sat:O449,sat:O450
 sat:O449A,sat:O450
 sat:O450,sat:O458
 sat:O452,sat:O452B
+sat:O454,sat:O456
 sat:O455,sat:O463
 sat:O456,sat:O456B
 sat:O457,sat:O457B
@@ -1488,6 +1502,7 @@ sat:O509,sat:O509A
 sat:O509,sat:O510
 sat:O509,sat:O516
 sat:O509A,sat:O509B
+sat:O509A,sat:O510
 sat:O509B,sat:O510
 sat:O511,sat:O511A
 sat:O511,sat:O512
@@ -1585,6 +1600,7 @@ sat:O624,sat:O650
 sat:O624B,sat:O650
 sat:O625,sat:O645
 sat:O625,sat:O648
+sat:O626,sat:O691
 sat:O626,sat:O692
 sat:O626,sat:O693
 sat:O627,sat:O681

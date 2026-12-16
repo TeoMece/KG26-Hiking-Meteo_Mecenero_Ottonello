@@ -34,7 +34,8 @@ LINKS = {"pathId": "hikingpath", "route": "hikingpath", "trail": "hikingpath", "
 # only CQ8, on the via ferratas, uses the wind gusts and the weather code
 OBSERVATIONS = ("snow", "rain", "snowfall", "snow_depth", "cloud_cover", "wind_gust", "weather_code")
 ONLY_VIA_FERRATAS = ("wind_gust", "weather_code")
-SAMPLE = 100  # rows of every observation file in the sample
+SAMPLE = 100  # rows of every variable in the sample
+ROWS = 100_000  # rows of a weather file: Karma loads the whole file in memory, and above this it can run out of it
 
 keys, entities, linked = {}, set(), set()
 
@@ -110,7 +111,7 @@ def places(table, weather):
         matches = sorted(csv.DictReader(f), key=lambda m: int(m["metres"]))
     sat = {}
     for m in matches:
-        if m["placeId"].startswith("tp:") and m["elevation"]:
+        if m["placeId"].startswith("tp:") and m["elevation"] and not m["samePlaceAs"].startswith("tp:"):
             sat.setdefault(m["samePlaceAs"], m["elevation"])
     for m in matches:
         place = kept[m["samePlaceAs"]]
@@ -170,10 +171,12 @@ def journeys(table):
 
 
 def observations(weather):
-    """1.6 million rows: one file per variable in karma/csv/weather/ (not in the repository, run the script to have
-    them) and a sample with the same columns, to make the model in Karma."""
+    """1.6 million rows: for every variable one or more files of at most ROWS rows in karma/csv/weather/ (not in the
+    repository, run the script to have them) and a sample with the same columns, to make the model in Karma."""
     (OUT / "weather").mkdir(exist_ok=True)
-    sample, seen, total = [], set(), 0
+    for old in (OUT / "weather").glob("WeatherObservation_*.csv"):  # of a run before, with other variables or parts
+        old.unlink()
+    sample, seen, total, files = [], set(), 0, 0
     via_ferratas = {weather[r["pathId"]] for r in read_csv("via_ferratas.csv")[1]}
     for name in OBSERVATIONS:
         rows = []
@@ -185,14 +188,17 @@ def observations(weather):
             rows.append({"uri": f"{BASE}observation/{key}", **r, "observedAt": point})
             linked.add(point)
             seen.add(key)
-        with open(OUT / "weather" / f"WeatherObservation_{name}.csv", "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, rows[0].keys())
-            w.writeheader()
-            w.writerows(rows)
+        for part, start in enumerate(range(0, len(rows), ROWS), 1):
+            path = OUT / "weather" / f"WeatherObservation_{name}_{part}.csv"
+            with open(path, "w", newline="", encoding="utf-8") as f:
+                w = csv.DictWriter(f, rows[0].keys())
+                w.writeheader()
+                w.writerows(rows[start:start + ROWS])
+            files += 1
         sample += rows[:SAMPLE]
         total += len(rows)
     assert len(seen) == total, "observation uri twice"
-    print(f"  -> weather/: {len(seen)} rows in {len(OBSERVATIONS)} files")
+    print(f"  -> weather/: {len(seen)} rows in {files} files")
     write("WeatherObservation_sample", sample)
 
 

@@ -19,7 +19,7 @@ The name of the file is the class, the names of the columns are the properties (
 | `Trail.csv` | 1080 | `weatherPoint` → WeatherPoint, `startsAt`, `endsAt` → Place |
 | `ViaFerrata.csv` | 117 | `weatherPoint` → WeatherPoint, `startsAt`, `endsAt` → Place |
 | `Route.csv` | 146 | `startsAt`, `endsAt` → Place |
-| `TrailPoint.csv`, `Landform.csv`, `ScenicSpot.csv`, `Shelter.csv`, `FoodPlace.csv` | 2029, 2711, 1339, 340, 1593 | `locatedIn` → Municipality, `weatherPoint` → WeatherPoint |
+| `TrailPoint.csv`, `Landform.csv`, `ScenicSpot.csv`, `Shelter.csv`, `FoodPlace.csv` | 2002, 2711, 1339, 340, 1593 | `locatedIn` → Municipality, `weatherPoint` → WeatherPoint |
 | `Parking.csv`, `PublicTransportStop.csv` | 10857, 4027 | `locatedIn` → Municipality |
 | `Municipality.csv`, `WeatherPoint.csv` | 166, 1051 | `isInValley` → Valley |
 | `Valley.csv`, `MountainGroup.csv` | 16, 66 | – |
@@ -29,15 +29,47 @@ The name of the file is the class, the names of the columns are the properties (
 
 Tables with two columns:
 
-| File | Rows | Content |
-|---|---|---|
-| `composedOf`, `passesThrough`, `crosses`, `connectsTo`, `accessedBy`, `isNear`, `passesNear`, `isInValley`, `isInMountainGroup_HikingPath`, `isInMountainGroup_Landform` | as in `bridge_tables.md` | a link: both columns are uris |
-| `kind_Place`, `osmId_Place`, `osmId_HikingPath` | as in `bridge_tables.md` | `uri` and a value: an entity can have more than one |
-| `HikingPath_geometry` | 1271 | `uri` and `geometry` (WKT), apart because a cell can have 780,000 characters |
+| File | Rows | Class of the first column | Property | Class of the second column |
+|---|---|---|---|---|
+| `composedOf` | 224 | Route | `composedOf` | Trail |
+| `accessedBy` | 78 | ViaFerrata | `accessedBy` | Trail |
+| `connectsTo` | 1647 | Trail | `connectsTo` | Trail |
+| `passesThrough` | 1922 | Trail | `passesThrough` | Place |
+| `passesNear` | 3501 | Trail | `passesNear` | Place |
+| `crosses` | 1739 | Trail | `crosses` | Municipality |
+| `isNear` | 5474 | Place | `isNear` | Place |
+| `isInValley` | 1533 | HikingPath | `isInValley` | Valley |
+| `isInMountainGroup_HikingPath` | 1369 | HikingPath | `isInMountainGroup` | MountainGroup |
+| `isInMountainGroup_Landform` | 2409 | Landform | `isInMountainGroup` | MountainGroup |
+| `osmId_HikingPath` | 1368 | HikingPath | `osmId` | (value) |
+| `osmId_Place` | 17009 | Place | `osmId` | (value) |
+| `kind_Place` | 13274 | Place | `kind` | (value) |
+| `HikingPath_geometry` | 1271 | HikingPath | `geometry` | (value, WKT) |
+
+The classes are the domain and the range of the property in the ontology (only `kind` is different, see *In Karma*), and every entity of the column is in that class. HikingPath and Place are there only where the column has entities of more than one subclass: the precise class comes from the file of the entity. `osmId` and `kind` are apart because an entity can have more than one, `geometry` because a cell can have 780,000 characters.
 
 - **Entities in two files:** 72 via ferratas are also trails, 10 huts are also food places, 6 summits are also viewpoints. They have the same `uri` and the same values in both files, so they become one node with two classes.
-- **Weather observations:** 1,596,911 of the 2,389,691 rows of Phase 2 are in `karma/csv/weather/`, one file per variable (up to 71 MB each, 290 MB in all): the ones the CQs use (team decision of 16/12). `precipitation` is left out, because no CQ uses it (rain and snowfall are there), and the wind gusts and the weather code are only at the 82 weather points of the via ferratas (CQ8). A file `WeatherObservation_precipitation.csv` from an earlier run is not used any more: delete it. They are too big for the repository: run the script to have them. All of them have the columns of `WeatherObservation_sample.csv`, so the model can be made on the sample and applied to the others.
+- **Weather observations:** 1,596,911 of the 2,389,691 rows of Phase 2 are in `karma/csv/weather/`, 19 files with the name of the variable and at most 100,000 rows each (up to 18 MB, 290 MB in all): the ones the CQs use (team decision of 16/12). `precipitation` is left out, because no CQ uses it (rain and snowfall are there), and the wind gusts and the weather code are only at the 82 weather points of the via ferratas (CQ8). The script deletes the weather files of an earlier run. They are too big for the repository: run the script to have them. All of them have the columns of `WeatherObservation_sample.csv`, so the model can be made on the sample and applied to the others.
 - **Car journeys:** only the ones CQ9 needs, to the 261 parkings that are near the start of a via ferrata or are the start (43,326 of 171,478).
+
+## In Karma
+
+From the documentation and the source code of Karma 2.5.8, not tried yet:
+
+- **Rows to import: write 0** (all the rows). Karma proposes 10,000, and `CarJourney`, `PublicTransportJourney`, `osmId_Place`, `kind_Place`, `Parking` and the weather files have more: the rest would be left out.
+- **More than 100,000 rows:** Karma loads the whole file in memory and can run out of it, so the weather files are in parts. If they are still too big, lower `ROWS` in `prepare_karma.py` and run it again.
+- **`kind_Place`:** the domain of `kind` is the concrete classes, not Place, so Karma does not propose it: take it from the list of all the properties.
+- **Empty cells:** Karma skips them. To check on `Route.csv`: 136 of 146 rows have no `totalDuration`, 47 no `endsAt`.
+- **Literal types**, as in the ontology:
+
+| Literal type | Columns |
+|---|---|
+| `xsd:integer` | `length`, `elevation`, `elevationGain`, `osmAscent`, `minAltitude`, `maxAltitude`, `totalDuration`, `durationOutbound`, `durationReturn` |
+| `xsd:nonNegativeInteger` | `transfers` |
+| `xsd:decimal` | `latitude`, `longitude`, `travelTime`, `value` |
+| `xsd:dateTime` | `date` |
+| `xsd:boolean` | `isMultiDay` |
+| `xsd:string` | all the others that are not links |
 
 ## Values decided here
 
@@ -65,10 +97,12 @@ Confirmed by the team on 16/12: `http://knowdive.disi.unitn.it/hmkg/<etype>/<id>
 
 ## Checks
 
-The numbers of 1 and 2 are those of 15/12, before the decisions of 16/12 (one more place, fewer observations, more values in `Route.csv`).
+Done again on 16/12, after the decisions of the team.
 
-1. The files read as Karma will (column → property, file → class) against every axiom of `hmkg.owx`: domain, range and datatype, allowed values, functional and irreflexive properties, exactly one valley, keys, disjoint classes. No error in 104,346 entities and 567,759 triples; all the 47 properties are used. The same check finds all the errors put on purpose in a copy of the files.
-2. Every value traced back to Phase 2 with pandas, without the functions of the project: no difference, also in the 2,389,691 observations, apart from the ones listed above (16 names of trails, elevations) and one name and four elevations taken from the replaced place.
+1. The files read as Karma will (column → property, file → class) against every axiom of `hmkg.owx`: domain, range and datatype, allowed values, functional and irreflexive properties, exactly one valley, keys, disjoint classes. No error in 104,220 entities and 566,671 triples (of the observations only the sample); all the 47 properties are used. The same check finds all the errors put on purpose in a copy of the files.
+2. Every value traced back to Phase 2 with pandas, without the functions of the project: no difference, also in the 1,596,911 observations, apart from the ones listed above (16 names of trails, elevations, duration and elevation gain of the routes) and one name and four elevations taken from the replaced place.
 3. CQ9, CQ22, CQ35 and CQ37 answered from these files only: the same results as on the data of the steps before.
+4. The 9 durations and 2 elevation gains computed for the routes, done again without the functions of the project: the same values.
+5. `hmkg.owl` against `hmkg.owx`: the same classes, properties, domains, ranges, keys and disjoint classes.
 
-**Not tested:** the import in Karma. On the first file check that an empty cell gives no triple, and set the literal types (`xsd:integer`, `xsd:decimal`, `xsd:dateTime`, `xsd:boolean`) as in the ontology.
+**Not tested:** the import in Karma. Start with `Municipality.csv` (a link) and `Route.csv` (empty cells).

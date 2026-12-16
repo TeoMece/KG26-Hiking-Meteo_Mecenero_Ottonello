@@ -14,8 +14,9 @@ Which records of different sources are the same entity, which field of each sour
 | Public Transport Stop | GTFS, OSM | type of stop: buses from GTFS, trains and cable cars from OSM | 38 GTFS stops of trains and cable cars left out, they are the OSM stations | Phase 2, `clean_transport` |
 | Weather Point | our grid, Meteotrentino snow fields | snow field code | 55 snow fields in both, 996 grid points | Phase 2, `clean_snow` |
 | Weather Observation | Meteotrentino, Open-Meteo | point + date + type | 3594 snow depths in both | Phase 2, `clean_openmeteo` |
-| **Trail points = places** | SAT start / end points and junctions, OSM places, list of the agriturismi | type of place + name + distance, or position (see below) | 399 of the 2428 trail points are one of 365 places | **`entity_matching.py`** |
+| **Trail points = places** | SAT start / end points and junctions, OSM places, list of the agriturismi | type of place + name + distance, or position (see below) | 400 of the 2428 trail points are one of 365 places | **`entity_matching.py`** |
 | **Places twice in OSM** | OSM | same name, within 50 m (23), or two names of the same place, checked by hand, within 26 m (13, for example Lago d'oro = Ristorante Lago d'oro) | 36, of which 10 huts that are also mapped as a restaurant | **`entity_matching.py`** |
+| **Trail points twice in SAT** | SAT | same name and same elevation, within 60 m | 27 replaced: 26 by another trail point, 1 by the lake that the other point already is | **`entity_matching.py`** |
 
 One source only, no matching: Route, Landform, ScenicSpot, Shelter, Parking, Valley (OSM), Mountain Group (SAT), Car Journey (OSRM), cable car journeys (OSM).
 
@@ -28,33 +29,37 @@ One source only, no matching: Route, Landform, ScenicSpot, Shelter, Parking, Val
 | name | same type of place (first word of the SAT name: Rifugio, Malga, Passo, Cima, Lago …) within 100 m and a word of the name in common; passes and lakes, which are wide, up to 250 m when the whole name is the same. A name without a type ("I Crozzetti") must be the whole name of a natural place within 100 m | 330 |
 | position | hut, pass or peak within 15 m, when the trail point has no name (43), or a name of the same type of place or with a word in common (17) | 60 |
 | by hand | same place written in another way or language, for example Passo Carezza = Passo di Costalunga (list in the script) | 9 |
+| twice in SAT | the same whole name and the same elevation (5 m) as another trail point within 60 m: SAT gives one name to the ends of tracks that do not touch, for example "Serrada" on the two sides of a road. One of the two stays, with the `kind` values of both | 27 |
 
 - **Not matched on purpose:** names that say where the point is and not what it is ("pr. Malga …", "Versante …", "Bivio …"), unless the point is within 15 m of the place ("pr. Bocca de Savàl" is 0 m from Bocca Saval). `passesNear` (200 m) covers the others.
 - **Kept as two places:** Baite Lanzòla and Bivacco Aldo e Mario (9 m, both bivouacs of the municipality of Borgo Valsugana). No source gives the two names together, and a wrong match would lose one of them (team decision of 16/12, `NOT_SAME` in the script).
+- **Why 60 m for the points twice in SAT:** the 28 pairs with the same name and elevation are at most 58 m apart, the next one is at 119 m.
 - **Why 15 m for the position only:** on the trail points with a name, the nearest hut, pass or peak within 15 m has a word of the name in common in 155 cases of 165.
-- **Types of the 365 places:** mostly mountain passes (210 trail points), mountain huts (78), peaks (32), bivouacs (17), food places (39), lakes (15).
-- **Effect on the network:** 602 trails, routes and via ferratas change `startsAt`, `endsAt` or `passesThrough`. No link between two paths is lost, and 32 more pairs of paths now meet at the same place, because the SAT tracks reach the same hut or pass from different sides without touching.
+- **Types of the 365 places:** mostly mountain passes (210 trail points), mountain huts (78), peaks (32), bivouacs (17), food places (39), lakes (16).
+- **Effect on the network:** 625 trails, routes and via ferratas change `startsAt`, `endsAt` or `passesThrough`. No link between two paths is lost, and 48 more pairs of paths now meet at the same place: 32 because the SAT tracks reach the same hut or pass from different sides without touching, 16 because of the points twice in SAT.
 
 **Checks**
-1. Distances recomputed from the raw OSM coordinates (436 of 436 equal); every path keeps all its places; no start or end repeated in `passesThrough`; every place is within 205 m of the track (over 100 m only passes and lakes).
+1. Distances recomputed from the raw OSM coordinates (462 of 462 equal); every path keeps all its places; no start or end repeated in `passesThrough`; every place is within 205 m of the track (over 100 m only passes and lakes), and the centre of Lago Santo is 263 m from E414.
 2. A second script with another method (string similarity) finds 246 matches: 244 are the same, the other 2 are points with two names ("Forcella Grande - Bivacco Mario Rigatti").
-3. Elevation, not used by the rules: where both SAT and OSM give it (311 trail points) the median difference is 3 m, and 288 are within 20 m. Of the 23 above 20 m, all at most 47 m from the place, the terrain model of Open-Meteo (90 m) is closer to SAT in 20: the elevation in OSM is wrong, not the match (Rifugio Val di Fumo: SAT 1911 m, OSM 1997 m, model 1895 m).
+3. Elevation, not used by the rules: where both SAT and OSM give it (312 trail points) the median difference is 3 m, and 289 are within 20 m. Of the 23 above 20 m, all at most 47 m from the place, the terrain model of Open-Meteo (90 m) is closer to SAT in 20: the elevation in OSM is wrong, not the match (Rifugio Val di Fumo: SAT 1911 m, OSM 1997 m, model 1895 m).
 4. Dry run of the whole graph with the rules below: no functional property with two values, no `isNear` from a place to itself, no class without its `kind`, no unknown id.
+5. The points twice in SAT found again with another script: the same pairs, all in the same place; no link between two trails lost, no trail that now starts and ends at the same point because of them.
 
 **How to use it.** The cleaned datasets of Phase 2 and the files in `karma_input/` still have the old ids. They are replaced in the bridge tables (4, `bridge_tables.py`) and, for the columns with one value, in the files for Karma (2), with these rules: a plain replacement of the ids would make the ontology inconsistent.
 
 | Data | Rule | Without it |
 |---|---|---|
 | `startsAt`, `endsAt`, `passesThrough` | `replace()` in `entity_matching.py` | the path is not linked to the hut or the pass |
-| `isNear.csv`, `passesNear.csv` | `replace_links()`: 37 and 41 rows less | 6 parkings near themselves (`isNear` is irreflexive) |
+| `isNear.csv`, `passesNear.csv` | `replace_links()`: 165 and 41 rows less | 6 parkings near themselves (`isNear` is irreflexive) |
 | `hasWeatherPoint_Place.csv` | the rows of the replaced ids are left out | 3 places with two Weather Points (the property is functional) |
-| `connectsTo.csv` | computed again on the trails after `replace()`: 1631 pairs, the 1607 of now and 24 more | 24 pairs of trails that meet at the same hut or pass are not connected |
+| `connectsTo.csv` | computed again on the trails after `replace()`: 1647 pairs, the 1607 of now and 40 more | 40 pairs of trails that meet at the same place are not connected |
+| `accessedBy.csv` | computed again in the same way: 78 pairs, the 77 of now and one more | the trail O305B, which ends where the via ferrata O315 starts (Vallone del Tuckett), is not linked to it |
 | the other files in `karma_input/` | nothing to do, the rows do not change | – |
-| place that stays | its own `placeId`, position and `locatedIn`; `elevation` as in section 7 | two values for functional properties (257 elevations, 14 municipalities) |
+| place that stays | its own `placeId`, position and `locatedIn`; `elevation` as in section 7 | two values for functional properties (275 elevations, 18 municipalities) |
 | place twice in OSM | the types and the `kind` values of both: the 10 huts that are also a restaurant are Shelter and FoodPlace | the restaurant is lost |
 
 For the queries:
-- A trail that connects to other trails (CQ35) is found with `connectsTo` (two trails share a Place) and not with `kind` junction: 299 of the junctions are now huts, passes or other places. With the junctions only, 995 trails instead of 1052.
+- A trail that connects to other trails (CQ35) is found with `connectsTo` (two trails share a Place) and not with `kind` junction: 299 of the junctions are now huts, passes or other places. With the junctions only, 995 trails instead of 1053.
 - A trail can now start at the parking itself, so the parking near the start (CQ9, CQ22) is `isNear` or the start.
 
 ## 6. Schema level: which field gives which property
@@ -112,6 +117,7 @@ For the queries:
 | Trail: `difficulty` | SAT | official catalogue of the body that manages the trails; OSM `cai_scale` agrees on 1050 of 1067 trails | applied |
 | Trail: `length` | SAT | official; OSM is 3% longer (median) | applied |
 | Trail: `name` | SAT | official, but only 391 of 1080 trails have one; OSM has the name of 16 of the other 689 | applied; the 16 names of OSM are taken in the files for Karma (`prepare_karma.py`) |
+| Trail: `osmAscent` | OSM, empty when it is impossible | only OSM has it; on 19 trails it is lower than the climb from the start to the end in SAT (E516: 2 m for a climb of 992 m) | applied in Phase 2 |
 | Via Ferrata: all | SAT, OSM only for the 45 that SAT does not have | official grade, length and altitude | applied |
 | Place: `latitude`, `longitude` | OSM | the SAT point is the end of the track, not the building or the pass (14 m away, median) | applied in `place_matches.csv` |
 | Place: `name` | OSM, SAT if OSM has none (1 pass) | mixed case and both languages | applied in the files for Karma |

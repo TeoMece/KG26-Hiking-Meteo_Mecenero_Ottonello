@@ -40,14 +40,25 @@ def connects_to(trails):
     return [pair for ids in at.values() for pair in combinations(sorted(ids), 2)]
 
 
+def accessed_by(trails, ferratas):
+    """A trail gives access to a via ferrata when it ends at, or passes through, the Place where it starts: the rule of
+    derived_properties.py, on the places that stay."""
+    at = defaultdict(set)
+    for t in trails:
+        for place in (t["endsAt"], *t["passesThrough"].split(";")):
+            at[place].add(t["pathId"])
+    at.pop("", None)
+    return [(v["pathId"], t) for v in ferratas for t in at.get(v["startsAt"], ()) if t != v["pathId"]]
+
+
 def main():
     table = load()
     trails, routes, ferratas = ([replace(r, table) for r in read_csv(f"{n}.csv")[1]]
                                 for n in ("trails", "routes", "via_ferratas"))
     places = [(f, r) for f in PLACES for r in read_csv(f"{f}.csv")[1]]
-    # what a replaced place leaves to the one that stays: not the kind of a trail point
+    # what a replaced place leaves to the one that stays: not the kind of a trail point, if the other is not one too
     kept = [{**r, "placeId": table.get(r["placeId"], r["placeId"])} for f, r in places
-            if f != "trail_points" or r["placeId"] not in table]
+            if f != "trail_points" or table.get(r["placeId"], "tp:").startswith("tp:")]
 
     trail, route, ferrata = ({r["pathId"] for r in rows} for rows in (trails, routes, ferratas))
     place, path = {r["placeId"] for r in kept}, trail | route | ferrata
@@ -70,7 +81,9 @@ def main():
     write("passesThrough", ("pathId", "placeId"), (trail, place), split(trails, "pathId", "passesThrough"))
     write("crosses", ("pathId", "municipality"), (trail, town), split(trails, "pathId", "crosses"))
     write("connectsTo", ("trailA", "trailB"), (trail, trail), connects_to(trails))
-    write("accessedBy", ("viaFerrata", "trail"), (ferrata, trail), derived("accessedBy"))
+    access = accessed_by(trails, ferratas)
+    assert {tuple(r.values()) for r in derived("accessedBy")} <= set(access), "accessedBy: a link of karma_input/ is lost"
+    write("accessedBy", ("viaFerrata", "trail"), (ferrata, trail), access)
     write("isNear", ("placeA", "placeB"), (place, place), replace_links(derived("isNear"), table))
     write("passesNear", ("pathId", "placeId"), (trail, place), replace_links(derived("passesNear"), table))
     write("isInValley", ("pathId", "valley"), (path, valley), derived("isInValley"))
