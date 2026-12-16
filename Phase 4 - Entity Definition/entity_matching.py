@@ -45,6 +45,8 @@ BY_HAND = {"tp:46.40456,11.60828": "osm:node/29540123",     # Passo Carezza - Jo
            "tp:45.97100,11.18595": "osm:way/1287114357",    # Bivacco Vigolana = Bivacco Giacomelli alla Madonnina
            "tp:46.41673,11.71932": "osm:way/168921354",     # Malga Crocefisso = Malga Crocifisso
            "tp:46.50499,11.70775": "odt:186"}               # Malga Sassopiatto - o del Luch = Malga Sasso Piatto
+# Kept as two places (team decision of 16/12): near and of the same type, but no source gives the two names together
+NOT_SAME = {"tp:45.99444,11.43685"}                        # Baite Lanzòla, 9 m from Bivacco Aldo e Mario
 # The same place twice in OpenStreetMap under two names, checked by hand (26 m at most): replaced -> the one that stays
 TWICE = {"osm:node/1336725512": "odt:191",               # Fogajard = Chalet Fogajard
          "osm:node/9845827818": "odt:235",               # Cantina Madonna delle Vittorie = Madonna delle Vittorie
@@ -183,6 +185,8 @@ def match():
              "name": s["name"], "sameName": r["name"], "sameType": r["kind"], "elevation": s["elevation"],
              "sameElevation": r["elevation"]} for s, r, d in same.values()]
     for t in read_csv("trail_points.csv")[1]:
+        if t["placeId"] in NOT_SAME:
+            continue
         t["p"] = (float(t["latitude"]), float(t["longitude"]))
         rule, found = "name", match_name(t, places) if t["name"] else None
         if t["placeId"] in BY_HAND:

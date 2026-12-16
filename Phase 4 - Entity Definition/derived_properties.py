@@ -6,7 +6,7 @@ Reads the cleaned datasets of Phase 2 and writes in karma_input/ the properties 
   isNear.csv          placeA, placeB       Place -> Place (symmetric in the teleology: each pair is written once)
   passesNear.csv      pathId, placeId      Trail -> Place
   accessedBy.csv      viaFerrata, trail    Via Ferrata -> Trail
-  routes_derived.csv  pathId, maxAltitude, isMultiDay
+  routes_derived.csv  pathId, totalDuration, elevationGain, maxAltitude, isMultiDay
   isInValley.csv      pathId, valley       Trail, Route, Via Ferrata -> Valley
   connectsTo.csv      trailA, trailB       Trail -> Trail (symmetric in the teleology: each pair is written once)
   isInMountainGroup_HikingPath.csv  pathId, mountainGroup    Routes and the via ferratas only in OSM (the trails and
@@ -44,6 +44,12 @@ PASSES_NEAR_M = 200  # passesNear, Trail <-> Place
 # totalDuration, could be applied to 1 route of 146. In the data no route is between 29.8 and 42.2 km long, and the
 # 74 routes that are a single stage ("Tappa") are all below.
 MULTI_DAY_KM = 30
+
+# totalDuration and elevationGain of a route are in OSM for 1 and 14 routes of 146. They are computed from the SAT
+# trails only for the routes made of whole trails: at least 95% of the route is on its trails, and 95% of the trails
+# on the route (team decision of 16/12: elsewhere the sum would be wrong, so the cell stays empty).
+WHOLE = 0.95
+ON_TRACK_M = 40
 
 VALLEY_MIN_M = 50  # isInValley: a path is in a valley when at least 50 m (or half) of its track is inside
 
@@ -134,17 +140,56 @@ def accessed_by(trails, ferratas):
     write("accessedBy.csv", d)
 
 
+def from_whole_trails(trails, routes):
+    """{route: (minutes, metres of ascent or None)} of the routes made of whole trails, walked from startsAt to endsAt:
+    a trail walked against its own direction counts with durationReturn, and its ascent is not known."""
+    by_id, out = trails.set_index("pathId"), {}
+    position = places("trail_points").set_index("placeId").geometry
+    for r in routes.itertuples():
+        track = shapely.line_merge(r.geometry)
+        if not split(r.composedOf) or track.geom_type != "LineString":
+            continue
+        # line_merge can turn the track round: its first point is the end nearer to startsAt (or farther from endsAt)
+        first, last = shapely.get_point(track, 0), shapely.get_point(track, -1)
+        if isinstance(r.startsAt, str):
+            turned = position[r.startsAt].distance(last) < position[r.startsAt].distance(first)
+        elif isinstance(r.endsAt, str):
+            turned = position[r.endsAt].distance(first) < position[r.endsAt].distance(last)
+        else:
+            continue  # neither end is known: no direction
+        track = track.reverse() if turned else track
+        parts = by_id.loc[split(r.composedOf)]
+        tracks = parts.geometry.union_all()
+        if (track.intersection(tracks.buffer(ON_TRACK_M)).length < WHOLE * track.length
+                or tracks.intersection(track.buffer(ON_TRACK_M)).length < WHOLE * tracks.length):
+            continue
+        ends = [shapely.get_coordinates(g)[[0, -1]] for g in parts.geometry]
+        forward = [track.project(shapely.Point(a)) < track.project(shapely.Point(b)) for a, b in ends]
+        minutes = [t.durationOutbound if f else t.durationReturn for f, t in zip(forward, parts.itertuples())]
+        ascent = parts.osmAscent.sum() if all(forward) and parts.osmAscent.notna().all() else None
+        if not pd.isna(minutes).any():
+            out[r.pathId] = sum(minutes), ascent
+    return out
+
+
 def routes_derived(trails, routes):
     altitude = trails.set_index("pathId").maxAltitude
     top = routes.composedOf.map(lambda c: max((altitude[p] for p in split(c)), default=None))
     known = routes.maxAltitude.notna() | top.notna()
     assert (top[known] == routes.maxAltitude[known]).all(), "maxAltitude differs from routes.csv"
 
+    whole = from_whole_trails(trails, routes)
+    duration = routes.totalDuration.fillna(routes.pathId.map(lambda p: whole.get(p, (None, None))[0]).astype(float))
+    gain = routes.elevationGain.fillna(routes.pathId.map(lambda p: whole.get(p, (None, None))[1]).astype(float))
+    print(f"  routes made of whole trails: {len(whole)}; totalDuration: {routes.totalDuration.notna().sum()} from OSM, "
+          f"{duration.notna().sum()} in all; elevationGain: {routes.elevationGain.notna().sum()} from OSM, "
+          f"{gain.notna().sum()} in all")
     multi = routes.geometry.length / 1000 > MULTI_DAY_KM
     stages = routes.name.str.contains("tappa", case=False, na=False)
     print(f"  maxAltitude: {top.notna().sum()} of {len(routes)} routes; isMultiDay: {multi.sum()} true, "
           f"{(~multi).sum()} false; true among the {stages.sum()} single stages: {(multi & stages).sum()}")
-    write("routes_derived.csv", pd.DataFrame({"pathId": routes.pathId, "maxAltitude": top.astype("Int64"),
+    write("routes_derived.csv", pd.DataFrame({"pathId": routes.pathId, "totalDuration": duration.astype("Int64"),
+                                              "elevationGain": gain.astype("Int64"), "maxAltitude": top.astype("Int64"),
                                               "isMultiDay": multi.map({True: "true", False: "false"})}))
 
 

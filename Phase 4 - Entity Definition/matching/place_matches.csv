@@ -357,7 +357,6 @@ placeId,samePlaceAs,rule,metres,name,sameName,sameType,elevation,sameElevation
 "tp:45.96267,11.01151",osm:node/307213801,position,0,,La Becca,mountain pass,,1601
 "tp:45.96556,11.26687",osm:node/6252464827,position,6,MONTE CIMONE,Monte Cimon,peak,1526,1525
 "tp:45.96777,10.74433",osm:node/528106712,position,0,,Bocca dell'Ussol,mountain pass,,1878
-"tp:45.99444,11.43685",osm:way/286955749,position,9,BAITE LANZÓLA,Bivacco Aldo e Mario,bivouac,1322,
 "tp:46.00637,10.58207",osm:node/2425950477,position,6,,passo del frate,mountain pass,,2240
 "tp:46.02345,11.18134",osm:way/155511927,position,14,"BIVACCO MARZÒLA - ""RAFFAELE BAILONI""",Bivacco Raffaele Bailoni,bivouac,1622,1632
 "tp:46.04229,10.56787",osm:node/2371034239,position,14,,Porte di Danerba,mountain pass,,2718

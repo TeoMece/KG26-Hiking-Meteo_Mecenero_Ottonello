@@ -22,7 +22,7 @@ from entity_matching import HERE, OUT as MATCHES, load, read_csv, replace
 from clean_data import osm  # the path is set by entity_matching
 
 OUT = HERE / "karma" / "csv"
-BASE = "http://knowdive.disi.unitn.it/hmkg/"  # PROVISIONAL: the URI scheme of the plan (11), to confirm
+BASE = "http://knowdive.disi.unitn.it/hmkg/"  # URI scheme confirmed by the team on 16/12
 
 PLACES = {"TrailPoint": "trail_points", "Landform": "landforms", "ScenicSpot": "scenic_spots", "Shelter": "shelters",
           "FoodPlace": "food_places", "Parking": "parkings", "PublicTransportStop": "public_transport_stops"}
@@ -30,7 +30,10 @@ PLACES = {"TrailPoint": "trail_points", "Landform": "landforms", "ScenicSpot": "
 LINKS = {"pathId": "hikingpath", "route": "hikingpath", "trail": "hikingpath", "trailA": "hikingpath",
          "trailB": "hikingpath", "viaFerrata": "hikingpath", "placeId": "place", "placeA": "place", "placeB": "place",
          "municipality": "municipality", "valley": "valley", "mountainGroup": "mountaingroup"}
-OBSERVATIONS = ("snow", "precipitation", "rain", "snowfall", "snow_depth", "cloud_cover", "wind_gust", "weather_code")
+# The observations the CQs use (team decision of 16/12): no CQ uses precipitation (rain and snowfall are apart), and
+# only CQ8, on the via ferratas, uses the wind gusts and the weather code
+OBSERVATIONS = ("snow", "rain", "snowfall", "snow_depth", "cloud_cover", "wind_gust", "weather_code")
+ONLY_VIA_FERRATAS = ("wind_gust", "weather_code")
 SAMPLE = 100  # rows of every observation file in the sample
 
 keys, entities, linked = {}, set(), set()
@@ -87,8 +90,8 @@ def paths(table, weather):
     write("Trail", list(rows("trails", "satCode", "name", "difficulty", "durationOutbound", "durationReturn", "length",
                              "osmAscent", "minAltitude", "maxAltitude", more=at)))
     write("ViaFerrata", list(rows("via_ferratas", "name", "viaFerrataScale", "length", "maxAltitude", more=at)))
-    write("Route", list(rows("routes", "name", "length", "totalDuration", "elevationGain",
-                             more=lambda r: pick(derived_of[r["pathId"]], "maxAltitude", "isMultiDay"))))
+    write("Route", list(rows("routes", "name", "length", more=lambda r: pick(
+        derived_of[r["pathId"]], "totalDuration", "elevationGain", "maxAltitude", "isMultiDay"))))
     write("HikingPath_geometry", [{"uri": u, "geometry": g} for u, g in geometry.items()], entity=False)
 
 
@@ -166,14 +169,17 @@ def journeys(table):
                                       **pick(r, "travelTime", "transfers")} for r in rides])
 
 
-def observations():
-    """2.4 million rows: one file per variable in karma/csv/weather/ (not in the repository, run the script to have
+def observations(weather):
+    """1.6 million rows: one file per variable in karma/csv/weather/ (not in the repository, run the script to have
     them) and a sample with the same columns, to make the model in Karma."""
     (OUT / "weather").mkdir(exist_ok=True)
     sample, seen, total = [], set(), 0
+    via_ferratas = {weather[r["pathId"]] for r in read_csv("via_ferratas.csv")[1]}
     for name in OBSERVATIONS:
         rows = []
         for r in read_csv(f"weather_observations_{name}.csv")[1]:
+            if name in ONLY_VIA_FERRATAS and r["observedAt"] not in via_ferratas:
+                continue
             point = uri("weatherpoint", r["observedAt"])
             key = f"{point.rsplit('/', 1)[1]}_{r['date'][:10]}_{r['observationType'].replace(' ', '_')}"
             rows.append({"uri": f"{BASE}observation/{key}", **r, "observedAt": point})
@@ -193,12 +199,13 @@ def observations():
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     table = load()
-    paths(table, {r["pathId"]: r["weatherPoint"] for r in derived("hasWeatherPoint_HikingPath")})
+    weather = {r["pathId"]: r["weatherPoint"] for r in derived("hasWeatherPoint_HikingPath")}
+    paths(table, weather)
     places(table, {r["placeId"]: r["weatherPoint"] for r in derived("hasWeatherPoint_Place")})
     areas()
     links()
     journeys(table)
-    observations()
+    observations(weather)
     missing = linked - entities
     assert not missing, f"links to entities that are in no file: {sorted(missing)[:5]}"
     print(f"  {len(entities)} entities (observations: sample only), every link leads to one of them")

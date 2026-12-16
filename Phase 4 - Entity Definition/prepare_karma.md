@@ -19,13 +19,13 @@ The name of the file is the class, the names of the columns are the properties (
 | `Trail.csv` | 1080 | `weatherPoint` → WeatherPoint, `startsAt`, `endsAt` → Place |
 | `ViaFerrata.csv` | 117 | `weatherPoint` → WeatherPoint, `startsAt`, `endsAt` → Place |
 | `Route.csv` | 146 | `startsAt`, `endsAt` → Place |
-| `TrailPoint.csv`, `Landform.csv`, `ScenicSpot.csv`, `Shelter.csv`, `FoodPlace.csv` | 2028, 2711, 1339, 340, 1593 | `locatedIn` → Municipality, `weatherPoint` → WeatherPoint |
+| `TrailPoint.csv`, `Landform.csv`, `ScenicSpot.csv`, `Shelter.csv`, `FoodPlace.csv` | 2029, 2711, 1339, 340, 1593 | `locatedIn` → Municipality, `weatherPoint` → WeatherPoint |
 | `Parking.csv`, `PublicTransportStop.csv` | 10857, 4027 | `locatedIn` → Municipality |
 | `Municipality.csv`, `WeatherPoint.csv` | 166, 1051 | `isInValley` → Valley |
 | `Valley.csv`, `MountainGroup.csv` | 16, 66 | – |
 | `CarJourney.csv` | 43326 | `from` → Municipality, `to` → Parking |
 | `PublicTransportJourney.csv` | 34771 | `from`, `to` → PublicTransportStop |
-| `WeatherObservation_sample.csv` | 800 | `observedAt` → WeatherPoint |
+| `WeatherObservation_sample.csv` | 700 | `observedAt` → WeatherPoint |
 
 Tables with two columns:
 
@@ -36,18 +36,19 @@ Tables with two columns:
 | `HikingPath_geometry` | 1271 | `uri` and `geometry` (WKT), apart because a cell can have 780,000 characters |
 
 - **Entities in two files:** 72 via ferratas are also trails, 10 huts are also food places, 6 summits are also viewpoints. They have the same `uri` and the same values in both files, so they become one node with two classes.
-- **Weather observations:** the 2,389,691 rows are in `karma/csv/weather/`, one file per variable (about 70 MB each, 440 MB in all). They are too big for the repository: run the script to have them. All of them have the columns of `WeatherObservation_sample.csv`, so the model can be made on the sample and applied to the others.
+- **Weather observations:** 1,596,911 of the 2,389,691 rows of Phase 2 are in `karma/csv/weather/`, one file per variable (up to 71 MB each, 290 MB in all): the ones the CQs use (team decision of 16/12). `precipitation` is left out, because no CQ uses it (rain and snowfall are there), and the wind gusts and the weather code are only at the 82 weather points of the via ferratas (CQ8). A file `WeatherObservation_precipitation.csv` from an earlier run is not used any more: delete it. They are too big for the repository: run the script to have them. All of them have the columns of `WeatherObservation_sample.csv`, so the model can be made on the sample and applied to the others.
 - **Car journeys:** only the ones CQ9 needs, to the 261 parkings that are near the start of a via ferrata or are the start (43,326 of 171,478).
 
 ## Values decided here
 
 - **Elevation of a place:** SAT when the place is also a trail point with an elevation, otherwise OSM (see `entity_matching.md`, section 7).
 - **Name of a trail:** SAT, and OSM for the 16 trails that have a name only there.
-- **Mountain groups:** the 66 groups, not the 95 strings of the SAT catalogue.
+- **Mountain groups:** the 66 groups, not the 95 strings of the SAT catalogue. A landform whose nearest trail is in two groups is in both (confirmed on 16/12).
+- **Duration and elevation gain of a route:** OSM has them for 1 and 14 routes of 146. `derived_properties.py` adds 9 durations and 2 elevation gains, only for routes made of whole SAT trails (at least 95% of both tracks), with the duration of the direction in which each trail is walked. The other 136 durations and 130 gains stay empty (team decision of 16/12): the trails cover about half of a typical route, so their sum would be wrong (Sentiero Orizzonti Liberi: 80 minutes instead of 360). CQ18 and CQ19 answer only for the routes that have the value.
 
-## URI scheme: provisional
+## URI scheme
 
-The one proposed in the plan (point 11), still to be confirmed: `http://knowdive.disi.unitn.it/hmkg/<etype>/<id>`.
+Confirmed by the team on 16/12: `http://knowdive.disi.unitn.it/hmkg/<etype>/<id>`.
 
 | Entities | `<etype>` | `<id>` | Example |
 |---|---|---|---|
@@ -63,6 +64,8 @@ The one proposed in the plan (point 11), still to be confirmed: `http://knowdive
 - To change the scheme: `BASE` and `uri()` in `prepare_karma.py`, then run the script again.
 
 ## Checks
+
+The numbers of 1 and 2 are those of 15/12, before the decisions of 16/12 (one more place, fewer observations, more values in `Route.csv`).
 
 1. The files read as Karma will (column → property, file → class) against every axiom of `hmkg.owx`: domain, range and datatype, allowed values, functional and irreflexive properties, exactly one valley, keys, disjoint classes. No error in 104,346 entities and 567,759 triples; all the 47 properties are used. The same check finds all the errors put on purpose in a copy of the files.
 2. Every value traced back to Phase 2 with pandas, without the functions of the project: no difference, also in the 2,389,691 observations, apart from the ones listed above (16 names of trails, elevations) and one name and four elevations taken from the replaced place.

@@ -16,7 +16,7 @@ These tables have the ids of Phase 2. The files to map in Karma, with the uris, 
 | `isInValley.csv` | HikingPath → Valley | 1533 | `karma_input/`, the same |
 | `isInMountainGroup_HikingPath.csv` | HikingPath → Mountain Group | 1369 | Phase 2 (trails, SAT via ferratas) + `karma_input/` (routes, OSM via ferratas) |
 | `isInMountainGroup_Landform.csv` | Landform → Mountain Group | 2409 | `karma_input/`, with the places of the entity matching, one group per row |
-| `kind_Place.csv` | Place, `kind` | 13310 | Phase 2; a cell such as "junction;named point" is not a value of the ontology |
+| `kind_Place.csv` | Place, `kind` | 13312 | Phase 2; a cell such as "junction;named point" is not a value of the ontology |
 | `osmId_Place.csv` | Place, `osmId` | 17009 | Phase 2; a place that was twice in OSM keeps both ids |
 | `osmId_HikingPath.csv` | HikingPath, `osmId` | 1368 | Phase 2 |
 
