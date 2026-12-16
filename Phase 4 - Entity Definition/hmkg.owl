@@ -1,0 +1,1793 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://knowdive.disi.unitn.it/etype#"
+     xml:base="http://knowdive.disi.unitn.it/etype"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:etype="http://knowdive.disi.unitn.it/etype#">
+    <owl:Ontology rdf:about="http://knowdive.disi.unitn.it/etype">
+        <rdfs:comment xml:lang="en">Knowledge teleontology of the Hiking &amp; Meteo Knowledge Graph (KG 2026, UniTN - Mecenero, Ottonello), formalised from the language teleontology: entity type hierarchy, object properties with domain, range and characteristics, data properties with domain and XSD datatype (or the list of allowed values), keys, schema alignment with the course KTLO (KTLO-KG.owl) and schema.org fragments, disjointness axioms. Property IRIs follow the has_&lt;name&gt; pattern; labels keep the language-level term.</rdfs:comment>
+        <rdfs:label xml:lang="en">HMKG Knowledge Teleontology</rdfs:label>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#conceptId -->
+
+    <owl:AnnotationProperty rdf:about="http://knowdive.disi.unitn.it/etype#conceptId"/>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#kindValue -->
+
+    <owl:AnnotationProperty rdf:about="http://knowdive.disi.unitn.it/etype#kindValue"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_accessedBy -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_accessedBy">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ViaFerrata"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <conceptId>UKC-102543</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Derived: a trail gives access to a via ferrata when it ends at or passes through the Place where the via ferrata starts.</rdfs:comment>
+        <rdfs:comment xml:lang="en">reach or gain access to</rdfs:comment>
+        <rdfs:label xml:lang="en">accessedBy</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_composedOf -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_composedOf">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <conceptId>UKC-105520</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Unordered set of trails; the start and end of the route are stored directly.</rdfs:comment>
+        <rdfs:comment xml:lang="en">form the substance of</rdfs:comment>
+        <rdfs:label xml:lang="en">composedOf</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/hasPart"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_connectsTo -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_connectsTo">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <conceptId>UKC-105525</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Derived: two trails are connected when they share a Place (start, end or intermediate point).</rdfs:comment>
+        <rdfs:comment xml:lang="en">be or become joined or united or linked</rdfs:comment>
+        <rdfs:label xml:lang="en">connectsTo</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_crosses -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_crosses">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Municipality"/>
+        <conceptId>UKC-102046</conceptId>
+        <rdfs:comment xml:lang="en">travel across or pass over</rdfs:comment>
+        <rdfs:label xml:lang="en">crosses</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/geoCrosses"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_endsAt -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_endsAt">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <conceptId>UKC-105465</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Functional: at most one end point. Left empty for via ferratas whose data has no exit point. For a route the end is stored directly from the OSM relation.</rdfs:comment>
+        <rdfs:comment xml:lang="en">have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical</rdfs:comment>
+        <rdfs:label xml:lang="en">endsAt</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_from -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_from">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Journey"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Municipality"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <conceptId>UKC-45068</conceptId>
+        <rdfs:comment xml:lang="en">the place where something begins, where it springs into being</rdfs:comment>
+        <rdfs:label xml:lang="en">from</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/departureBusStop"/>
+        <rdfs:seeAlso rdf:resource="https://schema.org/departureStation"/>
+        <rdfs:seeAlso rdf:resource="https://schema.org/tripOrigin"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_isInMountainGroup -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_isInMountainGroup">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Landform"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#MountainGroup"/>
+        <conceptId>HMKG-35</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Stored for trails (SAT catalogue); derived for routes and via ferratas from their trails.</rdfs:comment>
+        <rdfs:comment xml:lang="en">be located within a mountain group</rdfs:comment>
+        <rdfs:label xml:lang="en">isInMountainGroup</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_isInValley -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_isInValley">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Municipality"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Valley"/>
+        <conceptId>HMKG-37</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Stored for municipalities and weather points (exactly one valley each); derived for trails and routes from their geometry.</rdfs:comment>
+        <rdfs:comment xml:lang="en">be located within a valley (Comunità di Valle)</rdfs:comment>
+        <rdfs:label xml:lang="en">isInValley</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_isNear -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_isNear">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <conceptId>UKC-76467</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold, only for the pairs used by the competency questions: start of a hiking path and Parking / Public Transport Stop (500 m), end of a trail and Public Transport Stop of kind train station (500 m), Landform of kind peak and Shelter (200 m).</rdfs:comment>
+        <rdfs:comment xml:lang="en">not far distant in time or space or degree or circumstances</rdfs:comment>
+        <rdfs:label xml:lang="en">isNear</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_locatedIn -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_locatedIn">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Municipality"/>
+        <conceptId>UKC-105846</conceptId>
+        <rdfs:comment xml:lang="en">be located or situated somewhere; occupy a certain position</rdfs:comment>
+        <rdfs:label xml:lang="en">locatedIn</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/containedInPlace"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_observedAt -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_observedAt">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <conceptId>HMKG-39</conceptId>
+        <rdfs:comment xml:lang="en">be recorded at a given weather point</rdfs:comment>
+        <rdfs:label xml:lang="en">observedAt</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/observationAbout"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_passesNear -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_passesNear">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <conceptId>UKC-102774</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Computed in Entity Definition with a fixed distance threshold between the trail geometry and the place (200 m).</rdfs:comment>
+        <rdfs:comment xml:lang="en">pass by</rdfs:comment>
+        <rdfs:label xml:lang="en">passesNear</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_passesThrough -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_passesThrough">
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <conceptId>UKC-102063</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Intermediate points only: the start and end points of the trail are excluded (see startsAt / endsAt).</rdfs:comment>
+        <rdfs:comment xml:lang="en">make a passage or journey from one place to another</rdfs:comment>
+        <rdfs:label xml:lang="en">passesThrough</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/geoIntersects"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_startsAt -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_startsAt">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <conceptId>UKC-105460</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Functional: a hiking path has one starting point. For a route the start is stored directly from the OSM relation.</rdfs:comment>
+        <rdfs:comment xml:lang="en">have a beginning, in a temporal, spatial, or evaluative sense</rdfs:comment>
+        <rdfs:label xml:lang="en">startsAt</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_to -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_to">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Journey"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Parking"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <conceptId>UKC-45287</conceptId>
+        <rdfs:comment xml:lang="en">the place designated as the end (as of a race or journey)</rdfs:comment>
+        <rdfs:label xml:lang="en">to</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/arrivalBusStop"/>
+        <rdfs:seeAlso rdf:resource="https://schema.org/arrivalStation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_weatherPoint -->
+
+    <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_weatherPoint">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Place"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <conceptId>HMKG-36</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Functional: one weather point per trail, via ferrata or place. Routes have none: their weather is read through the trails they are composed of.</rdfs:comment>
+        <rdfs:comment xml:lang="en">be linked to the weather point used to describe the weather conditions at a place or along a trail</rdfs:comment>
+        <rdfs:label xml:lang="en">hasWeatherPoint</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_date -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_date">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <conceptId>UKC-73014</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: xsd:dateTime because xsd:date is not in the OWL 2 datatype map (reasoners such as HermiT reject it): a day is written at midnight, e.g. 2025-11-30T00:00:00.</rdfs:comment>
+        <rdfs:comment xml:lang="en">a particular day specified as the time something happens</rdfs:comment>
+        <rdfs:label xml:lang="en">date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_difficulty -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_difficulty">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">E</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EE</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EEA-D</rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EEA-F</rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EEA-MD</rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EEA-PD</rdf:first>
+                                                                <rdf:rest>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">T</rdf:first>
+                                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                    </rdf:Description>
+                                                                </rdf:rest>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </rdfs:range>
+        <conceptId>UKC-25672</conceptId>
+        <rdfs:comment xml:lang="en">the quality of being difficult</rdfs:comment>
+        <rdfs:label xml:lang="en">difficulty</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_durationOutbound -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_durationOutbound">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <conceptId>HMKG-14</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in minutes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">the estimated walking time of a trail from its starting point to its end point</rdfs:comment>
+        <rdfs:label xml:lang="en">durationOutbound</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_durationReturn -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_durationReturn">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <conceptId>HMKG-15</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in minutes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">the estimated walking time of a trail from its end point back to its starting point</rdfs:comment>
+        <rdfs:label xml:lang="en">durationReturn</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_elevation -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_elevation">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Place"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <conceptId>UKC-27798</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in metres above sea level.</rdfs:comment>
+        <rdfs:comment xml:lang="en">distance of something above a reference point (such as sea level)</rdfs:comment>
+        <rdfs:label xml:lang="en">elevation</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/elevation"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_elevationGain -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_elevationGain">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <conceptId>HMKG-21</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in metres.</rdfs:comment>
+        <rdfs:comment xml:lang="en">the total vertical distance climbed along a route, summed over the trails it is composed of</rdfs:comment>
+        <rdfs:label xml:lang="en">elevationGain</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_geometry -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_geometry">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>UKC-27461</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: WKT literal (LINESTRING) in WGS84, longitude first.</rdfs:comment>
+        <rdfs:comment xml:lang="en">any spatial attributes (especially as defined by outline)</rdfs:comment>
+        <rdfs:label xml:lang="en">geometry</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#st_astext"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_isMultiDay -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_isMultiDay">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <conceptId>HMKG-22</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Derived from the length of the route geometry: true when the route is longer than 30 km. totalDuration is known for 1 route of 146 only, so it cannot be used.</rdfs:comment>
+        <rdfs:comment xml:lang="en">whether a route takes more than one day to complete, requiring at least one overnight stop; derived from its length (more than 30 km)</rdfs:comment>
+        <rdfs:label xml:lang="en">isMultiDay</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_kind -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_kind">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#FoodPlace"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Landform"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ScenicSpot"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Shelter"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TrailPoint"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">agriturismo</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bivouac</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bus stop</rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cable car station</rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">junction</rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lake</rdf:first>
+                                                                <rdf:rest>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">malga</rdf:first>
+                                                                        <rdf:rest>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">model point</rdf:first>
+                                                                                <rdf:rest>
+                                                                                    <rdf:Description>
+                                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mountain hut</rdf:first>
+                                                                                        <rdf:rest>
+                                                                                            <rdf:Description>
+                                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mountain pass</rdf:first>
+                                                                                                <rdf:rest>
+                                                                                                    <rdf:Description>
+                                                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">named point</rdf:first>
+                                                                                                        <rdf:rest>
+                                                                                                            <rdf:Description>
+                                                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">peak</rdf:first>
+                                                                                                                <rdf:rest>
+                                                                                                                    <rdf:Description>
+                                                                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">restaurant</rdf:first>
+                                                                                                                        <rdf:rest>
+                                                                                                                            <rdf:Description>
+                                                                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">snow field</rdf:first>
+                                                                                                                                <rdf:rest>
+                                                                                                                                    <rdf:Description>
+                                                                                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">train station</rdf:first>
+                                                                                                                                        <rdf:rest>
+                                                                                                                                            <rdf:Description>
+                                                                                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                                                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">viewpoint</rdf:first>
+                                                                                                                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                                                                                            </rdf:Description>
+                                                                                                                                        </rdf:rest>
+                                                                                                                                    </rdf:Description>
+                                                                                                                                </rdf:rest>
+                                                                                                                            </rdf:Description>
+                                                                                                                        </rdf:rest>
+                                                                                                                    </rdf:Description>
+                                                                                                                </rdf:rest>
+                                                                                                            </rdf:Description>
+                                                                                                        </rdf:rest>
+                                                                                                    </rdf:Description>
+                                                                                                </rdf:rest>
+                                                                                            </rdf:Description>
+                                                                                        </rdf:rest>
+                                                                                    </rdf:Description>
+                                                                                </rdf:rest>
+                                                                            </rdf:Description>
+                                                                        </rdf:rest>
+                                                                    </rdf:Description>
+                                                                </rdf:rest>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </rdfs:range>
+        <conceptId>UKC-31357</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: The range lists every allowed value (catches misspelt values). Each class requires at least one value of its own set (kind some {...}), and an entity may also carry values of another class when it belongs to both (6 OSM peaks are also viewpoints): TrailPoint junction / named point; Landform peak / mountain pass; ScenicSpot lake / viewpoint; Shelter mountain hut / bivouac; FoodPlace restaurant / malga / agriturismo; PublicTransportStop bus stop / train station / cable car station; WeatherPoint model point / snow field (here kind tells how the point was produced: a node of the 2.5 km grid or a Meteotrentino snow field).</rdfs:comment>
+        <rdfs:comment xml:lang="en">a category of things distinguished by some common characteristic or quality</rdfs:comment>
+        <rdfs:label xml:lang="en">kind</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fclass"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_latitude -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_latitude">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Municipality"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Place"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <conceptId>UKC-45423</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: WGS84 decimal degrees.</rdfs:comment>
+        <rdfs:comment xml:lang="en">the angular distance between an imaginary line around a heavenly body parallel to its equator and the equator itself</rdfs:comment>
+        <rdfs:label xml:lang="en">latitude</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/latitude"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_length -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_length">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <conceptId>UKC-27787</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in metres.</rdfs:comment>
+        <rdfs:comment xml:lang="en">the linear extent in space from one end to the other; the longest horizontal dimension of something that is fixed in place</rdfs:comment>
+        <rdfs:label xml:lang="en">length</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/distance"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_longitude -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_longitude">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Municipality"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Place"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <conceptId>UKC-45429</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: WGS84 decimal degrees.</rdfs:comment>
+        <rdfs:comment xml:lang="en">the angular distance between a point on any meridian and the prime meridian at Greenwich</rdfs:comment>
+        <rdfs:label xml:lang="en">longitude</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/longitude"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_maxAltitude -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_maxAltitude">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <conceptId>HMKG-20</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in metres above sea level. For a route: the highest maxAltitude of the trails it is composed of (no DEM).</rdfs:comment>
+        <rdfs:comment xml:lang="en">the highest altitude above sea level reached along a trail, a route or a via ferrata</rdfs:comment>
+        <rdfs:label xml:lang="en">maxAltitude</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_minAltitude -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_minAltitude">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <conceptId>HMKG-19</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in metres above sea level.</rdfs:comment>
+        <rdfs:comment xml:lang="en">the lowest altitude above sea level reached along a trail</rdfs:comment>
+        <rdfs:label xml:lang="en">minAltitude</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_name -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_name">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#MountainGroup"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Municipality"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Place"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Valley"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>UKC-2</conceptId>
+        <rdfs:comment xml:lang="en">a language unit by which a person or thing is known</rdfs:comment>
+        <rdfs:label xml:lang="en">name</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#name"/>
+        <rdfs:seeAlso rdf:resource="https://schema.org/name"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_observationType -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_observationType">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cloud cover</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">maximum wind gust</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">new snow</rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">precipitation</rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rain</rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">snow depth</rdf:first>
+                                                                <rdf:rest>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">snowfall</rdf:first>
+                                                                        <rdf:rest>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">weather code</rdf:first>
+                                                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                            </rdf:Description>
+                                                                        </rdf:rest>
+                                                                    </rdf:Description>
+                                                                </rdf:rest>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </rdfs:range>
+        <conceptId>HMKG-24</conceptId>
+        <rdfs:comment xml:lang="en">the weather variable measured by a weather observation, such as precipitation, snowfall, snow depth, weather code or maximum wind gusts</rdfs:comment>
+        <rdfs:label xml:lang="en">observationType</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/measuredProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_osmAscent -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_osmAscent">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <conceptId>HMKG-16</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in metres.</rdfs:comment>
+        <rdfs:comment xml:lang="en">the total vertical distance climbed along a trail, as recorded in the OpenStreetMap ascent tag</rdfs:comment>
+        <rdfs:label xml:lang="en">osmAscent</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_osmId -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_osmId">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Municipality"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Place"/>
+                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Valley"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>LTLO-osm_id</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Multivalued: a SAT trail can match several OSM relations, and a via ferrata can be made of several OSM ways.</rdfs:comment>
+        <rdfs:comment xml:lang="en">OSM Id taken from the Id of this feature (node_id, way_id, or relation_id) in the OSM database.</rdfs:comment>
+        <rdfs:label xml:lang="en">osmId</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#osm_id"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_pathId -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_pathId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>HMKG-42</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Key of HikingPath: sat:&lt;SAT code&gt; for trails and for via ferratas in the SAT catalogue, osm:&lt;type&gt;/&lt;id&gt; for routes and the other via ferratas.</rdfs:comment>
+        <rdfs:comment xml:lang="en">an identifier of a hiking path in the knowledge graph, derived from its source: sat:&lt;SAT code&gt; for trails and for via ferratas in the SAT catalogue, osm:&lt;type&gt;/&lt;id&gt; for routes and for the other via ferratas</rdfs:comment>
+        <rdfs:label xml:lang="en">pathId</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_placeId -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_placeId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>HMKG-33</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Key of Place: osm:&lt;type&gt;/&lt;id&gt;, gtfs:&lt;feed&gt;:&lt;stop_id&gt;, odt:&lt;id&gt;, or tp:&lt;lat&gt;,&lt;lon&gt; for trail points.</rdfs:comment>
+        <rdfs:comment xml:lang="en">an identifier of a place in the knowledge graph, derived from its source (e.g. osm:node/…, gtfs:…, odt:…)</rdfs:comment>
+        <rdfs:label xml:lang="en">placeId</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_pointId -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_pointId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>HMKG-30</conceptId>
+        <rdfs:comment xml:lang="en">an identifier assigned by us to a weather point</rdfs:comment>
+        <rdfs:label xml:lang="en">pointId</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_satCode -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_satCode">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>HMKG-12</conceptId>
+        <rdfs:comment xml:lang="en">an identifier assigned to a trail by the SAT trail catalogue, made of a sector letter (E or O, east or west of the Adige) and a number, e.g. E101</rdfs:comment>
+        <rdfs:label xml:lang="en">satCode</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_snowFieldCode -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_snowFieldCode">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>HMKG-31</conceptId>
+        <rdfs:comment xml:lang="en">an identifier assigned to a snow measurement field by Meteotrentino</rdfs:comment>
+        <rdfs:label xml:lang="en">snowFieldCode</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_snowFieldName -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_snowFieldName">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>HMKG-32</conceptId>
+        <rdfs:comment xml:lang="en">the name given by Meteotrentino to a snow measurement field</rdfs:comment>
+        <rdfs:label xml:lang="en">snowFieldName</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_source -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_source">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Meteotrentino</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Open-Meteo</rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </rdfs:range>
+        <conceptId>UKC-35156</conceptId>
+        <rdfs:comment xml:lang="en">a document (or organization) from which information is obtained</rdfs:comment>
+        <rdfs:label xml:lang="en">source</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_totalDuration -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_totalDuration">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Route"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <conceptId>UKC-72859</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in minutes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">the period of time during which something continues</rdfs:comment>
+        <rdfs:label xml:lang="en">totalDuration</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_transfers -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_transfers">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+        <conceptId>UKC-1534</conceptId>
+        <rdfs:comment xml:lang="en">shifting from one form of transportation to another</rdfs:comment>
+        <rdfs:label xml:lang="en">transfers</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_travelTime -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_travelTime">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Journey"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <conceptId>UKC-72818</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: Value in minutes (decimal: cable car rides last a few minutes, e.g. 7.5).</rdfs:comment>
+        <rdfs:comment xml:lang="en">a period of time spent traveling</rdfs:comment>
+        <rdfs:label xml:lang="en">travelTime</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/duration"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_unit -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_unit">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <conceptId>UKC-64359</conceptId>
+        <rdfs:comment xml:lang="en">any division of quantity accepted as a standard of measurement or exchange</rdfs:comment>
+        <rdfs:label xml:lang="en">unit</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/unitText"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_value -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_value">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <conceptId>UKC-31440</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: The unit of the value is given by unit.</rdfs:comment>
+        <rdfs:comment xml:lang="en">a numerical quantity measured or assigned or computed</rdfs:comment>
+        <rdfs:label xml:lang="en">value</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/value"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#has_viaFerrataScale -->
+
+    <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_viaFerrataScale">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ViaFerrata"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">D</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MD</rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PD</rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </rdfs:range>
+        <conceptId>HMKG-23</conceptId>
+        <rdfs:comment xml:lang="en">the difficulty grade of a via ferrata on the SAT scale (F &lt; PD &lt; D &lt; MD, from easiest to hardest); OSM grades on the A–F scale are converted to it</rdfs:comment>
+        <rdfs:label xml:lang="en">viaFerrataScale</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#CarJourney -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#CarJourney">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Journey"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_from"/>
+                <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Municipality"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_to"/>
+                <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#Parking"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://knowdive.disi.unitn.it/etype#PublicTransportJourney"/>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_from"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_to"/>
+        </owl:hasKey>
+        <conceptId>UKC-1480</conceptId>
+        <rdfs:comment xml:lang="en">a journey in a vehicle (usually an automobile)</rdfs:comment>
+        <rdfs:label xml:lang="en">Car Journey</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#FoodPlace -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#FoodPlace">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_kind"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:oneOf>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">agriturismo</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">malga</rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">restaurant</rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </owl:oneOf>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <conceptId>LTLO-catering</conceptId>
+        <kindValue xml:lang="en">agriturismo (HMKG-5): a working farm that offers visitors meals made with its own produce and often lodging, registered as an agritourism business</kindValue>
+        <kindValue xml:lang="en">malga (UKC-16763): a farm where dairy products are produced</kindValue>
+        <kindValue xml:lang="en">restaurant (UKC-22077): a building where people go to eat</kindValue>
+        <rdfs:comment xml:lang="en">A point of interest about catering services.</rdfs:comment>
+        <rdfs:label xml:lang="en">FoodPlace</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering"/>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#restaurant"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#HikingPath -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#HikingPath">
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_pathId"/>
+        </owl:hasKey>
+        <conceptId>HMKG-41</conceptId>
+        <rdfs:comment xml:lang="en">a marked line of travel used by hikers, such as a trail, a route or a via ferrata, characterised by its length, maximum altitude and geometry, with a starting point and possibly an end point</rdfs:comment>
+        <rdfs:label xml:lang="en">HikingPath</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#footway"/>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#path"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Journey -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Journey">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Trip"/>
+        <conceptId>UKC-1474</conceptId>
+        <rdfs:comment xml:lang="en">the act of traveling from one place to another</rdfs:comment>
+        <rdfs:label xml:lang="en">Journey</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Landform -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Landform">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#natural"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/Landform"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_kind"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:oneOf>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mountain pass</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">peak</rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </owl:oneOf>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <conceptId>UKC-46140</conceptId>
+        <kindValue xml:lang="en">mountain pass (UKC-46373): the location in a range of mountains of a geological formation that is lower than the surrounding peaks</kindValue>
+        <kindValue xml:lang="en">peak (UKC-45494): the top point of a mountain or hill</kindValue>
+        <rdfs:comment xml:lang="en">(geology) the geological features of the earth</rdfs:comment>
+        <rdfs:label xml:lang="en">Landform</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#peak"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#MountainGroup -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#MountainGroup">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Landform"/>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_name"/>
+        </owl:hasKey>
+        <conceptId>UKC-46423</conceptId>
+        <rdfs:comment xml:lang="en">a series of hills or mountains</rdfs:comment>
+        <rdfs:label xml:lang="en">Mountain Group</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Municipality -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Municipality">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#places"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/AdministrativeArea"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_isInValley"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://knowdive.disi.unitn.it/etype#Valley"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_name"/>
+        </owl:hasKey>
+        <conceptId>UKC-45537</conceptId>
+        <rdfs:comment xml:lang="en">an urban district having corporate status and powers of self-government</rdfs:comment>
+        <rdfs:label xml:lang="en">Municipality</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Parking -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Parking">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#parking"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/ParkingFacility"/>
+        <conceptId>UKC-65563</conceptId>
+        <rdfs:comment xml:lang="en">space in which vehicles can be parked</rdfs:comment>
+        <rdfs:label xml:lang="en">Parking</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Place -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Place">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_placeId"/>
+        </owl:hasKey>
+        <conceptId>UKC-45708</conceptId>
+        <rdfs:comment xml:lang="en">a point located with respect to surface features of some region</rdfs:comment>
+        <rdfs:label xml:lang="en">Place</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#PublicTransportJourney -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#PublicTransportJourney">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Journey"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_from"/>
+                <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_to"/>
+                <owl:allValuesFrom rdf:resource="http://knowdive.disi.unitn.it/etype#PublicTransportStop"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_from"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_to"/>
+        </owl:hasKey>
+        <conceptId>HMKG-6</conceptId>
+        <rdfs:comment xml:lang="en">a journey made by public transit from one public transport stop to another, possibly involving transfers between lines (bus, train or cable car), characterised by its total travel time and number of transfers</rdfs:comment>
+        <rdfs:label xml:lang="en">Public Transport Journey</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://schema.org/BusTrip"/>
+        <rdfs:seeAlso rdf:resource="https://schema.org/TrainTrip"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#PublicTransportStop -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#PublicTransportStop">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#transport"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_kind"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:oneOf>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bus stop</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cable car station</rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">train station</rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </owl:oneOf>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <conceptId>HMKG-11</conceptId>
+        <rdfs:comment xml:lang="en">a place where public transport vehicles (buses, trains or cable cars) regularly stop to let passengers board and alight, characterised by its stop type</rdfs:comment>
+        <rdfs:label xml:lang="en">Public Transport Stop</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#aerialway_station"/>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#bus_stop"/>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#railway_station"/>
+        <rdfs:seeAlso rdf:resource="https://schema.org/BusStop"/>
+        <rdfs:seeAlso rdf:resource="https://schema.org/TrainStation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Route -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Route">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+        <owl:disjointWith rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
+        <owl:disjointWith rdf:resource="http://knowdive.disi.unitn.it/etype#ViaFerrata"/>
+        <conceptId>UKC-45485</conceptId>
+        <rdfs:comment xml:lang="en">an established line of travel or access</rdfs:comment>
+        <rdfs:label xml:lang="en">Route</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#ScenicSpot -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#ScenicSpot">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_kind"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:oneOf>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lake</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">viewpoint</rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </owl:oneOf>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <conceptId>HMKG-8</conceptId>
+        <kindValue xml:lang="en">lake (UKC-46230): a body of (usually fresh) water surrounded by land</kindValue>
+        <kindValue xml:lang="en">viewpoint (UKC-45740): a place from which something can be viewed</kindValue>
+        <rdfs:comment xml:lang="en">a place valued by hikers for its scenery, such as a lake or a viewpoint</rdfs:comment>
+        <rdfs:label xml:lang="en">ScenicSpot</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#viewpoint"/>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#water_water"/>
+        <rdfs:seeAlso rdf:resource="https://schema.org/TouristAttraction"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Shelter -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Shelter">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#outdoor"/>
+        <rdfs:subClassOf rdf:resource="https://schema.org/Accommodation"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_kind"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:oneOf>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bivouac</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mountain hut</rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </owl:oneOf>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <conceptId>UKC-22730</conceptId>
+        <kindValue xml:lang="en">bivouac (HMKG-4): a small unstaffed mountain shelter, usually free to use, offering basic protection and a few beds for an overnight stay</kindValue>
+        <kindValue xml:lang="en">mountain hut (LTLO-alpine_hut): An alpine hut is a building typically situated in mountains providing shelter and often food and beverages to visitors.</kindValue>
+        <rdfs:comment xml:lang="en">a structure that provides privacy and protection from danger</rdfs:comment>
+        <rdfs:label xml:lang="en">Shelter</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#alpine_hut"/>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#shelter"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Trail -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Trail">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+        <conceptId>UKC-24361</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: The trails graded EEA (72) are also via ferratas: the same entity is a ViaFerrata too.</rdfs:comment>
+        <rdfs:comment xml:lang="en">a path or track roughly blazed through wild or hilly country</rdfs:comment>
+        <rdfs:label xml:lang="en">Trail</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#TrailPoint -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#TrailPoint">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#Place"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_kind"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:oneOf>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">junction</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">named point</rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </owl:oneOf>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <conceptId>HMKG-7</conceptId>
+        <kindValue xml:lang="en">junction (UKC-19341): the place where two or more things come together</kindValue>
+        <rdfs:comment xml:lang="en">a point of the trail network, such as the starting or end point of a trail or via ferrata or a junction between trails</rdfs:comment>
+        <rdfs:label xml:lang="en">TrailPoint</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#Valley -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Valley">
+        <rdfs:subClassOf rdf:resource="https://schema.org/AdministrativeArea"/>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_name"/>
+        </owl:hasKey>
+        <conceptId>UKC-46620</conceptId>
+        <rdfs:comment xml:lang="en">a long depression in the surface of the land that usually contains a river</rdfs:comment>
+        <rdfs:label xml:lang="en">Valley</rdfs:label>
+        <rdfs:seeAlso rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#county"/>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#ViaFerrata -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#ViaFerrata">
+        <rdfs:subClassOf rdf:resource="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+        <conceptId>HMKG-1</conceptId>
+        <rdfs:comment xml:lang="en">Modelling note: The 72 via ferratas of the SAT catalogue are the SAT trails graded EEA: each is one entity that is both a Trail and a ViaFerrata, with the same pathId (sat:&lt;SAT code&gt;). The via ferratas found only in OSM are ViaFerrata only.</rdfs:comment>
+        <rdfs:comment xml:lang="en">a protected climbing route equipped with fixed steel cables, ladders and rungs that climbers clip onto for safety, graded on a via ferrata difficulty scale</rdfs:comment>
+        <rdfs:label xml:lang="en">Via Ferrata</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#WeatherObservation -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#WeatherObservation">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Observation"/>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_observedAt"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_date"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_observationType"/>
+        </owl:hasKey>
+        <conceptId>HMKG-3</conceptId>
+        <rdfs:comment xml:lang="en">an observation of a weather condition (e.g. precipitation, snow depth, wind gusts), recorded as a value with its unit at a given weather point and date</rdfs:comment>
+        <rdfs:label xml:lang="en">Weather Observation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://knowdive.disi.unitn.it/etype#WeatherPoint -->
+
+    <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#WeatherPoint">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_isInValley"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://knowdive.disi.unitn.it/etype#Valley"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://knowdive.disi.unitn.it/etype#has_kind"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:oneOf>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">model point</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">snow field</rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </owl:oneOf>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#has_pointId"/>
+        </owl:hasKey>
+        <conceptId>HMKG-40</conceptId>
+        <rdfs:comment xml:lang="en">a geographic point for which daily weather observations are recorded, identified by its coordinates and elevation: either a node of the 2.5 km grid laid over the province or a Meteotrentino snow measurement field</rdfs:comment>
+        <rdfs:label xml:lang="en">Weather Point</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#accommodation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#accommodation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">accommodation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#catering">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">catering</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fuel_and_parking -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fuel_and_parking">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#traffic"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">fuel_and_parking</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#natural -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#natural">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">natural</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place">
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">openstreetmap_place</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#outdoor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#outdoor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#accommodation"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">outdoor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#parking -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#parking">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#fuel_and_parking"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">parking</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#places -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#places">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">places</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#pois">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">pois</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#traffic -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#traffic">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">traffic</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#transport -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#transport">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/lixiaoyue/ontologies/2023/2/untitled-ontology-26#openstreetmap_place"/>
+        <rdfs:comment xml:lang="en">Reference class from KTLO-KG.owl (course reference knowledge teleontology, = osm.owl), used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">transport</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Accommodation -->
+
+    <owl:Class rdf:about="https://schema.org/Accommodation">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">Accommodation (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/AdministrativeArea -->
+
+    <owl:Class rdf:about="https://schema.org/AdministrativeArea">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">AdministrativeArea (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/CivicStructure -->
+
+    <owl:Class rdf:about="https://schema.org/CivicStructure">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">CivicStructure (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Intangible -->
+
+    <owl:Class rdf:about="https://schema.org/Intangible">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Thing"/>
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">Intangible (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Landform -->
+
+    <owl:Class rdf:about="https://schema.org/Landform">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">Landform (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Observation -->
+
+    <owl:Class rdf:about="https://schema.org/Observation">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Intangible"/>
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">Observation (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/ParkingFacility -->
+
+    <owl:Class rdf:about="https://schema.org/ParkingFacility">
+        <rdfs:subClassOf rdf:resource="https://schema.org/CivicStructure"/>
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">ParkingFacility (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Place -->
+
+    <owl:Class rdf:about="https://schema.org/Place">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Thing"/>
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">Place (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Thing -->
+
+    <owl:Class rdf:about="https://schema.org/Thing">
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">Thing (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://schema.org/Trip -->
+
+    <owl:Class rdf:about="https://schema.org/Trip">
+        <rdfs:subClassOf rdf:resource="https://schema.org/Intangible"/>
+        <rdfs:comment xml:lang="en">Reference class from schema.org fragment provided by the course, used for schema alignment.</rdfs:comment>
+        <rdfs:label xml:lang="en">Trip (schema.org)</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HikingPath"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Journey"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#MountainGroup"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Municipality"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Place"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Valley"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherObservation"/>
+            <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherPoint"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+
