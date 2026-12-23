@@ -1,0 +1,1253 @@
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_253619> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_253619> <http://knowdive.disi.unitn.it/etype#has_length> "109000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_253619> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Monsignor Giovanni Antonioli" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_253619> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/253619" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_253619> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_253619> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "4025"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_404914> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via n. 2 delle Dolomiti - Dolomiten-Höhenweg Nr. 2" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_404914> <http://knowdive.disi.unitn.it/etype#has_length> "185000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_404914> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/404914" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_404914> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_404914> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2960"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_404914> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_934999> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2231"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_934999> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_934999> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Europeo E5, Italia" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_934999> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_934999> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/934999" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1021024> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.23434_11.25214> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1021024> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/1021024" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1021024> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1021024> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.23434_11.25214> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1021024> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1358"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029179> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_103589635> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.27334_11.41642> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029179> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_103589635> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029179> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029179> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2363"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029179> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/1029179" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029179> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.27334_11.41642> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029221> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.23434_11.25214> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029221> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/1029221" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029221> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029221> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1357"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.27334_11.41642> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029221> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.23434_11.25214> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029221> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.27334_11.41642> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029244> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.19722_11.68089> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029244> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.29638_11.78548> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029244> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1985"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.29638_11.78548> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029244> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029244> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/1029244" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029244> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.19722_11.68089> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029260> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "280"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029260> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/1029260" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_172896399> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029260> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_172896399> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029260> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.37834_11.79413> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029260> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2684"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029260> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.37834_11.79413> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029260> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029261> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_172896399> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029261> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.46360_11.86250> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.46360_11.86250> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029261> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029261> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/1029261" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029261> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_172896399> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029261> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2055"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1029261> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "250"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1066068> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via del Monte Baldo" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1066068> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/1066068" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1066068> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1991"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1066068> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1066068> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1524702> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2112"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1524702> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "1335"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1524702> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1524702> <http://knowdive.disi.unitn.it/etype#has_length> "52560"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.21661_11.11843> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1524702> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero alpinistico attrezzato delle Cime" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1524702> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1524702> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.21661_11.11843> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1524702> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/1524702" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1524702> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "3857"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1736379> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1736379> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2960"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1736379> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1736379> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/1736379" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1736379> <http://knowdive.disi.unitn.it/etype#has_name> "Traumpfad München-Venedig" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_1736379> <http://knowdive.disi.unitn.it/etype#has_length> "550000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.26421_11.08715> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063160> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063160> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/2063160" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063160> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino Jacopeo d'Anaunia - Sesta Tappa" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.23867_11.06134> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063160> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.23867_11.06134> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063160> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.26421_11.08715> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063160> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.91393_10.85633> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063657> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/2063657" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063657> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.32046_11.10190> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063657> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1607"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063657> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.91393_10.85633> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063657> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Frassati" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.32046_11.10190> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063657> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2063657> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2939860> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1788"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2939860> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2939860> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2939860> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "445"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.88701_10.83790> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2939860> <http://knowdive.disi.unitn.it/etype#has_name> "Itinerario Garda Brenta - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2939860> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.88701_10.83790> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_60888512> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2939860> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_60888512> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2939860> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/2939860" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2939860> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "1737"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945917> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2043"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945917> <http://knowdive.disi.unitn.it/etype#has_name> "Itinerario Garda Brenta - Tappa 3" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945917> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.01784_10.77822> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945917> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945917> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/2945917" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945917> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.05218_10.85417> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945917> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.05218_10.85417> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.01784_10.77822> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945926> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945926> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_60888512> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945926> <http://knowdive.disi.unitn.it/etype#has_name> "Itinerario Garda Brenta - Tappa 2" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945926> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.01784_10.77822> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945926> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/2945926" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2945926> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.01784_10.77822> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_60888512> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2948294> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.05218_10.85417> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2948294> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2948294> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/2948294" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2948294> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_38564018> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2948294> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1662"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2948294> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_38564018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.05218_10.85417> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2948294> <http://knowdive.disi.unitn.it/etype#has_name> "Itinerario Garda Brenta - Tappa 4" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2950997> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_38564018> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2950997> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2950997> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/2950997" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2950997> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2950997> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.03656_10.89424> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2950997> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2321"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_38564018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_2950997> <http://knowdive.disi.unitn.it/etype#has_name> "Itinerario Garda Brenta - Tappa 5" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.03656_10.89424> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3161210> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2222"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3161210> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/3161210" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3161210> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3161210> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3161210> <http://knowdive.disi.unitn.it/etype#has_name> "European long distance path E7 - part Italy" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3312655> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3312655> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/3312655" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3312655> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3312655> <http://knowdive.disi.unitn.it/etype#has_name> "Via Claudia Augusta" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3477430> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/3477430" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3477430> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2992"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3477430> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero della Pace" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3477430> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.94043_11.26295> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3477430> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.94043_11.26295> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3477430> <http://knowdive.disi.unitn.it/etype#has_length> "520000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_3477430> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.75832_11.17700> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5481171> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.75832_11.17700> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5481171> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5481171> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/5481171" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5481171> <http://knowdive.disi.unitn.it/etype#has_name> "Strada degli Eroi" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5481171> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_262350010> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_262350010> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5481171> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5487056> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5487056> <http://knowdive.disi.unitn.it/etype#has_name> "Ultner Höhenweg" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5487056> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5487056> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/5487056" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5487056> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2526"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976653> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976653> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_232781304> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976653> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.84231_10.58429> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.84231_10.58429> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976653> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1956"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_232781304> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976653> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/5976653" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976653> <http://knowdive.disi.unitn.it/etype#has_name> "Alpiedi Ledro Alps Trek - Tappa 5" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976653> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976654> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1862"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976654> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.83674_10.69080> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.83674_10.69080> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976654> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.84231_10.58429> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976654> <http://knowdive.disi.unitn.it/etype#has_name> "Alpiedi Ledro Alps Trek - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.84231_10.58429> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976654> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "570"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976654> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/5976654" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976654> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5976654> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5978051> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_232781304> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5978051> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/5978051" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5978051> <http://knowdive.disi.unitn.it/etype#has_name> "Alpiedi Ledro Alps Trek - Tappa 4" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5978051> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2243"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_232781304> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5978051> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5978051> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_60888512> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5978051> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_60888512> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5979514> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1788"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5979514> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_60132987> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5979514> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_60132987> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5979514> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_60888512> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5979514> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/5979514" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5979514> <http://knowdive.disi.unitn.it/etype#has_name> "Alpiedi Ledro Alps Trek - Tappa 3" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5979514> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_60888512> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5995455> <http://knowdive.disi.unitn.it/etype#has_name> "Alpiedi Ledro Alps Trek - Tappa 2" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5995455> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5995455> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/5995455" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5995455> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "616"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_60132987> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5995455> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.83674_10.69080> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5995455> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.83674_10.69080> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_5995455> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_60132987> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.29638_11.78548> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892714> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2225"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892714> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.37834_11.79413> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892714> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6892714" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892714> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.37834_11.79413> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892714> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.29638_11.78548> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892714> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.46360_11.86250> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892715> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6892715" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892715> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892715> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.46360_11.86250> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892715> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6892715> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2541"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6897278> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6897278> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6897278" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6897278> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6897278> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1006"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6897292> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6897292> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6897292> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6897292" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899726> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1433"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.43976_11.13465> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899726> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.43976_11.13465> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899726> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6899726" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899726> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899726> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.45100_11.00870> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899864> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.43976_11.13465> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899864> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6899864" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.43976_11.13465> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899864> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899864> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.45100_11.00870> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899864> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6899864> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1891"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.43033_10.87569> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900797> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900797> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.40771_10.80892> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900797> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.40771_10.80892> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900797> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6900797" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900797> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2526"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900797> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.43033_10.87569> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900798> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.45100_11.00870> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.45100_11.00870> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900798> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900798> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.43033_10.87569> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.43033_10.87569> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900798> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6900798" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900798> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2220"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900798> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900853> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.36348_10.67412> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900853> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900853> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.40771_10.80892> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900853> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6900853" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.36348_10.67412> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900853> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.40771_10.80892> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900853> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2279"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900863> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900863> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2113"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900863> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900863> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/6900863" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.36348_10.67412> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_6900863> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.36348_10.67412> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7027992> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/7027992" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7027992> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "1335"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7027992> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.23085_10.82907> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.07930_10.92737> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7027992> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1519"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7027992> <http://knowdive.disi.unitn.it/etype#has_length> "64520"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7027992> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "2349"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7027992> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.07930_10.92737> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7027992> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7027992> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.23085_10.82907> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7396852> <http://knowdive.disi.unitn.it/etype#has_length> "38620"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7396852> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7396852> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Aldo Bonacossa" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7396852> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.40727_10.83575> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7396852> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/7396852" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7396852> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.40727_10.83575> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7396852> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "2673"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7396852> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "960"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7396852> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2414"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7719882> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7719882> <http://knowdive.disi.unitn.it/etype#has_name> "Strada degli Scarubbi" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7719882> <http://knowdive.disi.unitn.it/etype#has_length> "10300"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7719882> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_7719882> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/7719882" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8020784> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8020784> <http://knowdive.disi.unitn.it/etype#has_name> "Bassa Via del Garda" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8020784> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/8020784" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8020784> <http://knowdive.disi.unitn.it/etype#has_length> "109000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8020784> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8123541> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8123541> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8123541> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via n. 10 - Garda Brenta" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8123541> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1740"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8123541> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/8123541" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8677663> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1161"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8677663> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8677663> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.44650_11.14051> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8677663> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/8677663" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8677663> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.44650_11.14051> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8677663> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino Jacopeo d'Anaunia - Prima Tappa" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8688052> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8688052> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8688052> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.36542_11.10964> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8688052> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.36867_11.10661> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.36542_11.10964> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.36867_11.10661> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8688052> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/8688052" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_8688052> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino Jacopeo d'Anaunia - Settima Tappa" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349718> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.23434_11.25214> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.23434_11.25214> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349718> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/9349718" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.28739_11.32767> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349718> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.28739_11.32767> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349718> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349718> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349748> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349748> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.35444_11.49270> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349748> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/9349748" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.35444_11.49270> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349748> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349887> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349887> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349887> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/9349887" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_9349887> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2447"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_10014677> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/10014677" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_103589635> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_10014677> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_66387405> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_10014677> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2193"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_10014677> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_10014677> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_66387405> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_10014677> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_103589635> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11094256> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11094256> <http://knowdive.disi.unitn.it/etype#has_name> "Alta via n. 9 delle Dolomiti - Dolomiten-Höhenweg Nr. 9" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11094256> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11094256> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/11094256" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11094256> <http://knowdive.disi.unitn.it/etype#has_length> "140000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11094256> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "3151"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11189215> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11189215> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via del Caffaro - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11189215> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11189215> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/11189215" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11189292> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_2679422264> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11189292> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_2679422264> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11189292> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via del Caffaro - Tappa 2" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11189292> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/11189292" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11189292> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11539317> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11539317> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_471958514> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11539317> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_471958514> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11539317> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2678"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11539317> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11539317> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via del Granito" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_471958514> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11539317> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/11539317" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11626828> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11626828> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.28739_11.32767> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.28739_11.32767> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11626828> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11626828> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/11626828" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11627481> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11627481> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/11627481" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11627481> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2238"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11627481> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11627625> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11627625> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11627625> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/11627625" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.35444_11.49270> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11627625> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.35444_11.49270> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11725851> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.80709_10.52803> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11725851> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.80709_10.52803> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11725851> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11725851> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/11725851" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_11725851> <http://knowdive.disi.unitn.it/etype#has_name> "Alta via dei Forti - Terza tappa (3)" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12036067> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12036067> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1203"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12036067> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12036067> <http://knowdive.disi.unitn.it/etype#has_name> "Dürerweg" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12036067> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/12036067" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12295344> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/12295344" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12295344> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2044"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12295344> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12295344> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_66387405> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.19722_11.68089> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12295344> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.19722_11.68089> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_12295344> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_66387405> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13484998> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13484998> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13484998> <http://knowdive.disi.unitn.it/etype#has_name> "CamminaForeste - Tappa 2D" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13484998> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/13484998" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13557305> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13557305> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13557305> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "6936"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13557305> <http://knowdive.disi.unitn.it/etype#has_length> "157000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13557305> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/13557305" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_13557305> <http://knowdive.disi.unitn.it/etype#has_name> "Anello Valsabbino" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046357> <http://knowdive.disi.unitn.it/etype#has_length> "5900"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046357> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.91393_10.85633> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046357> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Frassati - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.91393_10.85633> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046357> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14046357" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046357> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "874"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046357> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1145"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_61972114> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046357> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_61972114> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046357> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046357> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_61972114> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046404> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046404> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Frassati - Tappa 2" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046404> <http://knowdive.disi.unitn.it/etype#has_length> "21100"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046404> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.04801_10.88852> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.04801_10.88852> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046404> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_61972114> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046404> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046404> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14046404" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046407> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Frassati - Tappa 3" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046407> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046407> <http://knowdive.disi.unitn.it/etype#has_length> "19200"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046407> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.14218_10.96651> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046407> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "743"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.14218_10.96651> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046407> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.04801_10.88852> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046407> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.04801_10.88852> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14046407> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14046407" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054360> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14054360" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054360> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "938"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054360> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.14218_10.96651> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.14218_10.96651> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054360> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.21340_11.09044> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054360> <http://knowdive.disi.unitn.it/etype#has_length> "17200"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054360> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.21340_11.09044> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054360> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Frassati - Tappa 4" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054360> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "569"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054360> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054431> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14054431" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054431> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "681"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054431> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.27251_11.09119> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054431> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Frassati - Tappa 5" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054431> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "650"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.21340_11.09044> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054431> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054431> <http://knowdive.disi.unitn.it/etype#has_length> "11400"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054431> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.27251_11.09119> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14054431> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.21340_11.09044> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056126> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1607"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056126> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.27251_11.09119> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056126> <http://knowdive.disi.unitn.it/etype#has_length> "14300"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056126> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056126> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056126> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Frassati - Tappa 6" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.32046_11.10190> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056126> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.32046_11.10190> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056126> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14056126" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056126> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "597"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.27251_11.09119> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056174> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056174> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.36880_11.10665> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056174> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.36880_11.10665> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056174> <http://knowdive.disi.unitn.it/etype#has_length> "10600"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056174> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Frassati - Tappa 7 via per Sanzeno" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056174> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "846"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056174> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "360"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056174> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.32046_11.10190> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056174> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14056174" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.32046_11.10190> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056194> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "280"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056194> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14056194" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.36880_11.10665> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056194> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056194> <http://knowdive.disi.unitn.it/etype#has_length> "8600"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056194> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056194> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.32046_11.10190> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056194> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Frassati - Tappa 7 via per Smarano" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.32046_11.10190> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14056194> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.36880_11.10665> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14730695> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14730695" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14730695> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14730695> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.23107_11.17638> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.23107_11.17638> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14730695> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14730695> <http://knowdive.disi.unitn.it/etype#has_name> "Via Romea - Tratto Trentino" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14907921> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/14907921" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14907921> <http://knowdive.disi.unitn.it/etype#has_name> "Via Alpina Yellow B22" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_172896399> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14907921> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_172896399> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14907921> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14907921> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2431"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_14907921> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698788> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_172896399> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.46986_11.72834> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698788> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.46986_11.72834> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698788> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2513"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698788> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/15698788" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698788> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_172896399> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698788> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698788> <http://knowdive.disi.unitn.it/etype#has_name> "Via Alpina Yellow B23" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698789> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.46986_11.72834> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698789> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_74495656> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698789> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.46986_11.72834> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698789> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2203"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698789> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_74495656> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698789> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/15698789" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698789> <http://knowdive.disi.unitn.it/etype#has_name> "Via Alpina Yellow B24" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698790> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/15698790" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698790> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2768"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698790> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698790> <http://knowdive.disi.unitn.it/etype#has_name> "Via Alpina Yellow B25" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698790> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_74495656> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_15698790> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_74495656> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16011397> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via dell'Adamello-Tappa 3 (Tita Secchi-Maria e Franco)" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16011397> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16011397" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16011397> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16011397> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "840"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16011397> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16011397> <http://knowdive.disi.unitn.it/etype#has_length> "10000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16013612> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16013612> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16013612" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16013612> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16013612> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via dell'Adamello-Tappa 4 (Maria e Franco-Città di Lissone)" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16066233> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16066233> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16066233> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16066233" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16066233> <http://knowdive.disi.unitn.it/etype#has_name> "Ponte Caffaro - Rifugio Stino" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148539> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16148539" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148539> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148539> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 7" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148539> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148596> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16148596" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148596> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 1" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148596> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_38564018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148596> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1999"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148596> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.08416_10.89011> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148596> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_38564018> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148596> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.08416_10.89011> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148597> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16148597" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148597> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_38564018> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148597> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148597> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2467"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_38564018> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148597> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148597> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 2" .
+
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_183878988> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.17063_10.93145> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148627> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_183878988> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148627> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16148627" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148627> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.17063_10.93145> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148627> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148627> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148627> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 3" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148628> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.17063_10.93145> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148628> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16148628" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.17063_10.93145> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148628> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2457"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148628> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.26397_10.94772> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148628> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.26397_10.94772> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148628> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 4" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148628> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148629> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16148629" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148629> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.26397_10.94772> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.26397_10.94772> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148629> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148629> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_96109724> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148629> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148629> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2076"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148629> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 5" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_96109724> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148630> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 6" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148630> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.33861_11.01851> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148630> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16148630" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148630> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148630> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.33861_11.01851> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148630> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_96109724> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148630> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1717"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_96109724> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148671> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.40425_11.60922> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148671> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_1375243562> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_1375243562> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.40425_11.60922> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148671> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148671> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 8" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148671> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16148671" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16148671> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16150721> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 9" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16150721> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.40425_11.60922> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16150721> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.40425_11.60922> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16150721> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16150721> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2247"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16150721> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16150721" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16151667> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16151667> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 10" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16151667> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16151667> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16151667" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226698> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226698> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226698> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 34" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226698> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16226698" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226804> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2126"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226804> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16226804" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226804> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.18810_11.90507> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226804> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 35" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226804> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.18810_11.90507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226804> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226945> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.18810_11.90507> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226945> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_210004305> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226945> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_210004305> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226945> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16226945" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226945> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 36" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16226945> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.18810_11.90507> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16227060> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16227060> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16227060" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16227060> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_210004305> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16227060> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_210004305> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16227060> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 37" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229098> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 39" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.39321_11.82872> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229098> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.39321_11.82872> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229098> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229098> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229098> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16229098" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229125> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 40" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.39321_11.82872> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229125> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2855"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229125> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229125> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229125> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.39321_11.82872> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229125> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16229125" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229233> <http://knowdive.disi.unitn.it/etype#has_name> "Dolomites World Heritage Geotrail 42" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229233> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16229233" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229233> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2541"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229233> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16229233> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393683> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_66296759> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393683> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16393683" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393683> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2992"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_66296759> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393683> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero della Pace - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393683> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393683> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393812> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393812> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2573"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393812> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16393812" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_62030411> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_66296759> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393812> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_66296759> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393812> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero della Pace - Tappa 2" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393812> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_62030411> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393812> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393861> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.04955_10.61138> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.04955_10.61138> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393861> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16393861" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393861> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_62030411> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393861> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393861> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2693"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393861> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_62030411> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16393861> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero della Pace - Tappa 3" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16570024> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino del beato Enrico - Tappa 3" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16570024> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.13838_11.11516> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16570024> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16570024" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16570024> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16570024> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.13838_11.11516> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.06284_11.24270> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16623499> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16623499" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16623499> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16623499> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16623499> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.13838_11.11516> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16623499> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.06284_11.24270> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16623499> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino del beato Enrico - Tappa 4" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.13838_11.11516> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16635126> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16635126> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.06284_11.24270> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.06284_11.24270> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16635126> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino del beato Enrico - Tappa 5" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16635126> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16635126" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16635126> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16641812> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16641812" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16641812> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16641812> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.05344_11.45777> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16641812> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.05344_11.45777> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16641812> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino del beato Enrico - Tappa 6" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16867356> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16867356> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16867356" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16867356> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16867356> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16867356> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16867356> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1930"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.04137_11.30926> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16867356> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.04137_11.30926> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16868565> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16868565" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16868565> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2041"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16868565> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16868565> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_290356681> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16868565> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 1 variante Erdemolo" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16868565> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_290356681> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16868565> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16946669> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2149"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16946669> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16946669> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 2" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_183361960> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16946669> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16946669> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/16946669" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16946669> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_16946669> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_183361960> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017471> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_103589635> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017471> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17017471" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017471> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_103589635> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017471> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 3" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_183361960> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017471> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2363"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017471> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_183361960> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017471> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017699> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_103589635> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017699> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017699> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 4" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017699> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17017699" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_103589635> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017699> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2520"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017699> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017754> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2167"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017754> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017754> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 3 variante Lago Buse" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017754> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.18229_11.47249> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017754> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.17261_11.43596> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017754> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.18229_11.47249> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.17261_11.43596> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17017754> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17017754" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17046257> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_1894913826> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17046257> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17046257> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/odt_170> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_1894913826> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17046257> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 5" .
+<http://knowdive.disi.unitn.it/hmkg/place/odt_170> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17046257> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17046257> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17046257" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051109> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 6" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051109> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17051109" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051109> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051109> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/odt_3> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051109> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/odt_3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051109> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_1894913826> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_1894913826> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051109> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2608"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_287658795> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051110> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_287658795> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051110> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17051110" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051110> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_1894913826> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051110> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051110> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 6 variante Malacarne" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_1894913826> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051110> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2424"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.18970_11.54889> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.23856_11.58468> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051182> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.23856_11.58468> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051182> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1976"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051182> <http://knowdive.disi.unitn.it/etype#has_name> "TransLagorai - Tappa 4 variante Copolà" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051182> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051182> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.18970_11.54889> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051182> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17051182> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17051182" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147407> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili basso - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147407> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.06687_11.12105> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147407> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147407> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17147407" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.06687_11.12105> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147407> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.07199_11.06067> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147407> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.07199_11.06067> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.11250_11.04688> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147408> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.11250_11.04688> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147408> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17147408" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.06687_11.12105> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147408> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili alto - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147408> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147408> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.06687_11.12105> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147408> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147409> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.05903_10.97722> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147409> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17147409" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147409> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.07199_11.06067> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147409> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147409> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147409> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili basso - Tappa 2" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.07199_11.06067> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.05903_10.97722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147416> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "846"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147416> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.05903_10.97722> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147416> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147416> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.07672_10.90865> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147416> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili basso - Tappa 3" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.07672_10.90865> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147416> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17147416" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147416> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.05903_10.97722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.11250_11.04688> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147433> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.07672_10.90865> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147433> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147433> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.11250_11.04688> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.07672_10.90865> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147433> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147433> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1962"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147433> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17147433" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147433> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili alto - Tappa 2" .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.05860_10.75128> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147434> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.07672_10.90865> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147434> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.07672_10.90865> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147434> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147434> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17147434" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147434> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.05860_10.75128> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147434> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili alto - Tappa 3" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147435> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.04257_10.76550> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147435> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.04257_10.76550> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147435> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili basso - Tappa 4" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147435> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147435> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.07672_10.90865> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.07672_10.90865> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17147435> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17147435" .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.04257_10.76550> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164724> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164724> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili basso - Tappa 5" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164724> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.04257_10.76550> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164724> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.12984_10.76002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164724> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.12984_10.76002> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164724> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17164724" .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.05860_10.75128> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164725> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164725> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.12984_10.76002> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164725> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.05860_10.75128> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164725> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili alto - Tappa 4" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164725> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.12984_10.76002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164725> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17164725" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164725> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1285"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.23085_10.82907> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164760> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164760> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164760> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.12984_10.76002> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164760> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17164760" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164760> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili alto - Tappa 5" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.12984_10.76002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164760> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.23085_10.82907> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.23085_10.82907> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164761> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.12984_10.76002> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164761> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164761> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero San Vili basso - Tappa 6" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164761> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164761> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17164761" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17164761> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.23085_10.82907> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.12984_10.76002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174345> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174345> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.43942_11.13647> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174345> <http://knowdive.disi.unitn.it/etype#has_name> "Via Vigilius - Tappa 3" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174345> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17174345" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174345> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.43942_11.13647> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174345> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1645"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174346> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174346> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174346> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "943"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174346> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.34232_11.12710> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.43942_11.13647> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174346> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.43942_11.13647> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174346> <http://knowdive.disi.unitn.it/etype#has_name> "Via Vigilius - Tappa 4" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.34232_11.12710> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174346> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17174346" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174384> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174384> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.34232_11.12710> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174384> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174384> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.26495_11.08666> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.34232_11.12710> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.26495_11.08666> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174384> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17174384" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174384> <http://knowdive.disi.unitn.it/etype#has_name> "Via Vigilius - Tappa 5" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174391> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.22492_11.12283> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174391> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174391> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174391> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.26495_11.08666> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174391> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17174391" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.22492_11.12283> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174391> <http://knowdive.disi.unitn.it/etype#has_name> "Via Vigilius - Tappa 6" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174391> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1576"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.26495_11.08666> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174417> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.22492_11.12283> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174417> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1369"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174417> <http://knowdive.disi.unitn.it/etype#has_name> "Via Vigilius - Tappa 7" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.22492_11.12283> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174417> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174417> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17174417" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174417> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.11250_11.04688> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174484> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.11250_11.04688> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174484> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.06687_11.12105> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174484> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.06687_11.12105> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174484> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "749"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174484> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17174484" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174484> <http://knowdive.disi.unitn.it/etype#has_name> "Via Vigilius - Tappa 8" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17174484> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187699> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via del Porfido - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187699> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17187699" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.12972_11.35286> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187699> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.12972_11.35286> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187699> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.16631_11.35367> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187699> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.16631_11.35367> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187699> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1936"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187699> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187700> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187700> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.16631_11.35367> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187700> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187700> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "565"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187700> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17187700" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.16631_11.35367> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187700> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "210"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187700> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via del Porfido - Tappa 2" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187700> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2291"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187700> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187701> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187701> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187701> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.05259_11.35934> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187701> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17187701" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187701> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2219"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.05259_11.35934> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187701> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via del Porfido - Tappa 3" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187701> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_289394722> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187702> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187702> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187702> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via del Porfido - Tappa 4" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.12972_11.35286> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187702> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17187702" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187702> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.05259_11.35934> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187702> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.12972_11.35286> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.05259_11.35934> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187702> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1673"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_877597868> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187703> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_484297157> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187703> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_484297157> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187703> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1840"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187703> <http://knowdive.disi.unitn.it/etype#has_name> "Alta Via del Porfido - Tappa 4 variante Malga Prese - Val Portela" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187703> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17187703" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187703> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_877597868> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17187703> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245007> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1632"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_61972114> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245007> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17245007" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245007> <http://knowdive.disi.unitn.it/etype#has_name> "Itinerario Garda Brenta - Tappa 6" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245007> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245007> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.03656_10.89424> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245007> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.03656_10.89424> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245007> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_61972114> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245051> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245051> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17245051" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245051> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1588"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245051> <http://knowdive.disi.unitn.it/etype#has_name> "Itinerario Garda Brenta - Tappa 7" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245051> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_way_61972114> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_45.91162_10.83812> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245051> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_way_61972114> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17245051> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_45.91162_10.83812> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.07731_10.74540> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17582413> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17582413> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "50"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17582413> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/17582413" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17582413> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.06107_10.75184> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17582413> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.06107_10.75184> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17582413> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.07731_10.74540> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_17582413> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "1285"^^<http://www.w3.org/2001/XMLSchema#integer> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://knowdive.disi.unitn.it/etype#has_totalDuration> "360"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://knowdive.disi.unitn.it/etype#has_maxAltitude> "2904"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/18010099" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_2425950477> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://knowdive.disi.unitn.it/etype#has_length> "10180"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_2425950477> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://knowdive.disi.unitn.it/etype#has_elevationGain> "1067"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://knowdive.disi.unitn.it/etype#has_name> "Sentiero Orizzonti Liberi" .
+<http://knowdive.disi.unitn.it/hmkg/place/osm_node_2371034236> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_18010099> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/osm_node_2371034236> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.29628_11.36654> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323550> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/19323550" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323550> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323550> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323550> <http://knowdive.disi.unitn.it/etype#has_name> "Schwarz-Weiss-Weg/Cammino/Trail schwarz e" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323550> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.29628_11.36654> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.29628_11.36654> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323551> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/19323551" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323551> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.29628_11.36654> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323551> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323551> <http://knowdive.disi.unitn.it/etype#has_name> "Schwarz-Weiss-Weg/Cammino/Trail weiß e" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19323551> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19428306> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.13804_11.11865> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.13804_11.11865> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19428306> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/19428306" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19428306> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19428306> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino delle terre sospese - Tappa 1" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19428306> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.16070_11.18647> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434038> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434038> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434038> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/19434038" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434038> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.18591_11.26013> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434038> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.16070_11.18647> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.18591_11.26013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434038> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino delle terre sospese - Tappa 2" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434247> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.22178_11.31562> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434247> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434247> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.18591_11.26013> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434247> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.22178_11.31562> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434247> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino delle terre sospese - Tappa 3" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19434247> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/19434247" .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.18591_11.26013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19436389> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.22044_11.29227> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19436389> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19436389> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.22044_11.29227> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.22178_11.31562> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19436389> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino delle terre sospese - Tappa 4" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19436389> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.22178_11.31562> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19436389> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/19436389" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19439215> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.16011_11.23491> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.22044_11.29227> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.16011_11.23491> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19439215> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19439215> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/19439215" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19439215> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19439215> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.22044_11.29227> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19439215> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino delle terre sospese - Tappa 5" .
+
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19567416> <http://knowdive.disi.unitn.it/etype#has_startsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.16011_11.23491> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.16011_11.23491> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/place/tp_46.13804_11.11865> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Place> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19567416> <http://knowdive.disi.unitn.it/etype#has_isMultiDay> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19567416> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Route> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19567416> <http://knowdive.disi.unitn.it/etype#has_endsAt> <http://knowdive.disi.unitn.it/hmkg/place/tp_46.13804_11.11865> .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19567416> <http://knowdive.disi.unitn.it/etype#has_pathId> "osm:relation/19567416" .
+<http://knowdive.disi.unitn.it/hmkg/hikingpath/osm_relation_19567416> <http://knowdive.disi.unitn.it/etype#has_name> "Cammino delle terre sospese - Tappa 6" .
+

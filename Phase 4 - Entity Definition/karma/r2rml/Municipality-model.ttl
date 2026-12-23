@@ -1,0 +1,681 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1ka48fu6lx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "Municipality.csv" ;
+	km-dev:modelPublicationTime "1797586942170"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"name\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"latitude\"}],[{\"columnName\":\"osmId\"}],[{\"columnName\":\"isInValley\"}],[{\"columnName\":\"longitude\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"name\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"latitude\"}],[{\"columnName\":\"osmId\"}],[{\"columnName\":\"isInValley\"}],[{\"columnName\":\"longitude\"}]]" ;
+	km-dev:hasModelLabel "Municipality.csv" ;
+	km-dev:hasBaseURI "http://knowdive.disi.unitn.it/hmkg/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"\",
+                    \"hasBaseURI\": true,
+                    \"baseURI\": \"http://knowdive.disi.unitn.it/hmkg/\",
+                    \"hasPrefix\": false,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:Municipality1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"name\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name\",
+                    \"DomainLabel\": \"etype:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"osmId\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_osmId\",
+                    \"DomainLabel\": \"etype:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"osmId\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"osmId\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"latitude\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_latitude\",
+                    \"DomainLabel\": \"etype:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:decimal\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"latitude\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"latitude\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"longitude\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_longitude\",
+                    \"DomainLabel\": \"etype:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:decimal\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"longitude\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"longitude\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"isInValley\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Valley\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Valley1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Valley\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Valley1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:Valley1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"isInValley\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"isInValley\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:Municipality1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Valley1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_isInValley\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Valley\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_6b7dc9eb-4958-4ca8-bce5-24f490a42ba5 a rr:TriplesMap .
+
+_:node1ka48fu6lx1 km-dev:hasTriplesMap km-dev:TriplesMap_6b7dc9eb-4958-4ca8-bce5-24f490a42ba5 .
+
+km-dev:TriplesMap_6b7dc9eb-4958-4ca8-bce5-24f490a42ba5 km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx2 rr:tableName "Municipality.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasLogicalTable _:node1ka48fu6lx2 .
+
+km-dev:TriplesMap_6b7dc9eb-4958-4ca8-bce5-24f490a42ba5 rr:logicalTable _:node1ka48fu6lx2 ;
+	rr:subjectMap _:node1ka48fu6lx3 .
+
+_:node1ka48fu6lx1 km-dev:hasSubjectMap _:node1ka48fu6lx3 .
+
+_:node1ka48fu6lx3 km-dev:isPartOfMapping _:node1ka48fu6lx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Municipality1" ;
+	rr:class etype:Municipality ;
+	rr:template "{uri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_d9baf610-bf1a-4581-b125-4f75b2e22c73 rr:predicate etype:has_name .
+
+_:node1ka48fu6lx4 rr:column "name" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasObjectMap _:node1ka48fu6lx4 .
+
+km-dev:PredicateObjectMap_d9baf610-bf1a-4581-b125-4f75b2e22c73 rr:objectMap _:node1ka48fu6lx4 .
+
+km-dev:TriplesMap_6b7dc9eb-4958-4ca8-bce5-24f490a42ba5 rr:predicateObjectMap km-dev:PredicateObjectMap_d9baf610-bf1a-4581-b125-4f75b2e22c73 .
+
+km-dev:PredicateObjectMap_d9baf610-bf1a-4581-b125-4f75b2e22c73 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_d9baf610-bf1a-4581-b125-4f75b2e22c73 .
+
+km-dev:PredicateObjectMap_51308269-66a4-481a-ba23-58c4c59d8324 rr:predicate etype:has_osmId .
+
+_:node1ka48fu6lx5 rr:column "osmId" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasObjectMap _:node1ka48fu6lx5 .
+
+km-dev:PredicateObjectMap_51308269-66a4-481a-ba23-58c4c59d8324 rr:objectMap _:node1ka48fu6lx5 .
+
+km-dev:TriplesMap_6b7dc9eb-4958-4ca8-bce5-24f490a42ba5 rr:predicateObjectMap km-dev:PredicateObjectMap_51308269-66a4-481a-ba23-58c4c59d8324 .
+
+km-dev:PredicateObjectMap_51308269-66a4-481a-ba23-58c4c59d8324 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_51308269-66a4-481a-ba23-58c4c59d8324 .
+
+km-dev:PredicateObjectMap_aa014b2c-b38d-4e81-a795-5e0b02d5936e rr:predicate etype:has_latitude .
+
+_:node1ka48fu6lx6 rr:column "latitude" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasObjectMap _:node1ka48fu6lx6 .
+
+km-dev:PredicateObjectMap_aa014b2c-b38d-4e81-a795-5e0b02d5936e rr:objectMap _:node1ka48fu6lx6 .
+
+km-dev:TriplesMap_6b7dc9eb-4958-4ca8-bce5-24f490a42ba5 rr:predicateObjectMap km-dev:PredicateObjectMap_aa014b2c-b38d-4e81-a795-5e0b02d5936e .
+
+km-dev:PredicateObjectMap_aa014b2c-b38d-4e81-a795-5e0b02d5936e a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_aa014b2c-b38d-4e81-a795-5e0b02d5936e .
+
+km-dev:PredicateObjectMap_07ea3be3-e341-4e88-a812-46b0904381a4 rr:predicate etype:has_longitude .
+
+_:node1ka48fu6lx7 rr:column "longitude" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasObjectMap _:node1ka48fu6lx7 .
+
+km-dev:PredicateObjectMap_07ea3be3-e341-4e88-a812-46b0904381a4 rr:objectMap _:node1ka48fu6lx7 .
+
+km-dev:TriplesMap_6b7dc9eb-4958-4ca8-bce5-24f490a42ba5 rr:predicateObjectMap km-dev:PredicateObjectMap_07ea3be3-e341-4e88-a812-46b0904381a4 .
+
+km-dev:PredicateObjectMap_07ea3be3-e341-4e88-a812-46b0904381a4 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_07ea3be3-e341-4e88-a812-46b0904381a4 .
+
+km-dev:PredicateObjectMap_fbebf576-a325-4246-af5e-ff5cd58cadab rr:predicate etype:has_isInValley .
+
+km-dev:RefObjectMap_4b79b941-27f0-450a-930c-fc3f38a5f80e a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_4a2e8641-e343-4569-80cc-9f7b4dc96186 ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasObjectMap km-dev:RefObjectMap_4b79b941-27f0-450a-930c-fc3f38a5f80e .
+
+km-dev:PredicateObjectMap_fbebf576-a325-4246-af5e-ff5cd58cadab rr:objectMap km-dev:RefObjectMap_4b79b941-27f0-450a-930c-fc3f38a5f80e .
+
+km-dev:TriplesMap_6b7dc9eb-4958-4ca8-bce5-24f490a42ba5 rr:predicateObjectMap km-dev:PredicateObjectMap_fbebf576-a325-4246-af5e-ff5cd58cadab .
+
+km-dev:PredicateObjectMap_fbebf576-a325-4246-af5e-ff5cd58cadab a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_fbebf576-a325-4246-af5e-ff5cd58cadab .
+
+km-dev:TriplesMap_4a2e8641-e343-4569-80cc-9f7b4dc96186 a rr:TriplesMap .
+
+_:node1ka48fu6lx1 km-dev:hasTriplesMap km-dev:TriplesMap_4a2e8641-e343-4569-80cc-9f7b4dc96186 .
+
+km-dev:TriplesMap_4a2e8641-e343-4569-80cc-9f7b4dc96186 km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx8 rr:tableName "Municipality.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1ka48fu6lx1 .
+
+_:node1ka48fu6lx1 km-dev:hasLogicalTable _:node1ka48fu6lx8 .
+
+km-dev:TriplesMap_4a2e8641-e343-4569-80cc-9f7b4dc96186 rr:logicalTable _:node1ka48fu6lx8 ;
+	rr:subjectMap _:node1ka48fu6lx9 .
+
+_:node1ka48fu6lx1 km-dev:hasSubjectMap _:node1ka48fu6lx9 .
+
+_:node1ka48fu6lx9 km-dev:isPartOfMapping _:node1ka48fu6lx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Valley1" ;
+	rr:class etype:Valley ;
+	rr:template "{isInValley}" .

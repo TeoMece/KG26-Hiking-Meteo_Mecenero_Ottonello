@@ -1,0 +1,1328 @@
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ala> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ala> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ala> <http://knowdive.disi.unitn.it/etype#has_name> "Ala" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ala> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/45795" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ala> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.7579008"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ala> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0018179"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Albiano> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46902" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Albiano> <http://knowdive.disi.unitn.it/etype#has_name> "Albiano" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Albiano> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.144906"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Albiano> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Albiano> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.193479"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Albiano> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Aldeno> <http://knowdive.disi.unitn.it/etype#has_name> "Aldeno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Aldeno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Aldeno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46620" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Aldeno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0908573"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Aldeno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Aldeno> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9767795"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altavalle> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.181307"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altavalle> <http://knowdive.disi.unitn.it/etype#has_name> "Altavalle" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altavalle> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altavalle> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47012" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altavalle> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.23728"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altavalle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altopiano_della_Vigolana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altopiano_della_Vigolana> <http://knowdive.disi.unitn.it/etype#has_name> "Altopiano della Vigolana" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altopiano_della_Vigolana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46656" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altopiano_della_Vigolana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0048443"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altopiano_della_Vigolana> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1983809"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Altopiano_della_Vigolana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Amblar-Don> <http://knowdive.disi.unitn.it/etype#has_name> "Amblar-Don" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Amblar-Don> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Amblar-Don> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3896623"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Amblar-Don> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Amblar-Don> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47157" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Amblar-Don> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.136607"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Andalo> <http://knowdive.disi.unitn.it/etype#has_name> "Andalo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Andalo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46918" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Andalo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1661363"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Andalo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Andalo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Andalo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.003402"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Arco> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Arco> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9181327"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Arco> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46423" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Arco> <http://knowdive.disi.unitn.it/etype#has_name> "Arco" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Arco> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Arco> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.8860953"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Avio> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Avio> <http://knowdive.disi.unitn.it/etype#has_name> "Avio" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Avio> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/45755" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Avio> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.733793"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Avio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Avio> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.937181"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Baselga_di_Pine> <http://knowdive.disi.unitn.it/etype#has_name> "Baselga di Piné" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Baselga_di_Pine> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Baselga_di_Pine> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46869" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Baselga_di_Pine> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Baselga_di_Pine> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.133108"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Baselga_di_Pine> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.2460028"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bedollo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bedollo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46917" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bedollo> <http://knowdive.disi.unitn.it/etype#has_name> "Bedollo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bedollo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1676984"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bedollo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.3015887"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bedollo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Besenello> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9419216"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Besenello> <http://knowdive.disi.unitn.it/etype#has_name> "Besenello" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Besenello> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Besenello> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1095435"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Besenello> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Besenello> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46570" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bieno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bieno> <http://knowdive.disi.unitn.it/etype#has_name> "Bieno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bieno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bieno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46900" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bieno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0806791"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bieno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.5540415"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bleggio_Superiore> <http://knowdive.disi.unitn.it/etype#has_name> "Bleggio Superiore" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bleggio_Superiore> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46628" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bleggio_Superiore> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.8388732"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bleggio_Superiore> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bleggio_Superiore> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bleggio_Superiore> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0252962"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bocenago> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46873" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bocenago> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bocenago> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7588619"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bocenago> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bocenago> <http://knowdive.disi.unitn.it/etype#has_name> "Bocenago" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bocenago> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1191034"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bondone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bondone> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46166" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bondone> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.5515367"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bondone> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8062305"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bondone> <http://knowdive.disi.unitn.it/etype#has_name> "Bondone" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bondone> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Chiese> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Chiese> <http://knowdive.disi.unitn.it/etype#has_name> "Borgo Chiese" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Chiese> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.6008367"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Chiese> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8892835"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Chiese> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Chiese> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46439" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Lares> <http://knowdive.disi.unitn.it/etype#has_name> "Borgo Lares" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Lares> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Lares> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7511452"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Lares> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Lares> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46687" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Lares> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0346974"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Valsugana> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.4566004"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Valsugana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46701" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Valsugana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Valsugana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0533463"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Valsugana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_Valsugana> <http://knowdive.disi.unitn.it/etype#has_name> "Borgo Valsugana" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_d_Anaunia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1364982"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_name> "Borgo d'Anaunia" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.4400592"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Borgo_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/10521315" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Brentonico> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8187739"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Brentonico> <http://knowdive.disi.unitn.it/etype#has_name> "Brentonico" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Brentonico> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Brentonico> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Brentonico> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46105" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Brentonico> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9560131"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bresimo> <http://knowdive.disi.unitn.it/etype#has_name> "Bresimo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bresimo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bresimo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47179" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bresimo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bresimo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.4118147"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Bresimo> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9708987"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caderzone_Terme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46909" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caderzone_Terme> <http://knowdive.disi.unitn.it/etype#has_name> "Caderzone Terme" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caderzone_Terme> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.130202"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caderzone_Terme> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caderzone_Terme> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.75747"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caderzone_Terme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calceranica_al_Lago> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calceranica_al_Lago> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calceranica_al_Lago> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46667" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calceranica_al_Lago> <http://knowdive.disi.unitn.it/etype#has_name> "Calceranica al Lago" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calceranica_al_Lago> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0042231"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calceranica_al_Lago> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.2429562"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldes> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.365389"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldes> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldes> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47144" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldes> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9425799"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldes> <http://knowdive.disi.unitn.it/etype#has_name> "Caldes" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldonazzo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46598" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldonazzo> <http://knowdive.disi.unitn.it/etype#has_name> "Caldonazzo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldonazzo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldonazzo> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9915227"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldonazzo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Caldonazzo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.2621326"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calliano> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9342109"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calliano> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0943149"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calliano> <http://knowdive.disi.unitn.it/etype#has_name> "Calliano" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calliano> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calliano> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/303945" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Calliano> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campitello_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_name> "Campitello di Fassa" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campitello_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.7415253"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campitello_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47229" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campitello_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.4761678"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campitello_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campitello_di_Fassa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campodenno> <http://knowdive.disi.unitn.it/etype#has_name> "Campodenno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campodenno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47036" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campodenno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campodenno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campodenno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2578266"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Campodenno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0331998"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canal_San_Bovo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canal_San_Bovo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canal_San_Bovo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.7329554"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canal_San_Bovo> <http://knowdive.disi.unitn.it/etype#has_name> "Canal San Bovo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canal_San_Bovo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.154846"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canal_San_Bovo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46871" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canazei> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canazei> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47202" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canazei> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.7710748"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canazei> <http://knowdive.disi.unitn.it/etype#has_name> "Canazei" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canazei> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Canazei> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.4768809"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Capriana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Capriana> <http://knowdive.disi.unitn.it/etype#has_name> "Capriana" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Capriana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Capriana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2624689"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Capriana> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.3379292"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Capriana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47064" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carisolo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carisolo> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7591591"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carisolo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carisolo> <http://knowdive.disi.unitn.it/etype#has_name> "Carisolo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carisolo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46972" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carisolo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1687756"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carzano> <http://knowdive.disi.unitn.it/etype#has_name> "Carzano" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carzano> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carzano> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46805" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carzano> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carzano> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.4933434"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Carzano> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0703249"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Condino> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.914395"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Condino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Condino> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.60277"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Condino> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Condino> <http://knowdive.disi.unitn.it/etype#has_name> "Castel Condino" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Condino> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46496" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Ivano> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.066304"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Ivano> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Ivano> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46803" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Ivano> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.5230655"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Ivano> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castel_Ivano> <http://knowdive.disi.unitn.it/etype#has_name> "Castel Ivano" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello_Tesino> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0641754"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello_Tesino> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.6321708"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello_Tesino> <http://knowdive.disi.unitn.it/etype#has_name> "Castello Tesino" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello_Tesino> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46727" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello_Tesino> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello-Molina_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello-Molina_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello-Molina_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_name> "Castello-Molina di Fiemme" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello-Molina_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46995" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello-Molina_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2811245"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castello-Molina_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.4351252"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castelnuovo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46713" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castelnuovo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0528587"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castelnuovo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castelnuovo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castelnuovo> <http://knowdive.disi.unitn.it/etype#has_name> "Castelnuovo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Castelnuovo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.4932817"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavalese> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.291187"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavalese> <http://knowdive.disi.unitn.it/etype#has_name> "Cavalese" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavalese> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavalese> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavalese> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.4604681"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavalese> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47014" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavareno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.138073"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavareno> <http://knowdive.disi.unitn.it/etype#has_name> "Cavareno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavareno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47183" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavareno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavareno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavareno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.408412"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedago> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46983" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedago> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedago> <http://knowdive.disi.unitn.it/etype#has_name> "Cavedago" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedago> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0314163"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedago> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedago> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1846982"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedine> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedine> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.973577"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedine> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_dei_Laghi> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedine> <http://knowdive.disi.unitn.it/etype#has_name> "Cavedine" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedine> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46646" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_dei_Laghi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavedine> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9952"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavizzana> <http://knowdive.disi.unitn.it/etype#has_name> "Cavizzana" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavizzana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavizzana> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.957923"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavizzana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3675013"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavizzana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47156" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cavizzana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cembra_Lisignago> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46947" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cembra_Lisignago> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.2205744"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cembra_Lisignago> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cembra_Lisignago> <http://knowdive.disi.unitn.it/etype#has_name> "Cembra Lisignago" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cembra_Lisignago> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.174424"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cembra_Lisignago> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cimone> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9785328"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cimone> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cimone> <http://knowdive.disi.unitn.it/etype#has_name> "Cimone" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cimone> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46619" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cimone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cimone> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0698033"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cinte_Tesino> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.056768"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cinte_Tesino> <http://knowdive.disi.unitn.it/etype#has_name> "Cinte Tesino" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cinte_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cinte_Tesino> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46753" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cinte_Tesino> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.6148685"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cinte_Tesino> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cis> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.399187"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cis> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0029605"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cis> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cis> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47177" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cis> <http://knowdive.disi.unitn.it/etype#has_name> "Cis" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Civezzano> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Civezzano> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Civezzano> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.089367"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Civezzano> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46877" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Civezzano> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.180026"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Civezzano> <http://knowdive.disi.unitn.it/etype#has_name> "Civezzano" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cles> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cles> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47105" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cles> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3652616"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cles> <http://knowdive.disi.unitn.it/etype#has_name> "Cles" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Cles> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0332447"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Comano_Terme> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0366992"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Comano_Terme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/570334" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Comano_Terme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Comano_Terme> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.8713344"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Comano_Terme> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Comano_Terme> <http://knowdive.disi.unitn.it/etype#has_name> "Comano Terme" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Commezzadura> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3220056"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Commezzadura> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47088" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Commezzadura> <http://knowdive.disi.unitn.it/etype#has_name> "Commezzadura" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Commezzadura> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.8395473"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Commezzadura> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Commezzadura> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Conta> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Conta> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0223784"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Conta> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3093118"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Conta> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47092" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Conta> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Conta> <http://knowdive.disi.unitn.it/etype#has_name> "Contà" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Croviana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Croviana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47123" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Croviana> <http://knowdive.disi.unitn.it/etype#has_name> "Croviana" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Croviana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Croviana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3447786"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Croviana> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9034227"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dambel> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dambel> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47176" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dambel> <http://knowdive.disi.unitn.it/etype#has_name> "Dambel" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dambel> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.404712"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dambel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dambel> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.093072"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Denno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47081" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Denno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Denno> <http://knowdive.disi.unitn.it/etype#has_name> "Denno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Denno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.275008"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Denno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Denno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.049074"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dimaro_Folgarida> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dimaro_Folgarida> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3263191"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dimaro_Folgarida> <http://knowdive.disi.unitn.it/etype#has_name> "Dimaro Folgarida" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dimaro_Folgarida> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dimaro_Folgarida> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47069" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dimaro_Folgarida> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.8746528"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Drena> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.944477"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Drena> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.969299"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Drena> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Drena> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Drena> <http://knowdive.disi.unitn.it/etype#has_name> "Drena" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Drena> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46565" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dro> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.961471"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dro> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dro> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9111105"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dro> <http://knowdive.disi.unitn.it/etype#has_name> "Dro" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Dro> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46645" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fai_della_Paganella> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46925" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fai_della_Paganella> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1793313"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fai_della_Paganella> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0689304"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fai_della_Paganella> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fai_della_Paganella> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fai_della_Paganella> <http://knowdive.disi.unitn.it/etype#has_name> "Fai della Paganella" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fiave> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fiave> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46611" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fiave> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0045798"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fiave> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fiave> <http://knowdive.disi.unitn.it/etype#has_name> "Fiavé" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fiave> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.8420518"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fierozzo_-_Vlarotz> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fierozzo_-_Vlarotz> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46861" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fierozzo_-_Vlarotz> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1122415"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fierozzo_-_Vlarotz> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.3189022"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fierozzo_-_Vlarotz> <http://knowdive.disi.unitn.it/etype#has_name> "Fierozzo - Vlarotz" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fierozzo_-_Vlarotz> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Folgaria> <http://knowdive.disi.unitn.it/etype#has_name> "Folgaria" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Folgaria> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Folgaria> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46399" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Magnifica_Comunita_degli_Altipiani_Cimbri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Folgaria> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Magnifica_Comunita_degli_Altipiani_Cimbri> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Folgaria> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.173015"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Folgaria> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9149727"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fornace> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fornace> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1181956"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fornace> <http://knowdive.disi.unitn.it/etype#has_name> "Fornace" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fornace> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46879" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fornace> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.2065014"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Fornace> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Frassilongo_-_Garait> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Frassilongo_-_Garait> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46800" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Frassilongo_-_Garait> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.291395"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Frassilongo_-_Garait> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0840576"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Frassilongo_-_Garait> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Frassilongo_-_Garait> <http://knowdive.disi.unitn.it/etype#has_name> "Frassilongo - Garait" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Garniga_Terme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Garniga_Terme> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0870545"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Garniga_Terme> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Garniga_Terme> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0026491"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Garniga_Terme> <http://knowdive.disi.unitn.it/etype#has_name> "Garniga Terme" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Garniga_Terme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46681" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giovo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giovo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1563433"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giovo> <http://knowdive.disi.unitn.it/etype#has_name> "Giovo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giovo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46939" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giovo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giovo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1525627"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giustino> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46924" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giustino> <http://knowdive.disi.unitn.it/etype#has_name> "Giustino" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giustino> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7694794"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giustino> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giustino> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1484401"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Giustino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Grigno> <http://knowdive.disi.unitn.it/etype#has_name> "Grigno" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Grigno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0170354"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Grigno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Grigno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46625" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Grigno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Grigno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.6359415"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Imer> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Imer> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.7963031"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Imer> <http://knowdive.disi.unitn.it/etype#has_name> "Imer" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Imer> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46876" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Imer> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1510601"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Imer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Isera> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0093106"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Isera> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46447" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Isera> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Isera> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Isera> <http://knowdive.disi.unitn.it/etype#has_name> "Isera" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Isera> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8852695"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavarone> <http://knowdive.disi.unitn.it/etype#has_name> "Lavarone" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavarone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavarone> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.2691526"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Magnifica_Comunita_degli_Altipiani_Cimbri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavarone> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9397228"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavarone> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Magnifica_Comunita_degli_Altipiani_Cimbri> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavarone> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46505" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavis> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavis> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46912" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavis> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1397416"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavis> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1102267"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lavis> <http://knowdive.disi.unitn.it/etype#has_name> "Lavis" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ledro> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7319906"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ledro> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46477" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ledro> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8901489"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ledro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ledro> <http://knowdive.disi.unitn.it/etype#has_name> "Ledro" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ledro> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Levico_Terme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Levico_Terme> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0091259"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Levico_Terme> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Levico_Terme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46583" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Levico_Terme> <http://knowdive.disi.unitn.it/etype#has_name> "Levico Terme" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Levico_Terme> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.3017774"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Livo> <http://knowdive.disi.unitn.it/etype#has_name> "Livo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Livo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/300905" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Livo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.404711"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Livo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Livo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.019271"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Livo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lona-Lases> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46922" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lona-Lases> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lona-Lases> <http://knowdive.disi.unitn.it/etype#has_name> "Lona-Lases" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lona-Lases> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.21958"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lona-Lases> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lona-Lases> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.144206"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lusern_-_Luserna> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Magnifica_Comunita_degli_Altipiani_Cimbri> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Magnifica_Comunita_degli_Altipiani_Cimbri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lusern_-_Luserna> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lusern_-_Luserna> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.3245207"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lusern_-_Luserna> <http://knowdive.disi.unitn.it/etype#has_name> "Lusérn - Luserna" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lusern_-_Luserna> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46530" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Lusern_-_Luserna> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.921417"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Madruzzo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.025101"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Madruzzo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Madruzzo> <http://knowdive.disi.unitn.it/etype#has_name> "Madruzzo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Madruzzo> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.983077"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Madruzzo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46755" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Madruzzo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_dei_Laghi> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_dei_Laghi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Male> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Male> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9128757"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Male> <http://knowdive.disi.unitn.it/etype#has_name> "Malé" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Male> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Male> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3516068"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Male> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47133" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Massimeno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Massimeno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1417556"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Massimeno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46903" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Massimeno> <http://knowdive.disi.unitn.it/etype#has_name> "Massimeno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Massimeno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Massimeno> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.773134"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mazzin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mazzin> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.4698782"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mazzin> <http://knowdive.disi.unitn.it/etype#has_name> "Mazzin" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mazzin> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47217" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mazzin> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mazzin> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.7273247"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47086" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3173162"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzana> <http://knowdive.disi.unitn.it/etype#has_name> "Mezzana" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzana> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.8010074"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzano> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzano> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzano> <http://knowdive.disi.unitn.it/etype#has_name> "Mezzano" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzano> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.154712"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzano> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.807993"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzano> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46881" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzocorona> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47018" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzocorona> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzocorona> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1207858"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzocorona> <http://knowdive.disi.unitn.it/etype#has_name> "Mezzocorona" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzocorona> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2154357"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzocorona> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzolombardo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzolombardo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzolombardo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2120936"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzolombardo> <http://knowdive.disi.unitn.it/etype#has_name> "Mezzolombardo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzolombardo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46989" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mezzolombardo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0935086"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Moena> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Moena> <http://knowdive.disi.unitn.it/etype#has_name> "Moena" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Moena> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47136" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Moena> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.6592663"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Moena> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3769434"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Moena> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Molveno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Molveno> <http://knowdive.disi.unitn.it/etype#has_name> "Molveno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Molveno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1423294"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Molveno> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9637861"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Molveno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Molveno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46911" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mori> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8602921"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mori> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mori> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mori> <http://knowdive.disi.unitn.it/etype#has_name> "Mori" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mori> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46259" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Mori> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9525278"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nago-Torbole> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.876398"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nago-Torbole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nago-Torbole> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46250" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nago-Torbole> <http://knowdive.disi.unitn.it/etype#has_name> "Nago-Torbole" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nago-Torbole> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8693034"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nago-Torbole> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nogaredo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nogaredo> <http://knowdive.disi.unitn.it/etype#has_name> "Nogaredo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nogaredo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46473" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nogaredo> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9120887"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nogaredo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0230464"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nogaredo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nomi> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.928599"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nomi> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.071881"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nomi> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nomi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nomi> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46529" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Nomi> <http://knowdive.disi.unitn.it/etype#has_name> "Nomi" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novaledo> <http://knowdive.disi.unitn.it/etype#has_name> "Novaledo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novaledo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.3664341"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novaledo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novaledo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0228177"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novaledo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46720" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novaledo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novella> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novella> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.391811"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novella> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novella> <http://knowdive.disi.unitn.it/etype#has_name> "Novella" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novella> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/10521314" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Novella> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.059672"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ospedaletto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ospedaletto> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ospedaletto> <http://knowdive.disi.unitn.it/etype#has_name> "Ospedaletto" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ospedaletto> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.5529585"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ospedaletto> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0435692"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ospedaletto> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46709" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ossana> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7377007"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ossana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ossana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ossana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47056" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ossana> <http://knowdive.disi.unitn.it/etype#has_name> "Ossana" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ossana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3064533"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Palu_del_Fersina_-_Palai_en_Bersntol> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.3524912"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Palu_del_Fersina_-_Palai_en_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Palu_del_Fersina_-_Palai_en_Bersntol> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Palu_del_Fersina_-_Palai_en_Bersntol> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1296038"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Palu_del_Fersina_-_Palai_en_Bersntol> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46899" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Palu_del_Fersina_-_Palai_en_Bersntol> <http://knowdive.disi.unitn.it/etype#has_name> "Palù del Fersina - Palai en Bersntol" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Panchia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Panchia> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Panchia> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47044" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Panchia> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2856525"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Panchia> <http://knowdive.disi.unitn.it/etype#has_name> "Panchià" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Panchia> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.5425874"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Peio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Peio> <http://knowdive.disi.unitn.it/etype#has_name> "Peio" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Peio> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Peio> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3532179"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Peio> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47104" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Peio> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.6920678"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pellizzano> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pellizzano> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pellizzano> <http://knowdive.disi.unitn.it/etype#has_name> "Pellizzano" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pellizzano> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47076" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pellizzano> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.309824"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pellizzano> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7604512"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pelugo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pelugo> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.72387"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pelugo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pelugo> <http://knowdive.disi.unitn.it/etype#has_name> "Pelugo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pelugo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46837" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pelugo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0885"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pergine_Valsugana> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.2406747"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pergine_Valsugana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0605291"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pergine_Valsugana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46718" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pergine_Valsugana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pergine_Valsugana> <http://knowdive.disi.unitn.it/etype#has_name> "Pergine Valsugana" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pergine_Valsugana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_Tesino> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46811" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_Tesino> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_Tesino> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0693085"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_Tesino> <http://knowdive.disi.unitn.it/etype#has_name> "Pieve Tesino" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_Tesino> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.608091"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_di_Bono-Prezzo> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.6391894"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_di_Bono-Prezzo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_di_Bono-Prezzo> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9397779"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_di_Bono-Prezzo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_di_Bono-Prezzo> <http://knowdive.disi.unitn.it/etype#has_name> "Pieve di Bono-Prezzo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pieve_di_Bono-Prezzo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46478" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pinzolo> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7650043"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pinzolo> <http://knowdive.disi.unitn.it/etype#has_name> "Pinzolo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pinzolo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1617322"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pinzolo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46962" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pinzolo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pinzolo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pomarolo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46499" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pomarolo> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.928099"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pomarolo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pomarolo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.04308"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pomarolo> <http://knowdive.disi.unitn.it/etype#has_name> "Pomarolo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Pomarolo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Porte_di_Rendena> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Porte_di_Rendena> <http://knowdive.disi.unitn.it/etype#has_name> "Porte di Rendena" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Porte_di_Rendena> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.71107"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Porte_di_Rendena> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46781" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Porte_di_Rendena> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Porte_di_Rendena> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0617"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predaia> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3205899"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predaia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predaia> <http://knowdive.disi.unitn.it/etype#has_name> "Predaia" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predaia> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0668144"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predaia> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predaia> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47091" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predazzo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.6026938"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predazzo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47073" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predazzo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3123614"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predazzo> <http://knowdive.disi.unitn.it/etype#has_name> "Predazzo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predazzo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Predazzo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Primiero_San_Martino_di_Castrozza> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1770769"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Primiero_San_Martino_di_Castrozza> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.829606"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Primiero_San_Martino_di_Castrozza> <http://knowdive.disi.unitn.it/etype#has_name> "Primiero San Martino di Castrozza" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Primiero_San_Martino_di_Castrozza> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Primiero_San_Martino_di_Castrozza> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Primiero_San_Martino_di_Castrozza> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/5703955" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rabbi> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rabbi> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3998778"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rabbi> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47143" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rabbi> <http://knowdive.disi.unitn.it/etype#has_name> "Rabbi" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rabbi> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.846975"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rabbi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Riva_del_Garda> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46276" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Riva_del_Garda> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.8396942"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Riva_del_Garda> <http://knowdive.disi.unitn.it/etype#has_name> "Riva del Garda" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Riva_del_Garda> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Riva_del_Garda> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8847708"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Riva_del_Garda> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Romeno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47161" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Romeno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Romeno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Romeno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1202732"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Romeno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3939973"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Romeno> <http://knowdive.disi.unitn.it/etype#has_name> "Romeno" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Roncegno_Terme> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0516232"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Roncegno_Terme> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Roncegno_Terme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Roncegno_Terme> <http://knowdive.disi.unitn.it/etype#has_name> "Roncegno Terme" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Roncegno_Terme> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.4103025"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Roncegno_Terme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46792" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronchi_Valsugana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronchi_Valsugana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.068406"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronchi_Valsugana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronchi_Valsugana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46817" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronchi_Valsugana> <http://knowdive.disi.unitn.it/etype#has_name> "Ronchi Valsugana" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronchi_Valsugana> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.435186"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzo-Chienis> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9502051"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzo-Chienis> <http://knowdive.disi.unitn.it/etype#has_name> "Ronzo-Chienis" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzo-Chienis> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8897478"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzo-Chienis> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46449" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzo-Chienis> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzo-Chienis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzone> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47196" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzone> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1488994"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzone> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.423073"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzone> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ronzone> <http://knowdive.disi.unitn.it/etype#has_name> "Ronzone" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovereto> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovereto> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46260" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovereto> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.886548"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovereto> <http://knowdive.disi.unitn.it/etype#has_name> "Rovereto" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovereto> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0452369"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovereto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovere_della_Luna> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovere_della_Luna> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1693479"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovere_della_Luna> <http://knowdive.disi.unitn.it/etype#has_name> "Roveré della Luna" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovere_della_Luna> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2499881"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovere_della_Luna> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47070" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rovere_della_Luna> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ruffre-Mendola> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.177774"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ruffre-Mendola> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ruffre-Mendola> <http://knowdive.disi.unitn.it/etype#has_name> "Ruffré-Mendola" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ruffre-Mendola> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ruffre-Mendola> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.414813"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ruffre-Mendola> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47190" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rumo> <http://knowdive.disi.unitn.it/etype#has_name> "Rumo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rumo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rumo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rumo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0165571"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rumo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47201" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Rumo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.4426498"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sagron_Mis> <http://knowdive.disi.unitn.it/etype#has_name> "Sagron Mis" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sagron_Mis> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1946455"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sagron_Mis> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sagron_Mis> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46981" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sagron_Mis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sagron_Mis> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.9430584"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Samone> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.081607"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Samone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Samone> <http://knowdive.disi.unitn.it/etype#has_name> "Samone" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Samone> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/45020" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Samone> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Samone> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.522588"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Giovanni_di_Fassa_-_Sen_Jan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Giovanni_di_Fassa_-_Sen_Jan> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47181" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Giovanni_di_Fassa_-_Sen_Jan> <http://knowdive.disi.unitn.it/etype#has_name> "San Giovanni di Fassa - Sèn Jan" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Giovanni_di_Fassa_-_Sen_Jan> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.4302623"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Giovanni_di_Fassa_-_Sen_Jan> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.6867947"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Giovanni_di_Fassa_-_Sen_Jan> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Lorenzo_Dorsino> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.076602"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Lorenzo_Dorsino> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.908474"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Lorenzo_Dorsino> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Lorenzo_Dorsino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Lorenzo_Dorsino> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46816" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Lorenzo_Dorsino> <http://knowdive.disi.unitn.it/etype#has_name> "San Lorenzo Dorsino" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Michele_all_Adige> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.133577"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Michele_all_Adige> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46990" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Michele_all_Adige> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Michele_all_Adige> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.192907"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Michele_all_Adige> <http://knowdive.disi.unitn.it/etype#has_name> "San Michele all'Adige" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/San_Michele_all_Adige> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sant_Orsola_Terme> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sant_Orsola_Terme> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.3027058"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sant_Orsola_Terme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sant_Orsola_Terme> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1081377"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sant_Orsola_Terme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46858" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sant_Orsola_Terme> <http://knowdive.disi.unitn.it/etype#has_name> "Sant'Orsola Terme" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sanzeno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0686564"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sanzeno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sanzeno> <http://knowdive.disi.unitn.it/etype#has_name> "Sanzeno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sanzeno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47147" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sanzeno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sanzeno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3743057"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sarnonico> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.4187281"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sarnonico> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sarnonico> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47184" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sarnonico> <http://knowdive.disi.unitn.it/etype#has_name> "Sarnonico" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sarnonico> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sarnonico> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1407924"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Scurelle> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Scurelle> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.5059309"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Scurelle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Scurelle> <http://knowdive.disi.unitn.it/etype#has_name> "Scurelle" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Scurelle> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0644655"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Scurelle> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46802" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Segonzano> <http://knowdive.disi.unitn.it/etype#has_name> "Segonzano" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Segonzano> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Segonzano> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1882985"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Segonzano> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.2590021"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Segonzano> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Segonzano> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46973" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sella_Giudicarie> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46642" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sella_Giudicarie> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9836589"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sella_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sella_Giudicarie> <http://knowdive.disi.unitn.it/etype#has_name> "Sella Giudicarie" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sella_Giudicarie> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.6708823"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sella_Giudicarie> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sfruz> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sfruz> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sfruz> <http://knowdive.disi.unitn.it/etype#has_name> "Sfruz" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sfruz> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1157568"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sfruz> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47130" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sfruz> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3371552"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Soraga_di_Fassa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Soraga_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_name> "Soraga di Fassa" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Soraga_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.6661676"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Soraga_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47178" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Soraga_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3946069"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Soraga_di_Fassa> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sover> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sover> <http://knowdive.disi.unitn.it/etype#has_name> "Sover" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sover> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47013" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sover> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sover> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.221709"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sover> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.315681"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spiazzo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spiazzo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46857" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spiazzo> <http://knowdive.disi.unitn.it/etype#has_name> "Spiazzo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spiazzo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.103601"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spiazzo> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.73937"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spiazzo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spormaggiore> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0482682"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spormaggiore> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spormaggiore> <http://knowdive.disi.unitn.it/etype#has_name> "Spormaggiore" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spormaggiore> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spormaggiore> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2177519"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Spormaggiore> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46998" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sporminore> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sporminore> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47052" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sporminore> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.030274"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sporminore> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sporminore> <http://knowdive.disi.unitn.it/etype#has_name> "Sporminore" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Sporminore> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.236807"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Stenico> <http://knowdive.disi.unitn.it/etype#has_name> "Stenico" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Stenico> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Stenico> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Stenico> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46785" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Stenico> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.052168"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Stenico> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.8540886"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Storo> <http://knowdive.disi.unitn.it/etype#has_name> "Storo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Storo> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8490749"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Storo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Storo> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.5799139"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Storo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Storo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46252" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Strembo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46896" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Strembo> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7514518"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Strembo> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.119912"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Strembo> <http://knowdive.disi.unitn.it/etype#has_name> "Strembo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Strembo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Strembo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.4795917"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46791" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve> <http://knowdive.disi.unitn.it/etype#has_name> "Telve" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0713276"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve_di_Sopra> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.4716722"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve_di_Sopra> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve_di_Sopra> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.071352"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve_di_Sopra> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46808" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve_di_Sopra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Telve_di_Sopra> <http://knowdive.disi.unitn.it/etype#has_name> "Telve di Sopra" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenna> <http://knowdive.disi.unitn.it/etype#has_name> "Tenna" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenna> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenna> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.264283"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenna> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenna> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.015703"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenna> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46719" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenno> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.918797"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenno> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.832775"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenno> <http://knowdive.disi.unitn.it/etype#has_name> "Tenno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tenno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46484" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terragnolo> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terragnolo> <http://knowdive.disi.unitn.it/etype#has_name> "Terragnolo" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terragnolo> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46277" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terragnolo> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1520583"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terragnolo> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.8790891"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terragnolo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terre_d_Adige> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terre_d_Adige> <http://knowdive.disi.unitn.it/etype#has_name> "Terre d'Adige" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terre_d_Adige> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0969815"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terre_d_Adige> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.1514234"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terre_d_Adige> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/9171190" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terre_d_Adige> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terzolas> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terzolas> <http://knowdive.disi.unitn.it/etype#has_name> "Terzolas" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terzolas> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terzolas> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3616048"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terzolas> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9260882"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Terzolas> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47134" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tesero> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tesero> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tesero> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47037" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tesero> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.511977"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tesero> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.290416"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tesero> <http://knowdive.disi.unitn.it/etype#has_name> "Tesero" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tione_di_Trento> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0363045"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tione_di_Trento> <http://knowdive.disi.unitn.it/etype#has_name> "Tione di Trento" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tione_di_Trento> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tione_di_Trento> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.7269092"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tione_di_Trento> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tione_di_Trento> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46601" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ton> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2654118"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ton> <http://knowdive.disi.unitn.it/etype#has_name> "Ton" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ton> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0868217"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ton> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ton> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47050" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Torcegno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46818" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Torcegno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Torcegno> <http://knowdive.disi.unitn.it/etype#has_name> "Torcegno" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Torcegno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Torcegno> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.074307"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Torcegno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.449787"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trambileno> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46135" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trambileno> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trambileno> <http://knowdive.disi.unitn.it/etype#has_name> "Trambileno" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trambileno> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.869925"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trambileno> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0735338"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trambileno> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tre_Ville> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46784" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tre_Ville> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tre_Ville> <http://knowdive.disi.unitn.it/etype#has_name> "Tre Ville" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tre_Ville> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.777272"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tre_Ville> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Tre_Ville> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0536"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trento> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trento> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0664228"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trento> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1257601"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trento> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trento> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46663" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Trento> <http://knowdive.disi.unitn.it/etype#has_name> "Trento" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valdaone> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46526" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valdaone> <http://knowdive.disi.unitn.it/etype#has_name> "Valdaone" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valdaone> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.6210857"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valdaone> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valdaone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valdaone> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9471215"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valfloriana> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valfloriana> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2498461"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valfloriana> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46970" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valfloriana> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.3431769"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valfloriana> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Valfloriana> <http://knowdive.disi.unitn.it/etype#has_name> "Valfloriana" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallarsa> <http://knowdive.disi.unitn.it/etype#has_name> "Vallarsa" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallarsa> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.782675"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallarsa> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.1186786"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallarsa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallarsa> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/45924" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallarsa> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallelaghi> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.9994069"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallelaghi> <http://knowdive.disi.unitn.it/etype#has_name> "Vallelaghi" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallelaghi> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_dei_Laghi> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallelaghi> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46813" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_dei_Laghi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallelaghi> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0787914"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vallelaghi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vermiglio> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vermiglio> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.296905"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vermiglio> <http://knowdive.disi.unitn.it/etype#has_longitude> "10.691365"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vermiglio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vermiglio> <http://knowdive.disi.unitn.it/etype#has_name> "Vermiglio" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vermiglio> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47048" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vignola_Falesina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vignola_Falesina> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vignola_Falesina> <http://knowdive.disi.unitn.it/etype#has_name> "Vignola Falesina" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vignola_Falesina> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.2776917"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vignola_Falesina> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.0444545"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Vignola_Falesina> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46773" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Villa_Lagarina> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9149896"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Villa_Lagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Villa_Lagarina> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0330024"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Villa_Lagarina> <http://knowdive.disi.unitn.it/etype#has_name> "Villa Lagarina" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Villa_Lagarina> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Villa_Lagarina> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46493" .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_d_Anaunia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.328909"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.022972"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_name> "Ville d'Anaunia" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_d_Anaunia> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46999" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_name> "Ville di Fiemme" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.3009636"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/10521316" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ville_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.4474653"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/municipality/Volano> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/46500" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Volano> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Volano> <http://knowdive.disi.unitn.it/etype#has_name> "Volano" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Volano> <http://knowdive.disi.unitn.it/etype#has_latitude> "45.9171787"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Volano> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Volano> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.0608033"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ziano_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Municipality> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ziano_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_name> "Ziano di Fiemme" .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ziano_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_isInValley> <http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ziano_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_latitude> "46.2865173"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ziano_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_longitude> "11.5659762"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://knowdive.disi.unitn.it/hmkg/municipality/Ziano_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/47051" .
+
