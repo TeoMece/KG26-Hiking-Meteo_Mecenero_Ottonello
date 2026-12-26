@@ -1,0 +1,831 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1kap0obntx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "ScenicSpot.csv" ;
+	km-dev:modelPublicationTime "1798283472637"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"weatherPoint\"}],[{\"columnName\":\"name\"}],[{\"columnName\":\"latitude\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"placeId\"}],[{\"columnName\":\"locatedIn\"}],[{\"columnName\":\"longitude\"}],[{\"columnName\":\"elevation\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"weatherPoint\"}],[{\"columnName\":\"name\"}],[{\"columnName\":\"latitude\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"placeId\"}],[{\"columnName\":\"locatedIn\"}],[{\"columnName\":\"longitude\"}],[{\"columnName\":\"elevation\"}]]" ;
+	km-dev:hasModelLabel "ScenicSpot.csv" ;
+	km-dev:hasBaseURI "http://knowdive.disi.unitn.it/hmkg/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"\",
+                    \"hasBaseURI\": true,
+                    \"baseURI\": \"http://knowdive.disi.unitn.it/hmkg/\",
+                    \"hasPrefix\": false,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:ScenicSpot1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"placeId\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_placeId\",
+                    \"DomainLabel\": \"etype:ScenicSpot1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"placeId\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"placeId\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"name\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name\",
+                    \"DomainLabel\": \"etype:ScenicSpot1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"latitude\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_latitude\",
+                    \"DomainLabel\": \"etype:ScenicSpot1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:decimal\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"latitude\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"latitude\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"longitude\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_longitude\",
+                    \"DomainLabel\": \"etype:ScenicSpot1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:decimal\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"longitude\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"longitude\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"elevation\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_elevation\",
+                    \"DomainLabel\": \"etype:ScenicSpot1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:integer\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"elevation\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"elevation\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"locatedIn\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:Municipality1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"locatedIn\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"locatedIn\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"weatherPoint\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:WeatherPoint1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"weatherPoint\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"weatherPoint\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_locatedIn\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_weatherPoint\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#ScenicSpot\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 a rr:TriplesMap .
+
+_:node1kap0obntx1 km-dev:hasTriplesMap km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx2 rr:tableName "ScenicSpot.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasLogicalTable _:node1kap0obntx2 .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 rr:logicalTable _:node1kap0obntx2 ;
+	rr:subjectMap _:node1kap0obntx3 .
+
+_:node1kap0obntx1 km-dev:hasSubjectMap _:node1kap0obntx3 .
+
+_:node1kap0obntx3 km-dev:isPartOfMapping _:node1kap0obntx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#ScenicSpot1" ;
+	rr:class etype:ScenicSpot ;
+	rr:template "{uri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_98681637-174b-456e-a3c3-25f0c93e3b39 rr:predicate etype:has_placeId .
+
+_:node1kap0obntx4 rr:column "placeId" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasObjectMap _:node1kap0obntx4 .
+
+km-dev:PredicateObjectMap_98681637-174b-456e-a3c3-25f0c93e3b39 rr:objectMap _:node1kap0obntx4 .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 rr:predicateObjectMap km-dev:PredicateObjectMap_98681637-174b-456e-a3c3-25f0c93e3b39 .
+
+km-dev:PredicateObjectMap_98681637-174b-456e-a3c3-25f0c93e3b39 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_98681637-174b-456e-a3c3-25f0c93e3b39 .
+
+km-dev:PredicateObjectMap_b6650d2d-b49e-4dbb-a02d-2fc3344a8d00 rr:predicate etype:has_name .
+
+_:node1kap0obntx5 rr:column "name" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasObjectMap _:node1kap0obntx5 .
+
+km-dev:PredicateObjectMap_b6650d2d-b49e-4dbb-a02d-2fc3344a8d00 rr:objectMap _:node1kap0obntx5 .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 rr:predicateObjectMap km-dev:PredicateObjectMap_b6650d2d-b49e-4dbb-a02d-2fc3344a8d00 .
+
+km-dev:PredicateObjectMap_b6650d2d-b49e-4dbb-a02d-2fc3344a8d00 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_b6650d2d-b49e-4dbb-a02d-2fc3344a8d00 .
+
+km-dev:PredicateObjectMap_fb9f53f4-00c3-4edc-8c0b-2e771522ec91 rr:predicate etype:has_latitude .
+
+_:node1kap0obntx6 rr:column "latitude" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasObjectMap _:node1kap0obntx6 .
+
+km-dev:PredicateObjectMap_fb9f53f4-00c3-4edc-8c0b-2e771522ec91 rr:objectMap _:node1kap0obntx6 .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 rr:predicateObjectMap km-dev:PredicateObjectMap_fb9f53f4-00c3-4edc-8c0b-2e771522ec91 .
+
+km-dev:PredicateObjectMap_fb9f53f4-00c3-4edc-8c0b-2e771522ec91 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_fb9f53f4-00c3-4edc-8c0b-2e771522ec91 .
+
+km-dev:PredicateObjectMap_a472d163-83a0-4863-872e-827208f86413 rr:predicate etype:has_longitude .
+
+_:node1kap0obntx7 rr:column "longitude" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasObjectMap _:node1kap0obntx7 .
+
+km-dev:PredicateObjectMap_a472d163-83a0-4863-872e-827208f86413 rr:objectMap _:node1kap0obntx7 .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 rr:predicateObjectMap km-dev:PredicateObjectMap_a472d163-83a0-4863-872e-827208f86413 .
+
+km-dev:PredicateObjectMap_a472d163-83a0-4863-872e-827208f86413 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_a472d163-83a0-4863-872e-827208f86413 .
+
+km-dev:PredicateObjectMap_269920a8-f799-4cd3-a9db-5be701339eb1 rr:predicate etype:has_elevation .
+
+_:node1kap0obntx8 rr:column "elevation" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#integer" ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasObjectMap _:node1kap0obntx8 .
+
+km-dev:PredicateObjectMap_269920a8-f799-4cd3-a9db-5be701339eb1 rr:objectMap _:node1kap0obntx8 .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 rr:predicateObjectMap km-dev:PredicateObjectMap_269920a8-f799-4cd3-a9db-5be701339eb1 .
+
+km-dev:PredicateObjectMap_269920a8-f799-4cd3-a9db-5be701339eb1 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_269920a8-f799-4cd3-a9db-5be701339eb1 .
+
+km-dev:PredicateObjectMap_2b072666-e851-43ea-b208-bb418816676b rr:predicate etype:has_locatedIn .
+
+km-dev:RefObjectMap_6d0e316d-d88d-46c0-9f1f-089083370f34 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_27b5b0cd-8f5d-4cd5-a34f-777be8cad8e2 ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasObjectMap km-dev:RefObjectMap_6d0e316d-d88d-46c0-9f1f-089083370f34 .
+
+km-dev:PredicateObjectMap_2b072666-e851-43ea-b208-bb418816676b rr:objectMap km-dev:RefObjectMap_6d0e316d-d88d-46c0-9f1f-089083370f34 .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 rr:predicateObjectMap km-dev:PredicateObjectMap_2b072666-e851-43ea-b208-bb418816676b .
+
+km-dev:PredicateObjectMap_2b072666-e851-43ea-b208-bb418816676b a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_2b072666-e851-43ea-b208-bb418816676b .
+
+km-dev:PredicateObjectMap_2c757f17-fd63-43ec-bcb7-783cdc5a3c75 rr:predicate etype:has_weatherPoint .
+
+km-dev:RefObjectMap_69bcd900-3cf5-48a4-9932-cbf02096d569 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_20a56b6c-df15-402c-a411-8c431376d252 ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasObjectMap km-dev:RefObjectMap_69bcd900-3cf5-48a4-9932-cbf02096d569 .
+
+km-dev:PredicateObjectMap_2c757f17-fd63-43ec-bcb7-783cdc5a3c75 rr:objectMap km-dev:RefObjectMap_69bcd900-3cf5-48a4-9932-cbf02096d569 .
+
+km-dev:TriplesMap_352beda3-64b4-432f-b05a-c8ab2f121ec5 rr:predicateObjectMap km-dev:PredicateObjectMap_2c757f17-fd63-43ec-bcb7-783cdc5a3c75 .
+
+km-dev:PredicateObjectMap_2c757f17-fd63-43ec-bcb7-783cdc5a3c75 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_2c757f17-fd63-43ec-bcb7-783cdc5a3c75 .
+
+km-dev:TriplesMap_27b5b0cd-8f5d-4cd5-a34f-777be8cad8e2 a rr:TriplesMap .
+
+_:node1kap0obntx1 km-dev:hasTriplesMap km-dev:TriplesMap_27b5b0cd-8f5d-4cd5-a34f-777be8cad8e2 .
+
+km-dev:TriplesMap_27b5b0cd-8f5d-4cd5-a34f-777be8cad8e2 km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx9 rr:tableName "ScenicSpot.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasLogicalTable _:node1kap0obntx9 .
+
+km-dev:TriplesMap_27b5b0cd-8f5d-4cd5-a34f-777be8cad8e2 rr:logicalTable _:node1kap0obntx9 ;
+	rr:subjectMap _:node1kap0obntx10 .
+
+_:node1kap0obntx1 km-dev:hasSubjectMap _:node1kap0obntx10 .
+
+_:node1kap0obntx10 km-dev:isPartOfMapping _:node1kap0obntx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Municipality1" ;
+	rr:class etype:Municipality ;
+	rr:template "{locatedIn}" .
+
+km-dev:TriplesMap_20a56b6c-df15-402c-a411-8c431376d252 a rr:TriplesMap .
+
+_:node1kap0obntx1 km-dev:hasTriplesMap km-dev:TriplesMap_20a56b6c-df15-402c-a411-8c431376d252 .
+
+km-dev:TriplesMap_20a56b6c-df15-402c-a411-8c431376d252 km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx11 rr:tableName "ScenicSpot.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1kap0obntx1 .
+
+_:node1kap0obntx1 km-dev:hasLogicalTable _:node1kap0obntx11 .
+
+km-dev:TriplesMap_20a56b6c-df15-402c-a411-8c431376d252 rr:logicalTable _:node1kap0obntx11 ;
+	rr:subjectMap _:node1kap0obntx12 .
+
+_:node1kap0obntx1 km-dev:hasSubjectMap _:node1kap0obntx12 .
+
+_:node1kap0obntx12 km-dev:isPartOfMapping _:node1kap0obntx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#WeatherPoint1" ;
+	rr:class etype:WeatherPoint ;
+	rr:template "{weatherPoint}" .

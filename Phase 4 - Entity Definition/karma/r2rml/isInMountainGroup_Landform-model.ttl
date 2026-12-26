@@ -1,0 +1,301 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1kapdp2knx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "isInMountainGroup_Landform.csv" ;
+	km-dev:modelPublicationTime "1798297127576"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"mountainGroup\"}],[{\"columnName\":\"placeId\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"mountainGroup\"}],[{\"columnName\":\"placeId\"}]]" ;
+	km-dev:hasModelLabel "isInMountainGroup_Landform.csv" ;
+	km-dev:hasBaseURI "http://knowdive.disi.unitn.it/hmkg/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"\",
+                    \"hasBaseURI\": true,
+                    \"baseURI\": \"http://knowdive.disi.unitn.it/hmkg/\",
+                    \"hasPrefix\": false,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"placeId\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Landform\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Landform1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Landform\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Landform1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:Landform1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"placeId\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"placeId\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"mountainGroup\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#MountainGroup\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#MountainGroup1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#MountainGroup\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#MountainGroup1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:MountainGroup1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"mountainGroup\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"mountainGroup\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#MountainGroup1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_isInMountainGroup\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#MountainGroup\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#Landform1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#Landform\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_2c99f038-2278-4613-85d0-942bf13cf426 a rr:TriplesMap .
+
+_:node1kapdp2knx1 km-dev:hasTriplesMap km-dev:TriplesMap_2c99f038-2278-4613-85d0-942bf13cf426 .
+
+km-dev:TriplesMap_2c99f038-2278-4613-85d0-942bf13cf426 km-dev:isPartOfMapping _:node1kapdp2knx1 .
+
+_:node1kapdp2knx2 rr:tableName "isInMountainGroup_Landform.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1kapdp2knx1 .
+
+_:node1kapdp2knx1 km-dev:hasLogicalTable _:node1kapdp2knx2 .
+
+km-dev:TriplesMap_2c99f038-2278-4613-85d0-942bf13cf426 rr:logicalTable _:node1kapdp2knx2 ;
+	rr:subjectMap _:node1kapdp2knx3 .
+
+_:node1kapdp2knx1 km-dev:hasSubjectMap _:node1kapdp2knx3 .
+
+_:node1kapdp2knx3 km-dev:isPartOfMapping _:node1kapdp2knx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Landform1" ;
+	rr:class etype:Landform ;
+	rr:template "{placeId}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_929a8c04-afd5-4c69-b809-680dd547d985 rr:predicate etype:has_isInMountainGroup .
+
+km-dev:RefObjectMap_f1b8fd1b-051b-4d18-a65d-cd3b6901214a a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_7da92df4-22d3-4e8a-81f7-bb8896c44fe0 ;
+	km-dev:isPartOfMapping _:node1kapdp2knx1 .
+
+_:node1kapdp2knx1 km-dev:hasObjectMap km-dev:RefObjectMap_f1b8fd1b-051b-4d18-a65d-cd3b6901214a .
+
+km-dev:PredicateObjectMap_929a8c04-afd5-4c69-b809-680dd547d985 rr:objectMap km-dev:RefObjectMap_f1b8fd1b-051b-4d18-a65d-cd3b6901214a .
+
+km-dev:TriplesMap_2c99f038-2278-4613-85d0-942bf13cf426 rr:predicateObjectMap km-dev:PredicateObjectMap_929a8c04-afd5-4c69-b809-680dd547d985 .
+
+km-dev:PredicateObjectMap_929a8c04-afd5-4c69-b809-680dd547d985 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kapdp2knx1 .
+
+_:node1kapdp2knx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_929a8c04-afd5-4c69-b809-680dd547d985 .
+
+km-dev:TriplesMap_7da92df4-22d3-4e8a-81f7-bb8896c44fe0 a rr:TriplesMap .
+
+_:node1kapdp2knx1 km-dev:hasTriplesMap km-dev:TriplesMap_7da92df4-22d3-4e8a-81f7-bb8896c44fe0 .
+
+km-dev:TriplesMap_7da92df4-22d3-4e8a-81f7-bb8896c44fe0 km-dev:isPartOfMapping _:node1kapdp2knx1 .
+
+_:node1kapdp2knx4 rr:tableName "isInMountainGroup_Landform.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1kapdp2knx1 .
+
+_:node1kapdp2knx1 km-dev:hasLogicalTable _:node1kapdp2knx4 .
+
+km-dev:TriplesMap_7da92df4-22d3-4e8a-81f7-bb8896c44fe0 rr:logicalTable _:node1kapdp2knx4 ;
+	rr:subjectMap _:node1kapdp2knx5 .
+
+_:node1kapdp2knx1 km-dev:hasSubjectMap _:node1kapdp2knx5 .
+
+_:node1kapdp2knx5 km-dev:isPartOfMapping _:node1kapdp2knx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#MountainGroup1" ;
+	rr:class etype:MountainGroup ;
+	rr:template "{mountainGroup}" .
