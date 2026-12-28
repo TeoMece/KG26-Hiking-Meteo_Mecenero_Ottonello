@@ -1,0 +1,5019 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix hikingpath: <http://knowdive.disi.unitn.it/hmkg/hikingpath/> .
+@prefix place: <http://knowdive.disi.unitn.it/hmkg/place/> .
+
+hikingpath:sat_E101 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.82719_11.14428, place:tp_45.82779_11.13437, place:tp_45.83172_11.11662, place:tp_45.83568_11.11310, place:tp_45.83667_11.11277, place:tp_45.85088_11.10244 .
+
+place:tp_45.82719_11.14428 a etype:Place .
+
+place:tp_45.82779_11.13437 a etype:Place .
+
+place:tp_45.83172_11.11662 a etype:Place .
+
+place:tp_45.83568_11.11310 a etype:Place .
+
+place:tp_45.83667_11.11277 a etype:Place .
+
+place:tp_45.85088_11.10244 a etype:Place .
+
+hikingpath:sat_E102 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_311391352, place:osm_node_311391563, place:tp_45.79457_11.11958, place:tp_45.81592_11.13121, place:tp_45.81930_11.14624 .
+
+place:osm_node_311391352 a etype:Place .
+
+place:osm_node_311391563 a etype:Place .
+
+place:tp_45.79457_11.11958 a etype:Place .
+
+place:tp_45.81592_11.13121 a etype:Place .
+
+place:tp_45.81930_11.14624 a etype:Place .
+
+hikingpath:sat_E102A a etype:Trail ;
+    etype:has_passesThrough place:tp_45.82076_11.14319 .
+
+place:tp_45.82076_11.14319 a etype:Place .
+
+hikingpath:sat_E102B a etype:Trail ;
+    etype:has_passesThrough place:osm_node_311391563, place:tp_45.81834_11.14732, place:tp_45.81930_11.14624 .
+
+place:tp_45.81834_11.14732 a etype:Place .
+
+hikingpath:sat_E104 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.89204_11.13443, place:tp_45.89604_11.11965 .
+
+place:tp_45.89204_11.13443 a etype:Place .
+
+place:tp_45.89604_11.11965 a etype:Place .
+
+hikingpath:sat_E105 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_262350010, place:osm_node_457518029, place:osm_node_457518072, place:tp_45.78409_11.18658, place:tp_45.78452_11.18619, place:tp_45.78819_11.17573, place:tp_45.81345_11.15015, place:tp_45.81823_11.14742, place:tp_45.81834_11.14732, place:tp_45.82496_11.14881, place:tp_45.82705_11.14667 .
+
+place:osm_node_262350010 a etype:Place .
+
+place:osm_node_457518029 a etype:Place .
+
+place:osm_node_457518072 a etype:Place .
+
+place:tp_45.78409_11.18658 a etype:Place .
+
+place:tp_45.78452_11.18619 a etype:Place .
+
+place:tp_45.78819_11.17573 a etype:Place .
+
+place:tp_45.81345_11.15015 a etype:Place .
+
+place:tp_45.81823_11.14742 a etype:Place .
+
+place:tp_45.82496_11.14881 a etype:Place .
+
+place:tp_45.82705_11.14667 a etype:Place .
+
+place:osm_node_458785369 a etype:Place .
+
+hikingpath:sat_E108 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_458785369, place:osm_node_5942482723, place:osm_way_87793181, place:tp_45.71405_11.12193, place:tp_45.72354_11.12930, place:tp_45.73041_11.07617, place:tp_45.73715_11.10328, place:tp_45.73895_11.09151, place:tp_45.73899_11.09127 .
+
+place:osm_node_5942482723 a etype:Place .
+
+place:osm_way_87793181 a etype:Place .
+
+place:tp_45.71405_11.12193 a etype:Place .
+
+place:tp_45.72354_11.12930 a etype:Place .
+
+place:tp_45.73041_11.07617 a etype:Place .
+
+place:tp_45.73715_11.10328 a etype:Place .
+
+place:tp_45.73895_11.09151 a etype:Place .
+
+place:tp_45.73899_11.09127 a etype:Place .
+
+hikingpath:sat_E108B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.72354_11.12930 .
+
+hikingpath:sat_E109 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.70423_11.11529, place:tp_45.70457_11.11924, place:tp_45.70857_11.12486 .
+
+place:tp_45.70423_11.11529 a etype:Place .
+
+place:tp_45.70457_11.11924 a etype:Place .
+
+place:tp_45.70857_11.12486 a etype:Place .
+
+hikingpath:sat_E111 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.73126_11.01093, place:tp_45.73146_11.01087 .
+
+place:tp_45.73126_11.01093 a etype:Place .
+
+place:tp_45.73146_11.01087 a etype:Place .
+
+hikingpath:sat_E112 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.73126_11.01093, place:tp_45.73146_11.01087 .
+
+hikingpath:sat_E113 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.71856_11.03866, place:tp_45.75313_11.01668 .
+
+place:tp_45.71856_11.03866 a etype:Place .
+
+place:tp_45.75313_11.01668 a etype:Place .
+
+hikingpath:sat_E114 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.74803_11.08765, place:tp_45.74903_11.08761 .
+
+place:tp_45.74803_11.08765 a etype:Place .
+
+place:tp_45.74903_11.08761 a etype:Place .
+
+hikingpath:sat_E114B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.73899_11.09127, place:tp_45.74803_11.08765, place:tp_45.74903_11.08761 .
+
+place:osm_node_309549969 a etype:Place .
+
+hikingpath:sat_E115 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_309549969, place:osm_node_309550185, place:osm_way_59428765, place:tp_45.74232_11.09889, place:tp_45.74313_11.10075, place:tp_45.74989_11.09004 .
+
+place:osm_node_309550185 a etype:Place .
+
+place:osm_way_59428765 a etype:Place .
+
+place:tp_45.74232_11.09889 a etype:Place .
+
+place:tp_45.74313_11.10075 a etype:Place .
+
+place:tp_45.74989_11.09004 a etype:Place .
+
+hikingpath:sat_E119 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.83957_11.10322 .
+
+place:tp_45.83957_11.10322 a etype:Place .
+
+hikingpath:sat_E119B a etype:Trail ;
+    etype:has_passesThrough place:osm_node_312865579 .
+
+place:osm_node_312865579 a etype:Place .
+
+hikingpath:sat_E120 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_262350010, place:osm_node_351122651, place:osm_node_520498726, place:tp_45.78409_11.18658, place:tp_45.78452_11.18619, place:tp_45.80364_11.17324, place:tp_45.82307_11.15982, place:tp_45.82496_11.14881, place:tp_45.82705_11.14667 .
+
+place:osm_node_351122651 a etype:Place .
+
+place:osm_node_520498726 a etype:Place .
+
+place:tp_45.80364_11.17324 a etype:Place .
+
+place:tp_45.82307_11.15982 a etype:Place .
+
+hikingpath:sat_E122 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_311391352, place:tp_45.83172_11.11662, place:tp_45.83568_11.11310, place:tp_45.83667_11.11277 .
+
+hikingpath:sat_E122A a etype:Trail ;
+    etype:has_passesThrough place:tp_45.81614_11.10159 .
+
+place:tp_45.81614_11.10159 a etype:Place .
+
+place:tp_45.80661_11.11767 a etype:Place .
+
+hikingpath:sat_E122B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.80661_11.11767 .
+
+place:osm_node_765981300 a etype:Place .
+
+hikingpath:sat_E131 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_765981300 .
+
+hikingpath:sat_E131A a etype:Trail ;
+    etype:has_passesThrough place:osm_node_765981300, place:tp_45.83432_11.15896 .
+
+place:tp_45.83432_11.15896 a etype:Place .
+
+hikingpath:sat_E132 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.82719_11.14428, place:tp_45.83489_11.12865 .
+
+place:tp_45.83489_11.12865 a etype:Place .
+
+hikingpath:sat_E133 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.82111_11.16739, place:tp_45.83352_11.17093 .
+
+place:tp_45.82111_11.16739 a etype:Place .
+
+place:tp_45.83352_11.17093 a etype:Place .
+
+hikingpath:sat_E135 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_772027369, place:tp_45.79208_11.17259 .
+
+place:osm_node_772027369 a etype:Place .
+
+place:tp_45.79208_11.17259 a etype:Place .
+
+hikingpath:sat_E136 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.87636_11.20322, place:tp_45.87645_11.20337, place:tp_45.87961_11.18797 .
+
+place:tp_45.87636_11.20322 a etype:Place .
+
+place:tp_45.87645_11.20337 a etype:Place .
+
+place:tp_45.87961_11.18797 a etype:Place .
+
+place:tp_45.88031_11.17644 a etype:Place .
+
+hikingpath:sat_E137 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.88031_11.17644, place:tp_45.88720_11.15619 .
+
+place:tp_45.88720_11.15619 a etype:Place .
+
+hikingpath:sat_E139 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.87636_11.20322 .
+
+hikingpath:sat_E140 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.88194_11.15748 .
+
+place:tp_45.88194_11.15748 a etype:Place .
+
+place:tp_45.79359_11.18020 a etype:Place .
+
+hikingpath:sat_E142 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.79359_11.18020 .
+
+hikingpath:sat_E144 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_763618411 .
+
+place:osm_node_763618411 a etype:Place .
+
+place:tp_45.74349_11.10076 a etype:Place .
+
+hikingpath:sat_E146 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.74349_11.10076, place:tp_45.75589_11.11483 .
+
+place:tp_45.75589_11.11483 a etype:Place .
+
+hikingpath:sat_E147 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.81277_11.17703 .
+
+place:tp_45.81277_11.17703 a etype:Place .
+
+hikingpath:sat_E151 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_732822659, place:tp_45.72972_11.15529, place:tp_45.74321_11.14374 .
+
+place:osm_node_732822659 a etype:Place .
+
+place:tp_45.72972_11.15529 a etype:Place .
+
+place:tp_45.74321_11.14374 a etype:Place .
+
+hikingpath:sat_E157 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.71918_11.14142, place:tp_45.72307_11.14827 .
+
+place:tp_45.71918_11.14142 a etype:Place .
+
+place:tp_45.72307_11.14827 a etype:Place .
+
+hikingpath:sat_E160 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.74424_11.11795 .
+
+place:tp_45.74424_11.11795 a etype:Place .
+
+place:osm_node_1537030158 a etype:Place .
+
+hikingpath:sat_E170 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1537030158, place:tp_45.73632_11.16909, place:tp_45.74307_11.17090, place:tp_45.74910_11.17018 .
+
+place:tp_45.73632_11.16909 a etype:Place .
+
+place:tp_45.74307_11.17090 a etype:Place .
+
+place:tp_45.74910_11.17018 a etype:Place .
+
+place:tp_45.77511_11.17504 a etype:Place .
+
+hikingpath:sat_E179 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.77511_11.17504 .
+
+place:tp_45.96287_11.29981 a etype:Place .
+
+hikingpath:sat_E201 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.96287_11.29981, place:tp_45.97022_11.31067 .
+
+place:tp_45.97022_11.31067 a etype:Place .
+
+place:tp_45.97616_11.28678 a etype:Place .
+
+hikingpath:sat_E202 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.97616_11.28678 .
+
+hikingpath:sat_E204 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.99608_11.40018 .
+
+place:tp_45.99608_11.40018 a etype:Place .
+
+hikingpath:sat_E205 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.96882_11.31818, place:tp_45.98009_11.39828, place:tp_45.98199_11.36740 .
+
+place:tp_45.96882_11.31818 a etype:Place .
+
+place:tp_45.98009_11.39828 a etype:Place .
+
+place:tp_45.98199_11.36740 a etype:Place .
+
+hikingpath:sat_E207 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.99055_11.37508, place:tp_45.99931_11.39892 .
+
+place:tp_45.99055_11.37508 a etype:Place .
+
+place:tp_45.99931_11.39892 a etype:Place .
+
+hikingpath:sat_E208 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.98365_11.44570, place:tp_45.99444_11.43685 .
+
+place:tp_45.98365_11.44570 a etype:Place .
+
+place:tp_45.99444_11.43685 a etype:Place .
+
+hikingpath:sat_E208A a etype:Trail ;
+    etype:has_passesThrough place:tp_45.99571_11.42220 .
+
+place:tp_45.99571_11.42220 a etype:Place .
+
+hikingpath:sat_E211 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_308903127, place:tp_45.99717_11.47411, place:tp_45.99918_11.47769, place:tp_46.01142_11.47007 .
+
+place:osm_way_308903127 a etype:Place .
+
+place:tp_45.99717_11.47411 a etype:Place .
+
+place:tp_45.99918_11.47769 a etype:Place .
+
+place:tp_46.01142_11.47007 a etype:Place .
+
+place:tp_45.95506_11.23925 a etype:Place .
+
+hikingpath:sat_E217 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.95506_11.23925, place:tp_45.96220_11.23597 .
+
+place:tp_45.96220_11.23597 a etype:Place .
+
+hikingpath:sat_E220 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.96391_11.27900, place:tp_45.96441_11.27120, place:tp_45.96547_11.29481 .
+
+place:tp_45.96391_11.27900 a etype:Place .
+
+place:tp_45.96441_11.27120 a etype:Place .
+
+place:tp_45.96547_11.29481 a etype:Place .
+
+place:tp_45.92757_11.25992 a etype:Place .
+
+hikingpath:sat_E221 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92757_11.25992 .
+
+hikingpath:sat_E297 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92199_11.29824 .
+
+place:tp_45.92199_11.29824 a etype:Place .
+
+hikingpath:sat_E303 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.01131_11.30254, place:tp_46.01443_11.30389 .
+
+place:tp_46.01131_11.30254 a etype:Place .
+
+place:tp_46.01443_11.30389 a etype:Place .
+
+hikingpath:sat_E305 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.01131_11.30254, place:tp_46.01443_11.30389 .
+
+hikingpath:sat_E308 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04943_11.32942, place:tp_46.05715_11.33856 .
+
+place:tp_46.04943_11.32942 a etype:Place .
+
+place:tp_46.05715_11.33856 a etype:Place .
+
+hikingpath:sat_E309 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04238_11.31254 .
+
+place:tp_46.04238_11.31254 a etype:Place .
+
+place:osm_node_282064520 a etype:Place .
+
+hikingpath:sat_E310 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_282064520, place:osm_way_183361960, place:tp_46.17261_11.43596 .
+
+place:osm_way_183361960 a etype:Place .
+
+place:tp_46.17261_11.43596 a etype:Place .
+
+hikingpath:sat_E310A a etype:Trail ;
+    etype:has_passesThrough place:osm_node_282064520, place:tp_46.17577_11.42881 .
+
+place:tp_46.17577_11.42881 a etype:Place .
+
+hikingpath:sat_E310B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.18057_11.44112, place:tp_46.18120_11.43898 .
+
+place:tp_46.18057_11.44112 a etype:Place .
+
+place:tp_46.18120_11.43898 a etype:Place .
+
+hikingpath:sat_E314 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_760584451, place:osm_node_801033982, place:tp_46.15282_11.37894, place:tp_46.15823_11.39011, place:tp_46.17559_11.41633, place:tp_46.19347_11.42047, place:tp_46.19356_11.42039 .
+
+place:osm_node_760584451 a etype:Place .
+
+place:osm_node_801033982 a etype:Place .
+
+place:tp_46.15282_11.37894 a etype:Place .
+
+place:tp_46.15823_11.39011 a etype:Place .
+
+place:tp_46.17559_11.41633 a etype:Place .
+
+place:tp_46.19347_11.42047 a etype:Place .
+
+place:tp_46.19356_11.42039 a etype:Place .
+
+place:osm_node_1340059172 a etype:Place .
+
+hikingpath:sat_E315 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1340059172, place:tp_46.12373_11.44033, place:tp_46.13282_11.41844 .
+
+place:tp_46.12373_11.44033 a etype:Place .
+
+place:tp_46.13282_11.41844 a etype:Place .
+
+hikingpath:sat_E316 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_803824329, place:tp_46.17140_11.54161, place:tp_46.20617_11.52874, place:tp_46.21866_11.51579, place:tp_46.21972_11.51380, place:tp_46.23029_11.52595 .
+
+place:osm_node_803824329 a etype:Place .
+
+place:tp_46.17140_11.54161 a etype:Place .
+
+place:tp_46.20617_11.52874 a etype:Place .
+
+place:tp_46.21866_11.51579 a etype:Place .
+
+place:tp_46.21972_11.51380 a etype:Place .
+
+place:tp_46.23029_11.52595 a etype:Place .
+
+place:osm_node_1727863326 a etype:Place .
+
+hikingpath:sat_E317 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1727863326, place:osm_node_277383913, place:tp_46.16187_11.52926, place:tp_46.16329_11.52975, place:tp_46.19304_11.52251, place:tp_46.20143_11.50278, place:tp_46.21078_11.50072, place:tp_46.21737_11.49525, place:tp_46.23096_11.48455, place:tp_46.23237_11.47594, place:tp_46.25432_11.45461 .
+
+place:osm_node_277383913 a etype:Place .
+
+place:tp_46.16187_11.52926 a etype:Place .
+
+place:tp_46.16329_11.52975 a etype:Place .
+
+place:tp_46.19304_11.52251 a etype:Place .
+
+place:tp_46.20143_11.50278 a etype:Place .
+
+place:tp_46.21078_11.50072 a etype:Place .
+
+place:tp_46.21737_11.49525 a etype:Place .
+
+place:tp_46.23096_11.48455 a etype:Place .
+
+place:tp_46.23237_11.47594 a etype:Place .
+
+place:tp_46.25432_11.45461 a etype:Place .
+
+hikingpath:sat_E317B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23256_11.46101 .
+
+place:tp_46.23256_11.46101 a etype:Place .
+
+hikingpath:sat_E318 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_277383913, place:osm_node_803824329, place:tp_46.18970_11.54889, place:tp_46.19304_11.52251, place:tp_46.19631_11.48171, place:tp_46.19701_11.50367 .
+
+place:tp_46.18970_11.54889 a etype:Place .
+
+place:tp_46.19631_11.48171 a etype:Place .
+
+place:tp_46.19701_11.50367 a etype:Place .
+
+hikingpath:sat_E319 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23396_11.53222 .
+
+place:tp_46.23396_11.53222 a etype:Place .
+
+hikingpath:sat_E320 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_298672610, place:tp_46.23366_11.58253, place:tp_46.23856_11.58468 .
+
+place:osm_node_298672610 a etype:Place .
+
+place:tp_46.23366_11.58253 a etype:Place .
+
+place:tp_46.23856_11.58468 a etype:Place .
+
+hikingpath:sat_E321 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1727863326, place:tp_46.19701_11.50367, place:tp_46.20143_11.50278, place:tp_46.20603_11.51525, place:tp_46.20617_11.52874, place:tp_46.21566_11.54103, place:tp_46.23744_11.56972 .
+
+place:tp_46.20603_11.51525 a etype:Place .
+
+place:tp_46.21566_11.54103 a etype:Place .
+
+place:tp_46.23744_11.56972 a etype:Place .
+
+place:osm_node_426869502 a etype:Place .
+
+hikingpath:sat_E322 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_426869502, place:osm_node_760355757, place:tp_46.17000_11.44866, place:tp_46.18014_11.47460, place:tp_46.18229_11.47249, place:tp_46.18444_11.48393, place:tp_46.19425_11.50362 .
+
+place:osm_node_760355757 a etype:Place .
+
+place:tp_46.17000_11.44866 a etype:Place .
+
+place:tp_46.18014_11.47460 a etype:Place .
+
+place:tp_46.18229_11.47249 a etype:Place .
+
+place:tp_46.18444_11.48393 a etype:Place .
+
+place:tp_46.19425_11.50362 a etype:Place .
+
+hikingpath:sat_E322A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17593_11.45902, place:tp_46.17796_11.45039 .
+
+place:tp_46.17593_11.45902 a etype:Place .
+
+place:tp_46.17796_11.45039 a etype:Place .
+
+hikingpath:sat_E322C a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17170_11.44375 .
+
+place:tp_46.17170_11.44375 a etype:Place .
+
+hikingpath:sat_E323 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07353_11.38914, place:tp_46.07407_11.39030, place:tp_46.09984_11.38150 .
+
+place:tp_46.07353_11.38914 a etype:Place .
+
+place:tp_46.07407_11.39030 a etype:Place .
+
+place:tp_46.09984_11.38150 a etype:Place .
+
+hikingpath:sat_E324 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.11053_11.37473, place:tp_46.11186_11.36577, place:tp_46.11765_11.38616, place:tp_46.12292_11.38285, place:tp_46.12872_11.38349 .
+
+place:tp_46.11053_11.37473 a etype:Place .
+
+place:tp_46.11186_11.36577 a etype:Place .
+
+place:tp_46.11765_11.38616 a etype:Place .
+
+place:tp_46.12292_11.38285 a etype:Place .
+
+place:tp_46.12872_11.38349 a etype:Place .
+
+hikingpath:sat_E325 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_290356681, place:osm_node_877597868, place:tp_46.09368_11.36548, place:tp_46.11053_11.37473, place:tp_46.12137_11.37716, place:tp_46.12303_11.37778, place:tp_46.13033_11.36906, place:tp_46.13044_11.37007, place:tp_46.13052_11.36466 .
+
+place:osm_node_290356681 a etype:Place .
+
+place:osm_node_877597868 a etype:Place .
+
+place:tp_46.09368_11.36548 a etype:Place .
+
+place:tp_46.12137_11.37716 a etype:Place .
+
+place:tp_46.12303_11.37778 a etype:Place .
+
+place:tp_46.13033_11.36906 a etype:Place .
+
+place:tp_46.13044_11.37007 a etype:Place .
+
+place:tp_46.13052_11.36466 a etype:Place .
+
+hikingpath:sat_E326 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_471958514, place:osm_node_803257625, place:osm_node_905073896, place:osm_way_103589635, place:tp_46.16187_11.52926, place:tp_46.16329_11.52975, place:tp_46.17140_11.54161 .
+
+place:osm_node_471958514 a etype:Place .
+
+place:osm_node_803257625 a etype:Place .
+
+place:osm_node_905073896 a etype:Place .
+
+place:osm_way_103589635 a etype:Place .
+
+place:osm_relation_8315676 a etype:Place .
+
+hikingpath:sat_E327 a etype:Trail ;
+    etype:has_passesThrough place:osm_relation_8315676, place:tp_46.14293_11.59565, place:tp_46.14431_11.59174, place:tp_46.15268_11.58817, place:tp_46.16530_11.59209, place:tp_46.16680_11.59679, place:tp_46.16857_11.60247 .
+
+place:tp_46.14293_11.59565 a etype:Place .
+
+place:tp_46.14431_11.59174 a etype:Place .
+
+place:tp_46.15268_11.58817 a etype:Place .
+
+place:tp_46.16530_11.59209 a etype:Place .
+
+place:tp_46.16680_11.59679 a etype:Place .
+
+place:tp_46.16857_11.60247 a etype:Place .
+
+place:osm_node_1471906320 a etype:Place .
+
+hikingpath:sat_E328 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1471906320, place:osm_node_471940186, place:tp_46.12903_11.57444, place:tp_46.13005_11.59145 .
+
+place:osm_node_471940186 a etype:Place .
+
+place:tp_46.12903_11.57444 a etype:Place .
+
+place:tp_46.13005_11.59145 a etype:Place .
+
+place:tp_46.05998_11.55128 a etype:Place .
+
+hikingpath:sat_E330 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05998_11.55128, place:tp_46.06653_11.57585, place:tp_46.07008_11.58599 .
+
+place:tp_46.06653_11.57585 a etype:Place .
+
+place:tp_46.07008_11.58599 a etype:Place .
+
+hikingpath:sat_E331 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07609_11.61058, place:tp_46.08086_11.60191 .
+
+place:tp_46.07609_11.61058 a etype:Place .
+
+place:tp_46.08086_11.60191 a etype:Place .
+
+hikingpath:sat_E331A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.09233_11.61709 .
+
+place:tp_46.09233_11.61709 a etype:Place .
+
+place:osm_node_471945679 a etype:Place .
+
+hikingpath:sat_E332 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_471945679, place:tp_46.09105_11.56658, place:tp_46.10803_11.55463, place:tp_46.11042_11.55348, place:tp_46.13244_11.54841, place:tp_46.13828_11.54120 .
+
+place:tp_46.09105_11.56658 a etype:Place .
+
+place:tp_46.10803_11.55463 a etype:Place .
+
+place:tp_46.11042_11.55348 a etype:Place .
+
+place:tp_46.13244_11.54841 a etype:Place .
+
+place:tp_46.13828_11.54120 a etype:Place .
+
+hikingpath:sat_E333 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.11598_11.52248 .
+
+place:tp_46.11598_11.52248 a etype:Place .
+
+hikingpath:sat_E335 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1894913826, place:tp_46.21984_11.62543, place:tp_46.23660_11.63217, place:tp_46.24769_11.66233, place:tp_46.25089_11.66625, place:tp_46.25813_11.66420 .
+
+place:osm_node_1894913826 a etype:Place .
+
+place:tp_46.21984_11.62543 a etype:Place .
+
+place:tp_46.23660_11.63217 a etype:Place .
+
+place:tp_46.24769_11.66233 a etype:Place .
+
+place:tp_46.25089_11.66625 a etype:Place .
+
+place:tp_46.25813_11.66420 a etype:Place .
+
+hikingpath:sat_E335B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23067_11.63704 .
+
+place:tp_46.23067_11.63704 a etype:Place .
+
+hikingpath:sat_E336 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_287669553, place:osm_way_127623496, place:tp_46.25760_11.69190, place:tp_46.25802_11.69201 .
+
+place:osm_node_287669553 a etype:Place .
+
+place:osm_way_127623496 a etype:Place .
+
+place:tp_46.25760_11.69190 a etype:Place .
+
+place:tp_46.25802_11.69201 a etype:Place .
+
+place:osm_node_287658795 a etype:Place .
+
+hikingpath:sat_E337 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_287658795, place:tp_46.26762_11.75124, place:tp_46.28766_11.71930 .
+
+place:tp_46.26762_11.75124 a etype:Place .
+
+place:tp_46.28766_11.71930 a etype:Place .
+
+place:osm_node_4465905335 a etype:Place .
+
+hikingpath:sat_E338 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_4465905335, place:tp_46.15078_11.62589, place:tp_46.16685_11.63058, place:tp_46.20123_11.65873, place:tp_46.20187_11.66016 .
+
+place:tp_46.15078_11.62589 a etype:Place .
+
+place:tp_46.16685_11.63058 a etype:Place .
+
+place:tp_46.20123_11.65873 a etype:Place .
+
+place:tp_46.20187_11.66016 a etype:Place .
+
+place:tp_46.24130_11.61885 a etype:Place .
+
+hikingpath:sat_E339 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.24130_11.61885, place:tp_46.26046_11.62494, place:tp_46.26221_11.62778, place:tp_46.26348_11.63038, place:tp_46.26656_11.63299 .
+
+place:tp_46.26046_11.62494 a etype:Place .
+
+place:tp_46.26221_11.62778 a etype:Place .
+
+place:tp_46.26348_11.63038 a etype:Place .
+
+place:tp_46.26656_11.63299 a etype:Place .
+
+place:osm_node_1305199577 a etype:Place .
+
+hikingpath:sat_E340 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1305199577, place:osm_node_289865284, place:osm_node_4089495928, place:osm_node_801033982, place:tp_46.15772_11.37094, place:tp_46.15951_11.37168 .
+
+place:osm_node_289865284 a etype:Place .
+
+place:osm_node_4089495928 a etype:Place .
+
+place:tp_46.15772_11.37094 a etype:Place .
+
+place:tp_46.15951_11.37168 a etype:Place .
+
+hikingpath:sat_E341 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30647_11.62948, place:tp_46.30660_11.62938 .
+
+place:tp_46.30647_11.62948 a etype:Place .
+
+place:tp_46.30660_11.62938 a etype:Place .
+
+hikingpath:sat_E341B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30660_11.62938 .
+
+place:tp_46.29689_11.66868 a etype:Place .
+
+hikingpath:sat_E342 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.29689_11.66868, place:tp_46.29700_11.66869, place:tp_46.30868_11.64000 .
+
+place:tp_46.29700_11.66869 a etype:Place .
+
+place:tp_46.30868_11.64000 a etype:Place .
+
+hikingpath:sat_E342B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.29700_11.66869 .
+
+hikingpath:sat_E343 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1406313407, place:osm_node_3787016542, place:osm_way_289394722, place:tp_46.12206_11.39865, place:tp_46.12970_11.39794, place:tp_46.13044_11.37007, place:tp_46.13242_11.38848 .
+
+place:osm_node_1406313407 a etype:Place .
+
+place:osm_node_3787016542 a etype:Place .
+
+place:osm_way_289394722 a etype:Place .
+
+place:tp_46.12206_11.39865 a etype:Place .
+
+place:tp_46.12970_11.39794 a etype:Place .
+
+place:tp_46.13242_11.38848 a etype:Place .
+
+place:tp_46.12478_11.37887 a etype:Place .
+
+hikingpath:sat_E343B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.12478_11.37887 .
+
+place:tp_46.12833_11.75441 a etype:Place .
+
+hikingpath:sat_E345 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.12833_11.75441, place:tp_46.12866_11.74968 .
+
+place:tp_46.12866_11.74968 a etype:Place .
+
+place:tp_46.13128_11.75325 a etype:Place .
+
+hikingpath:sat_E345A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.13128_11.75325 .
+
+hikingpath:sat_E347 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2379382330, place:tp_46.19096_11.74229, place:tp_46.19219_11.75239, place:tp_46.19642_11.74428 .
+
+place:osm_node_2379382330 a etype:Place .
+
+place:tp_46.19096_11.74229 a etype:Place .
+
+place:tp_46.19219_11.75239 a etype:Place .
+
+place:tp_46.19642_11.74428 a etype:Place .
+
+hikingpath:sat_E348 a etype:Trail ;
+    etype:has_passesThrough place:osm_relation_2435554 .
+
+place:osm_relation_2435554 a etype:Place .
+
+hikingpath:sat_E349 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1894913826, place:osm_node_287658795, place:osm_node_287669553, place:tp_46.25771_11.64526, place:tp_46.25777_11.64517, place:tp_46.25813_11.66420, place:tp_46.26046_11.62494, place:tp_46.26221_11.62778, place:tp_46.26348_11.63038, place:tp_46.26502_11.72309 .
+
+place:tp_46.25771_11.64526 a etype:Place .
+
+place:tp_46.25777_11.64517 a etype:Place .
+
+place:tp_46.26502_11.72309 a etype:Place .
+
+hikingpath:sat_E349B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.25777_11.64517 .
+
+place:osm_node_722739841 a etype:Place .
+
+hikingpath:sat_E350 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_722739841, place:tp_46.23812_11.79659, place:tp_46.24973_11.79770, place:tp_46.25952_11.78734 .
+
+place:tp_46.23812_11.79659 a etype:Place .
+
+place:tp_46.24973_11.79770 a etype:Place .
+
+place:tp_46.25952_11.78734 a etype:Place .
+
+hikingpath:sat_E351 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.20172_11.81564, place:tp_46.20675_11.80647, place:tp_46.21272_11.79863 .
+
+place:tp_46.20172_11.81564 a etype:Place .
+
+place:tp_46.20675_11.80647 a etype:Place .
+
+place:tp_46.21272_11.79863 a etype:Place .
+
+hikingpath:sat_E351A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21272_11.79863 .
+
+hikingpath:sat_E352 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.19722_11.68089, place:tp_46.21373_11.70026, place:tp_46.22507_11.74195 .
+
+place:tp_46.19722_11.68089 a etype:Place .
+
+place:tp_46.21373_11.70026 a etype:Place .
+
+place:tp_46.22507_11.74195 a etype:Place .
+
+hikingpath:sat_E353 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21910_11.51230 .
+
+place:tp_46.21910_11.51230 a etype:Place .
+
+hikingpath:sat_E353A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21041_11.50638, place:tp_46.21910_11.51230 .
+
+place:tp_46.21041_11.50638 a etype:Place .
+
+hikingpath:sat_E354 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.25170_11.55158 .
+
+place:tp_46.25170_11.55158 a etype:Place .
+
+hikingpath:sat_E356 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.18305_11.80074, place:tp_46.18360_11.81354 .
+
+place:tp_46.18305_11.80074 a etype:Place .
+
+place:tp_46.18360_11.81354 a etype:Place .
+
+hikingpath:sat_E358 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.16572_11.78302, place:tp_46.16832_11.78466, place:tp_46.17033_11.78645 .
+
+place:tp_46.16572_11.78302 a etype:Place .
+
+place:tp_46.16832_11.78466 a etype:Place .
+
+place:tp_46.17033_11.78645 a etype:Place .
+
+hikingpath:sat_E359 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.19314_11.82580, place:tp_46.21551_11.81768 .
+
+place:tp_46.19314_11.82580 a etype:Place .
+
+place:tp_46.21551_11.81768 a etype:Place .
+
+place:tp_46.14320_11.57176 a etype:Place .
+
+hikingpath:sat_E360 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.14320_11.57176, place:tp_46.14330_11.57044 .
+
+place:tp_46.14330_11.57044 a etype:Place .
+
+hikingpath:sat_E361 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_426869502, place:tp_46.17593_11.45902, place:tp_46.17796_11.45039, place:tp_46.18057_11.44112, place:tp_46.18120_11.43898 .
+
+hikingpath:sat_E362 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_760355757, place:osm_way_60748449, place:tp_46.18444_11.48393 .
+
+place:osm_way_60748449 a etype:Place .
+
+place:osm_node_1738154196 a etype:Place .
+
+hikingpath:sat_E363 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1738154196 .
+
+hikingpath:sat_E364 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17626_11.61166 .
+
+place:tp_46.17626_11.61166 a etype:Place .
+
+hikingpath:sat_E365 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.09398_11.59047, place:tp_46.09736_11.56992, place:tp_46.09753_11.57711 .
+
+place:tp_46.09398_11.59047 a etype:Place .
+
+place:tp_46.09736_11.56992 a etype:Place .
+
+place:tp_46.09753_11.57711 a etype:Place .
+
+place:osm_way_183406899 a etype:Place .
+
+hikingpath:sat_E366 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_183406899, place:tp_46.11148_11.57681, place:tp_46.11409_11.57358 .
+
+place:tp_46.11148_11.57681 a etype:Place .
+
+place:tp_46.11409_11.57358 a etype:Place .
+
+hikingpath:sat_E368 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_722738557, place:tp_46.25179_11.72858, place:tp_46.25717_11.77332 .
+
+place:osm_node_722738557 a etype:Place .
+
+place:tp_46.25179_11.72858 a etype:Place .
+
+place:tp_46.25717_11.77332 a etype:Place .
+
+hikingpath:sat_E370 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1305199577 .
+
+hikingpath:sat_E371 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_417322481, place:osm_node_877597868, place:tp_46.07353_11.38653, place:tp_46.07353_11.38914, place:tp_46.07407_11.39030, place:tp_46.07718_11.37316, place:tp_46.07719_11.37302, place:tp_46.09368_11.36548, place:tp_46.10630_11.36480, place:tp_46.11564_11.36203 .
+
+place:osm_node_417322481 a etype:Place .
+
+place:tp_46.07353_11.38653 a etype:Place .
+
+place:tp_46.07718_11.37316 a etype:Place .
+
+place:tp_46.07719_11.37302 a etype:Place .
+
+place:tp_46.10630_11.36480 a etype:Place .
+
+place:tp_46.11564_11.36203 a etype:Place .
+
+hikingpath:sat_E372 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07719_11.37302 .
+
+hikingpath:sat_E372B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05259_11.35934, place:tp_46.05715_11.33856, place:tp_46.07353_11.38653 .
+
+place:tp_46.05259_11.35934 a etype:Place .
+
+hikingpath:sat_E373 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_840891796, place:tp_46.14320_11.57176, place:tp_46.14330_11.57044 .
+
+place:osm_node_840891796 a etype:Place .
+
+place:tp_46.21206_11.81049 a etype:Place .
+
+hikingpath:sat_E377 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21206_11.81049, place:tp_46.22681_11.79850 .
+
+place:tp_46.22681_11.79850 a etype:Place .
+
+hikingpath:sat_E379 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.16737_11.79427, place:tp_46.17033_11.78645, place:tp_46.17229_11.78930 .
+
+place:tp_46.16737_11.79427 a etype:Place .
+
+place:tp_46.17229_11.78930 a etype:Place .
+
+hikingpath:sat_E380 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_471958514, place:tp_46.17185_11.58598 .
+
+place:tp_46.17185_11.58598 a etype:Place .
+
+hikingpath:sat_E380B a etype:Trail ;
+    etype:has_passesThrough place:osm_node_471958645 .
+
+place:osm_node_471958645 a etype:Place .
+
+hikingpath:sat_E383 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.20123_11.65873 .
+
+hikingpath:sat_E386 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2431229811 .
+
+place:osm_node_2431229811 a etype:Place .
+
+hikingpath:sat_E387 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1738115176, place:osm_node_4465905335, place:tp_46.12196_11.65417, place:tp_46.16190_11.64306 .
+
+place:osm_node_1738115176 a etype:Place .
+
+place:tp_46.12196_11.65417 a etype:Place .
+
+place:tp_46.16190_11.64306 a etype:Place .
+
+hikingpath:sat_E388 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_4069786193 .
+
+place:osm_node_4069786193 a etype:Place .
+
+hikingpath:sat_E390 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.19219_11.75239, place:tp_46.19642_11.74428 .
+
+place:tp_46.10671_11.69597 a etype:Place .
+
+hikingpath:sat_E393 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.10671_11.69597 .
+
+hikingpath:sat_E394 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.25760_11.69190, place:tp_46.25802_11.69201, place:tp_46.25846_11.72237 .
+
+place:tp_46.25846_11.72237 a etype:Place .
+
+hikingpath:sat_E395 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04397_11.59016, place:tp_46.04430_11.58866 .
+
+place:tp_46.04397_11.59016 a etype:Place .
+
+place:tp_46.04430_11.58866 a etype:Place .
+
+hikingpath:sat_E396 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.12284_11.67993, place:tp_46.12485_11.66719 .
+
+place:tp_46.12284_11.67993 a etype:Place .
+
+place:tp_46.12485_11.66719 a etype:Place .
+
+hikingpath:sat_E397 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_14203596754, place:tp_46.04622_11.58777, place:tp_46.05553_11.60051 .
+
+place:osm_node_14203596754 a etype:Place .
+
+place:tp_46.04622_11.58777 a etype:Place .
+
+place:tp_46.05553_11.60051 a etype:Place .
+
+hikingpath:sat_E397A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04397_11.59016, place:tp_46.04430_11.58866 .
+
+hikingpath:sat_E401 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.09646_11.13008, place:tp_46.09865_11.14207 .
+
+place:tp_46.09646_11.13008 a etype:Place .
+
+place:tp_46.09865_11.14207 a etype:Place .
+
+hikingpath:sat_E402 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.08492_11.14778, place:tp_46.08501_11.14799, place:tp_46.08955_11.14619, place:tp_46.09409_11.14622, place:tp_46.09418_11.14625, place:tp_46.09675_11.14446 .
+
+place:tp_46.08492_11.14778 a etype:Place .
+
+place:tp_46.08501_11.14799 a etype:Place .
+
+place:tp_46.08955_11.14619 a etype:Place .
+
+place:tp_46.09409_11.14622 a etype:Place .
+
+place:tp_46.09418_11.14625 a etype:Place .
+
+place:tp_46.09675_11.14446 a etype:Place .
+
+hikingpath:sat_E402B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.08501_11.14799 .
+
+hikingpath:sat_E403 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_268914134, place:tp_46.09035_11.17330, place:tp_46.09061_11.16898, place:tp_46.09135_11.16663, place:tp_46.09226_11.16551, place:tp_46.09311_11.16340 .
+
+place:osm_node_268914134 a etype:Place .
+
+place:tp_46.09035_11.17330 a etype:Place .
+
+place:tp_46.09061_11.16898 a etype:Place .
+
+place:tp_46.09135_11.16663 a etype:Place .
+
+place:tp_46.09226_11.16551 a etype:Place .
+
+place:tp_46.09311_11.16340 a etype:Place .
+
+place:tp_46.09120_11.16315 a etype:Place .
+
+hikingpath:sat_E403A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.09120_11.16315, place:tp_46.09122_11.16354, place:tp_46.09409_11.14622, place:tp_46.09418_11.14625 .
+
+place:tp_46.09122_11.16354 a etype:Place .
+
+hikingpath:sat_E404 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_285976286, place:tp_46.13348_11.28606, place:tp_46.13394_11.29189, place:tp_46.13405_11.29203, place:tp_46.13652_11.30571, place:tp_46.13658_11.32130, place:tp_46.13679_11.32219 .
+
+place:osm_node_285976286 a etype:Place .
+
+place:tp_46.13348_11.28606 a etype:Place .
+
+place:tp_46.13394_11.29189 a etype:Place .
+
+place:tp_46.13405_11.29203 a etype:Place .
+
+place:tp_46.13652_11.30571 a etype:Place .
+
+place:tp_46.13658_11.32130 a etype:Place .
+
+place:tp_46.13679_11.32219 a etype:Place .
+
+hikingpath:sat_E404A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.13405_11.29203 .
+
+hikingpath:sat_E406B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17099_11.29180 .
+
+place:tp_46.17099_11.29180 a etype:Place .
+
+hikingpath:sat_E407 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_801947875, place:tp_46.16126_11.38680, place:tp_46.16411_11.38393, place:tp_46.17201_11.37631, place:tp_46.17852_11.36591, place:tp_46.17911_11.36852, place:tp_46.18267_11.32620, place:tp_46.18270_11.32747, place:tp_46.18526_11.35031 .
+
+place:osm_node_801947875 a etype:Place .
+
+place:tp_46.16126_11.38680 a etype:Place .
+
+place:tp_46.16411_11.38393 a etype:Place .
+
+place:tp_46.17201_11.37631 a etype:Place .
+
+place:tp_46.17852_11.36591 a etype:Place .
+
+place:tp_46.17911_11.36852 a etype:Place .
+
+place:tp_46.18267_11.32620 a etype:Place .
+
+place:tp_46.18270_11.32747 a etype:Place .
+
+place:tp_46.18526_11.35031 a etype:Place .
+
+hikingpath:sat_E408 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.20004_11.16946, place:tp_46.20664_11.17351, place:tp_46.21592_11.16276 .
+
+place:tp_46.20004_11.16946 a etype:Place .
+
+place:tp_46.20664_11.17351 a etype:Place .
+
+place:tp_46.21592_11.16276 a etype:Place .
+
+hikingpath:sat_E409 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1677462354, place:osm_node_447883850, place:tp_46.20544_11.18273 .
+
+place:osm_node_1677462354 a etype:Place .
+
+place:osm_node_447883850 a etype:Place .
+
+place:tp_46.20544_11.18273 a etype:Place .
+
+place:tp_46.19619_11.20613 a etype:Place .
+
+hikingpath:sat_E410 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.19619_11.20613, place:tp_46.19687_11.20558 .
+
+place:tp_46.19687_11.20558 a etype:Place .
+
+place:osm_node_424308125 a etype:Place .
+
+hikingpath:sat_E411 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_424308125, place:tp_46.02551_11.18050, place:tp_46.03581_11.18668, place:tp_46.04329_11.18752, place:tp_46.04994_11.18493, place:tp_46.05333_11.18199, place:tp_46.05969_11.18501, place:tp_46.06296_11.18471, place:tp_46.06396_11.18447 .
+
+place:tp_46.02551_11.18050 a etype:Place .
+
+place:tp_46.03581_11.18668 a etype:Place .
+
+place:tp_46.04329_11.18752 a etype:Place .
+
+place:tp_46.04994_11.18493 a etype:Place .
+
+place:tp_46.05333_11.18199 a etype:Place .
+
+place:tp_46.05969_11.18501 a etype:Place .
+
+place:tp_46.06296_11.18471 a etype:Place .
+
+place:tp_46.06396_11.18447 a etype:Place .
+
+place:osm_way_118394979 a etype:Place .
+
+hikingpath:sat_E412 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_118394979, place:osm_way_155511927, place:osm_way_320980323, place:tp_46.02293_11.16272, place:tp_46.02385_11.18026, place:tp_46.02447_11.17920, place:tp_46.02484_11.15934, place:tp_46.02893_11.16493, place:tp_46.04054_11.15482 .
+
+place:osm_way_155511927 a etype:Place .
+
+place:osm_way_320980323 a etype:Place .
+
+place:tp_46.02293_11.16272 a etype:Place .
+
+place:tp_46.02385_11.18026 a etype:Place .
+
+place:tp_46.02447_11.17920 a etype:Place .
+
+place:tp_46.02484_11.15934 a etype:Place .
+
+place:tp_46.02893_11.16493 a etype:Place .
+
+place:tp_46.04054_11.15482 a etype:Place .
+
+hikingpath:sat_E412B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.02293_11.16272 .
+
+hikingpath:sat_E413 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04398_11.17775, place:tp_46.04867_11.18327, place:tp_46.05201_11.17085, place:tp_46.05715_11.16814, place:tp_46.05755_11.16797 .
+
+place:tp_46.04398_11.17775 a etype:Place .
+
+place:tp_46.04867_11.18327 a etype:Place .
+
+place:tp_46.05201_11.17085 a etype:Place .
+
+place:tp_46.05715_11.16814 a etype:Place .
+
+place:tp_46.05755_11.16797 a etype:Place .
+
+hikingpath:sat_E414 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.19782_11.16844, place:tp_46.19930_11.18462, place:tp_46.19987_11.17319, place:tp_46.20309_11.19890 .
+
+place:tp_46.19782_11.16844 a etype:Place .
+
+place:tp_46.19930_11.18462 a etype:Place .
+
+place:tp_46.19987_11.17319 a etype:Place .
+
+place:tp_46.20309_11.19890 a etype:Place .
+
+place:osm_node_336491568 a etype:Place .
+
+hikingpath:sat_E415 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_336491568, place:tp_46.23434_11.25214, place:tp_46.23476_11.25180 .
+
+place:tp_46.23434_11.25214 a etype:Place .
+
+place:tp_46.23476_11.25180 a etype:Place .
+
+hikingpath:sat_E416 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17165_11.19969, place:tp_46.17708_11.19890 .
+
+place:tp_46.17165_11.19969 a etype:Place .
+
+place:tp_46.17708_11.19890 a etype:Place .
+
+hikingpath:sat_E417 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.19024_11.18639, place:tp_46.19619_11.20613, place:tp_46.19687_11.20558 .
+
+place:tp_46.19024_11.18639 a etype:Place .
+
+hikingpath:sat_E418 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05813_11.17311 .
+
+place:tp_46.05813_11.17311 a etype:Place .
+
+hikingpath:sat_E419 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07168_11.18922, place:tp_46.07440_11.17542, place:tp_46.07587_11.18037 .
+
+place:tp_46.07168_11.18922 a etype:Place .
+
+place:tp_46.07440_11.17542 a etype:Place .
+
+place:tp_46.07587_11.18037 a etype:Place .
+
+hikingpath:sat_E419A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07440_11.17542 .
+
+hikingpath:sat_E420 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.09517_11.17157, place:tp_46.11140_11.15416, place:tp_46.11253_11.15080 .
+
+place:tp_46.09517_11.17157 a etype:Place .
+
+place:tp_46.11140_11.15416 a etype:Place .
+
+place:tp_46.11253_11.15080 a etype:Place .
+
+hikingpath:sat_E421 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.08814_11.15997, place:tp_46.08889_11.16149, place:tp_46.08995_11.15925, place:tp_46.09030_11.15963, place:tp_46.09065_11.16477, place:tp_46.09135_11.16663, place:tp_46.09226_11.16551, place:tp_46.09311_11.16340, place:tp_46.11140_11.15416, place:tp_46.11788_11.15752, place:tp_46.12012_11.19325, place:tp_46.12617_11.19009, place:tp_46.12688_11.17542, place:tp_46.12696_11.17564 .
+
+place:tp_46.08814_11.15997 a etype:Place .
+
+place:tp_46.08889_11.16149 a etype:Place .
+
+place:tp_46.08995_11.15925 a etype:Place .
+
+place:tp_46.09030_11.15963 a etype:Place .
+
+place:tp_46.09065_11.16477 a etype:Place .
+
+place:tp_46.11788_11.15752 a etype:Place .
+
+place:tp_46.12012_11.19325 a etype:Place .
+
+place:tp_46.12617_11.19009 a etype:Place .
+
+place:tp_46.12688_11.17542 a etype:Place .
+
+place:tp_46.12696_11.17564 a etype:Place .
+
+hikingpath:sat_E421A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.08995_11.15925, place:tp_46.09030_11.15963, place:tp_46.09120_11.16315, place:tp_46.09122_11.16354 .
+
+hikingpath:sat_E422 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.11996_11.14551 .
+
+place:tp_46.11996_11.14551 a etype:Place .
+
+place:tp_46.17225_11.37742 a etype:Place .
+
+hikingpath:sat_E423 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17225_11.37742, place:tp_46.19347_11.42047, place:tp_46.19356_11.42039 .
+
+hikingpath:sat_E424 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07774_11.18345 .
+
+place:tp_46.07774_11.18345 a etype:Place .
+
+hikingpath:sat_E424B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07841_11.18195 .
+
+place:tp_46.07841_11.18195 a etype:Place .
+
+hikingpath:sat_E425 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.94007_11.18419, place:tp_45.94095_11.18656, place:tp_45.94450_11.18587, place:tp_45.94460_11.18593, place:tp_45.94648_11.18475, place:tp_45.96330_11.19234, place:tp_45.96547_11.18734, place:tp_45.96944_11.18586 .
+
+place:tp_45.94007_11.18419 a etype:Place .
+
+place:tp_45.94095_11.18656 a etype:Place .
+
+place:tp_45.94450_11.18587 a etype:Place .
+
+place:tp_45.94460_11.18593 a etype:Place .
+
+place:tp_45.94648_11.18475 a etype:Place .
+
+place:tp_45.96330_11.19234 a etype:Place .
+
+place:tp_45.96547_11.18734 a etype:Place .
+
+place:tp_45.96944_11.18586 a etype:Place .
+
+hikingpath:sat_E425B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.94450_11.18587 .
+
+hikingpath:sat_E427 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05715_11.16814, place:tp_46.05910_11.17291, place:tp_46.05910_11.17517 .
+
+place:tp_46.05910_11.17291 a etype:Place .
+
+place:tp_46.05910_11.17517 a etype:Place .
+
+place:tp_46.00945_11.17662 a etype:Place .
+
+hikingpath:sat_E429 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.00945_11.17662, place:tp_46.02377_11.16407 .
+
+place:tp_46.02377_11.16407 a etype:Place .
+
+hikingpath:sat_E430 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.10762_11.14622 .
+
+place:tp_46.10762_11.14622 a etype:Place .
+
+hikingpath:sat_E431 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.95489_11.12422, place:tp_45.95717_11.15212, place:tp_45.95735_11.15179, place:tp_45.95792_11.15241 .
+
+place:tp_45.95489_11.12422 a etype:Place .
+
+place:tp_45.95717_11.15212 a etype:Place .
+
+place:tp_45.95735_11.15179 a etype:Place .
+
+place:tp_45.95792_11.15241 a etype:Place .
+
+place:tp_45.95948_11.12204 a etype:Place .
+
+hikingpath:sat_E431B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.95948_11.12204 .
+
+place:tp_46.03047_11.19892 a etype:Place .
+
+hikingpath:sat_E433 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.03047_11.19892 .
+
+place:osm_node_1398901228 a etype:Place .
+
+hikingpath:sat_E434 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1398901228 .
+
+hikingpath:sat_E436 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04938_11.21894 .
+
+place:tp_46.04938_11.21894 a etype:Place .
+
+hikingpath:sat_E438 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.01901_11.18252 .
+
+place:tp_46.01901_11.18252 a etype:Place .
+
+hikingpath:sat_E441 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.02893_11.16493, place:tp_46.03988_11.15896 .
+
+place:tp_46.03988_11.15896 a etype:Place .
+
+hikingpath:sat_E442 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.95669_11.19653, place:tp_45.95738_11.19718 .
+
+place:tp_45.95669_11.19653 a etype:Place .
+
+place:tp_45.95738_11.19718 a etype:Place .
+
+hikingpath:sat_E443 a etype:Trail ;
+    etype:has_passesThrough place:odt_497, place:tp_46.15550_11.32290, place:tp_46.15797_11.30894, place:tp_46.15974_11.33085, place:tp_46.18267_11.32620, place:tp_46.18270_11.32747 .
+
+place:odt_497 a etype:Place .
+
+place:tp_46.15550_11.32290 a etype:Place .
+
+place:tp_46.15797_11.30894 a etype:Place .
+
+place:tp_46.15974_11.33085 a etype:Place .
+
+place:tp_45.97378_11.19740 a etype:Place .
+
+hikingpath:sat_E444 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.97378_11.19740 .
+
+hikingpath:sat_E446 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.95720_11.15201, place:tp_45.95735_11.15179, place:tp_45.95792_11.15241, place:tp_45.97683_11.15104, place:tp_45.97974_11.15502, place:tp_45.98069_11.15578, place:tp_45.98104_11.15977, place:tp_45.98233_11.16094, place:tp_45.98935_11.15517, place:tp_45.99604_11.15097, place:tp_46.00186_11.15558 .
+
+place:tp_45.95720_11.15201 a etype:Place .
+
+place:tp_45.97683_11.15104 a etype:Place .
+
+place:tp_45.97974_11.15502 a etype:Place .
+
+place:tp_45.98069_11.15578 a etype:Place .
+
+place:tp_45.98104_11.15977 a etype:Place .
+
+place:tp_45.98233_11.16094 a etype:Place .
+
+place:tp_45.98935_11.15517 a etype:Place .
+
+place:tp_45.99604_11.15097 a etype:Place .
+
+place:tp_46.00186_11.15558 a etype:Place .
+
+hikingpath:sat_E446A a etype:Trail ;
+    etype:has_passesThrough place:tp_45.98467_11.16389 .
+
+place:tp_45.98467_11.16389 a etype:Place .
+
+place:tp_45.99282_11.14095 a etype:Place .
+
+hikingpath:sat_E447 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.99282_11.14095 .
+
+hikingpath:sat_E448 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.93890_11.14315, place:tp_45.95720_11.15201 .
+
+place:tp_45.93890_11.14315 a etype:Place .
+
+place:tp_45.97249_11.17337 a etype:Place .
+
+hikingpath:sat_E450 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.97249_11.17337, place:tp_45.97306_11.17230, place:tp_45.97661_11.17110, place:tp_45.97853_11.16795, place:tp_45.98467_11.16389, place:tp_45.99137_11.16815 .
+
+place:tp_45.97306_11.17230 a etype:Place .
+
+place:tp_45.97661_11.17110 a etype:Place .
+
+place:tp_45.97853_11.16795 a etype:Place .
+
+place:tp_45.99137_11.16815 a etype:Place .
+
+place:tp_45.93946_11.19071 a etype:Place .
+
+hikingpath:sat_E451 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.93946_11.19071 .
+
+place:tp_45.95929_11.16973 a etype:Place .
+
+hikingpath:sat_E453 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.95929_11.16973 .
+
+hikingpath:sat_E455 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05813_11.17311, place:tp_46.05910_11.17517, place:tp_46.06296_11.18471, place:tp_46.06396_11.18447 .
+
+hikingpath:sat_E457 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.13658_11.32130, place:tp_46.13679_11.32219, place:tp_46.13763_11.29361, place:tp_46.14225_11.30060 .
+
+place:tp_46.13763_11.29361 a etype:Place .
+
+place:tp_46.14225_11.30060 a etype:Place .
+
+hikingpath:sat_E460 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_801947875, place:tp_46.16411_11.38393 .
+
+hikingpath:sat_E460A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.15772_11.37094 .
+
+hikingpath:sat_E461 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.15282_11.37894, place:tp_46.16126_11.38680 .
+
+hikingpath:sat_E468 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17852_11.36591, place:tp_46.17911_11.36852, place:tp_46.18505_11.36784, place:tp_46.19122_11.36654, place:tp_46.19198_11.36551, place:tp_46.20791_11.34521, place:tp_46.21667_11.35277, place:tp_46.21707_11.35199, place:tp_46.21912_11.34393, place:tp_46.22023_11.34010 .
+
+place:tp_46.18505_11.36784 a etype:Place .
+
+place:tp_46.19122_11.36654 a etype:Place .
+
+place:tp_46.19198_11.36551 a etype:Place .
+
+place:tp_46.20791_11.34521 a etype:Place .
+
+place:tp_46.21667_11.35277 a etype:Place .
+
+place:tp_46.21707_11.35199 a etype:Place .
+
+place:tp_46.21912_11.34393 a etype:Place .
+
+place:tp_46.22023_11.34010 a etype:Place .
+
+hikingpath:sat_E469 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21912_11.34393, place:tp_46.22023_11.34010 .
+
+hikingpath:sat_E469A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21667_11.35277 .
+
+hikingpath:sat_E470 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1744459998, place:tp_46.19122_11.36654, place:tp_46.19198_11.36551 .
+
+place:osm_node_1744459998 a etype:Place .
+
+hikingpath:sat_E472 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.11996_11.14551 .
+
+hikingpath:sat_E473 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.12688_11.18953 .
+
+place:tp_46.12688_11.18953 a etype:Place .
+
+hikingpath:sat_E473A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.12688_11.18953, place:tp_46.12696_11.17564 .
+
+hikingpath:sat_E474 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.13067_11.20422, place:tp_46.14056_11.21160 .
+
+place:tp_46.13067_11.20422 a etype:Place .
+
+place:tp_46.14056_11.21160 a etype:Place .
+
+hikingpath:sat_E474A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.14082_11.20967 .
+
+place:tp_46.14082_11.20967 a etype:Place .
+
+hikingpath:sat_E480 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23434_11.25214, place:tp_46.23476_11.25180 .
+
+hikingpath:sat_E481 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.25317_11.31563 .
+
+place:tp_46.25317_11.31563 a etype:Place .
+
+place:tp_46.26381_11.33811 a etype:Place .
+
+hikingpath:sat_E482 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26381_11.33811, place:tp_46.27423_11.33586, place:tp_46.27574_11.33665, place:tp_46.28702_11.32707, place:tp_46.28739_11.32767 .
+
+place:tp_46.27423_11.33586 a etype:Place .
+
+place:tp_46.27574_11.33665 a etype:Place .
+
+place:tp_46.28702_11.32707 a etype:Place .
+
+place:tp_46.28739_11.32767 a etype:Place .
+
+hikingpath:sat_E482A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.27423_11.33586, place:tp_46.27574_11.33665 .
+
+hikingpath:sat_E483 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_66390582, place:tp_46.26381_11.33811, place:tp_46.27100_11.32521, place:tp_46.27200_11.31995, place:tp_46.28702_11.32707 .
+
+place:osm_way_66390582 a etype:Place .
+
+place:tp_46.27100_11.32521 a etype:Place .
+
+place:tp_46.27200_11.31995 a etype:Place .
+
+place:tp_46.21743_11.15440 a etype:Place .
+
+hikingpath:sat_E489 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21743_11.15440, place:tp_46.21760_11.15901, place:tp_46.21814_11.15547 .
+
+place:tp_46.21760_11.15901 a etype:Place .
+
+place:tp_46.21814_11.15547 a etype:Place .
+
+hikingpath:sat_E490 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21775_11.15758 .
+
+place:tp_46.21775_11.15758 a etype:Place .
+
+place:tp_46.30885_11.49228 a etype:Place .
+
+hikingpath:sat_E503 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30885_11.49228, place:tp_46.31210_11.48969, place:tp_46.31602_11.47913 .
+
+place:tp_46.31210_11.48969 a etype:Place .
+
+place:tp_46.31602_11.47913 a etype:Place .
+
+hikingpath:sat_E503A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30885_11.47835 .
+
+place:tp_46.30885_11.47835 a etype:Place .
+
+place:osm_node_279292686 a etype:Place .
+
+hikingpath:sat_E504 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_279292686, place:tp_46.33491_11.58609 .
+
+place:tp_46.33491_11.58609 a etype:Place .
+
+hikingpath:sat_E509 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.31736_11.56204, place:tp_46.31858_11.56135, place:tp_46.32040_11.55714, place:tp_46.32147_11.55578, place:tp_46.33195_11.54412 .
+
+place:tp_46.31736_11.56204 a etype:Place .
+
+place:tp_46.31858_11.56135 a etype:Place .
+
+place:tp_46.32040_11.55714 a etype:Place .
+
+place:tp_46.32147_11.55578 a etype:Place .
+
+place:tp_46.33195_11.54412 a etype:Place .
+
+place:tp_46.30329_11.53939 a etype:Place .
+
+hikingpath:sat_E510 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30329_11.53939, place:tp_46.31232_11.55759, place:tp_46.31736_11.56204, place:tp_46.31858_11.56135, place:tp_46.31934_11.54391 .
+
+place:tp_46.31232_11.55759 a etype:Place .
+
+place:tp_46.31934_11.54391 a etype:Place .
+
+hikingpath:sat_E513 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30348_11.52786, place:tp_46.31772_11.53554, place:tp_46.31781_11.53383 .
+
+place:tp_46.30348_11.52786 a etype:Place .
+
+place:tp_46.31772_11.53554 a etype:Place .
+
+place:tp_46.31781_11.53383 a etype:Place .
+
+hikingpath:sat_E514 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.31772_11.53554, place:tp_46.31781_11.53383, place:tp_46.32451_11.53309, place:tp_46.32544_11.53298, place:tp_46.33435_11.54116 .
+
+place:tp_46.32451_11.53309 a etype:Place .
+
+place:tp_46.32544_11.53298 a etype:Place .
+
+place:tp_46.33435_11.54116 a etype:Place .
+
+hikingpath:sat_E515 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.31687_11.56674, place:tp_46.32335_11.56220 .
+
+place:tp_46.31687_11.56674 a etype:Place .
+
+place:tp_46.32335_11.56220 a etype:Place .
+
+hikingpath:sat_E516 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_4308975128, place:tp_46.34938_11.62764, place:tp_46.35136_11.62599, place:tp_46.36869_11.56089 .
+
+place:osm_node_4308975128 a etype:Place .
+
+place:tp_46.34938_11.62764 a etype:Place .
+
+place:tp_46.35136_11.62599 a etype:Place .
+
+place:tp_46.36869_11.56089 a etype:Place .
+
+hikingpath:sat_E517 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_4763705128, place:tp_46.34938_11.62764, place:tp_46.35136_11.62599, place:tp_46.35484_11.62849, place:tp_46.35915_11.62526, place:tp_46.38155_11.61273, place:tp_46.39186_11.61040 .
+
+place:osm_node_4763705128 a etype:Place .
+
+place:tp_46.35484_11.62849 a etype:Place .
+
+place:tp_46.35915_11.62526 a etype:Place .
+
+place:tp_46.38155_11.61273 a etype:Place .
+
+place:tp_46.39186_11.61040 a etype:Place .
+
+hikingpath:sat_E518 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30310_11.52252 .
+
+place:tp_46.30310_11.52252 a etype:Place .
+
+hikingpath:sat_E519 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.38066_11.65284, place:tp_46.38436_11.64268, place:tp_46.38650_11.63650 .
+
+place:tp_46.38066_11.65284 a etype:Place .
+
+place:tp_46.38436_11.64268 a etype:Place .
+
+place:tp_46.38650_11.63650 a etype:Place .
+
+hikingpath:sat_E520 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.39082_11.64733, place:tp_46.40229_11.64326 .
+
+place:tp_46.39082_11.64733 a etype:Place .
+
+place:tp_46.40229_11.64326 a etype:Place .
+
+hikingpath:sat_E521 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.36669_11.63894, place:tp_46.36672_11.63907, place:tp_46.36853_11.64260 .
+
+place:tp_46.36669_11.63894 a etype:Place .
+
+place:tp_46.36672_11.63907 a etype:Place .
+
+place:tp_46.36853_11.64260 a etype:Place .
+
+place:tp_46.36506_11.63338 a etype:Place .
+
+hikingpath:sat_E521B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.36506_11.63338, place:tp_46.36669_11.63894 .
+
+hikingpath:sat_E522 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.31232_11.55759, place:tp_46.32040_11.55714, place:tp_46.32147_11.55578 .
+
+hikingpath:sat_E523 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.31335_11.52815, place:tp_46.31372_11.52557, place:tp_46.32451_11.53309 .
+
+place:tp_46.31335_11.52815 a etype:Place .
+
+place:tp_46.31372_11.52557 a etype:Place .
+
+hikingpath:sat_E529 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.48227_11.74231, place:tp_46.49963_11.74835, place:tp_46.50020_11.74644 .
+
+place:tp_46.48227_11.74231 a etype:Place .
+
+place:tp_46.49963_11.74835 a etype:Place .
+
+place:tp_46.50020_11.74644 a etype:Place .
+
+hikingpath:sat_E530 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.49364_11.75661 .
+
+place:tp_46.49364_11.75661 a etype:Place .
+
+hikingpath:sat_E532 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.49067_11.66296, place:tp_46.49156_11.70737, place:tp_46.49397_11.68500 .
+
+place:tp_46.49067_11.66296 a etype:Place .
+
+place:tp_46.49156_11.70737 a etype:Place .
+
+place:tp_46.49397_11.68500 a etype:Place .
+
+hikingpath:sat_E533 a etype:Trail ;
+    etype:has_passesThrough place:odt_186 .
+
+place:odt_186 a etype:Place .
+
+hikingpath:sat_E539 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41392_11.62260 .
+
+place:tp_46.41392_11.62260 a etype:Place .
+
+place:tp_46.43355_11.66149 a etype:Place .
+
+hikingpath:sat_E540 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.43355_11.66149, place:tp_46.44525_11.64042 .
+
+place:tp_46.44525_11.64042 a etype:Place .
+
+hikingpath:sat_E541 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.42821_11.62400, place:tp_46.44448_11.62247 .
+
+place:tp_46.42821_11.62400 a etype:Place .
+
+place:tp_46.44448_11.62247 a etype:Place .
+
+hikingpath:sat_E543 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.43889_11.68397 .
+
+place:tp_46.43889_11.68397 a etype:Place .
+
+place:tp_46.42215_11.67125 a etype:Place .
+
+hikingpath:sat_E544 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.42215_11.67125, place:tp_46.42851_11.67049 .
+
+place:tp_46.42851_11.67049 a etype:Place .
+
+hikingpath:sat_E545 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.42476_11.64157, place:tp_46.43355_11.66149 .
+
+place:tp_46.42476_11.64157 a etype:Place .
+
+hikingpath:sat_E546 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.45719_11.63078 .
+
+place:tp_46.45719_11.63078 a etype:Place .
+
+place:tp_46.40729_11.61298 a etype:Place .
+
+hikingpath:sat_E548 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40729_11.61298, place:tp_46.40820_11.61344, place:tp_46.41891_11.63031, place:tp_46.41978_11.63015 .
+
+place:tp_46.40820_11.61344 a etype:Place .
+
+place:tp_46.41891_11.63031 a etype:Place .
+
+place:tp_46.41978_11.63015 a etype:Place .
+
+place:tp_46.41388_11.62277 a etype:Place .
+
+hikingpath:sat_E549 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41388_11.62277, place:tp_46.41392_11.62260, place:tp_46.41891_11.63031, place:tp_46.41978_11.63015, place:tp_46.42884_11.61211 .
+
+place:tp_46.42884_11.61211 a etype:Place .
+
+hikingpath:sat_E550 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.44448_11.62247 .
+
+hikingpath:sat_E552 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_172785021, place:tp_46.40729_11.61298, place:tp_46.40820_11.61344 .
+
+place:osm_way_172785021 a etype:Place .
+
+hikingpath:sat_E556 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40450_11.64509 .
+
+place:tp_46.40450_11.64509 a etype:Place .
+
+hikingpath:sat_E557 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_68827782, place:tp_46.49963_11.74835, place:tp_46.50020_11.74644, place:tp_46.50527_11.71194 .
+
+place:osm_way_68827782 a etype:Place .
+
+place:tp_46.50527_11.71194 a etype:Place .
+
+hikingpath:sat_E571 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.39562_11.65887 .
+
+place:tp_46.39562_11.65887 a etype:Place .
+
+hikingpath:sat_E572 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34092_11.46526 .
+
+place:tp_46.34092_11.46526 a etype:Place .
+
+place:tp_46.34047_11.46449 a etype:Place .
+
+hikingpath:sat_E573 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34047_11.46449, place:tp_46.34092_11.46526, place:tp_46.34113_11.46510 .
+
+place:tp_46.34113_11.46510 a etype:Place .
+
+hikingpath:sat_E578 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_482857764, place:tp_46.48103_11.67271 .
+
+place:osm_node_482857764 a etype:Place .
+
+place:tp_46.48103_11.67271 a etype:Place .
+
+hikingpath:sat_E580 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.46378_11.68467, place:tp_46.48063_11.68204, place:tp_46.48094_11.67260, place:tp_46.48103_11.67271 .
+
+place:tp_46.46378_11.68467 a etype:Place .
+
+place:tp_46.48063_11.68204 a etype:Place .
+
+place:tp_46.48094_11.67260 a etype:Place .
+
+hikingpath:sat_E583 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_929034593 .
+
+place:osm_node_929034593 a etype:Place .
+
+hikingpath:sat_E584 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_302576577, place:osm_way_152250683, place:tp_46.45966_11.63202, place:tp_46.47405_11.64825 .
+
+place:osm_node_302576577 a etype:Place .
+
+place:osm_way_152250683 a etype:Place .
+
+place:tp_46.45966_11.63202 a etype:Place .
+
+place:tp_46.47405_11.64825 a etype:Place .
+
+hikingpath:sat_E594 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_269036807 .
+
+place:osm_node_269036807 a etype:Place .
+
+hikingpath:sat_E601 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.46396_11.86236, place:tp_46.46417_11.86275, place:tp_46.46745_11.86153 .
+
+place:tp_46.46396_11.86236 a etype:Place .
+
+place:tp_46.46417_11.86275 a etype:Place .
+
+place:tp_46.46745_11.86153 a etype:Place .
+
+place:tp_46.43693_11.80133 a etype:Place .
+
+hikingpath:sat_E602 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.43693_11.80133, place:tp_46.44297_11.79610, place:tp_46.45530_11.78865 .
+
+place:tp_46.44297_11.79610 a etype:Place .
+
+place:tp_46.45530_11.78865 a etype:Place .
+
+place:tp_46.39481_11.73795 a etype:Place .
+
+hikingpath:sat_E603 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.39481_11.73795, place:tp_46.39854_11.73681, place:tp_46.40181_11.73711, place:tp_46.40454_11.73599, place:tp_46.40783_11.73475 .
+
+place:tp_46.39854_11.73681 a etype:Place .
+
+place:tp_46.40181_11.73711 a etype:Place .
+
+place:tp_46.40454_11.73599 a etype:Place .
+
+place:tp_46.40783_11.73475 a etype:Place .
+
+hikingpath:sat_E604 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_269035230, place:tp_46.38828_11.79266, place:tp_46.39084_11.78011, place:tp_46.39681_11.76704, place:tp_46.39698_11.76182 .
+
+place:osm_node_269035230 a etype:Place .
+
+place:tp_46.38828_11.79266 a etype:Place .
+
+place:tp_46.39084_11.78011 a etype:Place .
+
+place:tp_46.39681_11.76704 a etype:Place .
+
+place:tp_46.39698_11.76182 a etype:Place .
+
+place:tp_46.39610_11.77689 a etype:Place .
+
+hikingpath:sat_E604A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.39610_11.77689 .
+
+place:tp_46.45635_11.79241 a etype:Place .
+
+hikingpath:sat_E605 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.45635_11.79241, place:tp_46.46268_11.83696, place:tp_46.46360_11.86250, place:tp_46.46423_11.85145 .
+
+place:tp_46.46268_11.83696 a etype:Place .
+
+place:tp_46.46360_11.86250 a etype:Place .
+
+place:tp_46.46423_11.85145 a etype:Place .
+
+hikingpath:sat_E606 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.43017_11.81781, place:tp_46.43301_11.83143, place:tp_46.45155_11.85956 .
+
+place:tp_46.43017_11.81781 a etype:Place .
+
+place:tp_46.43301_11.83143 a etype:Place .
+
+place:tp_46.45155_11.85956 a etype:Place .
+
+place:osm_node_3060883532 a etype:Place .
+
+hikingpath:sat_E607 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_3060883532, place:tp_46.37841_11.79454, place:tp_46.37845_11.79575, place:tp_46.39321_11.82872, place:tp_46.41603_11.82948, place:tp_46.42621_11.81976, place:tp_46.43017_11.81781 .
+
+place:tp_46.37841_11.79454 a etype:Place .
+
+place:tp_46.37845_11.79575 a etype:Place .
+
+place:tp_46.39321_11.82872 a etype:Place .
+
+place:tp_46.41603_11.82948 a etype:Place .
+
+place:tp_46.42621_11.81976 a etype:Place .
+
+hikingpath:sat_E608 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2423927189, place:tp_46.41771_11.77927, place:tp_46.42030_11.76738, place:tp_46.42231_11.79185, place:tp_46.42501_11.78893 .
+
+place:osm_node_2423927189 a etype:Place .
+
+place:tp_46.41771_11.77927 a etype:Place .
+
+place:tp_46.42030_11.76738 a etype:Place .
+
+place:tp_46.42231_11.79185 a etype:Place .
+
+place:tp_46.42501_11.78893 a etype:Place .
+
+hikingpath:sat_E609 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41400_11.78591 .
+
+place:tp_46.41400_11.78591 a etype:Place .
+
+hikingpath:sat_E612 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_3060885633, place:tp_46.41860_11.83274 .
+
+place:osm_node_3060885633 a etype:Place .
+
+place:tp_46.41860_11.83274 a etype:Place .
+
+place:osm_node_297616001 a etype:Place .
+
+hikingpath:sat_E613 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_297616001, place:tp_46.42782_11.78363, place:tp_46.43520_11.78134, place:tp_46.43674_11.76191 .
+
+place:tp_46.42782_11.78363 a etype:Place .
+
+place:tp_46.43520_11.78134 a etype:Place .
+
+place:tp_46.43674_11.76191 a etype:Place .
+
+place:tp_46.34364_11.70135 a etype:Place .
+
+hikingpath:sat_E614 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34364_11.70135, place:tp_46.34369_11.70128, place:tp_46.34372_11.67830, place:tp_46.34521_11.67619, place:tp_46.35749_11.68440 .
+
+place:tp_46.34369_11.70128 a etype:Place .
+
+place:tp_46.34372_11.67830 a etype:Place .
+
+place:tp_46.34521_11.67619 a etype:Place .
+
+place:tp_46.35749_11.68440 a etype:Place .
+
+place:tp_46.40815_11.70975 a etype:Place .
+
+hikingpath:sat_E615 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40815_11.70975, place:tp_46.40989_11.70922, place:tp_46.41635_11.71393 .
+
+place:tp_46.40989_11.70922 a etype:Place .
+
+place:tp_46.41635_11.71393 a etype:Place .
+
+hikingpath:sat_E616 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.38132_11.68971, place:tp_46.38155_11.69283, place:tp_46.38842_11.69099, place:tp_46.39298_11.70703 .
+
+place:tp_46.38132_11.68971 a etype:Place .
+
+place:tp_46.38155_11.69283 a etype:Place .
+
+place:tp_46.38842_11.69099 a etype:Place .
+
+place:tp_46.39298_11.70703 a etype:Place .
+
+hikingpath:sat_E616A a etype:Trail ;
+    etype:has_passesThrough place:osm_node_4429662391, place:osm_node_4429692326 .
+
+place:osm_node_4429662391 a etype:Place .
+
+place:osm_node_4429692326 a etype:Place .
+
+hikingpath:sat_E619 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.45409_11.84896 .
+
+place:tp_46.45409_11.84896 a etype:Place .
+
+hikingpath:sat_E620 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.38132_11.68971, place:tp_46.38155_11.69283 .
+
+hikingpath:sat_E621 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34604_11.73433, place:tp_46.34635_11.73364 .
+
+place:tp_46.34604_11.73433 a etype:Place .
+
+place:tp_46.34635_11.73364 a etype:Place .
+
+hikingpath:sat_E622 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34372_11.67830, place:tp_46.34521_11.67619, place:tp_46.35118_11.68274, place:tp_46.35641_11.68346 .
+
+place:tp_46.35118_11.68274 a etype:Place .
+
+place:tp_46.35641_11.68346 a etype:Place .
+
+hikingpath:sat_E623 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.32525_11.74467, place:tp_46.32541_11.74446, place:tp_46.33066_11.77968, place:tp_46.33100_11.74930, place:tp_46.33168_11.77786, place:tp_46.34107_11.78987, place:tp_46.34328_11.70219, place:tp_46.34351_11.70167, place:tp_46.34356_11.70153, place:tp_46.34364_11.70135, place:tp_46.34369_11.70128 .
+
+place:tp_46.32525_11.74467 a etype:Place .
+
+place:tp_46.32541_11.74446 a etype:Place .
+
+place:tp_46.33066_11.77968 a etype:Place .
+
+place:tp_46.33100_11.74930 a etype:Place .
+
+place:tp_46.33168_11.77786 a etype:Place .
+
+place:tp_46.34107_11.78987 a etype:Place .
+
+place:tp_46.34328_11.70219 a etype:Place .
+
+place:tp_46.34351_11.70167 a etype:Place .
+
+place:tp_46.34356_11.70153 a etype:Place .
+
+place:osm_node_4970932032 a etype:Place .
+
+hikingpath:sat_E624 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_4970932032, place:tp_46.37721_11.69851, place:tp_46.38740_11.71426, place:tp_46.39623_11.73487 .
+
+place:tp_46.37721_11.69851 a etype:Place .
+
+place:tp_46.38740_11.71426 a etype:Place .
+
+place:tp_46.39623_11.73487 a etype:Place .
+
+hikingpath:sat_E625 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.35641_11.68346, place:tp_46.35719_11.71045 .
+
+place:tp_46.35719_11.71045 a etype:Place .
+
+hikingpath:sat_E626 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.32525_11.74467, place:tp_46.33100_11.74930 .
+
+hikingpath:sat_E627 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_271961227, place:tp_46.50157_11.81857, place:tp_46.51353_11.82421, place:tp_46.51439_11.82364 .
+
+place:osm_node_271961227 a etype:Place .
+
+place:tp_46.50157_11.81857 a etype:Place .
+
+place:tp_46.51353_11.82421 a etype:Place .
+
+place:tp_46.51439_11.82364 a etype:Place .
+
+place:osm_node_419891060 a etype:Place .
+
+hikingpath:sat_E628 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_419891060, place:tp_46.34678_11.75832, place:tp_46.36086_11.75782 .
+
+place:tp_46.34678_11.75832 a etype:Place .
+
+place:tp_46.36086_11.75782 a etype:Place .
+
+place:osm_way_179367533 a etype:Place .
+
+hikingpath:sat_E629 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_179367533, place:tp_46.33066_11.77968, place:tp_46.33168_11.77786 .
+
+place:tp_46.40369_11.69050 a etype:Place .
+
+hikingpath:sat_E630 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40369_11.69050, place:tp_46.40436_11.69048 .
+
+place:tp_46.40436_11.69048 a etype:Place .
+
+hikingpath:sat_E630A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40595_11.70129 .
+
+place:tp_46.40595_11.70129 a etype:Place .
+
+hikingpath:sat_E631 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34107_11.78987 .
+
+hikingpath:sat_E632 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34364_11.70135, place:tp_46.34369_11.70128, place:tp_46.35118_11.68274, place:tp_46.35641_11.68346, place:tp_46.35729_11.68446, place:tp_46.35749_11.68440 .
+
+place:tp_46.35729_11.68446 a etype:Place .
+
+place:osm_node_5715274677 a etype:Place .
+
+hikingpath:sat_E633 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_5715274677, place:tp_46.34328_11.70219, place:tp_46.34351_11.70167, place:tp_46.34356_11.70153, place:tp_46.34604_11.73433, place:tp_46.34635_11.73364 .
+
+hikingpath:sat_E634A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.35355_11.74395 .
+
+place:tp_46.35355_11.74395 a etype:Place .
+
+hikingpath:sat_E636 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41717_11.69788 .
+
+place:tp_46.41717_11.69788 a etype:Place .
+
+hikingpath:sat_E636A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40436_11.69048 .
+
+hikingpath:sat_E637 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40247_11.77607, place:tp_46.40366_11.78718 .
+
+place:tp_46.40247_11.77607 a etype:Place .
+
+place:tp_46.40366_11.78718 a etype:Place .
+
+hikingpath:sat_E638 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.51353_11.82421, place:tp_46.51439_11.82364 .
+
+hikingpath:sat_E641 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40592_11.74001, place:tp_46.40959_11.75133 .
+
+place:tp_46.40592_11.74001 a etype:Place .
+
+place:tp_46.40959_11.75133 a etype:Place .
+
+hikingpath:sat_E643 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.43004_11.69876, place:tp_46.43005_11.71903 .
+
+place:tp_46.43004_11.69876 a etype:Place .
+
+place:tp_46.43005_11.71903 a etype:Place .
+
+hikingpath:sat_E644 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_297616001, place:tp_46.43177_11.70302, place:tp_46.43674_11.76191, place:tp_46.43866_11.71777, place:tp_46.44542_11.77176 .
+
+place:tp_46.43177_11.70302 a etype:Place .
+
+place:tp_46.43866_11.71777 a etype:Place .
+
+place:tp_46.44542_11.77176 a etype:Place .
+
+hikingpath:sat_E647 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.50868_11.80194, place:tp_46.51700_11.82420, place:tp_46.52101_11.82263, place:tp_46.52150_11.82175 .
+
+place:tp_46.50868_11.80194 a etype:Place .
+
+place:tp_46.51700_11.82420 a etype:Place .
+
+place:tp_46.52101_11.82263 a etype:Place .
+
+place:tp_46.52150_11.82175 a etype:Place .
+
+hikingpath:sat_E647A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.52101_11.82263 .
+
+hikingpath:sat_E648 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.42231_11.79185 .
+
+hikingpath:sat_E649 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.52398_11.81923 .
+
+place:tp_46.52398_11.81923 a etype:Place .
+
+hikingpath:sat_E658 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.37841_11.79454, place:tp_46.37845_11.79575 .
+
+hikingpath:sat_E660 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34351_11.70167, place:tp_46.34356_11.70153, place:tp_46.34364_11.70135, place:tp_46.34369_11.70128 .
+
+hikingpath:sat_E680 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.46174_11.88444, place:tp_46.47221_11.87173 .
+
+place:tp_46.46174_11.88444 a etype:Place .
+
+place:tp_46.47221_11.87173 a etype:Place .
+
+place:tp_46.46740_11.86930 a etype:Place .
+
+hikingpath:sat_E680A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.46740_11.86930 .
+
+hikingpath:sat_E698 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.46396_11.86236, place:tp_46.46417_11.86275, place:tp_46.46923_11.86654, place:tp_46.46982_11.86686 .
+
+place:tp_46.46923_11.86654 a etype:Place .
+
+place:tp_46.46982_11.86686 a etype:Place .
+
+place:tp_46.26690_11.84085 a etype:Place .
+
+hikingpath:sat_E703 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26690_11.84085, place:tp_46.26735_11.83935, place:tp_46.31063_11.83706, place:tp_46.31132_11.83780 .
+
+place:tp_46.26735_11.83935 a etype:Place .
+
+place:tp_46.31063_11.83706 a etype:Place .
+
+place:tp_46.31132_11.83780 a etype:Place .
+
+place:osm_node_759285952 a etype:Place .
+
+hikingpath:sat_E707 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_759285952, place:tp_46.23189_11.89455, place:tp_46.26536_11.85329, place:tp_46.26680_11.87093, place:tp_46.26690_11.84085, place:tp_46.26735_11.83935 .
+
+place:tp_46.23189_11.89455 a etype:Place .
+
+place:tp_46.26536_11.85329 a etype:Place .
+
+place:tp_46.26680_11.87093 a etype:Place .
+
+hikingpath:sat_E708 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_500342942, place:tp_46.25853_11.87227 .
+
+place:osm_node_500342942 a etype:Place .
+
+place:tp_46.25853_11.87227 a etype:Place .
+
+hikingpath:sat_E709 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_500342925, place:tp_46.23505_11.86012, place:tp_46.24455_11.85496, place:tp_46.25279_11.86233, place:tp_46.25641_11.86593 .
+
+place:osm_node_500342925 a etype:Place .
+
+place:tp_46.23505_11.86012 a etype:Place .
+
+place:tp_46.24455_11.85496 a etype:Place .
+
+place:tp_46.25279_11.86233 a etype:Place .
+
+place:tp_46.25641_11.86593 a etype:Place .
+
+hikingpath:sat_E710 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30702_11.82367, place:tp_46.30958_11.81927, place:tp_46.31014_11.82021, place:tp_46.31063_11.83706, place:tp_46.31132_11.83780 .
+
+place:tp_46.30702_11.82367 a etype:Place .
+
+place:tp_46.30958_11.81927 a etype:Place .
+
+place:tp_46.31014_11.82021 a etype:Place .
+
+hikingpath:sat_E711 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1394209513, place:tp_46.23824_11.89185 .
+
+place:osm_node_1394209513 a etype:Place .
+
+place:tp_46.23824_11.89185 a etype:Place .
+
+hikingpath:sat_E711B a etype:Trail ;
+    etype:has_passesThrough place:osm_node_500342942, place:tp_46.25853_11.87227 .
+
+place:tp_46.23068_11.84144 a etype:Place .
+
+hikingpath:sat_E713 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23068_11.84144, place:tp_46.23432_11.84158, place:tp_46.23919_11.81769, place:tp_46.23954_11.81570 .
+
+place:tp_46.23432_11.84158 a etype:Place .
+
+place:tp_46.23919_11.81769 a etype:Place .
+
+place:tp_46.23954_11.81570 a etype:Place .
+
+hikingpath:sat_E715 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_559196684, place:osm_way_129947081 .
+
+place:osm_node_559196684 a etype:Place .
+
+place:osm_way_129947081 a etype:Place .
+
+hikingpath:sat_E717 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.22990_11.81898, place:tp_46.23919_11.81769, place:tp_46.23954_11.81570 .
+
+place:tp_46.22990_11.81898 a etype:Place .
+
+hikingpath:sat_E719 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.20769_11.85763, place:tp_46.22904_11.85749 .
+
+place:tp_46.20769_11.85763 a etype:Place .
+
+place:tp_46.22904_11.85749 a etype:Place .
+
+hikingpath:sat_E721 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23624_11.84272 .
+
+place:tp_46.23624_11.84272 a etype:Place .
+
+hikingpath:sat_E723 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17392_11.86432, place:tp_46.17883_11.87995, place:tp_46.18810_11.90507 .
+
+place:tp_46.17392_11.86432 a etype:Place .
+
+place:tp_46.17883_11.87995 a etype:Place .
+
+place:tp_46.18810_11.90507 a etype:Place .
+
+hikingpath:sat_E726 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.14042_11.86198, place:tp_46.14721_11.84612, place:tp_46.14778_11.84579 .
+
+place:tp_46.14042_11.86198 a etype:Place .
+
+place:tp_46.14721_11.84612 a etype:Place .
+
+place:tp_46.14778_11.84579 a etype:Place .
+
+hikingpath:sat_E727 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.13371_11.88049, place:tp_46.14114_11.91008 .
+
+place:tp_46.13371_11.88049 a etype:Place .
+
+place:tp_46.14114_11.91008 a etype:Place .
+
+place:tp_46.13752_11.82129 a etype:Place .
+
+hikingpath:sat_E728 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.13752_11.82129 .
+
+hikingpath:sat_E728A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.14778_11.84579 .
+
+place:tp_46.15041_11.86023 a etype:Place .
+
+hikingpath:sat_E729 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.15041_11.86023, place:tp_46.15142_11.85645, place:tp_46.18786_11.90747 .
+
+place:tp_46.15142_11.85645 a etype:Place .
+
+place:tp_46.18786_11.90747 a etype:Place .
+
+place:tp_46.21068_11.84539 a etype:Place .
+
+hikingpath:sat_E731 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21068_11.84539, place:tp_46.21244_11.84981, place:tp_46.22156_11.83215 .
+
+place:tp_46.21244_11.84981 a etype:Place .
+
+place:tp_46.22156_11.83215 a etype:Place .
+
+place:tp_46.13746_11.85487 a etype:Place .
+
+hikingpath:sat_E733 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.13746_11.85487 .
+
+hikingpath:sat_E736 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.12418_11.80384 .
+
+place:tp_46.12418_11.80384 a etype:Place .
+
+hikingpath:sat_E739 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23878_11.84780 .
+
+place:tp_46.23878_11.84780 a etype:Place .
+
+hikingpath:sat_E742 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.22657_11.84669 .
+
+place:tp_46.22657_11.84669 a etype:Place .
+
+hikingpath:sat_E743 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.16582_11.85164 .
+
+place:tp_46.16582_11.85164 a etype:Place .
+
+hikingpath:sat_E744 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.16785_11.86495, place:tp_46.17883_11.87995 .
+
+place:tp_46.16785_11.86495 a etype:Place .
+
+hikingpath:sat_E749 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30958_11.81927, place:tp_46.31014_11.82021 .
+
+hikingpath:sat_E801 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.18472_11.94099, place:tp_46.19113_11.90834, place:tp_46.19129_11.92922 .
+
+place:tp_46.18472_11.94099 a etype:Place .
+
+place:tp_46.19113_11.90834 a etype:Place .
+
+place:tp_46.19129_11.92922 a etype:Place .
+
+place:tp_46.46245_10.74581 a etype:Place .
+
+hikingpath:sat_O101 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.46245_10.74581 .
+
+hikingpath:sat_O102 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41588_10.68131, place:tp_46.42260_10.68104, place:tp_46.43703_10.66697 .
+
+place:tp_46.41588_10.68131 a etype:Place .
+
+place:tp_46.42260_10.68104 a etype:Place .
+
+place:tp_46.43703_10.66697 a etype:Place .
+
+hikingpath:sat_O104 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.43538_10.67996, place:tp_46.43584_10.68306, place:tp_46.43703_10.66697, place:tp_46.44327_10.71134 .
+
+place:tp_46.43538_10.67996 a etype:Place .
+
+place:tp_46.43584_10.68306 a etype:Place .
+
+place:tp_46.44327_10.71134 a etype:Place .
+
+hikingpath:sat_O105 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.36145_10.67135, place:tp_46.37432_10.67484, place:tp_46.38235_10.66135, place:tp_46.38246_10.66127, place:tp_46.39196_10.64576 .
+
+place:tp_46.36145_10.67135 a etype:Place .
+
+place:tp_46.37432_10.67484 a etype:Place .
+
+place:tp_46.38235_10.66135 a etype:Place .
+
+place:tp_46.38246_10.66127 a etype:Place .
+
+place:tp_46.39196_10.64576 a etype:Place .
+
+hikingpath:sat_O106 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.43769_10.76617, place:tp_46.45689_10.75648 .
+
+place:tp_46.43769_10.76617 a etype:Place .
+
+place:tp_46.45689_10.75648 a etype:Place .
+
+hikingpath:sat_O107 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.46059_10.75869 .
+
+place:tp_46.46059_10.75869 a etype:Place .
+
+hikingpath:sat_O108 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_120229927, place:osm_way_73906445, place:tp_46.41594_10.82219, place:tp_46.43647_10.82498 .
+
+place:osm_way_120229927 a etype:Place .
+
+place:osm_way_73906445 a etype:Place .
+
+place:tp_46.41594_10.82219 a etype:Place .
+
+place:tp_46.43647_10.82498 a etype:Place .
+
+hikingpath:sat_O109 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.35758_10.69980, place:tp_46.36992_10.71318, place:tp_46.37420_10.71765, place:tp_46.38352_10.73841, place:tp_46.38365_10.73878 .
+
+place:tp_46.35758_10.69980 a etype:Place .
+
+place:tp_46.36992_10.71318 a etype:Place .
+
+place:tp_46.37420_10.71765 a etype:Place .
+
+place:tp_46.38352_10.73841 a etype:Place .
+
+place:tp_46.38365_10.73878 a etype:Place .
+
+hikingpath:sat_O110 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.33013_10.59921, place:tp_46.33508_10.61379, place:tp_46.33932_10.61813, place:tp_46.33976_10.55859, place:tp_46.34762_10.64360, place:tp_46.35077_10.64677 .
+
+place:tp_46.33013_10.59921 a etype:Place .
+
+place:tp_46.33508_10.61379 a etype:Place .
+
+place:tp_46.33932_10.61813 a etype:Place .
+
+place:tp_46.33976_10.55859 a etype:Place .
+
+place:tp_46.34762_10.64360 a etype:Place .
+
+place:tp_46.35077_10.64677 a etype:Place .
+
+hikingpath:sat_O110B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.33767_10.61053 .
+
+place:tp_46.33767_10.61053 a etype:Place .
+
+hikingpath:sat_O111 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26729_10.59055, place:tp_46.26731_10.59072, place:tp_46.26734_10.59079, place:tp_46.27757_10.58859, place:tp_46.29302_10.57087, place:tp_46.30644_10.57534, place:tp_46.32316_10.59946 .
+
+place:tp_46.26729_10.59055 a etype:Place .
+
+place:tp_46.26731_10.59072 a etype:Place .
+
+place:tp_46.26734_10.59079 a etype:Place .
+
+place:tp_46.27757_10.58859 a etype:Place .
+
+place:tp_46.29302_10.57087 a etype:Place .
+
+place:tp_46.30644_10.57534 a etype:Place .
+
+place:tp_46.32316_10.59946 a etype:Place .
+
+hikingpath:sat_O111A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26729_10.59055, place:tp_46.26731_10.59072 .
+
+hikingpath:sat_O112 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.44173_10.89079 .
+
+place:tp_46.44173_10.89079 a etype:Place .
+
+hikingpath:sat_O113 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.46201_11.00463, place:tp_46.47065_11.00123, place:tp_46.47195_10.99761, place:tp_46.47628_10.98589, place:tp_46.47641_10.98586 .
+
+place:tp_46.46201_11.00463 a etype:Place .
+
+place:tp_46.47065_11.00123 a etype:Place .
+
+place:tp_46.47195_10.99761 a etype:Place .
+
+place:tp_46.47628_10.98589 a etype:Place .
+
+place:tp_46.47641_10.98586 a etype:Place .
+
+hikingpath:sat_O113A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.45125_11.00682, place:tp_46.45993_10.98129, place:tp_46.46035_10.98054, place:tp_46.46639_10.97439, place:tp_46.46672_10.97507, place:tp_46.47123_10.97037 .
+
+place:tp_46.45125_11.00682 a etype:Place .
+
+place:tp_46.45993_10.98129 a etype:Place .
+
+place:tp_46.46035_10.98054 a etype:Place .
+
+place:tp_46.46639_10.97439 a etype:Place .
+
+place:tp_46.46672_10.97507 a etype:Place .
+
+place:tp_46.47123_10.97037 a etype:Place .
+
+hikingpath:sat_O115 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40974_10.92861, place:tp_46.41898_10.91537 .
+
+place:tp_46.40974_10.92861 a etype:Place .
+
+place:tp_46.41898_10.91537 a etype:Place .
+
+hikingpath:sat_O117 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2008933369, place:tp_46.37665_10.90071, place:tp_46.37692_10.90065, place:tp_46.38996_10.90121, place:tp_46.40013_10.90991, place:tp_46.40208_10.91936 .
+
+place:osm_node_2008933369 a etype:Place .
+
+place:tp_46.37665_10.90071 a etype:Place .
+
+place:tp_46.37692_10.90065 a etype:Place .
+
+place:tp_46.38996_10.90121 a etype:Place .
+
+place:tp_46.40013_10.90991 a etype:Place .
+
+place:tp_46.40208_10.91936 a etype:Place .
+
+hikingpath:sat_O117B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.37692_10.90065 .
+
+place:tp_46.41322_10.88492 a etype:Place .
+
+hikingpath:sat_O118 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41322_10.88492 .
+
+hikingpath:sat_O118A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.42452_10.90314 .
+
+place:tp_46.42452_10.90314 a etype:Place .
+
+place:tp_46.34857_10.84404 a etype:Place .
+
+hikingpath:sat_O119 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34857_10.84404, place:tp_46.34882_10.84164, place:tp_46.35174_10.88052, place:tp_46.35191_10.88050, place:tp_46.35248_10.88270 .
+
+place:tp_46.34882_10.84164 a etype:Place .
+
+place:tp_46.35174_10.88052 a etype:Place .
+
+place:tp_46.35191_10.88050 a etype:Place .
+
+place:tp_46.35248_10.88270 a etype:Place .
+
+hikingpath:sat_O119B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.35174_10.88052, place:tp_46.35248_10.88270 .
+
+hikingpath:sat_O120 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34857_10.84404, place:tp_46.34882_10.84164, place:tp_46.34884_10.84142, place:tp_46.36476_10.84300 .
+
+place:tp_46.34884_10.84142 a etype:Place .
+
+place:tp_46.36476_10.84300 a etype:Place .
+
+hikingpath:sat_O121 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1805154542, place:tp_46.35414_10.80088, place:tp_46.37679_10.81949, place:tp_46.37759_10.82280, place:tp_46.39647_10.83920 .
+
+place:osm_node_1805154542 a etype:Place .
+
+place:tp_46.35414_10.80088 a etype:Place .
+
+place:tp_46.37679_10.81949 a etype:Place .
+
+place:tp_46.37759_10.82280 a etype:Place .
+
+place:tp_46.39647_10.83920 a etype:Place .
+
+hikingpath:sat_O122 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.35040_10.62316, place:tp_46.35109_10.62396, place:tp_46.35616_10.60933, place:tp_46.35977_10.60812 .
+
+place:tp_46.35040_10.62316 a etype:Place .
+
+place:tp_46.35109_10.62396 a etype:Place .
+
+place:tp_46.35616_10.60933 a etype:Place .
+
+place:tp_46.35977_10.60812 a etype:Place .
+
+hikingpath:sat_O123 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41588_10.68131, place:tp_46.41844_10.69418, place:tp_46.42694_10.69530 .
+
+place:tp_46.41844_10.69418 a etype:Place .
+
+place:tp_46.42694_10.69530 a etype:Place .
+
+hikingpath:sat_O124 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.33738_10.59449, place:tp_46.34100_10.61274, place:tp_46.34773_10.61743, place:tp_46.34797_10.61710, place:tp_46.34841_10.62777, place:tp_46.35077_10.64677, place:tp_46.35503_10.63982 .
+
+place:tp_46.33738_10.59449 a etype:Place .
+
+place:tp_46.34100_10.61274 a etype:Place .
+
+place:tp_46.34773_10.61743 a etype:Place .
+
+place:tp_46.34797_10.61710 a etype:Place .
+
+place:tp_46.34841_10.62777 a etype:Place .
+
+place:tp_46.35503_10.63982 a etype:Place .
+
+hikingpath:sat_O125 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.36509_10.64912 .
+
+place:tp_46.36509_10.64912 a etype:Place .
+
+hikingpath:sat_O126 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.30822_10.66293, place:tp_46.31171_10.66026 .
+
+place:tp_46.30822_10.66293 a etype:Place .
+
+place:tp_46.31171_10.66026 a etype:Place .
+
+hikingpath:sat_O127 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.36885_10.64491, place:tp_46.37432_10.67484 .
+
+place:tp_46.36885_10.64491 a etype:Place .
+
+hikingpath:sat_O129 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34797_10.61710, place:tp_46.35040_10.62316, place:tp_46.35109_10.62396, place:tp_46.36181_10.63846, place:tp_46.36771_10.62986 .
+
+place:tp_46.36181_10.63846 a etype:Place .
+
+place:tp_46.36771_10.62986 a etype:Place .
+
+hikingpath:sat_O131 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41090_10.96887, place:tp_46.41214_10.97090, place:tp_46.43619_10.95606, place:tp_46.43934_10.96592, place:tp_46.44127_10.96899, place:tp_46.45575_10.96163, place:tp_46.45631_10.96251 .
+
+place:tp_46.41090_10.96887 a etype:Place .
+
+place:tp_46.41214_10.97090 a etype:Place .
+
+place:tp_46.43619_10.95606 a etype:Place .
+
+place:tp_46.43934_10.96592 a etype:Place .
+
+place:tp_46.44127_10.96899 a etype:Place .
+
+place:tp_46.45575_10.96163 a etype:Place .
+
+place:tp_46.45631_10.96251 a etype:Place .
+
+place:osm_way_174538914 a etype:Place .
+
+hikingpath:sat_O132 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_174538914, place:tp_46.38352_10.73841 .
+
+hikingpath:sat_O133 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1348533228, place:tp_46.42468_10.84555, place:tp_46.42468_10.84643, place:tp_46.42858_10.86656, place:tp_46.43032_10.87529, place:tp_46.43033_10.87569, place:tp_46.44173_10.89079, place:tp_46.45673_10.94919, place:tp_46.45706_10.94943, place:tp_46.46389_10.98240, place:tp_46.46639_10.97439, place:tp_46.46672_10.97507, place:tp_46.46975_10.98948, place:tp_46.47628_10.98589, place:tp_46.47641_10.98586, place:tp_46.51215_11.04920, place:tp_46.52281_11.08508 .
+
+place:osm_node_1348533228 a etype:Place .
+
+place:tp_46.42468_10.84555 a etype:Place .
+
+place:tp_46.42468_10.84643 a etype:Place .
+
+place:tp_46.42858_10.86656 a etype:Place .
+
+place:tp_46.43032_10.87529 a etype:Place .
+
+place:tp_46.43033_10.87569 a etype:Place .
+
+place:tp_46.45673_10.94919 a etype:Place .
+
+place:tp_46.45706_10.94943 a etype:Place .
+
+place:tp_46.46389_10.98240 a etype:Place .
+
+place:tp_46.46975_10.98948 a etype:Place .
+
+place:tp_46.51215_11.04920 a etype:Place .
+
+place:tp_46.52281_11.08508 a etype:Place .
+
+hikingpath:sat_O133A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.42468_10.84555 .
+
+place:odt_311 a etype:Place .
+
+hikingpath:sat_O133B a etype:Trail ;
+    etype:has_passesThrough place:odt_311, place:osm_node_2008933369, place:osm_node_2008968354, place:osm_node_4279745175, place:tp_46.40013_10.90991, place:tp_46.42452_10.90314 .
+
+place:osm_node_2008968354 a etype:Place .
+
+place:osm_node_4279745175 a etype:Place .
+
+hikingpath:sat_O134 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_95467400, place:tp_46.45125_11.00682, place:tp_46.45224_10.99486, place:tp_46.45575_10.96163, place:tp_46.45631_10.96251, place:tp_46.45673_10.94919, place:tp_46.45706_10.94943 .
+
+place:osm_way_95467400 a etype:Place .
+
+place:tp_46.45224_10.99486 a etype:Place .
+
+hikingpath:sat_O136 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.43032_10.87529, place:tp_46.43033_10.87569 .
+
+hikingpath:sat_O137 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.29218_10.60640, place:tp_46.29315_10.61031, place:tp_46.30226_10.59964, place:tp_46.32118_10.61837, place:tp_46.32670_10.60887, place:tp_46.33445_10.61414, place:tp_46.33495_10.61393 .
+
+place:tp_46.29218_10.60640 a etype:Place .
+
+place:tp_46.29315_10.61031 a etype:Place .
+
+place:tp_46.30226_10.59964 a etype:Place .
+
+place:tp_46.32118_10.61837 a etype:Place .
+
+place:tp_46.32670_10.60887 a etype:Place .
+
+place:tp_46.33445_10.61414 a etype:Place .
+
+place:tp_46.33495_10.61393 a etype:Place .
+
+hikingpath:sat_O137A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.29080_10.60555 .
+
+place:tp_46.29080_10.60555 a etype:Place .
+
+hikingpath:sat_O138 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.38275_10.65416, place:tp_46.38276_10.65359, place:tp_46.38847_10.63892 .
+
+place:tp_46.38275_10.65416 a etype:Place .
+
+place:tp_46.38276_10.65359 a etype:Place .
+
+place:tp_46.38847_10.63892 a etype:Place .
+
+hikingpath:sat_O139 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.35767_10.61347, place:tp_46.36908_10.63100, place:tp_46.38246_10.66127, place:tp_46.38275_10.65416, place:tp_46.38276_10.65359 .
+
+place:tp_46.35767_10.61347 a etype:Place .
+
+place:tp_46.36908_10.63100 a etype:Place .
+
+hikingpath:sat_O140 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.39279_10.70842, place:tp_46.39820_10.70548 .
+
+place:tp_46.39279_10.70842 a etype:Place .
+
+place:tp_46.39820_10.70548 a etype:Place .
+
+hikingpath:sat_O140B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.39279_10.70842, place:tp_46.39820_10.70548 .
+
+hikingpath:sat_O141 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34546_10.57695 .
+
+place:tp_46.34546_10.57695 a etype:Place .
+
+hikingpath:sat_O142 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.46063_10.98824 .
+
+place:tp_46.46063_10.98824 a etype:Place .
+
+hikingpath:sat_O144 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.32918_10.63013, place:tp_46.33445_10.61414, place:tp_46.33495_10.61393 .
+
+place:tp_46.32918_10.63013 a etype:Place .
+
+hikingpath:sat_O147 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.45993_10.98129, place:tp_46.46035_10.98054, place:tp_46.46063_10.98824, place:tp_46.47065_11.00123, place:tp_46.47195_10.99761 .
+
+hikingpath:sat_O149 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41090_10.96887, place:tp_46.41214_10.97090, place:tp_46.43934_10.96592, place:tp_46.44127_10.96899, place:tp_46.44265_10.98793 .
+
+place:tp_46.44265_10.98793 a etype:Place .
+
+hikingpath:sat_O157 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.50122_11.07082, place:tp_46.51000_11.05190 .
+
+place:tp_46.50122_11.07082 a etype:Place .
+
+place:tp_46.51000_11.05190 a etype:Place .
+
+place:tp_46.28583_10.60157 a etype:Place .
+
+hikingpath:sat_O161 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.28583_10.60157, place:tp_46.29206_10.59684 .
+
+place:tp_46.29206_10.59684 a etype:Place .
+
+hikingpath:sat_O171 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_11138357309, place:tp_46.39722_10.83726 .
+
+place:osm_node_11138357309 a etype:Place .
+
+place:tp_46.39722_10.83726 a etype:Place .
+
+hikingpath:sat_O172 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.40028_10.79304 .
+
+place:tp_46.40028_10.79304 a etype:Place .
+
+hikingpath:sat_O201 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26664_10.82260, place:tp_46.26683_10.82261, place:tp_46.26961_10.81721, place:tp_46.27408_10.82354, place:tp_46.27414_10.82324 .
+
+place:tp_46.26664_10.82260 a etype:Place .
+
+place:tp_46.26683_10.82261 a etype:Place .
+
+place:tp_46.26961_10.81721 a etype:Place .
+
+place:tp_46.27408_10.82354 a etype:Place .
+
+place:tp_46.27414_10.82324 a etype:Place .
+
+place:tp_46.27364_10.81747 a etype:Place .
+
+hikingpath:sat_O202 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.27364_10.81747, place:tp_46.27414_10.82324, place:tp_46.28661_10.80924 .
+
+place:tp_46.28661_10.80924 a etype:Place .
+
+hikingpath:sat_O205 a etype:Trail ;
+    etype:has_passesThrough place:osm_relation_11116389 .
+
+place:osm_relation_11116389 a etype:Place .
+
+hikingpath:sat_O206 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_95877357, place:tp_46.25314_10.65693 .
+
+place:osm_way_95877357 a etype:Place .
+
+place:tp_46.25314_10.65693 a etype:Place .
+
+hikingpath:sat_O209 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21738_10.57679 .
+
+place:tp_46.21738_10.57679 a etype:Place .
+
+hikingpath:sat_O211 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.20534_10.73417, place:tp_46.20638_10.72524 .
+
+place:tp_46.20534_10.73417 a etype:Place .
+
+place:tp_46.20638_10.72524 a etype:Place .
+
+hikingpath:sat_O212 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_13045926439, place:osm_way_181210538 .
+
+place:osm_node_13045926439 a etype:Place .
+
+place:osm_way_181210538 a etype:Place .
+
+place:tp_46.10876_10.64413 a etype:Place .
+
+hikingpath:sat_O213 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.10876_10.64413 .
+
+hikingpath:sat_O215 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2347316011, place:tp_46.11835_10.61816, place:tp_46.12340_10.62903, place:tp_46.14872_10.68225 .
+
+place:osm_node_2347316011 a etype:Place .
+
+place:tp_46.11835_10.61816 a etype:Place .
+
+place:tp_46.12340_10.62903 a etype:Place .
+
+place:tp_46.14872_10.68225 a etype:Place .
+
+place:tp_46.21630_10.72606 a etype:Place .
+
+hikingpath:sat_O216 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21630_10.72606, place:tp_46.22289_10.72236, place:tp_46.22463_10.72580, place:tp_46.25237_10.71466, place:tp_46.26523_10.73372 .
+
+place:tp_46.22289_10.72236 a etype:Place .
+
+place:tp_46.22463_10.72580 a etype:Place .
+
+place:tp_46.25237_10.71466 a etype:Place .
+
+place:tp_46.26523_10.73372 a etype:Place .
+
+place:osm_node_472273794 a etype:Place .
+
+hikingpath:sat_O217 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_472273794, place:osm_relation_11155756, place:osm_way_61852742, place:tp_46.21766_10.75243, place:tp_46.22370_10.75364, place:tp_46.23940_10.79862, place:tp_46.24519_10.78949, place:tp_46.24728_10.77959 .
+
+place:osm_relation_11155756 a etype:Place .
+
+place:osm_way_61852742 a etype:Place .
+
+place:tp_46.21766_10.75243 a etype:Place .
+
+place:tp_46.22370_10.75364 a etype:Place .
+
+place:tp_46.23940_10.79862 a etype:Place .
+
+place:tp_46.24519_10.78949 a etype:Place .
+
+place:tp_46.24728_10.77959 a etype:Place .
+
+hikingpath:sat_O220 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21118_10.62302, place:tp_46.23293_10.64323, place:tp_46.24318_10.65222, place:tp_46.24341_10.65158 .
+
+place:tp_46.21118_10.62302 a etype:Place .
+
+place:tp_46.23293_10.64323 a etype:Place .
+
+place:tp_46.24318_10.65222 a etype:Place .
+
+place:tp_46.24341_10.65158 a etype:Place .
+
+hikingpath:sat_O221 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_94835545 .
+
+place:osm_way_94835545 a etype:Place .
+
+place:osm_way_82967465 a etype:Place .
+
+hikingpath:sat_O222 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_82967465, place:tp_46.09054_10.56659, place:tp_46.09649_10.60131 .
+
+place:tp_46.09054_10.56659 a etype:Place .
+
+place:tp_46.09649_10.60131 a etype:Place .
+
+place:osm_node_2371034234 a etype:Place .
+
+hikingpath:sat_O223 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2371034234, place:osm_node_2371034239, place:tp_46.04537_10.62432, place:tp_46.04863_10.58809, place:tp_46.04890_10.61634, place:tp_46.04955_10.61138, place:tp_46.04956_10.61122, place:tp_46.05325_10.59943, place:tp_46.05370_10.60002, place:tp_46.06147_10.54565 .
+
+place:osm_node_2371034239 a etype:Place .
+
+place:tp_46.04537_10.62432 a etype:Place .
+
+place:tp_46.04863_10.58809 a etype:Place .
+
+place:tp_46.04890_10.61634 a etype:Place .
+
+place:tp_46.04955_10.61138 a etype:Place .
+
+place:tp_46.04956_10.61122 a etype:Place .
+
+place:tp_46.05325_10.59943 a etype:Place .
+
+place:tp_46.05370_10.60002 a etype:Place .
+
+place:tp_46.06147_10.54565 a etype:Place .
+
+hikingpath:sat_O223B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04451_10.62443 .
+
+place:tp_46.04451_10.62443 a etype:Place .
+
+place:tp_46.07951_10.61261 a etype:Place .
+
+hikingpath:sat_O224 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07951_10.61261 .
+
+place:osm_node_3721331654 a etype:Place .
+
+hikingpath:sat_O225 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_3721331654, place:osm_way_367464095, place:tp_46.03505_10.72217, place:tp_46.03522_10.72194, place:tp_46.03915_10.71924, place:tp_46.04239_10.68262, place:tp_46.04285_10.69043, place:tp_46.04335_10.67876, place:tp_46.04608_10.66941, place:tp_46.04926_10.66141, place:tp_46.05537_10.64402, place:tp_46.06637_10.63526 .
+
+place:osm_way_367464095 a etype:Place .
+
+place:tp_46.03505_10.72217 a etype:Place .
+
+place:tp_46.03522_10.72194 a etype:Place .
+
+place:tp_46.03915_10.71924 a etype:Place .
+
+place:tp_46.04239_10.68262 a etype:Place .
+
+place:tp_46.04285_10.69043 a etype:Place .
+
+place:tp_46.04335_10.67876 a etype:Place .
+
+place:tp_46.04608_10.66941 a etype:Place .
+
+place:tp_46.04926_10.66141 a etype:Place .
+
+place:tp_46.05537_10.64402 a etype:Place .
+
+place:tp_46.06637_10.63526 a etype:Place .
+
+place:tp_46.04819_10.67481 a etype:Place .
+
+hikingpath:sat_O225A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04819_10.67481, place:tp_46.05359_10.66787 .
+
+place:tp_46.05359_10.66787 a etype:Place .
+
+place:tp_46.03023_10.68605 a etype:Place .
+
+hikingpath:sat_O225B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.03023_10.68605, place:tp_46.03522_10.72194, place:tp_46.04239_10.68262 .
+
+hikingpath:sat_O226 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.24728_10.77959, place:tp_46.24775_10.81187, place:tp_46.24816_10.79852, place:tp_46.24919_10.78186, place:tp_46.25096_10.78419 .
+
+place:tp_46.24775_10.81187 a etype:Place .
+
+place:tp_46.24816_10.79852 a etype:Place .
+
+place:tp_46.24919_10.78186 a etype:Place .
+
+place:tp_46.25096_10.78419 a etype:Place .
+
+hikingpath:sat_O232 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.22736_10.79040, place:tp_46.23589_10.78305, place:tp_46.23689_10.78214 .
+
+place:tp_46.22736_10.79040 a etype:Place .
+
+place:tp_46.23589_10.78305 a etype:Place .
+
+place:tp_46.23689_10.78214 a etype:Place .
+
+hikingpath:sat_O233 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26252_10.64699, place:tp_46.26264_10.64671 .
+
+place:tp_46.26252_10.64699 a etype:Place .
+
+place:tp_46.26264_10.64671 a etype:Place .
+
+hikingpath:sat_O234 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.24341_10.65158, place:tp_46.26264_10.64671, place:tp_46.26271_10.64398, place:tp_46.26292_10.64445 .
+
+place:tp_46.26271_10.64398 a etype:Place .
+
+place:tp_46.26292_10.64445 a etype:Place .
+
+place:osm_node_677416720 a etype:Place .
+
+hikingpath:sat_O235 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_677416720 .
+
+hikingpath:sat_O238 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.22024_10.73743, place:tp_46.22113_10.74001, place:tp_46.22232_10.74104 .
+
+place:tp_46.22024_10.73743 a etype:Place .
+
+place:tp_46.22113_10.74001 a etype:Place .
+
+place:tp_46.22232_10.74104 a etype:Place .
+
+hikingpath:sat_O239 a etype:Trail ;
+    etype:has_passesThrough place:osm_relation_11153796, place:tp_46.22113_10.74001, place:tp_46.22232_10.74104, place:tp_46.22289_10.72236, place:tp_46.22463_10.72580 .
+
+place:osm_relation_11153796 a etype:Place .
+
+hikingpath:sat_O240 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05143_10.51144, place:tp_46.05177_10.51201, place:tp_46.07104_10.54080, place:tp_46.08354_10.55846, place:tp_46.09605_10.56513, place:tp_46.10629_10.56450 .
+
+place:tp_46.05143_10.51144 a etype:Place .
+
+place:tp_46.05177_10.51201 a etype:Place .
+
+place:tp_46.07104_10.54080 a etype:Place .
+
+place:tp_46.08354_10.55846 a etype:Place .
+
+place:tp_46.09605_10.56513 a etype:Place .
+
+place:tp_46.10629_10.56450 a etype:Place .
+
+place:tp_46.04915_10.50840 a etype:Place .
+
+hikingpath:sat_O242 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04915_10.50840, place:tp_46.05138_10.51134, place:tp_46.05143_10.51144, place:tp_46.05177_10.51201 .
+
+place:tp_46.05138_10.51134 a etype:Place .
+
+hikingpath:sat_O244 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.11656_10.70251, place:tp_46.13823_10.69310 .
+
+place:tp_46.11656_10.70251 a etype:Place .
+
+place:tp_46.13823_10.69310 a etype:Place .
+
+hikingpath:sat_O245 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04915_10.50840, place:tp_46.05766_10.50582 .
+
+place:tp_46.05766_10.50582 a etype:Place .
+
+hikingpath:sat_O248 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2371034236, place:tp_46.07645_10.56416 .
+
+place:osm_node_2371034236 a etype:Place .
+
+place:tp_46.07645_10.56416 a etype:Place .
+
+hikingpath:sat_O249 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2371034239, place:tp_46.00589_10.55963, place:tp_46.04156_10.56723, place:tp_46.04166_10.56744 .
+
+place:tp_46.00589_10.55963 a etype:Place .
+
+place:tp_46.04156_10.56723 a etype:Place .
+
+place:tp_46.04166_10.56744 a etype:Place .
+
+hikingpath:sat_O249B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04156_10.56723 .
+
+hikingpath:sat_O250 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2369359876, place:tp_45.95504_10.51793, place:tp_45.96250_10.52223, place:tp_45.96262_10.52233 .
+
+place:osm_node_2369359876 a etype:Place .
+
+place:tp_45.95504_10.51793 a etype:Place .
+
+place:tp_45.96250_10.52223 a etype:Place .
+
+place:tp_45.96262_10.52233 a etype:Place .
+
+hikingpath:sat_O250A a etype:Trail ;
+    etype:has_passesThrough place:tp_45.96250_10.52223 .
+
+hikingpath:sat_O251 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_768554560, place:osm_node_833835012, place:tp_45.92353_10.54272, place:tp_45.92623_10.52312, place:tp_45.94303_10.50509, place:tp_45.95634_10.50008 .
+
+place:osm_node_768554560 a etype:Place .
+
+place:osm_node_833835012 a etype:Place .
+
+place:tp_45.92353_10.54272 a etype:Place .
+
+place:tp_45.92623_10.52312 a etype:Place .
+
+place:tp_45.94303_10.50509 a etype:Place .
+
+place:tp_45.95634_10.50008 a etype:Place .
+
+hikingpath:sat_O253 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_5022007537 .
+
+place:osm_node_5022007537 a etype:Place .
+
+place:tp_46.03917_10.62104 a etype:Place .
+
+hikingpath:sat_O254 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.03917_10.62104, place:tp_46.04955_10.61138, place:tp_46.04956_10.61122 .
+
+hikingpath:sat_O257 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92359_10.52051, place:tp_45.92397_10.52039, place:tp_45.94178_10.49367 .
+
+place:tp_45.92359_10.52051 a etype:Place .
+
+place:tp_45.92397_10.52039 a etype:Place .
+
+place:tp_45.94178_10.49367 a etype:Place .
+
+hikingpath:sat_O258 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2679422264, place:osm_node_768554560, place:tp_45.90170_10.50916, place:tp_45.92359_10.52051, place:tp_45.92397_10.52039, place:tp_45.92623_10.52312, place:tp_45.95346_10.52312 .
+
+place:osm_node_2679422264 a etype:Place .
+
+place:tp_45.90170_10.50916 a etype:Place .
+
+place:tp_45.95346_10.52312 a etype:Place .
+
+hikingpath:sat_O259 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_44030338, place:tp_45.88921_10.49155 .
+
+place:osm_way_44030338 a etype:Place .
+
+place:tp_45.88921_10.49155 a etype:Place .
+
+hikingpath:sat_O260 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05183_10.62935 .
+
+place:tp_46.05183_10.62935 a etype:Place .
+
+hikingpath:sat_O261 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_367464095, place:tp_46.05754_10.60024, place:tp_46.06637_10.63526, place:tp_46.07076_10.66004 .
+
+place:tp_46.05754_10.60024 a etype:Place .
+
+place:tp_46.07076_10.66004 a etype:Place .
+
+place:tp_46.05779_10.57512 a etype:Place .
+
+hikingpath:sat_O261A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05779_10.57512, place:tp_46.05888_10.59637 .
+
+place:tp_46.05888_10.59637 a etype:Place .
+
+hikingpath:sat_O262 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_2425950477, place:tp_46.01383_10.60020, place:tp_46.01386_10.60131 .
+
+place:osm_node_2425950477 a etype:Place .
+
+place:tp_46.01383_10.60020 a etype:Place .
+
+place:tp_46.01386_10.60131 a etype:Place .
+
+hikingpath:sat_O262B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.01383_10.60020 .
+
+hikingpath:sat_O264 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04777_10.63675 .
+
+place:tp_46.04777_10.63675 a etype:Place .
+
+hikingpath:sat_O265 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_173506566, place:tp_46.26664_10.82260, place:tp_46.26683_10.82261 .
+
+place:osm_way_173506566 a etype:Place .
+
+hikingpath:sat_O266 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.24657_10.79284 .
+
+place:tp_46.24657_10.79284 a etype:Place .
+
+hikingpath:sat_O267 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.25083_10.79979, place:tp_46.25088_10.80000 .
+
+place:tp_46.25083_10.79979 a etype:Place .
+
+place:tp_46.25088_10.80000 a etype:Place .
+
+place:tp_46.25228_10.79492 a etype:Place .
+
+hikingpath:sat_O267A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.25228_10.79492, place:tp_46.26641_10.80401 .
+
+place:tp_46.26641_10.80401 a etype:Place .
+
+hikingpath:sat_O267B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.25083_10.79979 .
+
+hikingpath:sat_O268 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26271_10.64398 .
+
+hikingpath:sat_O269 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23589_10.78305 .
+
+place:tp_46.21439_10.79280 a etype:Place .
+
+hikingpath:sat_O277 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21439_10.79280, place:tp_46.22698_10.78990, place:tp_46.22739_10.79031 .
+
+place:tp_46.22698_10.78990 a etype:Place .
+
+place:tp_46.22739_10.79031 a etype:Place .
+
+place:tp_46.21029_10.78248 a etype:Place .
+
+hikingpath:sat_O278 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21029_10.78248, place:tp_46.22698_10.78990, place:tp_46.22739_10.79031 .
+
+place:osm_node_457877990 a etype:Place .
+
+hikingpath:sat_O300 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_457877990, place:tp_46.05276_10.85363, place:tp_46.05518_10.85310, place:tp_46.05730_10.87221, place:tp_46.05860_10.75128, place:tp_46.06107_10.75184, place:tp_46.06602_10.89471, place:tp_46.06688_10.89542, place:tp_46.07731_10.74540, place:tp_46.12984_10.76002, place:tp_46.17078_10.74576 .
+
+place:tp_46.05276_10.85363 a etype:Place .
+
+place:tp_46.05518_10.85310 a etype:Place .
+
+place:tp_46.05730_10.87221 a etype:Place .
+
+place:tp_46.05860_10.75128 a etype:Place .
+
+place:tp_46.06107_10.75184 a etype:Place .
+
+place:tp_46.06602_10.89471 a etype:Place .
+
+place:tp_46.06688_10.89542 a etype:Place .
+
+place:tp_46.07731_10.74540 a etype:Place .
+
+place:tp_46.12984_10.76002 a etype:Place .
+
+place:tp_46.17078_10.74576 a etype:Place .
+
+hikingpath:sat_O301 a etype:Trail ;
+    etype:has_passesThrough place:odt_459, place:osm_node_453629817, place:tp_46.18161_10.98676, place:tp_46.18723_10.96744, place:tp_46.18976_10.96081, place:tp_46.19089_10.96271, place:tp_46.20194_10.93343, place:tp_46.20638_10.92708, place:tp_46.20719_10.92166, place:tp_46.21625_10.90349, place:tp_46.21954_10.88957, place:tp_46.21958_10.88913 .
+
+place:odt_459 a etype:Place .
+
+place:osm_node_453629817 a etype:Place .
+
+place:tp_46.18161_10.98676 a etype:Place .
+
+place:tp_46.18723_10.96744 a etype:Place .
+
+place:tp_46.18976_10.96081 a etype:Place .
+
+place:tp_46.19089_10.96271 a etype:Place .
+
+place:tp_46.20194_10.93343 a etype:Place .
+
+place:tp_46.20638_10.92708 a etype:Place .
+
+place:tp_46.20719_10.92166 a etype:Place .
+
+place:tp_46.21625_10.90349 a etype:Place .
+
+place:tp_46.21954_10.88957 a etype:Place .
+
+place:tp_46.21958_10.88913 a etype:Place .
+
+hikingpath:sat_O303 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_475854894, place:tp_46.18083_10.90589, place:tp_46.19107_10.88870 .
+
+place:osm_node_475854894 a etype:Place .
+
+place:tp_46.18083_10.90589 a etype:Place .
+
+place:tp_46.19107_10.88870 a etype:Place .
+
+place:osm_node_3048267920 a etype:Place .
+
+hikingpath:sat_O304 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_3048267920, place:tp_46.15058_10.84772, place:tp_46.15091_10.84838 .
+
+place:tp_46.15058_10.84772 a etype:Place .
+
+place:tp_46.15091_10.84838 a etype:Place .
+
+hikingpath:sat_O305 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.18764_10.89857, place:tp_46.20547_10.90332 .
+
+place:tp_46.18764_10.89857 a etype:Place .
+
+place:tp_46.20547_10.90332 a etype:Place .
+
+hikingpath:sat_O305A a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1861275205, place:tp_46.17443_10.89931 .
+
+place:osm_node_1861275205 a etype:Place .
+
+place:tp_46.17443_10.89931 a etype:Place .
+
+hikingpath:sat_O306 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21625_10.90349, place:tp_46.24037_10.90812, place:tp_46.24050_10.90814, place:tp_46.25421_10.90713, place:tp_46.26084_10.91300, place:tp_46.27527_10.91245, place:tp_46.27567_10.91232 .
+
+place:tp_46.24037_10.90812 a etype:Place .
+
+place:tp_46.24050_10.90814 a etype:Place .
+
+place:tp_46.25421_10.90713 a etype:Place .
+
+place:tp_46.26084_10.91300 a etype:Place .
+
+place:tp_46.27527_10.91245 a etype:Place .
+
+place:tp_46.27567_10.91232 a etype:Place .
+
+hikingpath:sat_O307 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_310139031, place:tp_46.15058_10.84772, place:tp_46.15091_10.84838, place:tp_46.15732_10.81539, place:tp_46.15739_10.82911, place:tp_46.15748_10.80669 .
+
+place:osm_node_310139031 a etype:Place .
+
+place:tp_46.15732_10.81539 a etype:Place .
+
+place:tp_46.15739_10.82911 a etype:Place .
+
+place:tp_46.15748_10.80669 a etype:Place .
+
+place:tp_46.32776_10.93266 a etype:Place .
+
+hikingpath:sat_O308 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.32776_10.93266, place:tp_46.33432_10.92783 .
+
+place:tp_46.33432_10.92783 a etype:Place .
+
+hikingpath:sat_O308B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.33008_10.93706, place:tp_46.33012_10.93748 .
+
+place:tp_46.33008_10.93706 a etype:Place .
+
+place:tp_46.33012_10.93748 a etype:Place .
+
+place:tp_46.26397_10.94772 a etype:Place .
+
+hikingpath:sat_O309 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26397_10.94772, place:tp_46.26484_10.95431 .
+
+place:tp_46.26484_10.95431 a etype:Place .
+
+hikingpath:sat_O310 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.27527_10.91245, place:tp_46.27567_10.91232 .
+
+hikingpath:sat_O313 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_80307300, place:tp_46.33970_10.96875, place:tp_46.36762_11.01499 .
+
+place:osm_way_80307300 a etype:Place .
+
+place:tp_46.33970_10.96875 a etype:Place .
+
+place:tp_46.36762_11.01499 a etype:Place .
+
+hikingpath:sat_O313B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34830_11.00005 .
+
+place:tp_46.34830_11.00005 a etype:Place .
+
+hikingpath:sat_O314 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.20638_10.92708, place:tp_46.20719_10.92166, place:tp_46.21377_10.92243, place:tp_46.22872_10.92391, place:tp_46.23563_10.92243, place:tp_46.24268_10.91845, place:tp_46.24330_10.91875, place:tp_46.25552_10.92522 .
+
+place:tp_46.21377_10.92243 a etype:Place .
+
+place:tp_46.22872_10.92391 a etype:Place .
+
+place:tp_46.23563_10.92243 a etype:Place .
+
+place:tp_46.24268_10.91845 a etype:Place .
+
+place:tp_46.24330_10.91875 a etype:Place .
+
+place:tp_46.25552_10.92522 a etype:Place .
+
+hikingpath:sat_O316 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21007_10.89498, place:tp_46.21083_10.89475 .
+
+place:tp_46.21007_10.89498 a etype:Place .
+
+place:tp_46.21083_10.89475 a etype:Place .
+
+place:osm_way_121064776 a etype:Place .
+
+hikingpath:sat_O317 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_121064776, place:tp_46.19220_10.88144 .
+
+place:tp_46.19220_10.88144 a etype:Place .
+
+hikingpath:sat_O318 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17591_10.87670, place:tp_46.19189_10.86627 .
+
+place:tp_46.17591_10.87670 a etype:Place .
+
+place:tp_46.19189_10.86627 a etype:Place .
+
+hikingpath:sat_O318A a etype:Trail ;
+    etype:has_passesThrough place:osm_node_455646516, place:tp_46.15429_10.89873, place:tp_46.15433_10.89839, place:tp_46.17514_10.87632 .
+
+place:osm_node_455646516 a etype:Place .
+
+place:tp_46.15429_10.89873 a etype:Place .
+
+place:tp_46.15433_10.89839 a etype:Place .
+
+place:tp_46.17514_10.87632 a etype:Place .
+
+hikingpath:sat_O319 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_554849478, place:tp_46.15427_10.90165, place:tp_46.16491_10.93469 .
+
+place:osm_node_554849478 a etype:Place .
+
+place:tp_46.15427_10.90165 a etype:Place .
+
+place:tp_46.16491_10.93469 a etype:Place .
+
+place:osm_node_455563522 a etype:Place .
+
+hikingpath:sat_O320 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_455563522, place:tp_46.14149_10.90234, place:tp_46.14209_10.87001, place:tp_46.14259_10.86962, place:tp_46.14274_10.87372, place:tp_46.14291_10.90135 .
+
+place:tp_46.14149_10.90234 a etype:Place .
+
+place:tp_46.14209_10.87001 a etype:Place .
+
+place:tp_46.14259_10.86962 a etype:Place .
+
+place:tp_46.14274_10.87372 a etype:Place .
+
+place:tp_46.14291_10.90135 a etype:Place .
+
+place:tp_46.15389_10.89291 a etype:Place .
+
+hikingpath:sat_O320B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.15389_10.89291 .
+
+place:tp_46.14307_10.86898 a etype:Place .
+
+hikingpath:sat_O321 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.14307_10.86898, place:tp_46.14982_10.84794, place:tp_46.15047_10.84763 .
+
+place:tp_46.14982_10.84794 a etype:Place .
+
+place:tp_46.15047_10.84763 a etype:Place .
+
+place:tp_46.17063_10.93145 a etype:Place .
+
+hikingpath:sat_O322 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17063_10.93145, place:tp_46.17082_10.93130, place:tp_46.17097_10.93076, place:tp_46.17114_10.92983, place:tp_46.17881_10.93231, place:tp_46.18085_10.92785 .
+
+place:tp_46.17082_10.93130 a etype:Place .
+
+place:tp_46.17097_10.93076 a etype:Place .
+
+place:tp_46.17114_10.92983 a etype:Place .
+
+place:tp_46.17881_10.93231 a etype:Place .
+
+place:tp_46.18085_10.92785 a etype:Place .
+
+place:osm_way_38612573 a etype:Place .
+
+hikingpath:sat_O323 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_38612573, place:tp_46.17549_10.87198, place:tp_46.17574_10.88852, place:tp_46.17591_10.87670, place:tp_46.17755_10.88659, place:tp_46.17844_10.86115 .
+
+place:tp_46.17549_10.87198 a etype:Place .
+
+place:tp_46.17574_10.88852 a etype:Place .
+
+place:tp_46.17755_10.88659 a etype:Place .
+
+place:tp_46.17844_10.86115 a etype:Place .
+
+hikingpath:sat_O325 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_38564018, place:tp_46.11369_10.87887, place:tp_46.12988_10.87993, place:tp_46.14209_10.87001, place:tp_46.14259_10.86962 .
+
+place:osm_way_38564018 a etype:Place .
+
+place:tp_46.11369_10.87887 a etype:Place .
+
+place:tp_46.12988_10.87993 a etype:Place .
+
+place:tp_46.13587_10.88310 a etype:Place .
+
+hikingpath:sat_O325B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.13587_10.88310 .
+
+place:tp_46.13634_10.93007 a etype:Place .
+
+hikingpath:sat_O326 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.13634_10.93007, place:tp_46.14207_10.91681 .
+
+place:tp_46.14207_10.91681 a etype:Place .
+
+hikingpath:sat_O327 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17514_10.87632 .
+
+hikingpath:sat_O328 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.19220_10.88144 .
+
+place:tp_46.27646_10.89776 a etype:Place .
+
+hikingpath:sat_O329 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.27646_10.89776, place:tp_46.28047_10.87374, place:tp_46.28986_10.87876, place:tp_46.29096_10.88028, place:tp_46.31507_10.88014 .
+
+place:tp_46.28047_10.87374 a etype:Place .
+
+place:tp_46.28986_10.87876 a etype:Place .
+
+place:tp_46.29096_10.88028 a etype:Place .
+
+place:tp_46.31507_10.88014 a etype:Place .
+
+hikingpath:sat_O330 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.22475_10.93109, place:tp_46.22475_10.93129, place:tp_46.24220_10.94168, place:tp_46.24456_10.95983, place:tp_46.25106_10.96599, place:tp_46.25117_10.96725, place:tp_46.26277_10.98351, place:tp_46.26681_10.98650 .
+
+place:tp_46.22475_10.93109 a etype:Place .
+
+place:tp_46.22475_10.93129 a etype:Place .
+
+place:tp_46.24220_10.94168 a etype:Place .
+
+place:tp_46.24456_10.95983 a etype:Place .
+
+place:tp_46.25106_10.96599 a etype:Place .
+
+place:tp_46.25117_10.96725 a etype:Place .
+
+place:tp_46.26277_10.98351 a etype:Place .
+
+place:tp_46.26681_10.98650 a etype:Place .
+
+hikingpath:sat_O330A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.25106_10.96599, place:tp_46.25117_10.96725 .
+
+hikingpath:sat_O331 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_6592652529, place:tp_46.21007_10.89498, place:tp_46.21083_10.89475, place:tp_46.21954_10.88957, place:tp_46.21958_10.88913, place:tp_46.22031_10.88738 .
+
+place:osm_node_6592652529 a etype:Place .
+
+place:tp_46.22031_10.88738 a etype:Place .
+
+place:osm_way_203593405 a etype:Place .
+
+hikingpath:sat_O332 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_203593405, place:tp_46.13581_10.95274 .
+
+place:tp_46.13581_10.95274 a etype:Place .
+
+place:tp_46.14170_10.81272 a etype:Place .
+
+hikingpath:sat_O333 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.14170_10.81272, place:tp_46.15037_10.81334 .
+
+place:tp_46.15037_10.81334 a etype:Place .
+
+hikingpath:sat_O334 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.24037_10.90812, place:tp_46.24050_10.90814, place:tp_46.24163_10.89078, place:tp_46.24224_10.89570, place:tp_46.24268_10.91845 .
+
+place:tp_46.24163_10.89078 a etype:Place .
+
+place:tp_46.24224_10.89570 a etype:Place .
+
+hikingpath:sat_O335 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.29421_10.91999, place:tp_46.30130_10.91925, place:tp_46.32378_10.88671 .
+
+place:tp_46.29421_10.91999 a etype:Place .
+
+place:tp_46.30130_10.91925 a etype:Place .
+
+place:tp_46.32378_10.88671 a etype:Place .
+
+hikingpath:sat_O336 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1431217188, place:osm_node_1575879579, place:osm_node_1992845886, place:tp_46.23042_10.89004, place:tp_46.24163_10.89078, place:tp_46.24224_10.89570, place:tp_46.28244_10.90442, place:tp_46.29421_10.91999, place:tp_46.30737_10.93749, place:tp_46.30972_10.94642 .
+
+place:osm_node_1431217188 a etype:Place .
+
+place:osm_node_1575879579 a etype:Place .
+
+place:osm_node_1992845886 a etype:Place .
+
+place:tp_46.23042_10.89004 a etype:Place .
+
+place:tp_46.28244_10.90442 a etype:Place .
+
+place:tp_46.30737_10.93749 a etype:Place .
+
+place:tp_46.30972_10.94642 a etype:Place .
+
+hikingpath:sat_O338 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_3069084230, place:tp_46.22217_10.96188 .
+
+place:osm_node_3069084230 a etype:Place .
+
+place:tp_46.22217_10.96188 a etype:Place .
+
+hikingpath:sat_O339 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26484_10.95431 .
+
+hikingpath:sat_O340 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.15675_10.97758, place:tp_46.15742_10.97479, place:tp_46.16084_10.94762, place:tp_46.17063_10.93145, place:tp_46.17082_10.93130, place:tp_46.17097_10.93076, place:tp_46.17114_10.92983 .
+
+place:tp_46.15675_10.97758 a etype:Place .
+
+place:tp_46.15742_10.97479 a etype:Place .
+
+place:tp_46.16084_10.94762 a etype:Place .
+
+hikingpath:sat_O340B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.15909_10.95391 .
+
+place:tp_46.15909_10.95391 a etype:Place .
+
+place:tp_46.14609_10.82171 a etype:Place .
+
+hikingpath:sat_O341 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.14609_10.82171, place:tp_46.14967_10.84802, place:tp_46.14982_10.84794, place:tp_46.15037_10.81334, place:tp_46.15047_10.84763 .
+
+place:tp_46.14967_10.84802 a etype:Place .
+
+hikingpath:sat_O341A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.14967_10.84802, place:tp_46.14982_10.84794, place:tp_46.15047_10.84763 .
+
+hikingpath:sat_O344 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_850850230 .
+
+place:osm_node_850850230 a etype:Place .
+
+hikingpath:sat_O344B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.16882_10.94897, place:tp_46.16909_10.95409 .
+
+place:tp_46.16882_10.94897 a etype:Place .
+
+place:tp_46.16909_10.95409 a etype:Place .
+
+hikingpath:sat_O345 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.10341_10.92090, place:tp_46.13601_10.91403 .
+
+place:tp_46.10341_10.92090 a etype:Place .
+
+place:tp_46.13601_10.91403 a etype:Place .
+
+hikingpath:sat_O345B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.09750_10.90208 .
+
+place:tp_46.09750_10.90208 a etype:Place .
+
+hikingpath:sat_O346 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05138_10.84589, place:tp_46.05218_10.85417, place:tp_46.05276_10.85363, place:tp_46.05518_10.85310, place:tp_46.06031_10.84801, place:tp_46.06501_10.84803, place:tp_46.06724_10.84395, place:tp_46.07080_10.84307 .
+
+place:tp_46.05138_10.84589 a etype:Place .
+
+place:tp_46.05218_10.85417 a etype:Place .
+
+place:tp_46.06031_10.84801 a etype:Place .
+
+place:tp_46.06501_10.84803 a etype:Place .
+
+place:tp_46.06724_10.84395 a etype:Place .
+
+place:tp_46.07080_10.84307 a etype:Place .
+
+hikingpath:sat_O346A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07042_10.84567 .
+
+place:tp_46.07042_10.84567 a etype:Place .
+
+hikingpath:sat_O348 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.07128_10.85502, place:tp_46.10396_10.85300, place:tp_46.12988_10.87993 .
+
+place:tp_46.07128_10.85502 a etype:Place .
+
+place:tp_46.10396_10.85300 a etype:Place .
+
+hikingpath:sat_O349 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.08582_10.88340 .
+
+place:tp_46.08582_10.88340 a etype:Place .
+
+hikingpath:sat_O349B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.06602_10.89471, place:tp_46.06688_10.89542 .
+
+place:osm_node_6243899656 a etype:Place .
+
+hikingpath:sat_O350 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_6243899656, place:tp_46.10006_10.77794 .
+
+place:tp_46.10006_10.77794 a etype:Place .
+
+place:tp_46.08729_10.90482 a etype:Place .
+
+hikingpath:sat_O351 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.08729_10.90482, place:tp_46.09749_10.90193, place:tp_46.09750_10.90208, place:tp_46.11432_10.89027, place:tp_46.11435_10.89014 .
+
+place:tp_46.09749_10.90193 a etype:Place .
+
+place:tp_46.11432_10.89027 a etype:Place .
+
+place:tp_46.11435_10.89014 a etype:Place .
+
+hikingpath:sat_O351B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.11435_10.89014 .
+
+hikingpath:sat_O352 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.15675_10.97758, place:tp_46.15742_10.97479, place:tp_46.16672_10.95861, place:tp_46.16890_10.96522 .
+
+place:tp_46.16672_10.95861 a etype:Place .
+
+place:tp_46.16890_10.96522 a etype:Place .
+
+hikingpath:sat_O352B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.16360_10.95590, place:tp_46.16909_10.95409 .
+
+place:tp_46.16360_10.95590 a etype:Place .
+
+place:tp_46.17484_10.96943 a etype:Place .
+
+hikingpath:sat_O353 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17484_10.96943 .
+
+hikingpath:sat_O354 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_298876307, place:tp_46.13975_10.79503, place:tp_46.14914_10.81002 .
+
+place:osm_node_298876307 a etype:Place .
+
+place:tp_46.13975_10.79503 a etype:Place .
+
+place:tp_46.14914_10.81002 a etype:Place .
+
+hikingpath:sat_O356 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_6243899657, place:tp_46.07397_10.75267 .
+
+place:osm_node_6243899657 a etype:Place .
+
+place:tp_46.07397_10.75267 a etype:Place .
+
+hikingpath:sat_O356A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.08919_10.76936 .
+
+place:tp_46.08919_10.76936 a etype:Place .
+
+place:tp_46.15028_10.87122 a etype:Place .
+
+hikingpath:sat_O358 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.15028_10.87122, place:tp_46.15380_10.89312, place:tp_46.15389_10.89291, place:tp_46.15429_10.89873, place:tp_46.15433_10.89839 .
+
+place:tp_46.15380_10.89312 a etype:Place .
+
+hikingpath:sat_O360 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.21749_10.98477, place:tp_46.23511_11.02021 .
+
+place:tp_46.21749_10.98477 a etype:Place .
+
+place:tp_46.23511_11.02021 a etype:Place .
+
+hikingpath:sat_O361 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.22064_10.98626, place:tp_46.23713_10.99155 .
+
+place:tp_46.22064_10.98626 a etype:Place .
+
+place:tp_46.23713_10.99155 a etype:Place .
+
+hikingpath:sat_O362 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23369_10.97326, place:tp_46.23528_10.98432 .
+
+place:tp_46.23369_10.97326 a etype:Place .
+
+place:tp_46.23528_10.98432 a etype:Place .
+
+hikingpath:sat_O363 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23369_10.97326 .
+
+hikingpath:sat_O365 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_234881372, place:tp_46.29055_10.88683 .
+
+place:osm_way_234881372 a etype:Place .
+
+place:tp_46.29055_10.88683 a etype:Place .
+
+hikingpath:sat_O369 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.24220_10.94168 .
+
+place:tp_46.24992_10.98088 a etype:Place .
+
+hikingpath:sat_O370 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.24992_10.98088 .
+
+place:tp_46.22256_10.93159 a etype:Place .
+
+hikingpath:sat_O371 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.22256_10.93159, place:tp_46.22475_10.93109, place:tp_46.22475_10.93129 .
+
+hikingpath:sat_O374 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.33008_10.93706, place:tp_46.33012_10.93748 .
+
+hikingpath:sat_O380 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.25421_10.90713, place:tp_46.26084_10.91300 .
+
+hikingpath:sat_O382 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.20693_10.86900, place:tp_46.22031_10.88738 .
+
+place:tp_46.20693_10.86900 a etype:Place .
+
+hikingpath:sat_O391 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.18611_10.86158, place:tp_46.18623_10.86154 .
+
+place:tp_46.18611_10.86158 a etype:Place .
+
+place:tp_46.18623_10.86154 a etype:Place .
+
+hikingpath:sat_O391A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.18611_10.86158 .
+
+hikingpath:sat_O396 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.17443_10.89931 .
+
+hikingpath:sat_O401 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_61972114, place:tp_45.92017_10.83269, place:tp_45.92118_10.83365, place:tp_45.93539_10.84041, place:tp_45.94598_10.85740, place:tp_45.94761_10.85932 .
+
+place:osm_way_61972114 a etype:Place .
+
+place:tp_45.92017_10.83269 a etype:Place .
+
+place:tp_45.92118_10.83365 a etype:Place .
+
+place:tp_45.93539_10.84041 a etype:Place .
+
+place:tp_45.94598_10.85740 a etype:Place .
+
+place:tp_45.94761_10.85932 a etype:Place .
+
+place:osm_node_310192154 a etype:Place .
+
+hikingpath:sat_O402 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_310192154, place:tp_45.89359_10.82628, place:tp_45.92260_10.78760, place:tp_45.92733_10.76705 .
+
+place:tp_45.89359_10.82628 a etype:Place .
+
+place:tp_45.92260_10.78760 a etype:Place .
+
+place:tp_45.92733_10.76705 a etype:Place .
+
+place:tp_45.92401_10.76157 a etype:Place .
+
+hikingpath:sat_O403 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92401_10.76157 .
+
+place:tp_45.87904_10.82823 a etype:Place .
+
+hikingpath:sat_O404 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.87904_10.82823, place:tp_45.88116_10.82403, place:tp_45.88205_10.83367, place:tp_45.88292_10.82926, place:tp_45.88633_10.83517 .
+
+place:tp_45.88116_10.82403 a etype:Place .
+
+place:tp_45.88205_10.83367 a etype:Place .
+
+place:tp_45.88292_10.82926 a etype:Place .
+
+place:tp_45.88633_10.83517 a etype:Place .
+
+hikingpath:sat_O405 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.86526_10.83268, place:tp_45.86544_10.83066, place:tp_45.87154_10.82496, place:tp_45.87393_10.82191, place:tp_45.87577_10.82797 .
+
+place:tp_45.86526_10.83268 a etype:Place .
+
+place:tp_45.86544_10.83066 a etype:Place .
+
+place:tp_45.87154_10.82496 a etype:Place .
+
+place:tp_45.87393_10.82191 a etype:Place .
+
+place:tp_45.87577_10.82797 a etype:Place .
+
+place:osm_node_1813898092 a etype:Place .
+
+hikingpath:sat_O405B a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1813898092 .
+
+hikingpath:sat_O406 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92994_10.82648, place:tp_45.93474_10.83253, place:tp_45.93802_10.83705, place:tp_45.94685_10.81835 .
+
+place:tp_45.92994_10.82648 a etype:Place .
+
+place:tp_45.93474_10.83253 a etype:Place .
+
+place:tp_45.93802_10.83705 a etype:Place .
+
+place:tp_45.94685_10.81835 a etype:Place .
+
+hikingpath:sat_O407 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.94621_10.86672, place:tp_45.95969_10.87503, place:tp_45.96845_10.87991 .
+
+place:tp_45.94621_10.86672 a etype:Place .
+
+place:tp_45.95969_10.87503 a etype:Place .
+
+place:tp_45.96845_10.87991 a etype:Place .
+
+hikingpath:sat_O407A a etype:Trail ;
+    etype:has_passesThrough place:tp_45.94619_10.86665 .
+
+place:tp_45.94619_10.86665 a etype:Place .
+
+hikingpath:sat_O408 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92816_10.88465, place:tp_45.94430_10.88076, place:tp_45.95873_10.88697, place:tp_45.97259_10.88556, place:tp_45.97277_10.88982, place:tp_45.97721_10.88784, place:tp_46.00243_10.90285, place:tp_46.02061_10.91370, place:tp_46.02311_10.91458 .
+
+place:tp_45.92816_10.88465 a etype:Place .
+
+place:tp_45.94430_10.88076 a etype:Place .
+
+place:tp_45.95873_10.88697 a etype:Place .
+
+place:tp_45.97259_10.88556 a etype:Place .
+
+place:tp_45.97277_10.88982 a etype:Place .
+
+place:tp_45.97721_10.88784 a etype:Place .
+
+place:tp_46.00243_10.90285 a etype:Place .
+
+place:tp_46.02061_10.91370 a etype:Place .
+
+place:tp_46.02311_10.91458 a etype:Place .
+
+place:osm_node_322100311 a etype:Place .
+
+hikingpath:sat_O409 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_322100311, place:tp_45.92384_10.85634, place:tp_45.94598_10.85740, place:tp_45.94619_10.86665, place:tp_45.94761_10.85932 .
+
+place:tp_45.92384_10.85634 a etype:Place .
+
+place:osm_node_290220751 a etype:Place .
+
+hikingpath:sat_O410 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_290220751 .
+
+hikingpath:sat_O411 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_12389967734, place:tp_46.02887_10.91668, place:tp_46.03656_10.89424 .
+
+place:osm_node_12389967734 a etype:Place .
+
+place:tp_46.02887_10.91668 a etype:Place .
+
+place:tp_46.03656_10.89424 a etype:Place .
+
+hikingpath:sat_O413 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_299500496, place:osm_node_434495011, place:osm_node_434495225, place:osm_way_60888512, place:tp_45.88475_10.82072, place:tp_45.88571_10.81814, place:tp_45.88631_10.80494 .
+
+place:osm_node_299500496 a etype:Place .
+
+place:osm_node_434495011 a etype:Place .
+
+place:osm_node_434495225 a etype:Place .
+
+place:osm_way_60888512 a etype:Place .
+
+place:tp_45.88475_10.82072 a etype:Place .
+
+place:tp_45.88571_10.81814 a etype:Place .
+
+place:tp_45.88631_10.80494 a etype:Place .
+
+hikingpath:sat_O414 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_528106712, place:tp_45.94652_10.74362, place:tp_45.95794_10.73668 .
+
+place:osm_node_528106712 a etype:Place .
+
+place:tp_45.94652_10.74362 a etype:Place .
+
+place:tp_45.95794_10.73668 a etype:Place .
+
+hikingpath:sat_O415 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92313_10.69886, place:tp_45.92316_10.69746 .
+
+place:tp_45.92313_10.69886 a etype:Place .
+
+place:tp_45.92316_10.69746 a etype:Place .
+
+hikingpath:sat_O416 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.85927_10.69029 .
+
+place:tp_45.85927_10.69029 a etype:Place .
+
+hikingpath:sat_O417 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_759269889, place:tp_45.86656_10.80948, place:tp_45.86769_10.81194, place:tp_45.87107_10.81569, place:tp_45.87791_10.82014, place:tp_45.88488_10.81787 .
+
+place:osm_node_759269889 a etype:Place .
+
+place:tp_45.86656_10.80948 a etype:Place .
+
+place:tp_45.86769_10.81194 a etype:Place .
+
+place:tp_45.87107_10.81569 a etype:Place .
+
+place:tp_45.87791_10.82014 a etype:Place .
+
+place:tp_45.88488_10.81787 a etype:Place .
+
+place:tp_45.88604_10.82206 a etype:Place .
+
+hikingpath:sat_O418 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.88604_10.82206 .
+
+hikingpath:sat_O419 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_262392613, place:tp_45.85794_10.72701, place:tp_45.85909_10.69851, place:tp_45.86055_10.69799 .
+
+place:osm_node_262392613 a etype:Place .
+
+place:tp_45.85794_10.72701 a etype:Place .
+
+place:tp_45.85909_10.69851 a etype:Place .
+
+place:tp_45.86055_10.69799 a etype:Place .
+
+place:osm_node_5420302430 a etype:Place .
+
+hikingpath:sat_O420 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_5420302430, place:osm_way_60133602, place:tp_45.92822_10.76597, place:tp_45.93263_10.76294, place:tp_45.96854_10.76938, place:tp_45.97046_10.77840, place:tp_45.97414_10.80468 .
+
+place:osm_way_60133602 a etype:Place .
+
+place:tp_45.92822_10.76597 a etype:Place .
+
+place:tp_45.93263_10.76294 a etype:Place .
+
+place:tp_45.96854_10.76938 a etype:Place .
+
+place:tp_45.97046_10.77840 a etype:Place .
+
+place:tp_45.97414_10.80468 a etype:Place .
+
+place:osm_node_401289411 a etype:Place .
+
+hikingpath:sat_O421 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_401289411, place:tp_45.83824_10.74731 .
+
+place:tp_45.83824_10.74731 a etype:Place .
+
+hikingpath:sat_O422 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.83341_10.79191, place:tp_45.83474_10.80174, place:tp_45.84839_10.82236, place:tp_45.85205_10.81980 .
+
+place:tp_45.83341_10.79191 a etype:Place .
+
+place:tp_45.83474_10.80174 a etype:Place .
+
+place:tp_45.84839_10.82236 a etype:Place .
+
+place:tp_45.85205_10.81980 a etype:Place .
+
+hikingpath:sat_O422A a etype:Trail ;
+    etype:has_passesThrough place:tp_45.84266_10.81978 .
+
+place:tp_45.84266_10.81978 a etype:Place .
+
+hikingpath:sat_O422B a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1737618077, place:tp_45.84266_10.81978 .
+
+place:osm_node_1737618077 a etype:Place .
+
+hikingpath:sat_O423 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92312_10.69917, place:tp_45.93163_10.69242 .
+
+place:tp_45.92312_10.69917 a etype:Place .
+
+place:tp_45.93163_10.69242 a etype:Place .
+
+hikingpath:sat_O424 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92313_10.69886, place:tp_45.92316_10.69746 .
+
+hikingpath:sat_O425 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.97116_10.90915, place:tp_45.97259_10.88556, place:tp_45.97277_10.88982, place:tp_45.97279_10.88462 .
+
+place:tp_45.97116_10.90915 a etype:Place .
+
+place:tp_45.97279_10.88462 a etype:Place .
+
+hikingpath:sat_O427 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04718_10.93832 .
+
+place:tp_46.04718_10.93832 a etype:Place .
+
+place:tp_45.95732_10.89316 a etype:Place .
+
+hikingpath:sat_O428 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.95732_10.89316 .
+
+hikingpath:sat_O429 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_415278844, place:tp_45.85601_10.82077 .
+
+place:osm_node_415278844 a etype:Place .
+
+place:tp_45.85601_10.82077 a etype:Place .
+
+place:tp_45.84314_10.80401 a etype:Place .
+
+hikingpath:sat_O430 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.84314_10.80401, place:tp_45.84761_10.80765, place:tp_45.84933_10.80852, place:tp_45.85477_10.81402, place:tp_45.85504_10.81531 .
+
+place:tp_45.84761_10.80765 a etype:Place .
+
+place:tp_45.84933_10.80852 a etype:Place .
+
+place:tp_45.85477_10.81402 a etype:Place .
+
+place:tp_45.85504_10.81531 a etype:Place .
+
+hikingpath:sat_O430B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.84761_10.80765 .
+
+hikingpath:sat_O431 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92946_10.88853 .
+
+place:tp_45.92946_10.88853 a etype:Place .
+
+hikingpath:sat_O433 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_301563023 .
+
+place:osm_node_301563023 a etype:Place .
+
+hikingpath:sat_O444 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.82959_10.59279 .
+
+place:tp_45.82959_10.59279 a etype:Place .
+
+hikingpath:sat_O445 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92822_10.76597 .
+
+place:osm_way_397478877 a etype:Place .
+
+hikingpath:sat_O448 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_397478877, place:tp_45.93235_10.68235 .
+
+place:tp_45.93235_10.68235 a etype:Place .
+
+place:tp_45.90959_10.65401 a etype:Place .
+
+hikingpath:sat_O449 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.90959_10.65401 .
+
+hikingpath:sat_O450 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_999097573, place:osm_way_232781304, place:tp_45.91095_10.64890, place:tp_45.91402_10.65185 .
+
+place:osm_node_999097573 a etype:Place .
+
+place:osm_way_232781304 a etype:Place .
+
+place:tp_45.91095_10.64890 a etype:Place .
+
+place:tp_45.91402_10.65185 a etype:Place .
+
+hikingpath:sat_O452 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.94276_10.71483, place:tp_45.95752_10.73349 .
+
+place:tp_45.94276_10.71483 a etype:Place .
+
+place:tp_45.95752_10.73349 a etype:Place .
+
+hikingpath:sat_O454 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_434495028 .
+
+place:osm_node_434495028 a etype:Place .
+
+hikingpath:sat_O455 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_528106712, place:osm_node_747055546, place:tp_45.94185_10.70314 .
+
+place:osm_node_747055546 a etype:Place .
+
+place:tp_45.94185_10.70314 a etype:Place .
+
+hikingpath:sat_O456 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_410959494 .
+
+place:osm_node_410959494 a etype:Place .
+
+hikingpath:sat_O456B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.85927_10.69029 .
+
+hikingpath:sat_O457 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.84642_10.72920 .
+
+place:tp_45.84642_10.72920 a etype:Place .
+
+hikingpath:sat_O458 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_999097573, place:tp_45.86606_10.62102 .
+
+place:tp_45.86606_10.62102 a etype:Place .
+
+place:osm_node_526960574 a etype:Place .
+
+hikingpath:sat_O459 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_526960574, place:tp_45.89710_10.71133 .
+
+place:tp_45.89710_10.71133 a etype:Place .
+
+hikingpath:sat_O460 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.86976_10.81978, place:tp_45.86979_10.81944, place:tp_45.87075_10.81911 .
+
+place:tp_45.86976_10.81978 a etype:Place .
+
+place:tp_45.86979_10.81944 a etype:Place .
+
+place:tp_45.87075_10.81911 a etype:Place .
+
+place:osm_way_60133604 a etype:Place .
+
+hikingpath:sat_O461 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_60133604, place:tp_45.97046_10.77840, place:tp_45.99806_10.81596 .
+
+place:tp_45.99806_10.81596 a etype:Place .
+
+hikingpath:sat_O462 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.99323_10.77903, place:tp_45.99537_10.77974 .
+
+place:tp_45.99323_10.77903 a etype:Place .
+
+place:tp_45.99537_10.77974 a etype:Place .
+
+hikingpath:sat_O463 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_5419658778, place:tp_46.01784_10.77822 .
+
+place:osm_node_5419658778 a etype:Place .
+
+place:tp_46.01784_10.77822 a etype:Place .
+
+hikingpath:sat_O464 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.99323_10.77903, place:tp_45.99537_10.77974 .
+
+hikingpath:sat_O465 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.03719_10.83077 .
+
+place:tp_46.03719_10.83077 a etype:Place .
+
+hikingpath:sat_O470 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.86817_10.81728 .
+
+place:tp_45.86817_10.81728 a etype:Place .
+
+hikingpath:sat_O471 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.86976_10.81978, place:tp_45.86979_10.81944, place:tp_45.87150_10.82135, place:tp_45.87252_10.82160, place:tp_45.87481_10.82112 .
+
+place:tp_45.87150_10.82135 a etype:Place .
+
+place:tp_45.87252_10.82160 a etype:Place .
+
+place:tp_45.87481_10.82112 a etype:Place .
+
+hikingpath:sat_O480 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92127_10.84180 .
+
+place:tp_45.92127_10.84180 a etype:Place .
+
+place:osm_node_1589793263 a etype:Place .
+
+hikingpath:sat_O500 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1589793263, place:osm_node_1641022409, place:osm_node_1641022421, place:osm_node_7713402570, place:osm_node_7713402578, place:osm_way_59326765, place:tp_46.22492_11.12283, place:tp_46.23079_11.12652, place:tp_46.23803_11.12202, place:tp_46.24685_11.11185, place:tp_46.28809_11.14007, place:tp_46.29834_11.16300, place:tp_46.30523_11.17740, place:tp_46.31147_11.18036, place:tp_46.31647_11.18349, place:tp_46.34661_11.20185, place:tp_46.35980_11.19114, place:tp_46.36054_11.19194, place:tp_46.36658_11.18940, place:tp_46.41679_11.20732, place:tp_46.46815_11.21004, place:tp_46.49290_11.20923, place:tp_46.49653_11.17291, place:tp_46.49933_11.19025 .
+
+place:osm_node_1641022409 a etype:Place .
+
+place:osm_node_1641022421 a etype:Place .
+
+place:osm_node_7713402570 a etype:Place .
+
+place:osm_node_7713402578 a etype:Place .
+
+place:osm_way_59326765 a etype:Place .
+
+place:tp_46.22492_11.12283 a etype:Place .
+
+place:tp_46.23079_11.12652 a etype:Place .
+
+place:tp_46.23803_11.12202 a etype:Place .
+
+place:tp_46.24685_11.11185 a etype:Place .
+
+place:tp_46.28809_11.14007 a etype:Place .
+
+place:tp_46.29834_11.16300 a etype:Place .
+
+place:tp_46.30523_11.17740 a etype:Place .
+
+place:tp_46.31147_11.18036 a etype:Place .
+
+place:tp_46.31647_11.18349 a etype:Place .
+
+place:tp_46.34661_11.20185 a etype:Place .
+
+place:tp_46.35980_11.19114 a etype:Place .
+
+place:tp_46.36054_11.19194 a etype:Place .
+
+place:tp_46.36658_11.18940 a etype:Place .
+
+place:tp_46.41679_11.20732 a etype:Place .
+
+place:tp_46.46815_11.21004 a etype:Place .
+
+place:tp_46.49290_11.20923 a etype:Place .
+
+place:tp_46.49653_11.17291 a etype:Place .
+
+place:tp_46.49933_11.19025 a etype:Place .
+
+place:tp_46.34037_11.19558 a etype:Place .
+
+hikingpath:sat_O501 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.34037_11.19558 .
+
+hikingpath:sat_O502B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26734_11.15897 .
+
+place:tp_46.26734_11.15897 a etype:Place .
+
+place:odt_487 a etype:Place .
+
+hikingpath:sat_O503 a etype:Trail ;
+    etype:has_passesThrough place:odt_487, place:tp_46.30809_11.17391, place:tp_46.31400_11.16090, place:tp_46.31488_11.14534, place:tp_46.32046_11.10190 .
+
+place:tp_46.30809_11.17391 a etype:Place .
+
+place:tp_46.31400_11.16090 a etype:Place .
+
+place:tp_46.31488_11.14534 a etype:Place .
+
+place:tp_46.32046_11.10190 a etype:Place .
+
+hikingpath:sat_O505 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.22770_11.09631 .
+
+place:tp_46.22770_11.09631 a etype:Place .
+
+hikingpath:sat_O506 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.22957_11.10300 .
+
+place:tp_46.22957_11.10300 a etype:Place .
+
+place:osm_node_1411029986 a etype:Place .
+
+hikingpath:sat_O507 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_1411029986, place:tp_46.25766_11.16291, place:tp_46.26660_11.15652, place:tp_46.26683_11.15382 .
+
+place:tp_46.25766_11.16291 a etype:Place .
+
+place:tp_46.26660_11.15652 a etype:Place .
+
+place:tp_46.26683_11.15382 a etype:Place .
+
+place:tp_46.44172_11.17494 a etype:Place .
+
+hikingpath:sat_O508 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.44172_11.17494, place:tp_46.44172_11.17684 .
+
+place:tp_46.44172_11.17684 a etype:Place .
+
+place:tp_46.24642_11.10839 a etype:Place .
+
+hikingpath:sat_O509 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.24642_11.10839, place:tp_46.24647_11.10899, place:tp_46.26633_11.09494, place:tp_46.26647_11.09480 .
+
+place:tp_46.24647_11.10899 a etype:Place .
+
+place:tp_46.26633_11.09494 a etype:Place .
+
+place:tp_46.26647_11.09480 a etype:Place .
+
+place:tp_46.27081_11.11110 a etype:Place .
+
+hikingpath:sat_O509A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.27081_11.11110 .
+
+hikingpath:sat_O510 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.26647_11.09480, place:tp_46.27341_11.10307 .
+
+place:tp_46.27341_11.10307 a etype:Place .
+
+hikingpath:sat_O511 a etype:Trail ;
+    etype:has_passesThrough place:odt_59, place:tp_46.49332_11.17184 .
+
+place:odt_59 a etype:Place .
+
+place:tp_46.49332_11.17184 a etype:Place .
+
+place:tp_46.48846_11.18075 a etype:Place .
+
+hikingpath:sat_O511A a etype:Trail ;
+    etype:has_passesThrough place:tp_46.48846_11.18075 .
+
+hikingpath:sat_O512 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.49506_11.16255 .
+
+place:tp_46.49506_11.16255 a etype:Place .
+
+hikingpath:sat_O513 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.45329_11.16606, place:tp_46.47540_11.19703 .
+
+place:tp_46.45329_11.16606 a etype:Place .
+
+place:tp_46.47540_11.19703 a etype:Place .
+
+hikingpath:sat_O514 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.42663_11.17815, place:tp_46.42697_11.17830, place:tp_46.44172_11.17494, place:tp_46.44172_11.17684 .
+
+place:tp_46.42663_11.17815 a etype:Place .
+
+place:tp_46.42697_11.17830 a etype:Place .
+
+hikingpath:sat_O515 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41679_11.20732, place:tp_46.41773_11.20608, place:tp_46.42663_11.17815, place:tp_46.42697_11.17830 .
+
+place:tp_46.41773_11.20608 a etype:Place .
+
+hikingpath:sat_O516 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.24173_11.08330, place:tp_46.24638_11.07174, place:tp_46.24647_11.10899 .
+
+place:tp_46.24173_11.08330 a etype:Place .
+
+place:tp_46.24638_11.07174 a etype:Place .
+
+place:tp_46.23631_11.06734 a etype:Place .
+
+hikingpath:sat_O516B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.23631_11.06734 .
+
+hikingpath:sat_O517 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.44883_11.14130, place:tp_46.49332_11.17184 .
+
+place:tp_46.44883_11.14130 a etype:Place .
+
+hikingpath:sat_O522 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.45425_11.13054, place:tp_46.45438_11.13722 .
+
+place:tp_46.45425_11.13054 a etype:Place .
+
+place:tp_46.45438_11.13722 a etype:Place .
+
+hikingpath:sat_O527 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.41679_11.20732, place:tp_46.41773_11.20608 .
+
+hikingpath:sat_O528 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.35438_11.17931, place:tp_46.35980_11.19114 .
+
+place:tp_46.35438_11.17931 a etype:Place .
+
+place:tp_46.32399_11.17640 a etype:Place .
+
+hikingpath:sat_O530 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.32399_11.17640 .
+
+hikingpath:sat_O535 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.36542_11.10964, place:tp_46.36867_11.10661, place:tp_46.36880_11.10665, place:tp_46.36970_11.10588 .
+
+place:tp_46.36542_11.10964 a etype:Place .
+
+place:tp_46.36867_11.10661 a etype:Place .
+
+place:tp_46.36880_11.10665 a etype:Place .
+
+place:tp_46.36970_11.10588 a etype:Place .
+
+place:osm_way_61319179 a etype:Place .
+
+hikingpath:sat_O537 a etype:Trail ;
+    etype:has_passesThrough place:osm_way_61319179, place:tp_46.36447_11.11057, place:tp_46.36744_11.16421, place:tp_46.37198_11.14971 .
+
+place:tp_46.36447_11.11057 a etype:Place .
+
+place:tp_46.36744_11.16421 a etype:Place .
+
+place:tp_46.37198_11.14971 a etype:Place .
+
+hikingpath:sat_O541 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.47283_11.13134 .
+
+place:tp_46.47283_11.13134 a etype:Place .
+
+place:tp_46.44685_11.14072 a etype:Place .
+
+hikingpath:sat_O542 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.44685_11.14072, place:tp_46.44883_11.14130, place:tp_46.45537_11.14399, place:tp_46.47442_11.14192 .
+
+place:tp_46.45537_11.14399 a etype:Place .
+
+place:tp_46.47442_11.14192 a etype:Place .
+
+hikingpath:sat_O601 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_171002228, place:tp_45.81065_10.89075, place:tp_45.84654_10.89587, place:tp_45.85849_10.89855, place:tp_45.86297_10.90036, place:tp_45.86486_10.90022 .
+
+place:osm_node_171002228 a etype:Place .
+
+place:tp_45.81065_10.89075 a etype:Place .
+
+place:tp_45.84654_10.89587 a etype:Place .
+
+place:tp_45.85849_10.89855 a etype:Place .
+
+place:tp_45.86297_10.90036 a etype:Place .
+
+place:tp_45.86486_10.90022 a etype:Place .
+
+place:tp_45.85419_10.90481 a etype:Place .
+
+hikingpath:sat_O601B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.85419_10.90481 .
+
+place:tp_45.85221_10.90703 a etype:Place .
+
+hikingpath:sat_O601C a etype:Trail ;
+    etype:has_passesThrough place:tp_45.85221_10.90703 .
+
+place:osm_node_12848578946 a etype:Place .
+
+hikingpath:sat_O602 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_12848578946, place:osm_node_4413733743, place:osm_node_499407826, place:tp_46.07183_10.94695, place:tp_46.11444_10.98212 .
+
+place:osm_node_4413733743 a etype:Place .
+
+place:osm_node_499407826 a etype:Place .
+
+place:tp_46.07183_10.94695 a etype:Place .
+
+place:tp_46.11444_10.98212 a etype:Place .
+
+place:tp_46.20394_11.08497 a etype:Place .
+
+hikingpath:sat_O602B a etype:Trail ;
+    etype:has_passesThrough place:tp_46.20394_11.08497 .
+
+place:tp_46.18225_11.05231 a etype:Place .
+
+hikingpath:sat_O603 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.18225_11.05231, place:tp_46.18293_11.05859, place:tp_46.18666_11.05671, place:tp_46.19409_11.05969, place:tp_46.19514_11.06213, place:tp_46.19932_11.07360, place:tp_46.20163_11.07252 .
+
+place:tp_46.18293_11.05859 a etype:Place .
+
+place:tp_46.18666_11.05671 a etype:Place .
+
+place:tp_46.19409_11.05969 a etype:Place .
+
+place:tp_46.19514_11.06213 a etype:Place .
+
+place:tp_46.19932_11.07360 a etype:Place .
+
+place:tp_46.20163_11.07252 a etype:Place .
+
+place:tp_46.19169_11.06540 a etype:Place .
+
+hikingpath:sat_O604 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.19169_11.06540 .
+
+hikingpath:sat_O607 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.00365_11.03187, place:tp_46.01313_11.03689, place:tp_46.02067_11.04222, place:tp_46.02156_11.04119, place:tp_46.04160_11.03739 .
+
+place:tp_46.00365_11.03187 a etype:Place .
+
+place:tp_46.01313_11.03689 a etype:Place .
+
+place:tp_46.02067_11.04222 a etype:Place .
+
+place:tp_46.02156_11.04119 a etype:Place .
+
+place:tp_46.04160_11.03739 a etype:Place .
+
+hikingpath:sat_O608 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.90886_10.93551, place:tp_45.90897_10.93550, place:tp_45.91042_10.94726, place:tp_45.91210_10.92396, place:tp_45.91790_10.95624 .
+
+place:tp_45.90886_10.93551 a etype:Place .
+
+place:tp_45.90897_10.93550 a etype:Place .
+
+place:tp_45.91042_10.94726 a etype:Place .
+
+place:tp_45.91210_10.92396 a etype:Place .
+
+place:tp_45.91790_10.95624 a etype:Place .
+
+hikingpath:sat_O609 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.90897_10.93550, place:tp_45.91135_10.93456 .
+
+place:tp_45.91135_10.93456 a etype:Place .
+
+hikingpath:sat_O610 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.10027_11.01814 .
+
+place:tp_46.10027_11.01814 a etype:Place .
+
+hikingpath:sat_O611 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.11137_11.07196, place:tp_46.11460_11.07626, place:tp_46.11487_11.07642 .
+
+place:tp_46.11137_11.07196 a etype:Place .
+
+place:tp_46.11460_11.07626 a etype:Place .
+
+place:tp_46.11487_11.07642 a etype:Place .
+
+hikingpath:sat_O612 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_499407826, place:tp_46.09737_11.00151, place:tp_46.09941_11.01762, place:tp_46.11444_10.98212, place:tp_46.11610_10.98294 .
+
+place:tp_46.09737_11.00151 a etype:Place .
+
+place:tp_46.09941_11.01762 a etype:Place .
+
+place:tp_46.11610_10.98294 a etype:Place .
+
+hikingpath:sat_O613 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05999_10.94062, place:tp_46.07930_10.92737 .
+
+place:tp_46.05999_10.94062 a etype:Place .
+
+place:tp_46.07930_10.92737 a etype:Place .
+
+place:tp_46.01385_11.08626 a etype:Place .
+
+hikingpath:sat_O614 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.01385_11.08626 .
+
+place:osm_node_307213801 a etype:Place .
+
+hikingpath:sat_O617 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_307213801, place:osm_node_314630212, place:tp_45.92215_10.97112, place:tp_45.92284_10.96096, place:tp_45.97924_11.02902 .
+
+place:osm_node_314630212 a etype:Place .
+
+place:tp_45.92215_10.97112 a etype:Place .
+
+place:tp_45.92284_10.96096 a etype:Place .
+
+place:tp_45.97924_11.02902 a etype:Place .
+
+hikingpath:sat_O618 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04750_11.00396, place:tp_46.06298_10.99970 .
+
+place:tp_46.04750_11.00396 a etype:Place .
+
+place:tp_46.06298_10.99970 a etype:Place .
+
+hikingpath:sat_O621 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.02156_11.04119, place:tp_46.04461_11.03377, place:tp_46.07021_11.05492 .
+
+place:tp_46.04461_11.03377 a etype:Place .
+
+place:tp_46.07021_11.05492 a etype:Place .
+
+hikingpath:sat_O622 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.80980_10.90894, place:tp_45.81065_10.89075 .
+
+place:tp_45.80980_10.90894 a etype:Place .
+
+hikingpath:sat_O623 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_314630212, place:tp_45.92799_10.97950 .
+
+place:tp_45.92799_10.97950 a etype:Place .
+
+hikingpath:sat_O624 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.82668_10.90650 .
+
+place:tp_45.82668_10.90650 a etype:Place .
+
+hikingpath:sat_O625 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.05915_11.09932 .
+
+place:tp_46.05915_11.09932 a etype:Place .
+
+hikingpath:sat_O626 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.02268_11.07469, place:tp_46.03312_11.09716 .
+
+place:tp_46.02268_11.07469 a etype:Place .
+
+place:tp_46.03312_11.09716 a etype:Place .
+
+hikingpath:sat_O627 a etype:Trail ;
+    etype:has_passesThrough place:osm_relation_7376227, place:tp_46.06368_10.94318, place:tp_46.09298_10.99876, place:tp_46.09876_11.01899, place:tp_46.09941_11.01762, place:tp_46.10027_11.01814, place:tp_46.11413_11.03871, place:tp_46.11460_11.07626, place:tp_46.11487_11.07642, place:tp_46.12395_11.05017 .
+
+place:osm_relation_7376227 a etype:Place .
+
+place:tp_46.06368_10.94318 a etype:Place .
+
+place:tp_46.09298_10.99876 a etype:Place .
+
+place:tp_46.09876_11.01899 a etype:Place .
+
+place:tp_46.11413_11.03871 a etype:Place .
+
+place:tp_46.12395_11.05017 a etype:Place .
+
+place:tp_45.97791_11.08659 a etype:Place .
+
+hikingpath:sat_O630 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.97791_11.08659, place:tp_45.98193_11.08432, place:tp_45.98701_11.08443, place:tp_45.99670_11.05468 .
+
+place:tp_45.98193_11.08432 a etype:Place .
+
+place:tp_45.98701_11.08443 a etype:Place .
+
+place:tp_45.99670_11.05468 a etype:Place .
+
+hikingpath:sat_O633 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.79611_10.90064, place:tp_45.79956_10.89437, place:tp_45.80651_10.88740 .
+
+place:tp_45.79611_10.90064 a etype:Place .
+
+place:tp_45.79956_10.89437 a etype:Place .
+
+place:tp_45.80651_10.88740 a etype:Place .
+
+hikingpath:sat_O635 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.96705_10.99901 .
+
+place:tp_45.96705_10.99901 a etype:Place .
+
+hikingpath:sat_O636 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_306134397, place:tp_45.98924_11.03628, place:tp_45.99121_11.03969, place:tp_46.00769_11.04067, place:tp_46.01070_11.05048 .
+
+place:osm_node_306134397 a etype:Place .
+
+place:tp_45.98924_11.03628 a etype:Place .
+
+place:tp_45.99121_11.03969 a etype:Place .
+
+place:tp_46.00769_11.04067 a etype:Place .
+
+place:tp_46.01070_11.05048 a etype:Place .
+
+hikingpath:sat_O640 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_307213801 .
+
+hikingpath:sat_O643 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.11610_10.98294 .
+
+hikingpath:sat_O645 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.06491_11.09751 .
+
+place:tp_46.06491_11.09751 a etype:Place .
+
+hikingpath:sat_O650 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.79006_10.90684, place:tp_45.79611_10.90064, place:tp_45.79956_10.89437, place:tp_45.80980_10.90894, place:tp_45.82241_10.91915, place:tp_45.82967_10.92711 .
+
+place:tp_45.79006_10.90684 a etype:Place .
+
+place:tp_45.82241_10.91915 a etype:Place .
+
+place:tp_45.82967_10.92711 a etype:Place .
+
+hikingpath:sat_O652 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.72075_10.86104, place:tp_45.73517_10.88893, place:tp_45.73579_10.88214 .
+
+place:tp_45.72075_10.86104 a etype:Place .
+
+place:tp_45.73517_10.88893 a etype:Place .
+
+place:tp_45.73579_10.88214 a etype:Place .
+
+hikingpath:sat_O653 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.75453_10.89817, place:tp_45.78008_10.88341, place:tp_45.78024_10.88326, place:tp_45.78796_10.87292 .
+
+place:tp_45.75453_10.89817 a etype:Place .
+
+place:tp_45.78008_10.88341 a etype:Place .
+
+place:tp_45.78024_10.88326 a etype:Place .
+
+place:tp_45.78796_10.87292 a etype:Place .
+
+hikingpath:sat_O653B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.78008_10.88341 .
+
+place:tp_45.92714_10.94995 a etype:Place .
+
+hikingpath:sat_O666 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92714_10.94995, place:tp_45.92727_10.95004, place:tp_45.93485_10.94825, place:tp_45.93613_10.95406 .
+
+place:tp_45.92727_10.95004 a etype:Place .
+
+place:tp_45.93485_10.94825 a etype:Place .
+
+place:tp_45.93613_10.95406 a etype:Place .
+
+hikingpath:sat_O666B a etype:Trail ;
+    etype:has_passesThrough place:tp_45.92714_10.94995, place:tp_45.92727_10.95004 .
+
+place:tp_45.94442_10.93538 a etype:Place .
+
+hikingpath:sat_O668 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.94442_10.93538 .
+
+place:tp_45.85786_10.98051 a etype:Place .
+
+hikingpath:sat_O670 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.85786_10.98051, place:tp_45.85958_10.97828 .
+
+place:tp_45.85958_10.97828 a etype:Place .
+
+hikingpath:sat_O671 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.88521_10.97015 .
+
+place:tp_45.88521_10.97015 a etype:Place .
+
+hikingpath:sat_O672 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.88184_10.96163 .
+
+place:tp_45.88184_10.96163 a etype:Place .
+
+hikingpath:sat_O673 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_313155440 .
+
+place:osm_node_313155440 a etype:Place .
+
+hikingpath:sat_O678 a etype:Trail ;
+    etype:has_passesThrough place:tp_45.88184_10.96163, place:tp_45.88192_10.96193 .
+
+place:tp_45.88192_10.96193 a etype:Place .
+
+hikingpath:sat_O680 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.16672_11.06120, place:tp_46.17209_11.05894, place:tp_46.17664_11.05405 .
+
+place:tp_46.16672_11.06120 a etype:Place .
+
+place:tp_46.17209_11.05894 a etype:Place .
+
+place:tp_46.17664_11.05405 a etype:Place .
+
+hikingpath:sat_O682 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.16536_11.05932 .
+
+place:tp_46.16536_11.05932 a etype:Place .
+
+hikingpath:sat_O683 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_469267563, place:tp_45.75798_10.93062, place:tp_45.76693_10.93927 .
+
+place:osm_node_469267563 a etype:Place .
+
+place:tp_45.75798_10.93062 a etype:Place .
+
+place:tp_45.76693_10.93927 a etype:Place .
+
+hikingpath:sat_O686 a etype:Trail ;
+    etype:has_passesThrough place:osm_node_469267563, place:tp_45.74950_10.95141, place:tp_45.76423_10.94142, place:tp_45.76693_10.93927 .
+
+place:tp_45.74950_10.95141 a etype:Place .
+
+place:tp_45.76423_10.94142 a etype:Place .
+
+place:tp_46.04425_11.09197 a etype:Place .
+
+hikingpath:sat_O691 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.04425_11.09197 .
+
+hikingpath:sat_O692 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.01384_11.08598, place:tp_46.01385_11.08626, place:tp_46.01923_11.08451 .
+
+place:tp_46.01384_11.08598 a etype:Place .
+
+place:tp_46.01923_11.08451 a etype:Place .
+
+hikingpath:sat_O693 a etype:Trail ;
+    etype:has_passesThrough place:tp_46.02478_11.08575 .
+
+place:tp_46.02478_11.08575 a etype:Place .

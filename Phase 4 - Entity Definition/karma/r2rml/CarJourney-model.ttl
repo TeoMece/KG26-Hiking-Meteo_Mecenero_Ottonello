@@ -1,0 +1,525 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1kaulvjvmx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "CarJourney.csv" ;
+	km-dev:modelPublicationTime "1798473502710"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"travelTime\"}],[{\"columnName\":\"to\"}],[{\"columnName\":\"from\"}],[{\"columnName\":\"uri\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"travelTime\"}],[{\"columnName\":\"to\"}],[{\"columnName\":\"from\"}],[{\"columnName\":\"uri\"}]]" ;
+	km-dev:hasModelLabel "CarJourney.csv" ;
+	km-dev:hasBaseURI "http://knowdive.disi.unitn.it/hmkg/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"\",
+                    \"hasBaseURI\": true,
+                    \"baseURI\": \"http://knowdive.disi.unitn.it/hmkg/\",
+                    \"hasPrefix\": false,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"uri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#CarJourney\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#CarJourney1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#CarJourney\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#CarJourney1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:CarJourney1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"travelTime\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#CarJourney\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#CarJourney1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_travelTime\",
+                    \"DomainLabel\": \"etype:CarJourney1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:decimal\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"travelTime\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"travelTime\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"from\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:Municipality1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"from\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"from\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"to\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Parking\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Parking1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Parking\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Parking1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:Parking1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"to\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"to\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_from\",
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#CarJourney1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#CarJourney\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_to\",
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Parking1\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Parking\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#CarJourney1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#CarJourney\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_c25cae59-0b0a-4112-b70c-d9c596010c08 a rr:TriplesMap .
+
+_:node1kaulvjvmx1 km-dev:hasTriplesMap km-dev:TriplesMap_c25cae59-0b0a-4112-b70c-d9c596010c08 .
+
+km-dev:TriplesMap_c25cae59-0b0a-4112-b70c-d9c596010c08 km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx2 rr:tableName "CarJourney.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx1 km-dev:hasLogicalTable _:node1kaulvjvmx2 .
+
+km-dev:TriplesMap_c25cae59-0b0a-4112-b70c-d9c596010c08 rr:logicalTable _:node1kaulvjvmx2 ;
+	rr:subjectMap _:node1kaulvjvmx3 .
+
+_:node1kaulvjvmx1 km-dev:hasSubjectMap _:node1kaulvjvmx3 .
+
+_:node1kaulvjvmx3 km-dev:isPartOfMapping _:node1kaulvjvmx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Parking1" ;
+	rr:class etype:Parking ;
+	rr:template "{to}" .
+
+km-dev:TriplesMap_53490296-1e13-47ba-9e46-537e23f2e308 a rr:TriplesMap .
+
+_:node1kaulvjvmx1 km-dev:hasTriplesMap km-dev:TriplesMap_53490296-1e13-47ba-9e46-537e23f2e308 .
+
+km-dev:TriplesMap_53490296-1e13-47ba-9e46-537e23f2e308 km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx4 rr:tableName "CarJourney.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx1 km-dev:hasLogicalTable _:node1kaulvjvmx4 .
+
+km-dev:TriplesMap_53490296-1e13-47ba-9e46-537e23f2e308 rr:logicalTable _:node1kaulvjvmx4 ;
+	rr:subjectMap _:node1kaulvjvmx5 .
+
+_:node1kaulvjvmx1 km-dev:hasSubjectMap _:node1kaulvjvmx5 .
+
+_:node1kaulvjvmx5 km-dev:isPartOfMapping _:node1kaulvjvmx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#CarJourney1" ;
+	rr:class etype:CarJourney ;
+	rr:template "{uri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_f1640d5f-1f94-48b7-93f7-cff030a1ee76 rr:predicate etype:has_travelTime .
+
+_:node1kaulvjvmx6 rr:column "travelTime" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
+	km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx1 km-dev:hasObjectMap _:node1kaulvjvmx6 .
+
+km-dev:PredicateObjectMap_f1640d5f-1f94-48b7-93f7-cff030a1ee76 rr:objectMap _:node1kaulvjvmx6 .
+
+km-dev:TriplesMap_53490296-1e13-47ba-9e46-537e23f2e308 rr:predicateObjectMap km-dev:PredicateObjectMap_f1640d5f-1f94-48b7-93f7-cff030a1ee76 .
+
+km-dev:PredicateObjectMap_f1640d5f-1f94-48b7-93f7-cff030a1ee76 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_f1640d5f-1f94-48b7-93f7-cff030a1ee76 .
+
+km-dev:PredicateObjectMap_d11dbb55-9238-494e-b294-4940ed4410c9 rr:predicate etype:has_from .
+
+km-dev:RefObjectMap_067c6895-3baa-470b-939f-d2ec987eae63 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_a46c51e7-d9d7-4b62-a9d8-ecb47059170d ;
+	km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx1 km-dev:hasObjectMap km-dev:RefObjectMap_067c6895-3baa-470b-939f-d2ec987eae63 .
+
+km-dev:PredicateObjectMap_d11dbb55-9238-494e-b294-4940ed4410c9 rr:objectMap km-dev:RefObjectMap_067c6895-3baa-470b-939f-d2ec987eae63 .
+
+km-dev:TriplesMap_53490296-1e13-47ba-9e46-537e23f2e308 rr:predicateObjectMap km-dev:PredicateObjectMap_d11dbb55-9238-494e-b294-4940ed4410c9 .
+
+km-dev:PredicateObjectMap_d11dbb55-9238-494e-b294-4940ed4410c9 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_d11dbb55-9238-494e-b294-4940ed4410c9 .
+
+km-dev:PredicateObjectMap_193ad6fa-1712-43dd-903d-14f0e8735b7d rr:predicate etype:has_to .
+
+km-dev:RefObjectMap_a070e31e-d226-4a7a-9a54-399422bd5fe4 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_c25cae59-0b0a-4112-b70c-d9c596010c08 ;
+	km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx1 km-dev:hasObjectMap km-dev:RefObjectMap_a070e31e-d226-4a7a-9a54-399422bd5fe4 .
+
+km-dev:PredicateObjectMap_193ad6fa-1712-43dd-903d-14f0e8735b7d rr:objectMap km-dev:RefObjectMap_a070e31e-d226-4a7a-9a54-399422bd5fe4 .
+
+km-dev:TriplesMap_53490296-1e13-47ba-9e46-537e23f2e308 rr:predicateObjectMap km-dev:PredicateObjectMap_193ad6fa-1712-43dd-903d-14f0e8735b7d .
+
+km-dev:PredicateObjectMap_193ad6fa-1712-43dd-903d-14f0e8735b7d a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_193ad6fa-1712-43dd-903d-14f0e8735b7d .
+
+km-dev:TriplesMap_a46c51e7-d9d7-4b62-a9d8-ecb47059170d a rr:TriplesMap .
+
+_:node1kaulvjvmx1 km-dev:hasTriplesMap km-dev:TriplesMap_a46c51e7-d9d7-4b62-a9d8-ecb47059170d .
+
+km-dev:TriplesMap_a46c51e7-d9d7-4b62-a9d8-ecb47059170d km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx7 rr:tableName "CarJourney.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1kaulvjvmx1 .
+
+_:node1kaulvjvmx1 km-dev:hasLogicalTable _:node1kaulvjvmx7 .
+
+km-dev:TriplesMap_a46c51e7-d9d7-4b62-a9d8-ecb47059170d rr:logicalTable _:node1kaulvjvmx7 ;
+	rr:subjectMap _:node1kaulvjvmx8 .
+
+_:node1kaulvjvmx1 km-dev:hasSubjectMap _:node1kaulvjvmx8 .
+
+_:node1kaulvjvmx8 km-dev:isPartOfMapping _:node1kaulvjvmx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Municipality1" ;
+	rr:class etype:Municipality ;
+	rr:template "{from}" .

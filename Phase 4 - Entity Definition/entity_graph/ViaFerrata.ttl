@@ -1,0 +1,1691 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix hikingpath: <http://knowdive.disi.unitn.it/hmkg/hikingpath/> .
+@prefix place: <http://knowdive.disi.unitn.it/hmkg/place/> .
+@prefix weatherpoint: <http://knowdive.disi.unitn.it/hmkg/weatherpoint/> .
+
+hikingpath:sat_E122C a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_430368075 ;
+    etype:has_length "1330"^^xsd:integer ;
+    etype:has_maxAltitude "1742"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"FRANCO GALLI\"" ;
+    etype:has_pathId "sat:E122C" ;
+    etype:has_startsAt place:osm_node_2874374066 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G006-020 .
+
+weatherpoint:G006-020 a etype:WeatherPoint .
+
+place:osm_node_430368075 a etype:Place .
+
+place:osm_node_2874374066 a etype:Place .
+
+hikingpath:sat_E141 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_772027369 ;
+    etype:has_length "3080"^^xsd:integer ;
+    etype:has_maxAltitude "1938"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"PASQUALE BAGLIONI\"" ;
+    etype:has_pathId "sat:E141" ;
+    etype:has_startsAt place:tp_45.77511_11.17504 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G005-022 .
+
+place:tp_45.77511_11.17504 a etype:Place .
+
+place:osm_node_772027369 a etype:Place .
+
+weatherpoint:G005-022 a etype:WeatherPoint .
+
+place:tp_45.74910_11.17018 a etype:Place .
+
+hikingpath:sat_E176 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.74541_11.17689 ;
+    etype:has_length "870"^^xsd:integer ;
+    etype:has_maxAltitude "1759"^^xsd:integer ;
+    etype:has_pathId "sat:E176" ;
+    etype:has_startsAt place:tp_45.74910_11.17018 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G003-021 .
+
+place:tp_45.74541_11.17689 a etype:Place .
+
+weatherpoint:G003-021 a etype:WeatherPoint .
+
+hikingpath:sat_E207 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.98199_11.36740 ;
+    etype:has_length "6480"^^xsd:integer ;
+    etype:has_maxAltitude "1970"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"GIUSEPPE HIPPOLITI\"" ;
+    etype:has_pathId "sat:E207" ;
+    etype:has_startsAt place:tp_46.00619_11.40299 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G014-028 .
+
+place:tp_46.00619_11.40299 a etype:Place .
+
+weatherpoint:G014-028 a etype:WeatherPoint .
+
+place:tp_45.98199_11.36740 a etype:Place .
+
+place:tp_45.95506_11.23925 a etype:Place .
+
+place:tp_45.96220_11.23597 a etype:Place .
+
+hikingpath:sat_E218 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.95506_11.23925 ;
+    etype:has_length "1750"^^xsd:integer ;
+    etype:has_maxAltitude "1003"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DI VALIMPACH" ;
+    etype:has_pathId "sat:E218" ;
+    etype:has_startsAt place:tp_45.96220_11.23597 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G012-024 .
+
+weatherpoint:G012-024 a etype:WeatherPoint .
+
+hikingpath:sat_E233 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.96287_11.29981 ;
+    etype:has_length "3250"^^xsd:integer ;
+    etype:has_maxAltitude "1232"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELLA VAL SCURA \"CLEMENTE CHIESA\"" ;
+    etype:has_pathId "sat:E233" ;
+    etype:has_startsAt place:tp_45.98384_11.30230 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G013-026 .
+
+place:tp_45.98384_11.30230 a etype:Place .
+
+weatherpoint:G013-026 a etype:WeatherPoint .
+
+place:tp_45.96287_11.29981 a etype:Place .
+
+hikingpath:sat_E375 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_471958645 ;
+    etype:has_length "1930"^^xsd:integer ;
+    etype:has_maxAltitude "2564"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"GIULIO GABRIELLI\"" ;
+    etype:has_pathId "sat:E375" ;
+    etype:has_startsAt place:osm_node_905073896 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G022-035 .
+
+place:osm_node_905073896 a etype:Place .
+
+place:osm_node_471958645 a etype:Place .
+
+weatherpoint:G022-035 a etype:WeatherPoint .
+
+hikingpath:sat_E418 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.05333_11.18199 ;
+    etype:has_length "1850"^^xsd:integer ;
+    etype:has_maxAltitude "1300"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"GIORDANO BERTOTTI\"" ;
+    etype:has_pathId "sat:E418" ;
+    etype:has_startsAt place:tp_46.05910_11.17291 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G017-022 .
+
+place:tp_46.05333_11.18199 a etype:Place .
+
+weatherpoint:G017-022 a etype:WeatherPoint .
+
+place:tp_46.05910_11.17291 a etype:Place .
+
+hikingpath:sat_E489 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.21592_11.16276 ;
+    etype:has_length "1800"^^xsd:integer ;
+    etype:has_maxAltitude "661"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DI RIENTRO DALLA VIA FERRATA DEL RIO SECCO" ;
+    etype:has_pathId "sat:E489" ;
+    etype:has_startsAt place:tp_46.21745_11.15334 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G024-021 .
+
+place:tp_46.21745_11.15334 a etype:Place .
+
+weatherpoint:G024-021 a etype:WeatherPoint .
+
+place:tp_46.21592_11.16276 a etype:Place .
+
+hikingpath:sat_E490 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.21760_11.15901 ;
+    etype:has_length "850"^^xsd:integer ;
+    etype:has_maxAltitude "620"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL RIO SECCO" ;
+    etype:has_pathId "sat:E490" ;
+    etype:has_startsAt place:tp_46.21743_11.15440 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G024-021 .
+
+place:tp_46.21743_11.15440 a etype:Place .
+
+place:tp_46.21760_11.15901 a etype:Place .
+
+hikingpath:sat_E511 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_1259738821 ;
+    etype:has_length "1640"^^xsd:integer ;
+    etype:has_maxAltitude "2757"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEI CAMPANILI DEL LATEMAR" ;
+    etype:has_pathId "sat:E511" ;
+    etype:has_startsAt place:tp_46.38015_11.56542 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G031-034 .
+
+place:osm_node_1259738821 a etype:Place .
+
+weatherpoint:G031-034 a etype:WeatherPoint .
+
+place:tp_46.38015_11.56542 a etype:Place .
+
+hikingpath:sat_E583 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_way_74495656 ;
+    etype:has_length "6700"^^xsd:integer ;
+    etype:has_maxAltitude "2713"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELLE SCALETTE" ;
+    etype:has_pathId "sat:E583" ;
+    etype:has_startsAt place:tp_46.44693_11.63996 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G035-037 .
+
+weatherpoint:G035-037 a etype:WeatherPoint .
+
+place:osm_way_74495656 a etype:Place .
+
+place:tp_46.44693_11.63996 a etype:Place .
+
+weatherpoint:G035-036 a etype:WeatherPoint .
+
+hikingpath:sat_E585 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.47405_11.64825 ;
+    etype:has_length "2050"^^xsd:integer ;
+    etype:has_maxAltitude "3002"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL CATINACCIO D'ANTERMOIA" ;
+    etype:has_pathId "sat:E585" ;
+    etype:has_startsAt place:osm_way_152250683 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G035-036 .
+
+place:tp_46.47405_11.64825 a etype:Place .
+
+place:osm_way_152250683 a etype:Place .
+
+hikingpath:sat_E604A a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.40247_11.77607 ;
+    etype:has_length "1740"^^xsd:integer ;
+    etype:has_maxAltitude "2672"^^xsd:integer ;
+    etype:has_name "VIA FERRATA A CIMA CAMPAGNACIA" ;
+    etype:has_pathId "sat:E604A" ;
+    etype:has_startsAt place:tp_46.39084_11.78011 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G032-040 .
+
+weatherpoint:G032-040 a etype:WeatherPoint .
+
+place:tp_46.40247_11.77607 a etype:Place .
+
+place:tp_46.39084_11.78011 a etype:Place .
+
+hikingpath:sat_E606 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_way_107176081 ;
+    etype:has_length "7240"^^xsd:integer ;
+    etype:has_maxAltitude "2890"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DI FORCELLA MARMOLADA" ;
+    etype:has_pathId "sat:E606" ;
+    etype:has_startsAt place:osm_way_172896399 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G034-043 .
+
+place:osm_way_107176081 a etype:Place .
+
+weatherpoint:G034-043 a etype:WeatherPoint .
+
+place:osm_way_172896399 a etype:Place .
+
+hikingpath:sat_E616A a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_4970932032 ;
+    etype:has_length "5530"^^xsd:integer ;
+    etype:has_maxAltitude "2640"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"BRUNO FEDERSPIEL\"" ;
+    etype:has_pathId "sat:E616A" ;
+    etype:has_startsAt place:osm_node_269035230 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G031-039 .
+
+weatherpoint:G031-039 a etype:WeatherPoint .
+
+place:osm_node_4970932032 a etype:Place .
+
+place:osm_node_269035230 a etype:Place .
+
+hikingpath:sat_E617 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.40595_11.70129 ;
+    etype:has_length "1080"^^xsd:integer ;
+    etype:has_maxAltitude "2408"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"FRANCO GADOTTI\"" ;
+    etype:has_pathId "sat:E617" ;
+    etype:has_startsAt place:osm_way_152409700 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G032-038 .
+
+place:osm_way_152409700 a etype:Place .
+
+weatherpoint:G032-038 a etype:WeatherPoint .
+
+place:tp_46.40595_11.70129 a etype:Place .
+
+hikingpath:sat_E630A a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.39298_11.70703 ;
+    etype:has_length "2720"^^xsd:integer ;
+    etype:has_maxAltitude "2564"^^xsd:integer ;
+    etype:has_name "VIA FERRATA AL SASS AUT" ;
+    etype:has_pathId "sat:E630A" ;
+    etype:has_startsAt place:tp_46.40416_11.69597 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G032-038 .
+
+place:tp_46.40416_11.69597 a etype:Place .
+
+place:tp_46.39298_11.70703 a etype:Place .
+
+hikingpath:sat_E637 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.38828_11.79266 ;
+    etype:has_length "5720"^^xsd:integer ;
+    etype:has_maxAltitude "2751"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"BEPI ZAC\"" ;
+    etype:has_pathId "sat:E637" ;
+    etype:has_startsAt place:osm_node_269035230 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G032-041 .
+
+place:tp_46.38828_11.79266 a etype:Place .
+
+weatherpoint:G032-041 a etype:WeatherPoint .
+
+hikingpath:sat_E638 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.50157_11.81857 ;
+    etype:has_length "2450"^^xsd:integer ;
+    etype:has_maxAltitude "3151"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL PIZ BOÈ" ;
+    etype:has_pathId "sat:E638" ;
+    etype:has_startsAt place:osm_way_42224521 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G037-041 .
+
+weatherpoint:G037-041 a etype:WeatherPoint .
+
+place:tp_46.50157_11.81857 a etype:Place .
+
+place:osm_way_42224521 a etype:Place .
+
+hikingpath:sat_E640A a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.39698_11.76182 ;
+    etype:has_length "2160"^^xsd:integer ;
+    etype:has_maxAltitude "2509"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"GINO BADIA\"" ;
+    etype:has_pathId "sat:E640A" ;
+    etype:has_startsAt place:tp_46.40959_11.75133 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G032-040 .
+
+place:tp_46.39698_11.76182 a etype:Place .
+
+place:tp_46.40959_11.75133 a etype:Place .
+
+hikingpath:sat_E647A a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.51700_11.82420 ;
+    etype:has_length "600"^^xsd:integer ;
+    etype:has_maxAltitude "2857"^^xsd:integer ;
+    etype:has_name "VIA FERRATA KOBURGERWEG" ;
+    etype:has_pathId "sat:E647A" ;
+    etype:has_startsAt place:tp_46.52150_11.82175 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G037-041 .
+
+place:tp_46.52150_11.82175 a etype:Place .
+
+place:tp_46.51700_11.82420 a etype:Place .
+
+hikingpath:sat_E650 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_2893701184 ;
+    etype:has_length "2390"^^xsd:integer ;
+    etype:has_maxAltitude "2970"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DE OMBRETA - VERNALE" ;
+    etype:has_pathId "sat:E650" ;
+    etype:has_startsAt place:tp_46.41860_11.83274 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G033-042 .
+
+weatherpoint:G033-042 a etype:WeatherPoint .
+
+place:osm_node_2893701184 a etype:Place .
+
+place:tp_46.41860_11.83274 a etype:Place .
+
+hikingpath:sat_E703 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_way_240938276 ;
+    etype:has_length "6810"^^xsd:integer ;
+    etype:has_maxAltitude "2802"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELLE FARANGOLE" ;
+    etype:has_pathId "sat:E703" ;
+    etype:has_startsAt place:tp_46.31137_11.83795 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G027-042 .
+
+place:osm_way_240938276 a etype:Place .
+
+place:tp_46.31137_11.83795 a etype:Place .
+
+weatherpoint:G027-042 a etype:WeatherPoint .
+
+hikingpath:sat_E714 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_945276141 ;
+    etype:has_length "1690"^^xsd:integer ;
+    etype:has_maxAltitude "2701"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"NICO GUSELLA\"" ;
+    etype:has_pathId "sat:E714" ;
+    etype:has_startsAt place:osm_node_559196684 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G025-042 .
+
+place:osm_node_559196684 a etype:Place .
+
+place:osm_node_945276141 a etype:Place .
+
+weatherpoint:G025-042 a etype:WeatherPoint .
+
+hikingpath:sat_E734A a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.23068_11.84144 ;
+    etype:has_length "2430"^^xsd:integer ;
+    etype:has_maxAltitude "2261"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"CAMILLO DEPAOLI\"" ;
+    etype:has_pathId "sat:E734A" ;
+    etype:has_startsAt place:tp_46.22156_11.83215 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G024-042 .
+
+place:tp_46.23068_11.84144 a etype:Place .
+
+weatherpoint:G024-042 a etype:WeatherPoint .
+
+place:tp_46.22156_11.83215 a etype:Place .
+
+hikingpath:sat_E739 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_945276141 ;
+    etype:has_length "1430"^^xsd:integer ;
+    etype:has_maxAltitude "2420"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL VELO" ;
+    etype:has_pathId "sat:E739" ;
+    etype:has_startsAt place:osm_way_355326941 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G025-043 .
+
+place:osm_way_355326941 a etype:Place .
+
+weatherpoint:G025-043 a etype:WeatherPoint .
+
+hikingpath:sat_E739A a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_945276141 ;
+    etype:has_length "1000"^^xsd:integer ;
+    etype:has_maxAltitude "2423"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL PORTON" ;
+    etype:has_pathId "sat:E739A" ;
+    etype:has_startsAt place:osm_way_129947081 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G025-043 .
+
+place:osm_way_129947081 a etype:Place .
+
+hikingpath:sat_E739B a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.23878_11.84780 ;
+    etype:has_length "570"^^xsd:integer ;
+    etype:has_maxAltitude "2347"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELLA VECIA" ;
+    etype:has_pathId "sat:E739B" ;
+    etype:has_startsAt place:tp_46.23624_11.84272 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G025-042 .
+
+place:tp_46.23624_11.84272 a etype:Place .
+
+place:tp_46.23878_11.84780 a etype:Place .
+
+hikingpath:sat_E742 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_way_355326941 ;
+    etype:has_length "2880"^^xsd:integer ;
+    etype:has_maxAltitude "2536"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL CACCIATORE" ;
+    etype:has_pathId "sat:E742" ;
+    etype:has_startsAt place:tp_46.22904_11.85749 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G024-043 .
+
+weatherpoint:G024-043 a etype:WeatherPoint .
+
+place:tp_46.22904_11.85749 a etype:Place .
+
+hikingpath:sat_E747 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.22657_11.84669 ;
+    etype:has_length "2420"^^xsd:integer ;
+    etype:has_maxAltitude "2487"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"DINO BUZZATI\"" ;
+    etype:has_pathId "sat:E747" ;
+    etype:has_startsAt place:tp_46.21244_11.84981 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G024-043 .
+
+place:tp_46.21244_11.84981 a etype:Place .
+
+place:tp_46.22657_11.84669 a etype:Place .
+
+hikingpath:sat_O225 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.07951_10.61261 ;
+    etype:has_length "15450"^^xsd:integer ;
+    etype:has_maxAltitude "2449"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"GIOVAN BATTISTA COVA\" (è EEA-PD solo oltre i Laghi di Valbona)" ;
+    etype:has_pathId "sat:O225" ;
+    etype:has_startsAt place:tp_46.03455_10.72566 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G017-005 .
+
+place:tp_46.03455_10.72566 a etype:Place .
+
+place:tp_46.07951_10.61261 a etype:Place .
+
+weatherpoint:G017-005 a etype:WeatherPoint .
+
+hikingpath:sat_O240 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.14713_10.56868 ;
+    etype:has_length "14050"^^xsd:integer ;
+    etype:has_maxAltitude "2951"^^xsd:integer ;
+    etype:has_name "SENTIERO DELLA VAL DI FUMO" ;
+    etype:has_pathId "sat:O240" ;
+    etype:has_startsAt place:tp_46.05138_10.51134 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G017-002 .
+
+weatherpoint:G017-002 a etype:WeatherPoint .
+
+place:tp_46.05138_10.51134 a etype:Place .
+
+place:tp_46.14713_10.56868 a etype:Place .
+
+hikingpath:sat_O241 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_way_121812828 ;
+    etype:has_length "6310"^^xsd:integer ;
+    etype:has_maxAltitude "3022"^^xsd:integer ;
+    etype:has_name "VIA FERRATA ALPINISTICA DEL MATARÒT" ;
+    etype:has_pathId "sat:O241" ;
+    etype:has_startsAt place:osm_way_181210538 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G022-003 .
+
+weatherpoint:G022-003 a etype:WeatherPoint .
+
+place:osm_way_181210538 a etype:Place .
+
+place:osm_way_121812828 a etype:Place .
+
+hikingpath:sat_O267 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_3648501185 ;
+    etype:has_length "1730"^^xsd:integer ;
+    etype:has_maxAltitude "2426"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"UMBERTO BOZZETTO\"" ;
+    etype:has_pathId "sat:O267" ;
+    etype:has_startsAt place:tp_46.24775_10.81187 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G025-010 .
+
+weatherpoint:G025-010 a etype:WeatherPoint .
+
+place:tp_46.24775_10.81187 a etype:Place .
+
+place:osm_node_3648501185 a etype:Place .
+
+hikingpath:sat_O303 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_way_38613134 ;
+    etype:has_length "6610"^^xsd:integer ;
+    etype:has_maxAltitude "2647"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"OSVALDO ORSI\"" ;
+    etype:has_pathId "sat:O303" ;
+    etype:has_startsAt place:tp_46.15427_10.90165 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G022-014 .
+
+place:tp_46.15427_10.90165 a etype:Place .
+
+place:osm_way_38613134 a etype:Place .
+
+weatherpoint:G022-014 a etype:WeatherPoint .
+
+place:tp_46.15028_10.87122 a etype:Place .
+
+hikingpath:sat_O304 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.15028_10.87122 ;
+    etype:has_length "2490"^^xsd:integer ;
+    etype:has_maxAltitude "2890"^^xsd:integer ;
+    etype:has_name "VIA FERRATA ALPINISTICA DELL'IDEALE \"CESARE SALVATERRA-CEGE\"" ;
+    etype:has_pathId "sat:O304" ;
+    etype:has_startsAt place:osm_way_74324575 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G021-012 .
+
+place:osm_way_74324575 a etype:Place .
+
+weatherpoint:G021-012 a etype:WeatherPoint .
+
+hikingpath:sat_O305 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_475854894 ;
+    etype:has_length "4780"^^xsd:integer ;
+    etype:has_maxAltitude "2910"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELLE BOCCHETTE \"ALFREDO e RODOLFO BENINI\"" ;
+    etype:has_pathId "sat:O305" ;
+    etype:has_startsAt place:osm_node_453629817 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G023-014 .
+
+weatherpoint:G023-014 a etype:WeatherPoint .
+
+place:osm_node_475854894 a etype:Place .
+
+place:osm_node_453629817 a etype:Place .
+
+hikingpath:sat_O305A a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.17194_10.89552 ;
+    etype:has_length "2980"^^xsd:integer ;
+    etype:has_maxAltitude "3014"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELLE BOCCHETTE ALTE" ;
+    etype:has_pathId "sat:O305A" ;
+    etype:has_startsAt place:osm_node_475854894 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G022-013 .
+
+place:tp_46.17194_10.89552 a etype:Place .
+
+weatherpoint:G022-013 a etype:WeatherPoint .
+
+hikingpath:sat_O305B a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.19107_10.88870 ;
+    etype:has_length "3720"^^xsd:integer ;
+    etype:has_maxAltitude "2485"^^xsd:integer ;
+    etype:has_name "VIA FERRATA SOSAT" ;
+    etype:has_pathId "sat:O305B" ;
+    etype:has_startsAt place:tp_46.17755_10.88659 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G022-013 .
+
+place:tp_46.17755_10.88659 a etype:Place .
+
+place:tp_46.19107_10.88870 a etype:Place .
+
+hikingpath:sat_O305C a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_455646516 ;
+    etype:has_length "2470"^^xsd:integer ;
+    etype:has_maxAltitude "2796"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELLE BOCCHETTE CENTRALI" ;
+    etype:has_pathId "sat:O305C" ;
+    etype:has_startsAt place:tp_46.17194_10.89552 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G021-013 .
+
+weatherpoint:G021-013 a etype:WeatherPoint .
+
+place:osm_node_455646516 a etype:Place .
+
+place:osm_node_1575879579 a etype:Place .
+
+hikingpath:sat_O306 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_453629817 ;
+    etype:has_length "12130"^^xsd:integer ;
+    etype:has_maxAltitude "2444"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELLE PALETE" ;
+    etype:has_pathId "sat:O306" ;
+    etype:has_startsAt place:osm_node_1575879579 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G026-014 .
+
+weatherpoint:G026-014 a etype:WeatherPoint .
+
+hikingpath:sat_O315 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.18764_10.89857 ;
+    etype:has_length "1320"^^xsd:integer ;
+    etype:has_maxAltitude "2721"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"BRUNO DALLAGIACOMA\"" ;
+    etype:has_pathId "sat:O315" ;
+    etype:has_startsAt place:tp_46.19107_10.88870 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G023-013 .
+
+weatherpoint:G023-013 a etype:WeatherPoint .
+
+place:tp_46.18764_10.89857 a etype:Place .
+
+hikingpath:sat_O318A a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_way_183878988 ;
+    etype:has_length "3400"^^xsd:integer ;
+    etype:has_maxAltitude "2553"^^xsd:integer ;
+    etype:has_name "VIA FERRATA BOCCA DI BRENTA" ;
+    etype:has_pathId "sat:O318A" ;
+    etype:has_startsAt place:osm_way_38612573 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G021-013 .
+
+place:osm_way_183878988 a etype:Place .
+
+place:osm_way_38612573 a etype:Place .
+
+hikingpath:sat_O320B a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.15380_10.89312 ;
+    etype:has_length "2320"^^xsd:integer ;
+    etype:has_maxAltitude "2476"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"MARIELLA APOLLONI\"" ;
+    etype:has_pathId "sat:O320B" ;
+    etype:has_startsAt place:tp_46.14291_10.90135 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G021-013 .
+
+place:tp_46.14291_10.90135 a etype:Place .
+
+place:tp_46.15380_10.89312 a etype:Place .
+
+hikingpath:sat_O321 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_way_74324575 ;
+    etype:has_length "2800"^^xsd:integer ;
+    etype:has_maxAltitude "2827"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"ETTORE CASTIGLIONI\"" ;
+    etype:has_pathId "sat:O321" ;
+    etype:has_startsAt place:osm_way_38564403 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G021-012 .
+
+place:osm_way_38564403 a etype:Place .
+
+hikingpath:sat_O327 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_3048267920 ;
+    etype:has_length "4130"^^xsd:integer ;
+    etype:has_maxAltitude "2760"^^xsd:integer ;
+    etype:has_name "VIA FERRATA ALPINISTICA \"DANIELE MARTINAZZI\"" ;
+    etype:has_pathId "sat:O327" ;
+    etype:has_startsAt place:osm_way_38612573 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G021-012 .
+
+place:osm_node_3048267920 a etype:Place .
+
+hikingpath:sat_O332 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_554849478 ;
+    etype:has_length "4840"^^xsd:integer ;
+    etype:has_maxAltitude "1657"^^xsd:integer ;
+    etype:has_name "VF - EEA-F - (solo fra Casinati e Rifugio della Selvata)" ;
+    etype:has_pathId "sat:O332" ;
+    etype:has_startsAt place:tp_46.13789_10.95778 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G021-014 .
+
+place:osm_node_554849478 a etype:Place .
+
+weatherpoint:G021-014 a etype:WeatherPoint .
+
+place:tp_46.13789_10.95778 a etype:Place .
+
+hikingpath:sat_O336 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_6592652529 ;
+    etype:has_length "18030"^^xsd:integer ;
+    etype:has_maxAltitude "2875"^^xsd:integer ;
+    etype:has_name "VIA FERRATA ALPINISTICA \"CLAUDIO COSTANZI\"" ;
+    etype:has_pathId "sat:O336" ;
+    etype:has_startsAt place:osm_way_80307300 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G025-013 .
+
+place:osm_way_80307300 a etype:Place .
+
+weatherpoint:G025-013 a etype:WeatherPoint .
+
+place:osm_node_6592652529 a etype:Place .
+
+place:tp_46.14307_10.86898 a etype:Place .
+
+hikingpath:sat_O358 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_way_183878988 ;
+    etype:has_length "4080"^^xsd:integer ;
+    etype:has_maxAltitude "2893"^^xsd:integer ;
+    etype:has_name "VIA FERRATA ALPINISTICA \"LIVIO BRENTARI\"" ;
+    etype:has_pathId "sat:O358" ;
+    etype:has_startsAt place:tp_46.14307_10.86898 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G021-013 .
+
+hikingpath:sat_O380 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_1431217188 ;
+    etype:has_length "4530"^^xsd:integer ;
+    etype:has_maxAltitude "2678"^^xsd:integer ;
+    etype:has_name "VIA FERRATA SALT DE VAL GELADA" ;
+    etype:has_pathId "sat:O380" ;
+    etype:has_startsAt place:tp_46.27032_10.92149 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G026-014 .
+
+place:tp_46.27032_10.92149 a etype:Place .
+
+place:osm_node_1431217188 a etype:Place .
+
+hikingpath:sat_O390 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.23042_10.89004 ;
+    etype:has_length "2630"^^xsd:integer ;
+    etype:has_maxAltitude "2669"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"GUSTAVO e NATALE VIDI\"" ;
+    etype:has_pathId "sat:O390" ;
+    etype:has_startsAt place:osm_node_453629817 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G024-013 .
+
+weatherpoint:G024-013 a etype:WeatherPoint .
+
+place:tp_46.23042_10.89004 a etype:Place .
+
+place:tp_46.17574_10.88852 a etype:Place .
+
+hikingpath:sat_O396 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_1861275205 ;
+    etype:has_length "1000"^^xsd:integer ;
+    etype:has_maxAltitude "2809"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"OLIVA DETASSIS\"" ;
+    etype:has_pathId "sat:O396" ;
+    etype:has_startsAt place:tp_46.17574_10.88852 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G022-013 .
+
+place:osm_node_1861275205 a etype:Place .
+
+hikingpath:sat_O404 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_759269889 ;
+    etype:has_length "5150"^^xsd:integer ;
+    etype:has_maxAltitude "1214"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL BASTIONE e DELLA ROCCHETTA" ;
+    etype:has_pathId "sat:O404" ;
+    etype:has_startsAt place:tp_45.88701_10.83790 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G009-011 .
+
+weatherpoint:G009-011 a etype:WeatherPoint .
+
+place:osm_node_759269889 a etype:Place .
+
+place:tp_45.88701_10.83790 a etype:Place .
+
+hikingpath:sat_O404B a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.88604_10.82206 ;
+    etype:has_length "1200"^^xsd:integer ;
+    etype:has_maxAltitude "1247"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELL'AMICIZIA" ;
+    etype:has_pathId "sat:O404B" ;
+    etype:has_startsAt place:tp_45.88292_10.82926 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G009-011 .
+
+place:tp_45.88604_10.82206 a etype:Place .
+
+place:tp_45.88292_10.82926 a etype:Place .
+
+hikingpath:sat_O405 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.88205_10.83367 ;
+    etype:has_length "5950"^^xsd:integer ;
+    etype:has_maxAltitude "919"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"FAUSTO SUSATTI\"" ;
+    etype:has_pathId "sat:O405" ;
+    etype:has_startsAt place:tp_45.87041_10.83294 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G008-011 .
+
+place:tp_45.88205_10.83367 a etype:Place .
+
+place:tp_45.87041_10.83294 a etype:Place .
+
+weatherpoint:G008-011 a etype:WeatherPoint .
+
+weatherpoint:G015-014 a etype:WeatherPoint .
+
+hikingpath:sat_O426 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.02061_10.91370 ;
+    etype:has_length "3740"^^xsd:integer ;
+    etype:has_maxAltitude "1345"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL RAMPIN" ;
+    etype:has_pathId "sat:O426" ;
+    etype:has_startsAt place:tp_46.01780_10.94198 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G015-014 .
+
+place:tp_46.01780_10.94198 a etype:Place .
+
+place:tp_46.02061_10.91370 a etype:Place .
+
+hikingpath:sat_O428 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.95873_10.88697 ;
+    etype:has_length "4060"^^xsd:integer ;
+    etype:has_maxAltitude "766"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEGLI SCALONI" ;
+    etype:has_pathId "sat:O428" ;
+    etype:has_startsAt place:tp_45.95003_10.89812 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G012-013 .
+
+place:tp_45.95003_10.89812 a etype:Place .
+
+place:tp_45.95873_10.88697 a etype:Place .
+
+weatherpoint:G012-013 a etype:WeatherPoint .
+
+hikingpath:sat_O431B a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.92946_10.88853 ;
+    etype:has_length "1000"^^xsd:integer ;
+    etype:has_maxAltitude "372"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEI COLODRI" ;
+    etype:has_pathId "sat:O431B" ;
+    etype:has_startsAt place:tp_45.92726_10.89139 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G011-013 .
+
+weatherpoint:G011-013 a etype:WeatherPoint .
+
+place:tp_45.92946_10.88853 a etype:Place .
+
+place:tp_45.92726_10.89139 a etype:Place .
+
+place:osm_node_262392613 a etype:Place .
+
+hikingpath:sat_O456B a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_262392613 ;
+    etype:has_length "4170"^^xsd:integer ;
+    etype:has_maxAltitude "1775"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"FIORE MORA\" e \"MAURO PELLEGRINI\"" ;
+    etype:has_pathId "sat:O456B" ;
+    etype:has_startsAt place:osm_node_410959494 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G008-007 .
+
+place:osm_node_410959494 a etype:Place .
+
+weatherpoint:G008-007 a etype:WeatherPoint .
+
+hikingpath:sat_O460 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.87154_10.82496 ;
+    etype:has_length "1290"^^xsd:integer ;
+    etype:has_maxAltitude "915"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"MARIO FOLETTI\"" ;
+    etype:has_pathId "sat:O460" ;
+    etype:has_startsAt place:tp_45.87107_10.81569 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G008-011 .
+
+place:tp_45.87107_10.81569 a etype:Place .
+
+place:tp_45.87154_10.82496 a etype:Place .
+
+place:osm_node_1813898092 a etype:Place .
+
+hikingpath:sat_O471 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_1813898092 ;
+    etype:has_length "1820"^^xsd:integer ;
+    etype:has_maxAltitude "1057"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DELLE GALLERIE DI GUERRA" ;
+    etype:has_pathId "sat:O471" ;
+    etype:has_startsAt place:tp_45.86817_10.81728 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G008-011 .
+
+place:tp_45.86817_10.81728 a etype:Place .
+
+hikingpath:sat_O471A a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.87252_10.82160 ;
+    etype:has_length "210"^^xsd:integer ;
+    etype:has_maxAltitude "1090"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DI CIMA ROCCA" ;
+    etype:has_pathId "sat:O471A" ;
+    etype:has_startsAt place:tp_45.87150_10.82135 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G008-011 .
+
+place:tp_45.87150_10.82135 a etype:Place .
+
+place:tp_45.87252_10.82160 a etype:Place .
+
+hikingpath:sat_O500 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.49990_11.16568 ;
+    etype:has_length "50930"^^xsd:integer ;
+    etype:has_maxAltitude "2112"^^xsd:integer ;
+    etype:has_name "SENTIERO ALPINISTICO ATTREZZATO DELLE CIME" ;
+    etype:has_pathId "sat:O500" ;
+    etype:has_startsAt place:tp_46.21661_11.11843 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G036-022 .
+
+place:tp_46.49990_11.16568 a etype:Place .
+
+weatherpoint:G036-022 a etype:WeatherPoint .
+
+place:tp_46.21661_11.11843 a etype:Place .
+
+hikingpath:sat_O505 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.22957_11.10300 ;
+    etype:has_length "2020"^^xsd:integer ;
+    etype:has_maxAltitude "858"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL BURRONE \"TULLIO GIOVANELLI\"" ;
+    etype:has_pathId "sat:O505" ;
+    etype:has_startsAt place:tp_46.22687_11.09716 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G024-020 .
+
+place:tp_46.22687_11.09716 a etype:Place .
+
+place:tp_46.22957_11.10300 a etype:Place .
+
+weatherpoint:G024-020 a etype:WeatherPoint .
+
+hikingpath:sat_O505A a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.22890_11.09671 ;
+    etype:has_length "200"^^xsd:integer ;
+    etype:has_maxAltitude "318"^^xsd:integer ;
+    etype:has_name "VARIANTE DELLA CASCATA DELLA VIA FERRATA DEL BURRONE \"TULLIO GIOVANELLI\"" ;
+    etype:has_pathId "sat:O505A" ;
+    etype:has_startsAt place:tp_46.22770_11.09631 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G024-019 .
+
+place:tp_46.22770_11.09631 a etype:Place .
+
+place:tp_46.22890_11.09671 a etype:Place .
+
+weatherpoint:G024-019 a etype:WeatherPoint .
+
+place:tp_45.97694_11.09120 a etype:Place .
+
+hikingpath:sat_O630 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_306134397 ;
+    etype:has_length "9680"^^xsd:integer ;
+    etype:has_maxAltitude "2099"^^xsd:integer ;
+    etype:has_name "VIA FERRATA SPARAVEI" ;
+    etype:has_pathId "sat:O630" ;
+    etype:has_startsAt place:tp_45.97694_11.09120 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G014-019 .
+
+weatherpoint:G014-019 a etype:WeatherPoint .
+
+place:osm_node_306134397 a etype:Place .
+
+place:tp_45.99121_11.03969 a etype:Place .
+
+hikingpath:sat_O638 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.99121_11.03969 ;
+    etype:has_length "5620"^^xsd:integer ;
+    etype:has_maxAltitude "2092"^^xsd:integer ;
+    etype:has_name "Via ferrata del \"CORÀZA\"" ;
+    etype:has_pathId "sat:O638" ;
+    etype:has_startsAt place:tp_45.98074_11.06447 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G013-018 .
+
+weatherpoint:G013-018 a etype:WeatherPoint .
+
+place:tp_45.98074_11.06447 a etype:Place .
+
+hikingpath:sat_O638A a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.98924_11.03628 ;
+    etype:has_length "490"^^xsd:integer ;
+    etype:has_maxAltitude "2138"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL DOSS D'ABRAMO" ;
+    etype:has_pathId "sat:O638A" ;
+    etype:has_startsAt place:tp_45.99121_11.03969 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G014-018 .
+
+place:tp_45.98924_11.03628 a etype:Place .
+
+weatherpoint:G014-018 a etype:WeatherPoint .
+
+place:tp_45.89312_10.98068 a etype:Place .
+
+hikingpath:sat_O673 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.88434_10.97650 ;
+    etype:has_length "2720"^^xsd:integer ;
+    etype:has_maxAltitude "1610"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DEL SOMATÒR" ;
+    etype:has_pathId "sat:O673" ;
+    etype:has_startsAt place:tp_45.89312_10.98068 ;
+    etype:has_viaFerrataScale "F" ;
+    etype:has_weatherPoint weatherpoint:G009-016 .
+
+weatherpoint:G009-016 a etype:WeatherPoint .
+
+place:tp_45.88434_10.97650 a etype:Place .
+
+place:tp_45.85786_10.98051 a etype:Place .
+
+hikingpath:sat_O675 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.85958_10.97828 ;
+    etype:has_length "750"^^xsd:integer ;
+    etype:has_maxAltitude "611"^^xsd:integer ;
+    etype:has_name "VIA FERRATA DI MONTALBANO \"OTTORINO MARANGONI\"" ;
+    etype:has_pathId "sat:O675" ;
+    etype:has_startsAt place:tp_45.85786_10.98051 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G008-016 .
+
+weatherpoint:G008-016 a etype:WeatherPoint .
+
+place:tp_45.85958_10.97828 a etype:Place .
+
+hikingpath:sat_O685 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.75453_10.89817 ;
+    etype:has_length "3000"^^xsd:integer ;
+    etype:has_maxAltitude "1191"^^xsd:integer ;
+    etype:has_name "VIA FERRATA \"GERARDO SEGA\"" ;
+    etype:has_pathId "sat:O685" ;
+    etype:has_startsAt place:tp_45.74523_10.89772 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G003-013 .
+
+place:tp_45.74523_10.89772 a etype:Place .
+
+weatherpoint:G003-013 a etype:WeatherPoint .
+
+place:tp_45.75453_10.89817 a etype:Place .
+
+hikingpath:osm_relation_6323454 a etype:ViaFerrata ;
+    etype:has_length "668"^^xsd:integer ;
+    etype:has_name "Ferrata delle Aquile" ;
+    etype:has_pathId "osm:relation/6323454" ;
+    etype:has_startsAt place:tp_46.14327_11.04338 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G020-018 .
+
+weatherpoint:G020-018 a etype:WeatherPoint .
+
+place:tp_46.14327_11.04338 a etype:Place .
+
+place:tp_46.49528_11.75050 a etype:Place .
+
+hikingpath:osm_relation_13281842 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.49528_11.75050 ;
+    etype:has_length "265"^^xsd:integer ;
+    etype:has_name "Via Ferrata Magico Alverman al Col Rodella" ;
+    etype:has_pathId "osm:relation/13281842" ;
+    etype:has_startsAt place:tp_46.49525_11.74831 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G036-040 .
+
+place:tp_46.49525_11.74831 a etype:Place .
+
+weatherpoint:G036-040 a etype:WeatherPoint .
+
+hikingpath:osm_relation_17902110 a etype:ViaFerrata ;
+    etype:has_length "2297"^^xsd:integer ;
+    etype:has_name "Via Ferrata delle Trincee" ;
+    etype:has_pathId "osm:relation/17902110" ;
+    etype:has_startsAt place:tp_46.47294_11.87367 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G035-043 .
+
+weatherpoint:G035-043 a etype:WeatherPoint .
+
+place:tp_46.47294_11.87367 a etype:Place .
+
+hikingpath:osm_relation_18293739 a etype:ViaFerrata ;
+    etype:has_length "646"^^xsd:integer ;
+    etype:has_name "Via Ferrata Val del Rì" ;
+    etype:has_pathId "osm:relation/18293739" ;
+    etype:has_startsAt place:tp_46.20824_11.08843 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G023-019 .
+
+weatherpoint:G023-019 a etype:WeatherPoint .
+
+place:tp_46.20824_11.08843 a etype:Place .
+
+hikingpath:osm_relation_21422132 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.12292_11.38285 ;
+    etype:has_length "558"^^xsd:integer ;
+    etype:has_name "Ferrata della Miniera dell'Erdemolo" ;
+    etype:has_pathId "osm:relation/21422132" ;
+    etype:has_startsAt place:tp_46.12478_11.37887 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G020-028 .
+
+place:tp_46.12478_11.37887 a etype:Place .
+
+weatherpoint:G020-028 a etype:WeatherPoint .
+
+place:tp_46.12292_11.38285 a etype:Place .
+
+hikingpath:osm_relation_21627322 a etype:ViaFerrata ;
+    etype:has_length "1222"^^xsd:integer ;
+    etype:has_name "Ferrata Vajo Scuro" ;
+    etype:has_pathId "osm:relation/21627322" ;
+    etype:has_startsAt place:tp_45.71349_11.15397 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G002-021 .
+
+weatherpoint:G002-021 a etype:WeatherPoint .
+
+place:tp_45.71349_11.15397 a etype:Place .
+
+weatherpoint:G030-022 a etype:WeatherPoint .
+
+hikingpath:osm_way_27701977 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.36508_11.19383 ;
+    etype:has_length "587"^^xsd:integer ;
+    etype:has_name "Ferrata Monte Roen" ;
+    etype:has_pathId "osm:way/27701977" ;
+    etype:has_startsAt place:tp_46.36409_11.19691 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G030-022 .
+
+place:tp_46.36409_11.19691 a etype:Place .
+
+place:tp_46.36508_11.19383 a etype:Place .
+
+hikingpath:osm_way_39406914 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.42064_11.62272 ;
+    etype:has_length "463"^^xsd:integer ;
+    etype:has_name "Via ferrata Masaré" ;
+    etype:has_pathId "osm:way/39406914" ;
+    etype:has_startsAt place:tp_46.41756_11.62266 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G033-036 .
+
+place:tp_46.41756_11.62266 a etype:Place .
+
+place:tp_46.42064_11.62272 a etype:Place .
+
+weatherpoint:G033-036 a etype:WeatherPoint .
+
+weatherpoint:G036-039 a etype:WeatherPoint .
+
+hikingpath:osm_way_40523736 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.51310_11.71639 ;
+    etype:has_length "499"^^xsd:integer ;
+    etype:has_name "Via ferrata Oscar Schuster" ;
+    etype:has_pathId "osm:way/40523736" ;
+    etype:has_startsAt place:tp_46.51303_11.72100 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G036-039 .
+
+place:tp_46.51303_11.72100 a etype:Place .
+
+place:tp_46.51310_11.71639 a etype:Place .
+
+hikingpath:osm_way_42037102 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.71405_11.12193 ;
+    etype:has_length "2297"^^xsd:integer ;
+    etype:has_name "Ferrata - Sentiero Alpinistico Angelo Pojesi" ;
+    etype:has_pathId "osm:way/42037102" ;
+    etype:has_startsAt place:tp_45.70423_11.11529 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G001-020 .
+
+weatherpoint:G001-020 a etype:WeatherPoint .
+
+place:tp_45.71405_11.12193 a etype:Place .
+
+place:tp_45.70423_11.11529 a etype:Place .
+
+hikingpath:osm_way_76746744 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.78338_11.20231 ;
+    etype:has_length "12"^^xsd:integer ;
+    etype:has_pathId "osm:way/76746744" ;
+    etype:has_startsAt place:tp_45.78344_11.20244 ;
+    etype:has_weatherPoint weatherpoint:G005-022 .
+
+place:tp_45.78338_11.20231 a etype:Place .
+
+place:tp_45.78344_11.20244 a etype:Place .
+
+hikingpath:osm_way_77015497 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_3115484810 ;
+    etype:has_length "78"^^xsd:integer ;
+    etype:has_name "Sentiero attrezzato Attilio Sieff" ;
+    etype:has_pathId "osm:way/77015497" ;
+    etype:has_startsAt place:tp_46.29264_11.55950 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G027-034 .
+
+place:tp_46.29264_11.55950 a etype:Place .
+
+weatherpoint:G027-034 a etype:WeatherPoint .
+
+place:osm_node_3115484810 a etype:Place .
+
+hikingpath:osm_way_131405751 a etype:ViaFerrata ;
+    etype:has_length "973"^^xsd:integer ;
+    etype:has_name "Via Ferrata dei Finanzieri" ;
+    etype:has_pathId "osm:way/131405751" ;
+    etype:has_startsAt place:tp_46.44382_11.78079 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G034-041 .
+
+weatherpoint:G034-041 a etype:WeatherPoint .
+
+place:tp_46.44382_11.78079 a etype:Place .
+
+hikingpath:osm_way_173045188 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.05258_10.94859 ;
+    etype:has_length "578"^^xsd:integer ;
+    etype:has_name "Via Ferrata Rino Pisetta" ;
+    etype:has_pathId "osm:way/173045188" ;
+    etype:has_startsAt place:tp_46.05280_10.95345 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G016-015 .
+
+weatherpoint:G016-015 a etype:WeatherPoint .
+
+place:tp_46.05280_10.95345 a etype:Place .
+
+place:tp_46.05258_10.94859 a etype:Place .
+
+place:tp_46.28260_11.82735 a etype:Place .
+
+hikingpath:osm_way_191712301 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.28260_11.82735 ;
+    etype:has_length "671"^^xsd:integer ;
+    etype:has_name "Ferrata Bolver Lugli" ;
+    etype:has_pathId "osm:way/191712301" ;
+    etype:has_startsAt place:tp_46.27898_11.82466 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G027-042 .
+
+place:tp_46.27898_11.82466 a etype:Place .
+
+place:tp_45.84604_10.82779 a etype:Place .
+
+hikingpath:osm_way_215267487 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.84604_10.82779 ;
+    etype:has_length "1857"^^xsd:integer ;
+    etype:has_name "Sentiero Alpinistico dei Contrabbandieri \"Massimiliano Torti\"" ;
+    etype:has_pathId "osm:way/215267487" ;
+    etype:has_startsAt place:tp_45.85938_10.83234 ;
+    etype:has_weatherPoint weatherpoint:G007-011 .
+
+place:tp_45.85938_10.83234 a etype:Place .
+
+weatherpoint:G007-011 a etype:WeatherPoint .
+
+place:tp_46.04630_10.75159 a etype:Place .
+
+hikingpath:osm_way_216057454 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.04573_10.74823 ;
+    etype:has_length "696"^^xsd:integer ;
+    etype:has_name "Ferrata di Preore \"Sentiero Artpinistico\"" ;
+    etype:has_pathId "osm:way/216057454" ;
+    etype:has_startsAt place:tp_46.04630_10.75159 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G016-009 .
+
+weatherpoint:G016-009 a etype:WeatherPoint .
+
+place:tp_46.04573_10.74823 a etype:Place .
+
+hikingpath:osm_way_297961978 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.43668_11.85230 ;
+    etype:has_length "98"^^xsd:integer ;
+    etype:has_pathId "osm:way/297961978" ;
+    etype:has_startsAt place:tp_46.43736_11.85164 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G034-043 .
+
+place:tp_46.43668_11.85230 a etype:Place .
+
+place:tp_46.43736_11.85164 a etype:Place .
+
+hikingpath:osm_way_367092275 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.96880_10.94076 ;
+    etype:has_length "562"^^xsd:integer ;
+    etype:has_pathId "osm:way/367092275" ;
+    etype:has_startsAt place:tp_45.97011_10.93412 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G013-014 .
+
+place:tp_45.97011_10.93412 a etype:Place .
+
+place:tp_45.96880_10.94076 a etype:Place .
+
+weatherpoint:G013-014 a etype:WeatherPoint .
+
+place:tp_46.44502_11.88973 a etype:Place .
+
+hikingpath:osm_way_368606796 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.43961_11.88307 ;
+    etype:has_length "1151"^^xsd:integer ;
+    etype:has_name "Ferrata Eterna Brigata Cadore (C/D)" ;
+    etype:has_pathId "osm:way/368606796" ;
+    etype:has_startsAt place:tp_46.44502_11.88973 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G034-043 .
+
+place:tp_46.43961_11.88307 a etype:Place .
+
+hikingpath:osm_way_383799924 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.22450_11.50473 ;
+    etype:has_length "769"^^xsd:integer ;
+    etype:has_name "Via ferrata dei Laghi" ;
+    etype:has_pathId "osm:way/383799924" ;
+    etype:has_startsAt place:tp_46.22569_11.51088 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G024-032 .
+
+place:tp_46.22569_11.51088 a etype:Place .
+
+weatherpoint:G024-032 a etype:WeatherPoint .
+
+place:tp_46.22450_11.50473 a etype:Place .
+
+hikingpath:osm_way_507815487 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.42158_11.62412 ;
+    etype:has_length "39"^^xsd:integer ;
+    etype:has_pathId "osm:way/507815487" ;
+    etype:has_startsAt place:tp_46.42151_11.62385 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G033-036 .
+
+place:tp_46.42151_11.62385 a etype:Place .
+
+place:tp_46.42158_11.62412 a etype:Place .
+
+place:tp_45.78409_11.18658 a etype:Place .
+
+hikingpath:osm_way_600466122 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.78409_11.18658 ;
+    etype:has_length "1336"^^xsd:integer ;
+    etype:has_name "Ferrata Falcipieri" ;
+    etype:has_pathId "osm:way/600466122" ;
+    etype:has_startsAt place:tp_45.78245_11.20003 ;
+    etype:has_weatherPoint weatherpoint:G005-022 .
+
+place:tp_45.78245_11.20003 a etype:Place .
+
+hikingpath:osm_way_601311704 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_4907635382 ;
+    etype:has_length "1171"^^xsd:integer ;
+    etype:has_name "Sentiero Attrezzato del Gronton" ;
+    etype:has_pathId "osm:way/601311704" ;
+    etype:has_startsAt place:tp_46.35355_11.74395 ;
+    etype:has_weatherPoint weatherpoint:G030-039 .
+
+place:osm_node_4907635382 a etype:Place .
+
+place:tp_46.35355_11.74395 a etype:Place .
+
+weatherpoint:G030-039 a etype:WeatherPoint .
+
+hikingpath:osm_way_646094087 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.07363_10.97889 ;
+    etype:has_length "18"^^xsd:integer ;
+    etype:has_pathId "osm:way/646094087" ;
+    etype:has_startsAt place:tp_46.07373_10.97896 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G017-016 .
+
+weatherpoint:G017-016 a etype:WeatherPoint .
+
+place:tp_46.07363_10.97889 a etype:Place .
+
+place:tp_46.07373_10.97896 a etype:Place .
+
+hikingpath:osm_way_680716110 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_1363007493 ;
+    etype:has_length "351"^^xsd:integer ;
+    etype:has_name "Meisules - Pößnecker" ;
+    etype:has_pathId "osm:way/680716110" ;
+    etype:has_startsAt place:tp_46.51466_11.78840 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G037-041 .
+
+place:osm_node_1363007493 a etype:Place .
+
+place:tp_46.51466_11.78840 a etype:Place .
+
+weatherpoint:G022-038 a etype:WeatherPoint .
+
+hikingpath:osm_way_697169262 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.16849_11.70991 ;
+    etype:has_length "7"^^xsd:integer ;
+    etype:has_pathId "osm:way/697169262" ;
+    etype:has_startsAt place:tp_46.16843_11.70985 ;
+    etype:has_weatherPoint weatherpoint:G022-038 .
+
+place:tp_46.16843_11.70985 a etype:Place .
+
+place:tp_46.16849_11.70991 a etype:Place .
+
+hikingpath:osm_way_700847609 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.16955_11.71158 ;
+    etype:has_length "260"^^xsd:integer ;
+    etype:has_pathId "osm:way/700847609" ;
+    etype:has_startsAt place:tp_46.16840_11.70974 ;
+    etype:has_weatherPoint weatherpoint:G022-038 .
+
+place:tp_46.16840_11.70974 a etype:Place .
+
+place:tp_46.16955_11.71158 a etype:Place .
+
+hikingpath:osm_way_717070353 a etype:ViaFerrata ;
+    etype:has_length "145"^^xsd:integer ;
+    etype:has_name "Via Ferrata \"Signora delle Acque\"" ;
+    etype:has_pathId "osm:way/717070353" ;
+    etype:has_startsAt place:tp_45.96603_10.80229 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G013-010 .
+
+place:tp_45.96603_10.80229 a etype:Place .
+
+weatherpoint:G013-010 a etype:WeatherPoint .
+
+hikingpath:osm_way_891483866 a etype:ViaFerrata ;
+    etype:has_endsAt place:osm_node_2202174107 ;
+    etype:has_length "1145"^^xsd:integer ;
+    etype:has_name "Ferrata dell'Orsa" ;
+    etype:has_pathId "osm:way/891483866" ;
+    etype:has_startsAt place:tp_46.26025_11.91618 ;
+    etype:has_weatherPoint weatherpoint:G025-045 .
+
+place:tp_46.26025_11.91618 a etype:Place .
+
+place:osm_node_2202174107 a etype:Place .
+
+weatherpoint:G025-045 a etype:WeatherPoint .
+
+place:tp_45.72106_11.13327 a etype:Place .
+
+hikingpath:osm_way_932877045 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.72106_11.13327 ;
+    etype:has_length "169"^^xsd:integer ;
+    etype:has_name "Via Ferrata Carlo Campalani" ;
+    etype:has_pathId "osm:way/932877045" ;
+    etype:has_startsAt place:tp_45.72034_11.13391 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G002-021 .
+
+place:tp_45.72034_11.13391 a etype:Place .
+
+hikingpath:osm_way_1204275731 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.30964_11.83127 ;
+    etype:has_length "199"^^xsd:integer ;
+    etype:has_name "Canalino del Mulaz" ;
+    etype:has_pathId "osm:way/1204275731" ;
+    etype:has_startsAt place:tp_46.31072_11.82979 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G028-042 .
+
+place:tp_46.31072_11.82979 a etype:Place .
+
+place:tp_46.30964_11.83127 a etype:Place .
+
+weatherpoint:G028-042 a etype:WeatherPoint .
+
+hikingpath:osm_way_1212802228 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.34745_10.64301 ;
+    etype:has_length "175"^^xsd:integer ;
+    etype:has_name "Via Ferrata Forte Barba di Fior" ;
+    etype:has_pathId "osm:way/1212802228" ;
+    etype:has_startsAt place:tp_46.34762_10.64360 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G030-005 .
+
+place:tp_46.34762_10.64360 a etype:Place .
+
+weatherpoint:G030-005 a etype:WeatherPoint .
+
+place:tp_46.34745_10.64301 a etype:Place .
+
+hikingpath:osm_way_1300261877 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.30644_10.57534 ;
+    etype:has_length "2544"^^xsd:integer ;
+    etype:has_name "Ferrata degli Alpini" ;
+    etype:has_pathId "osm:way/1300261877" ;
+    etype:has_startsAt place:tp_46.29302_10.57087 ;
+    etype:has_weatherPoint weatherpoint:G027-004 .
+
+weatherpoint:G027-004 a etype:WeatherPoint .
+
+place:tp_46.30644_10.57534 a etype:Place .
+
+place:tp_46.29302_10.57087 a etype:Place .
+
+hikingpath:osm_way_1311115923 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.52909_11.81194 ;
+    etype:has_length "24"^^xsd:integer ;
+    etype:has_pathId "osm:way/1311115923" ;
+    etype:has_startsAt place:tp_46.52929_11.81203 ;
+    etype:has_weatherPoint weatherpoint:G037-041 .
+
+place:tp_46.52909_11.81194 a etype:Place .
+
+place:tp_46.52929_11.81203 a etype:Place .
+
+hikingpath:osm_way_1314015152 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.23843_11.86049 ;
+    etype:has_length "119"^^xsd:integer ;
+    etype:has_pathId "osm:way/1314015152" ;
+    etype:has_startsAt place:tp_46.23810_11.86191 ;
+    etype:has_viaFerrataScale "PD" ;
+    etype:has_weatherPoint weatherpoint:G025-043 .
+
+place:tp_46.23843_11.86049 a etype:Place .
+
+place:tp_46.23810_11.86191 a etype:Place .
+
+hikingpath:osm_way_1324145796 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.97002_10.93520 ;
+    etype:has_length "12"^^xsd:integer ;
+    etype:has_name "Emergency exit for Ferrata" ;
+    etype:has_pathId "osm:way/1324145796" ;
+    etype:has_startsAt place:tp_45.96992_10.93520 ;
+    etype:has_weatherPoint weatherpoint:G013-014 .
+
+place:tp_45.96992_10.93520 a etype:Place .
+
+place:tp_45.97002_10.93520 a etype:Place .
+
+place:tp_46.18983_11.06891 a etype:Place .
+
+hikingpath:osm_way_1331563960 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.18983_11.06891 ;
+    etype:has_length "315"^^xsd:integer ;
+    etype:has_name "Via Ferrata Croce di Fai" ;
+    etype:has_pathId "osm:way/1331563960" ;
+    etype:has_startsAt place:tp_46.18766_11.06935 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G022-019 .
+
+weatherpoint:G022-019 a etype:WeatherPoint .
+
+place:tp_46.18766_11.06935 a etype:Place .
+
+hikingpath:osm_way_1351203021 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.26347_11.35321 ;
+    etype:has_length "100"^^xsd:integer ;
+    etype:has_pathId "osm:way/1351203021" ;
+    etype:has_startsAt place:tp_46.26289_11.35221 ;
+    etype:has_weatherPoint weatherpoint:G026-027 .
+
+weatherpoint:G026-027 a etype:WeatherPoint .
+
+place:tp_46.26289_11.35221 a etype:Place .
+
+place:tp_46.26347_11.35321 a etype:Place .
+
+hikingpath:osm_way_1356265075 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.93044_10.88762 ;
+    etype:has_length "14"^^xsd:integer ;
+    etype:has_pathId "osm:way/1356265075" ;
+    etype:has_startsAt place:tp_45.93033_10.88754 ;
+    etype:has_weatherPoint weatherpoint:G011-013 .
+
+place:tp_45.93033_10.88754 a etype:Place .
+
+place:tp_45.93044_10.88762 a etype:Place .
+
+hikingpath:osm_way_1383371931 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.42334_11.62102 ;
+    etype:has_length "100"^^xsd:integer ;
+    etype:has_name "Rotwand-Klettersteig - Via Ferrata Roda di Vaèl" ;
+    etype:has_pathId "osm:way/1383371931" ;
+    etype:has_startsAt place:tp_46.42297_11.62205 ;
+    etype:has_viaFerrataScale "D" ;
+    etype:has_weatherPoint weatherpoint:G033-036 .
+
+place:tp_46.42297_11.62205 a etype:Place .
+
+place:tp_46.42334_11.62102 a etype:Place .
+
+hikingpath:osm_way_1419242140 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.42786_11.73185 ;
+    etype:has_length "620"^^xsd:integer ;
+    etype:has_name "Via Ferrata I Magnifici 4" ;
+    etype:has_pathId "osm:way/1419242140" ;
+    etype:has_startsAt place:tp_46.42432_11.73055 ;
+    etype:has_viaFerrataScale "MD" ;
+    etype:has_weatherPoint weatherpoint:G033-039 .
+
+place:tp_46.42786_11.73185 a etype:Place .
+
+weatherpoint:G033-039 a etype:WeatherPoint .
+
+place:tp_46.42432_11.73055 a etype:Place .
+
+hikingpath:osm_way_1531214648 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.45626_11.76221 ;
+    etype:has_length "599"^^xsd:integer ;
+    etype:has_name "Via Ferrata Crepa Neigra" ;
+    etype:has_pathId "osm:way/1531214648" ;
+    etype:has_startsAt place:tp_46.45301_11.76377 ;
+    etype:has_weatherPoint weatherpoint:G034-040 .
+
+place:tp_46.45626_11.76221 a etype:Place .
+
+place:tp_46.45301_11.76377 a etype:Place .
+
+weatherpoint:G034-040 a etype:WeatherPoint .
+
+hikingpath:osm_way_1531214650 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_46.45356_11.76407 ;
+    etype:has_length "46"^^xsd:integer ;
+    etype:has_name "Via Ferrata Crepa Neigra - Variante prima cima" ;
+    etype:has_pathId "osm:way/1531214650" ;
+    etype:has_startsAt place:tp_46.45387_11.76432 ;
+    etype:has_weatherPoint weatherpoint:G034-040 .
+
+place:tp_46.45387_11.76432 a etype:Place .
+
+place:tp_46.45356_11.76407 a etype:Place .
+
+hikingpath:osm_way_1567330012 a etype:ViaFerrata ;
+    etype:has_endsAt place:tp_45.99693_11.09536 ;
+    etype:has_length "92"^^xsd:integer ;
+    etype:has_name "Sentiero delle Stel" ;
+    etype:has_pathId "osm:way/1567330012" ;
+    etype:has_startsAt place:tp_45.99616_11.09497 ;
+    etype:has_weatherPoint weatherpoint:G014-019 .
+
+place:tp_45.99616_11.09497 a etype:Place .
+
+place:tp_45.99693_11.09536 a etype:Place .

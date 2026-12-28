@@ -1,0 +1,1198 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix municipality: <http://knowdive.disi.unitn.it/hmkg/municipality/> .
+@prefix valley: <http://knowdive.disi.unitn.it/hmkg/valley/> .
+
+municipality:Ala a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.7579008"^^xsd:decimal ;
+    etype:has_longitude "11.0018179"^^xsd:decimal ;
+    etype:has_name "Ala" ;
+    etype:has_osmId "relation/45795" .
+
+valley:Comunita_della_Vallagarina a etype:Valley .
+
+municipality:Albiano a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra ;
+    etype:has_latitude "46.144906"^^xsd:decimal ;
+    etype:has_longitude "11.193479"^^xsd:decimal ;
+    etype:has_name "Albiano" ;
+    etype:has_osmId "relation/46902" .
+
+valley:Comunita_della_Valle_di_Cembra a etype:Valley .
+
+municipality:Aldeno a etype:Municipality ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige ;
+    etype:has_latitude "45.9767795"^^xsd:decimal ;
+    etype:has_longitude "11.0908573"^^xsd:decimal ;
+    etype:has_name "Aldeno" ;
+    etype:has_osmId "relation/46620" .
+
+valley:Territorio_Val_d_Adige a etype:Valley .
+
+municipality:Altavalle a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra ;
+    etype:has_latitude "46.181307"^^xsd:decimal ;
+    etype:has_longitude "11.23728"^^xsd:decimal ;
+    etype:has_name "Altavalle" ;
+    etype:has_osmId "relation/47012" .
+
+municipality:Altopiano_della_Vigolana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.0048443"^^xsd:decimal ;
+    etype:has_longitude "11.1983809"^^xsd:decimal ;
+    etype:has_name "Altopiano della Vigolana" ;
+    etype:has_osmId "relation/46656" .
+
+valley:Comunita_Alta_Valsugana_e_Bersntol a etype:Valley .
+
+municipality:Amblar-Don a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.3896623"^^xsd:decimal ;
+    etype:has_longitude "11.136607"^^xsd:decimal ;
+    etype:has_name "Amblar-Don" ;
+    etype:has_osmId "relation/47157" .
+
+valley:Comunita_della_Val_di_Non a etype:Valley .
+
+municipality:Andalo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Paganella ;
+    etype:has_latitude "46.1661363"^^xsd:decimal ;
+    etype:has_longitude "11.003402"^^xsd:decimal ;
+    etype:has_name "Andalo" ;
+    etype:has_osmId "relation/46918" .
+
+valley:Comunita_della_Paganella a etype:Valley .
+
+municipality:Arco a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro ;
+    etype:has_latitude "45.9181327"^^xsd:decimal ;
+    etype:has_longitude "10.8860953"^^xsd:decimal ;
+    etype:has_name "Arco" ;
+    etype:has_osmId "relation/46423" .
+
+valley:Comunita_Alto_Garda_e_Ledro a etype:Valley .
+
+municipality:Avio a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.733793"^^xsd:decimal ;
+    etype:has_longitude "10.937181"^^xsd:decimal ;
+    etype:has_name "Avio" ;
+    etype:has_osmId "relation/45755" .
+
+municipality:Baselga_di_Pine a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.133108"^^xsd:decimal ;
+    etype:has_longitude "11.2460028"^^xsd:decimal ;
+    etype:has_name "Baselga di Piné" ;
+    etype:has_osmId "relation/46869" .
+
+municipality:Bedollo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.1676984"^^xsd:decimal ;
+    etype:has_longitude "11.3015887"^^xsd:decimal ;
+    etype:has_name "Bedollo" ;
+    etype:has_osmId "relation/46917" .
+
+municipality:Besenello a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.9419216"^^xsd:decimal ;
+    etype:has_longitude "11.1095435"^^xsd:decimal ;
+    etype:has_name "Besenello" ;
+    etype:has_osmId "relation/46570" .
+
+municipality:Bieno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0806791"^^xsd:decimal ;
+    etype:has_longitude "11.5540415"^^xsd:decimal ;
+    etype:has_name "Bieno" ;
+    etype:has_osmId "relation/46900" .
+
+valley:Comunita_Valsugana_e_Tesino a etype:Valley .
+
+municipality:Bleggio_Superiore a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.0252962"^^xsd:decimal ;
+    etype:has_longitude "10.8388732"^^xsd:decimal ;
+    etype:has_name "Bleggio Superiore" ;
+    etype:has_osmId "relation/46628" .
+
+valley:Comunita_delle_Giudicarie a etype:Valley .
+
+municipality:Bocenago a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.1191034"^^xsd:decimal ;
+    etype:has_longitude "10.7588619"^^xsd:decimal ;
+    etype:has_name "Bocenago" ;
+    etype:has_osmId "relation/46873" .
+
+municipality:Bondone a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "45.8062305"^^xsd:decimal ;
+    etype:has_longitude "10.5515367"^^xsd:decimal ;
+    etype:has_name "Bondone" ;
+    etype:has_osmId "relation/46166" .
+
+municipality:Borgo_Chiese a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "45.8892835"^^xsd:decimal ;
+    etype:has_longitude "10.6008367"^^xsd:decimal ;
+    etype:has_name "Borgo Chiese" ;
+    etype:has_osmId "relation/46439" .
+
+municipality:Borgo_Lares a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.0346974"^^xsd:decimal ;
+    etype:has_longitude "10.7511452"^^xsd:decimal ;
+    etype:has_name "Borgo Lares" ;
+    etype:has_osmId "relation/46687" .
+
+municipality:Borgo_Valsugana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0533463"^^xsd:decimal ;
+    etype:has_longitude "11.4566004"^^xsd:decimal ;
+    etype:has_name "Borgo Valsugana" ;
+    etype:has_osmId "relation/46701" .
+
+municipality:Borgo_d_Anaunia a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.4400592"^^xsd:decimal ;
+    etype:has_longitude "11.1364982"^^xsd:decimal ;
+    etype:has_name "Borgo d'Anaunia" ;
+    etype:has_osmId "relation/10521315" .
+
+municipality:Brentonico a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.8187739"^^xsd:decimal ;
+    etype:has_longitude "10.9560131"^^xsd:decimal ;
+    etype:has_name "Brentonico" ;
+    etype:has_osmId "relation/46105" .
+
+municipality:Bresimo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.4118147"^^xsd:decimal ;
+    etype:has_longitude "10.9708987"^^xsd:decimal ;
+    etype:has_name "Bresimo" ;
+    etype:has_osmId "relation/47179" .
+
+municipality:Caderzone_Terme a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.130202"^^xsd:decimal ;
+    etype:has_longitude "10.75747"^^xsd:decimal ;
+    etype:has_name "Caderzone Terme" ;
+    etype:has_osmId "relation/46909" .
+
+municipality:Calceranica_al_Lago a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.0042231"^^xsd:decimal ;
+    etype:has_longitude "11.2429562"^^xsd:decimal ;
+    etype:has_name "Calceranica al Lago" ;
+    etype:has_osmId "relation/46667" .
+
+municipality:Caldes a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.365389"^^xsd:decimal ;
+    etype:has_longitude "10.9425799"^^xsd:decimal ;
+    etype:has_name "Caldes" ;
+    etype:has_osmId "relation/47144" .
+
+valley:Comunita_della_Valle_di_Sole a etype:Valley .
+
+municipality:Caldonazzo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "45.9915227"^^xsd:decimal ;
+    etype:has_longitude "11.2621326"^^xsd:decimal ;
+    etype:has_name "Caldonazzo" ;
+    etype:has_osmId "relation/46598" .
+
+municipality:Calliano a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.9342109"^^xsd:decimal ;
+    etype:has_longitude "11.0943149"^^xsd:decimal ;
+    etype:has_name "Calliano" ;
+    etype:has_osmId "relation/303945" .
+
+municipality:Campitello_di_Fassa a etype:Municipality ;
+    etype:has_isInValley valley:Comun_General_de_Fascia ;
+    etype:has_latitude "46.4761678"^^xsd:decimal ;
+    etype:has_longitude "11.7415253"^^xsd:decimal ;
+    etype:has_name "Campitello di Fassa" ;
+    etype:has_osmId "relation/47229" .
+
+valley:Comun_General_de_Fascia a etype:Valley .
+
+municipality:Campodenno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.2578266"^^xsd:decimal ;
+    etype:has_longitude "11.0331998"^^xsd:decimal ;
+    etype:has_name "Campodenno" ;
+    etype:has_osmId "relation/47036" .
+
+valley:Comunita_di_Primiero a etype:Valley .
+
+municipality:Canal_San_Bovo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_di_Primiero ;
+    etype:has_latitude "46.154846"^^xsd:decimal ;
+    etype:has_longitude "11.7329554"^^xsd:decimal ;
+    etype:has_name "Canal San Bovo" ;
+    etype:has_osmId "relation/46871" .
+
+municipality:Canazei a etype:Municipality ;
+    etype:has_isInValley valley:Comun_General_de_Fascia ;
+    etype:has_latitude "46.4768809"^^xsd:decimal ;
+    etype:has_longitude "11.7710748"^^xsd:decimal ;
+    etype:has_name "Canazei" ;
+    etype:has_osmId "relation/47202" .
+
+valley:Comunita_territoriale_della_Val_di_Fiemme a etype:Valley .
+
+municipality:Capriana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme ;
+    etype:has_latitude "46.2624689"^^xsd:decimal ;
+    etype:has_longitude "11.3379292"^^xsd:decimal ;
+    etype:has_name "Capriana" ;
+    etype:has_osmId "relation/47064" .
+
+municipality:Carisolo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.1687756"^^xsd:decimal ;
+    etype:has_longitude "10.7591591"^^xsd:decimal ;
+    etype:has_name "Carisolo" ;
+    etype:has_osmId "relation/46972" .
+
+municipality:Carzano a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0703249"^^xsd:decimal ;
+    etype:has_longitude "11.4933434"^^xsd:decimal ;
+    etype:has_name "Carzano" ;
+    etype:has_osmId "relation/46805" .
+
+municipality:Castel_Condino a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "45.914395"^^xsd:decimal ;
+    etype:has_longitude "10.60277"^^xsd:decimal ;
+    etype:has_name "Castel Condino" ;
+    etype:has_osmId "relation/46496" .
+
+municipality:Castel_Ivano a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.066304"^^xsd:decimal ;
+    etype:has_longitude "11.5230655"^^xsd:decimal ;
+    etype:has_name "Castel Ivano" ;
+    etype:has_osmId "relation/46803" .
+
+municipality:Castello_Tesino a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0641754"^^xsd:decimal ;
+    etype:has_longitude "11.6321708"^^xsd:decimal ;
+    etype:has_name "Castello Tesino" ;
+    etype:has_osmId "relation/46727" .
+
+municipality:Castello-Molina_di_Fiemme a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme ;
+    etype:has_latitude "46.2811245"^^xsd:decimal ;
+    etype:has_longitude "11.4351252"^^xsd:decimal ;
+    etype:has_name "Castello-Molina di Fiemme" ;
+    etype:has_osmId "relation/46995" .
+
+municipality:Castelnuovo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0528587"^^xsd:decimal ;
+    etype:has_longitude "11.4932817"^^xsd:decimal ;
+    etype:has_name "Castelnuovo" ;
+    etype:has_osmId "relation/46713" .
+
+municipality:Cavalese a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme ;
+    etype:has_latitude "46.291187"^^xsd:decimal ;
+    etype:has_longitude "11.4604681"^^xsd:decimal ;
+    etype:has_name "Cavalese" ;
+    etype:has_osmId "relation/47014" .
+
+municipality:Cavareno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.408412"^^xsd:decimal ;
+    etype:has_longitude "11.138073"^^xsd:decimal ;
+    etype:has_name "Cavareno" ;
+    etype:has_osmId "relation/47183" .
+
+municipality:Cavedago a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Paganella ;
+    etype:has_latitude "46.1846982"^^xsd:decimal ;
+    etype:has_longitude "11.0314163"^^xsd:decimal ;
+    etype:has_name "Cavedago" ;
+    etype:has_osmId "relation/46983" .
+
+municipality:Cavedine a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi ;
+    etype:has_latitude "45.9952"^^xsd:decimal ;
+    etype:has_longitude "10.973577"^^xsd:decimal ;
+    etype:has_name "Cavedine" ;
+    etype:has_osmId "relation/46646" .
+
+valley:Comunita_della_Valle_dei_Laghi a etype:Valley .
+
+municipality:Cavizzana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3675013"^^xsd:decimal ;
+    etype:has_longitude "10.957923"^^xsd:decimal ;
+    etype:has_name "Cavizzana" ;
+    etype:has_osmId "relation/47156" .
+
+municipality:Cembra_Lisignago a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra ;
+    etype:has_latitude "46.174424"^^xsd:decimal ;
+    etype:has_longitude "11.2205744"^^xsd:decimal ;
+    etype:has_name "Cembra Lisignago" ;
+    etype:has_osmId "relation/46947" .
+
+municipality:Cimone a etype:Municipality ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige ;
+    etype:has_latitude "45.9785328"^^xsd:decimal ;
+    etype:has_longitude "11.0698033"^^xsd:decimal ;
+    etype:has_name "Cimone" ;
+    etype:has_osmId "relation/46619" .
+
+municipality:Cinte_Tesino a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.056768"^^xsd:decimal ;
+    etype:has_longitude "11.6148685"^^xsd:decimal ;
+    etype:has_name "Cinte Tesino" ;
+    etype:has_osmId "relation/46753" .
+
+municipality:Cis a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.399187"^^xsd:decimal ;
+    etype:has_longitude "11.0029605"^^xsd:decimal ;
+    etype:has_name "Cis" ;
+    etype:has_osmId "relation/47177" .
+
+municipality:Civezzano a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.089367"^^xsd:decimal ;
+    etype:has_longitude "11.180026"^^xsd:decimal ;
+    etype:has_name "Civezzano" ;
+    etype:has_osmId "relation/46877" .
+
+municipality:Cles a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.3652616"^^xsd:decimal ;
+    etype:has_longitude "11.0332447"^^xsd:decimal ;
+    etype:has_name "Cles" ;
+    etype:has_osmId "relation/47105" .
+
+municipality:Comano_Terme a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.0366992"^^xsd:decimal ;
+    etype:has_longitude "10.8713344"^^xsd:decimal ;
+    etype:has_name "Comano Terme" ;
+    etype:has_osmId "relation/570334" .
+
+municipality:Commezzadura a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3220056"^^xsd:decimal ;
+    etype:has_longitude "10.8395473"^^xsd:decimal ;
+    etype:has_name "Commezzadura" ;
+    etype:has_osmId "relation/47088" .
+
+municipality:Conta a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.3093118"^^xsd:decimal ;
+    etype:has_longitude "11.0223784"^^xsd:decimal ;
+    etype:has_name "Contà" ;
+    etype:has_osmId "relation/47092" .
+
+municipality:Croviana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3447786"^^xsd:decimal ;
+    etype:has_longitude "10.9034227"^^xsd:decimal ;
+    etype:has_name "Croviana" ;
+    etype:has_osmId "relation/47123" .
+
+municipality:Dambel a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.404712"^^xsd:decimal ;
+    etype:has_longitude "11.093072"^^xsd:decimal ;
+    etype:has_name "Dambel" ;
+    etype:has_osmId "relation/47176" .
+
+municipality:Denno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.275008"^^xsd:decimal ;
+    etype:has_longitude "11.049074"^^xsd:decimal ;
+    etype:has_name "Denno" ;
+    etype:has_osmId "relation/47081" .
+
+municipality:Dimaro_Folgarida a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3263191"^^xsd:decimal ;
+    etype:has_longitude "10.8746528"^^xsd:decimal ;
+    etype:has_name "Dimaro Folgarida" ;
+    etype:has_osmId "relation/47069" .
+
+municipality:Drena a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro ;
+    etype:has_latitude "45.969299"^^xsd:decimal ;
+    etype:has_longitude "10.944477"^^xsd:decimal ;
+    etype:has_name "Drena" ;
+    etype:has_osmId "relation/46565" .
+
+municipality:Dro a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro ;
+    etype:has_latitude "45.961471"^^xsd:decimal ;
+    etype:has_longitude "10.9111105"^^xsd:decimal ;
+    etype:has_name "Dro" ;
+    etype:has_osmId "relation/46645" .
+
+municipality:Fai_della_Paganella a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Paganella ;
+    etype:has_latitude "46.1793313"^^xsd:decimal ;
+    etype:has_longitude "11.0689304"^^xsd:decimal ;
+    etype:has_name "Fai della Paganella" ;
+    etype:has_osmId "relation/46925" .
+
+municipality:Fiave a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.0045798"^^xsd:decimal ;
+    etype:has_longitude "10.8420518"^^xsd:decimal ;
+    etype:has_name "Fiavé" ;
+    etype:has_osmId "relation/46611" .
+
+municipality:Fierozzo_-_Vlarotz a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.1122415"^^xsd:decimal ;
+    etype:has_longitude "11.3189022"^^xsd:decimal ;
+    etype:has_name "Fierozzo - Vlarotz" ;
+    etype:has_osmId "relation/46861" .
+
+municipality:Folgaria a etype:Municipality ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri ;
+    etype:has_latitude "45.9149727"^^xsd:decimal ;
+    etype:has_longitude "11.173015"^^xsd:decimal ;
+    etype:has_name "Folgaria" ;
+    etype:has_osmId "relation/46399" .
+
+valley:Magnifica_Comunita_degli_Altipiani_Cimbri a etype:Valley .
+
+municipality:Fornace a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.1181956"^^xsd:decimal ;
+    etype:has_longitude "11.2065014"^^xsd:decimal ;
+    etype:has_name "Fornace" ;
+    etype:has_osmId "relation/46879" .
+
+municipality:Frassilongo_-_Garait a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.0840576"^^xsd:decimal ;
+    etype:has_longitude "11.291395"^^xsd:decimal ;
+    etype:has_name "Frassilongo - Garait" ;
+    etype:has_osmId "relation/46800" .
+
+municipality:Garniga_Terme a etype:Municipality ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige ;
+    etype:has_latitude "46.0026491"^^xsd:decimal ;
+    etype:has_longitude "11.0870545"^^xsd:decimal ;
+    etype:has_name "Garniga Terme" ;
+    etype:has_osmId "relation/46681" .
+
+municipality:Giovo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra ;
+    etype:has_latitude "46.1563433"^^xsd:decimal ;
+    etype:has_longitude "11.1525627"^^xsd:decimal ;
+    etype:has_name "Giovo" ;
+    etype:has_osmId "relation/46939" .
+
+municipality:Giustino a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.1484401"^^xsd:decimal ;
+    etype:has_longitude "10.7694794"^^xsd:decimal ;
+    etype:has_name "Giustino" ;
+    etype:has_osmId "relation/46924" .
+
+municipality:Grigno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0170354"^^xsd:decimal ;
+    etype:has_longitude "11.6359415"^^xsd:decimal ;
+    etype:has_name "Grigno" ;
+    etype:has_osmId "relation/46625" .
+
+municipality:Imer a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_di_Primiero ;
+    etype:has_latitude "46.1510601"^^xsd:decimal ;
+    etype:has_longitude "11.7963031"^^xsd:decimal ;
+    etype:has_name "Imer" ;
+    etype:has_osmId "relation/46876" .
+
+municipality:Isera a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.8852695"^^xsd:decimal ;
+    etype:has_longitude "11.0093106"^^xsd:decimal ;
+    etype:has_name "Isera" ;
+    etype:has_osmId "relation/46447" .
+
+municipality:Lavarone a etype:Municipality ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri ;
+    etype:has_latitude "45.9397228"^^xsd:decimal ;
+    etype:has_longitude "11.2691526"^^xsd:decimal ;
+    etype:has_name "Lavarone" ;
+    etype:has_osmId "relation/46505" .
+
+municipality:Lavis a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg ;
+    etype:has_latitude "46.1397416"^^xsd:decimal ;
+    etype:has_longitude "11.1102267"^^xsd:decimal ;
+    etype:has_name "Lavis" ;
+    etype:has_osmId "relation/46912" .
+
+valley:Comunita_Rotaliana-Konigsberg a etype:Valley .
+
+municipality:Ledro a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro ;
+    etype:has_latitude "45.8901489"^^xsd:decimal ;
+    etype:has_longitude "10.7319906"^^xsd:decimal ;
+    etype:has_name "Ledro" ;
+    etype:has_osmId "relation/46477" .
+
+municipality:Levico_Terme a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.0091259"^^xsd:decimal ;
+    etype:has_longitude "11.3017774"^^xsd:decimal ;
+    etype:has_name "Levico Terme" ;
+    etype:has_osmId "relation/46583" .
+
+municipality:Livo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.404711"^^xsd:decimal ;
+    etype:has_longitude "11.019271"^^xsd:decimal ;
+    etype:has_name "Livo" ;
+    etype:has_osmId "relation/300905" .
+
+municipality:Lona-Lases a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra ;
+    etype:has_latitude "46.144206"^^xsd:decimal ;
+    etype:has_longitude "11.21958"^^xsd:decimal ;
+    etype:has_name "Lona-Lases" ;
+    etype:has_osmId "relation/46922" .
+
+municipality:Lusern_-_Luserna a etype:Municipality ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri ;
+    etype:has_latitude "45.921417"^^xsd:decimal ;
+    etype:has_longitude "11.3245207"^^xsd:decimal ;
+    etype:has_name "Lusérn - Luserna" ;
+    etype:has_osmId "relation/46530" .
+
+municipality:Madruzzo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi ;
+    etype:has_latitude "46.025101"^^xsd:decimal ;
+    etype:has_longitude "10.983077"^^xsd:decimal ;
+    etype:has_name "Madruzzo" ;
+    etype:has_osmId "relation/46755" .
+
+municipality:Male a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3516068"^^xsd:decimal ;
+    etype:has_longitude "10.9128757"^^xsd:decimal ;
+    etype:has_name "Malé" ;
+    etype:has_osmId "relation/47133" .
+
+municipality:Massimeno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.1417556"^^xsd:decimal ;
+    etype:has_longitude "10.773134"^^xsd:decimal ;
+    etype:has_name "Massimeno" ;
+    etype:has_osmId "relation/46903" .
+
+municipality:Mazzin a etype:Municipality ;
+    etype:has_isInValley valley:Comun_General_de_Fascia ;
+    etype:has_latitude "46.4698782"^^xsd:decimal ;
+    etype:has_longitude "11.7273247"^^xsd:decimal ;
+    etype:has_name "Mazzin" ;
+    etype:has_osmId "relation/47217" .
+
+municipality:Mezzana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3173162"^^xsd:decimal ;
+    etype:has_longitude "10.8010074"^^xsd:decimal ;
+    etype:has_name "Mezzana" ;
+    etype:has_osmId "relation/47086" .
+
+municipality:Mezzano a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_di_Primiero ;
+    etype:has_latitude "46.154712"^^xsd:decimal ;
+    etype:has_longitude "11.807993"^^xsd:decimal ;
+    etype:has_name "Mezzano" ;
+    etype:has_osmId "relation/46881" .
+
+municipality:Mezzocorona a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg ;
+    etype:has_latitude "46.2154357"^^xsd:decimal ;
+    etype:has_longitude "11.1207858"^^xsd:decimal ;
+    etype:has_name "Mezzocorona" ;
+    etype:has_osmId "relation/47018" .
+
+municipality:Mezzolombardo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg ;
+    etype:has_latitude "46.2120936"^^xsd:decimal ;
+    etype:has_longitude "11.0935086"^^xsd:decimal ;
+    etype:has_name "Mezzolombardo" ;
+    etype:has_osmId "relation/46989" .
+
+municipality:Moena a etype:Municipality ;
+    etype:has_isInValley valley:Comun_General_de_Fascia ;
+    etype:has_latitude "46.3769434"^^xsd:decimal ;
+    etype:has_longitude "11.6592663"^^xsd:decimal ;
+    etype:has_name "Moena" ;
+    etype:has_osmId "relation/47136" .
+
+municipality:Molveno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Paganella ;
+    etype:has_latitude "46.1423294"^^xsd:decimal ;
+    etype:has_longitude "10.9637861"^^xsd:decimal ;
+    etype:has_name "Molveno" ;
+    etype:has_osmId "relation/46911" .
+
+municipality:Mori a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.8602921"^^xsd:decimal ;
+    etype:has_longitude "10.9525278"^^xsd:decimal ;
+    etype:has_name "Mori" ;
+    etype:has_osmId "relation/46259" .
+
+municipality:Nago-Torbole a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro ;
+    etype:has_latitude "45.8693034"^^xsd:decimal ;
+    etype:has_longitude "10.876398"^^xsd:decimal ;
+    etype:has_name "Nago-Torbole" ;
+    etype:has_osmId "relation/46250" .
+
+municipality:Nogaredo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.9120887"^^xsd:decimal ;
+    etype:has_longitude "11.0230464"^^xsd:decimal ;
+    etype:has_name "Nogaredo" ;
+    etype:has_osmId "relation/46473" .
+
+municipality:Nomi a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.928599"^^xsd:decimal ;
+    etype:has_longitude "11.071881"^^xsd:decimal ;
+    etype:has_name "Nomi" ;
+    etype:has_osmId "relation/46529" .
+
+municipality:Novaledo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0228177"^^xsd:decimal ;
+    etype:has_longitude "11.3664341"^^xsd:decimal ;
+    etype:has_name "Novaledo" ;
+    etype:has_osmId "relation/46720" .
+
+municipality:Novella a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.391811"^^xsd:decimal ;
+    etype:has_longitude "11.059672"^^xsd:decimal ;
+    etype:has_name "Novella" ;
+    etype:has_osmId "relation/10521314" .
+
+municipality:Ospedaletto a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0435692"^^xsd:decimal ;
+    etype:has_longitude "11.5529585"^^xsd:decimal ;
+    etype:has_name "Ospedaletto" ;
+    etype:has_osmId "relation/46709" .
+
+municipality:Ossana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3064533"^^xsd:decimal ;
+    etype:has_longitude "10.7377007"^^xsd:decimal ;
+    etype:has_name "Ossana" ;
+    etype:has_osmId "relation/47056" .
+
+municipality:Palu_del_Fersina_-_Palai_en_Bersntol a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.1296038"^^xsd:decimal ;
+    etype:has_longitude "11.3524912"^^xsd:decimal ;
+    etype:has_name "Palù del Fersina - Palai en Bersntol" ;
+    etype:has_osmId "relation/46899" .
+
+municipality:Panchia a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme ;
+    etype:has_latitude "46.2856525"^^xsd:decimal ;
+    etype:has_longitude "11.5425874"^^xsd:decimal ;
+    etype:has_name "Panchià" ;
+    etype:has_osmId "relation/47044" .
+
+municipality:Peio a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3532179"^^xsd:decimal ;
+    etype:has_longitude "10.6920678"^^xsd:decimal ;
+    etype:has_name "Peio" ;
+    etype:has_osmId "relation/47104" .
+
+municipality:Pellizzano a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.309824"^^xsd:decimal ;
+    etype:has_longitude "10.7604512"^^xsd:decimal ;
+    etype:has_name "Pellizzano" ;
+    etype:has_osmId "relation/47076" .
+
+municipality:Pelugo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.0885"^^xsd:decimal ;
+    etype:has_longitude "10.72387"^^xsd:decimal ;
+    etype:has_name "Pelugo" ;
+    etype:has_osmId "relation/46837" .
+
+municipality:Pergine_Valsugana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.0605291"^^xsd:decimal ;
+    etype:has_longitude "11.2406747"^^xsd:decimal ;
+    etype:has_name "Pergine Valsugana" ;
+    etype:has_osmId "relation/46718" .
+
+municipality:Pieve_Tesino a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0693085"^^xsd:decimal ;
+    etype:has_longitude "11.608091"^^xsd:decimal ;
+    etype:has_name "Pieve Tesino" ;
+    etype:has_osmId "relation/46811" .
+
+municipality:Pieve_di_Bono-Prezzo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "45.9397779"^^xsd:decimal ;
+    etype:has_longitude "10.6391894"^^xsd:decimal ;
+    etype:has_name "Pieve di Bono-Prezzo" ;
+    etype:has_osmId "relation/46478" .
+
+municipality:Pinzolo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.1617322"^^xsd:decimal ;
+    etype:has_longitude "10.7650043"^^xsd:decimal ;
+    etype:has_name "Pinzolo" ;
+    etype:has_osmId "relation/46962" .
+
+municipality:Pomarolo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.928099"^^xsd:decimal ;
+    etype:has_longitude "11.04308"^^xsd:decimal ;
+    etype:has_name "Pomarolo" ;
+    etype:has_osmId "relation/46499" .
+
+municipality:Porte_di_Rendena a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.0617"^^xsd:decimal ;
+    etype:has_longitude "10.71107"^^xsd:decimal ;
+    etype:has_name "Porte di Rendena" ;
+    etype:has_osmId "relation/46781" .
+
+municipality:Predaia a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.3205899"^^xsd:decimal ;
+    etype:has_longitude "11.0668144"^^xsd:decimal ;
+    etype:has_name "Predaia" ;
+    etype:has_osmId "relation/47091" .
+
+municipality:Predazzo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme ;
+    etype:has_latitude "46.3123614"^^xsd:decimal ;
+    etype:has_longitude "11.6026938"^^xsd:decimal ;
+    etype:has_name "Predazzo" ;
+    etype:has_osmId "relation/47073" .
+
+municipality:Primiero_San_Martino_di_Castrozza a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_di_Primiero ;
+    etype:has_latitude "46.1770769"^^xsd:decimal ;
+    etype:has_longitude "11.829606"^^xsd:decimal ;
+    etype:has_name "Primiero San Martino di Castrozza" ;
+    etype:has_osmId "relation/5703955" .
+
+municipality:Rabbi a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3998778"^^xsd:decimal ;
+    etype:has_longitude "10.846975"^^xsd:decimal ;
+    etype:has_name "Rabbi" ;
+    etype:has_osmId "relation/47143" .
+
+municipality:Riva_del_Garda a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro ;
+    etype:has_latitude "45.8847708"^^xsd:decimal ;
+    etype:has_longitude "10.8396942"^^xsd:decimal ;
+    etype:has_name "Riva del Garda" ;
+    etype:has_osmId "relation/46276" .
+
+municipality:Romeno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.3939973"^^xsd:decimal ;
+    etype:has_longitude "11.1202732"^^xsd:decimal ;
+    etype:has_name "Romeno" ;
+    etype:has_osmId "relation/47161" .
+
+municipality:Roncegno_Terme a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0516232"^^xsd:decimal ;
+    etype:has_longitude "11.4103025"^^xsd:decimal ;
+    etype:has_name "Roncegno Terme" ;
+    etype:has_osmId "relation/46792" .
+
+municipality:Ronchi_Valsugana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.068406"^^xsd:decimal ;
+    etype:has_longitude "11.435186"^^xsd:decimal ;
+    etype:has_name "Ronchi Valsugana" ;
+    etype:has_osmId "relation/46817" .
+
+municipality:Ronzo-Chienis a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.8897478"^^xsd:decimal ;
+    etype:has_longitude "10.9502051"^^xsd:decimal ;
+    etype:has_name "Ronzo-Chienis" ;
+    etype:has_osmId "relation/46449" .
+
+municipality:Ronzone a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.423073"^^xsd:decimal ;
+    etype:has_longitude "11.1488994"^^xsd:decimal ;
+    etype:has_name "Ronzone" ;
+    etype:has_osmId "relation/47196" .
+
+municipality:Rovereto a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.886548"^^xsd:decimal ;
+    etype:has_longitude "11.0452369"^^xsd:decimal ;
+    etype:has_name "Rovereto" ;
+    etype:has_osmId "relation/46260" .
+
+municipality:Rovere_della_Luna a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg ;
+    etype:has_latitude "46.2499881"^^xsd:decimal ;
+    etype:has_longitude "11.1693479"^^xsd:decimal ;
+    etype:has_name "Roveré della Luna" ;
+    etype:has_osmId "relation/47070" .
+
+municipality:Ruffre-Mendola a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.414813"^^xsd:decimal ;
+    etype:has_longitude "11.177774"^^xsd:decimal ;
+    etype:has_name "Ruffré-Mendola" ;
+    etype:has_osmId "relation/47190" .
+
+municipality:Rumo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.4426498"^^xsd:decimal ;
+    etype:has_longitude "11.0165571"^^xsd:decimal ;
+    etype:has_name "Rumo" ;
+    etype:has_osmId "relation/47201" .
+
+municipality:Sagron_Mis a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_di_Primiero ;
+    etype:has_latitude "46.1946455"^^xsd:decimal ;
+    etype:has_longitude "11.9430584"^^xsd:decimal ;
+    etype:has_name "Sagron Mis" ;
+    etype:has_osmId "relation/46981" .
+
+municipality:Samone a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.081607"^^xsd:decimal ;
+    etype:has_longitude "11.522588"^^xsd:decimal ;
+    etype:has_name "Samone" ;
+    etype:has_osmId "relation/45020" .
+
+municipality:San_Giovanni_di_Fassa_-_Sen_Jan a etype:Municipality ;
+    etype:has_isInValley valley:Comun_General_de_Fascia ;
+    etype:has_latitude "46.4302623"^^xsd:decimal ;
+    etype:has_longitude "11.6867947"^^xsd:decimal ;
+    etype:has_name "San Giovanni di Fassa - Sèn Jan" ;
+    etype:has_osmId "relation/47181" .
+
+municipality:San_Lorenzo_Dorsino a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.076602"^^xsd:decimal ;
+    etype:has_longitude "10.908474"^^xsd:decimal ;
+    etype:has_name "San Lorenzo Dorsino" ;
+    etype:has_osmId "relation/46816" .
+
+municipality:San_Michele_all_Adige a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg ;
+    etype:has_latitude "46.192907"^^xsd:decimal ;
+    etype:has_longitude "11.133577"^^xsd:decimal ;
+    etype:has_name "San Michele all'Adige" ;
+    etype:has_osmId "relation/46990" .
+
+municipality:Sant_Orsola_Terme a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.1081377"^^xsd:decimal ;
+    etype:has_longitude "11.3027058"^^xsd:decimal ;
+    etype:has_name "Sant'Orsola Terme" ;
+    etype:has_osmId "relation/46858" .
+
+municipality:Sanzeno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.3743057"^^xsd:decimal ;
+    etype:has_longitude "11.0686564"^^xsd:decimal ;
+    etype:has_name "Sanzeno" ;
+    etype:has_osmId "relation/47147" .
+
+municipality:Sarnonico a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.4187281"^^xsd:decimal ;
+    etype:has_longitude "11.1407924"^^xsd:decimal ;
+    etype:has_name "Sarnonico" ;
+    etype:has_osmId "relation/47184" .
+
+municipality:Scurelle a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0644655"^^xsd:decimal ;
+    etype:has_longitude "11.5059309"^^xsd:decimal ;
+    etype:has_name "Scurelle" ;
+    etype:has_osmId "relation/46802" .
+
+municipality:Segonzano a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra ;
+    etype:has_latitude "46.1882985"^^xsd:decimal ;
+    etype:has_longitude "11.2590021"^^xsd:decimal ;
+    etype:has_name "Segonzano" ;
+    etype:has_osmId "relation/46973" .
+
+municipality:Sella_Giudicarie a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "45.9836589"^^xsd:decimal ;
+    etype:has_longitude "10.6708823"^^xsd:decimal ;
+    etype:has_name "Sella Giudicarie" ;
+    etype:has_osmId "relation/46642" .
+
+municipality:Sfruz a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.3371552"^^xsd:decimal ;
+    etype:has_longitude "11.1157568"^^xsd:decimal ;
+    etype:has_name "Sfruz" ;
+    etype:has_osmId "relation/47130" .
+
+municipality:Soraga_di_Fassa a etype:Municipality ;
+    etype:has_isInValley valley:Comun_General_de_Fascia ;
+    etype:has_latitude "46.3946069"^^xsd:decimal ;
+    etype:has_longitude "11.6661676"^^xsd:decimal ;
+    etype:has_name "Soraga di Fassa" ;
+    etype:has_osmId "relation/47178" .
+
+municipality:Sover a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra ;
+    etype:has_latitude "46.221709"^^xsd:decimal ;
+    etype:has_longitude "11.315681"^^xsd:decimal ;
+    etype:has_name "Sover" ;
+    etype:has_osmId "relation/47013" .
+
+municipality:Spiazzo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.103601"^^xsd:decimal ;
+    etype:has_longitude "10.73937"^^xsd:decimal ;
+    etype:has_name "Spiazzo" ;
+    etype:has_osmId "relation/46857" .
+
+municipality:Spormaggiore a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Paganella ;
+    etype:has_latitude "46.2177519"^^xsd:decimal ;
+    etype:has_longitude "11.0482682"^^xsd:decimal ;
+    etype:has_name "Spormaggiore" ;
+    etype:has_osmId "relation/46998" .
+
+municipality:Sporminore a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.236807"^^xsd:decimal ;
+    etype:has_longitude "11.030274"^^xsd:decimal ;
+    etype:has_name "Sporminore" ;
+    etype:has_osmId "relation/47052" .
+
+municipality:Stenico a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.052168"^^xsd:decimal ;
+    etype:has_longitude "10.8540886"^^xsd:decimal ;
+    etype:has_name "Stenico" ;
+    etype:has_osmId "relation/46785" .
+
+municipality:Storo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "45.8490749"^^xsd:decimal ;
+    etype:has_longitude "10.5799139"^^xsd:decimal ;
+    etype:has_name "Storo" ;
+    etype:has_osmId "relation/46252" .
+
+municipality:Strembo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.119912"^^xsd:decimal ;
+    etype:has_longitude "10.7514518"^^xsd:decimal ;
+    etype:has_name "Strembo" ;
+    etype:has_osmId "relation/46896" .
+
+municipality:Telve a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.0713276"^^xsd:decimal ;
+    etype:has_longitude "11.4795917"^^xsd:decimal ;
+    etype:has_name "Telve" ;
+    etype:has_osmId "relation/46791" .
+
+municipality:Telve_di_Sopra a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.071352"^^xsd:decimal ;
+    etype:has_longitude "11.4716722"^^xsd:decimal ;
+    etype:has_name "Telve di Sopra" ;
+    etype:has_osmId "relation/46808" .
+
+municipality:Tenna a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.015703"^^xsd:decimal ;
+    etype:has_longitude "11.264283"^^xsd:decimal ;
+    etype:has_name "Tenna" ;
+    etype:has_osmId "relation/46719" .
+
+municipality:Tenno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro ;
+    etype:has_latitude "45.918797"^^xsd:decimal ;
+    etype:has_longitude "10.832775"^^xsd:decimal ;
+    etype:has_name "Tenno" ;
+    etype:has_osmId "relation/46484" .
+
+municipality:Terragnolo a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.8790891"^^xsd:decimal ;
+    etype:has_longitude "11.1520583"^^xsd:decimal ;
+    etype:has_name "Terragnolo" ;
+    etype:has_osmId "relation/46277" .
+
+municipality:Terre_d_Adige a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg ;
+    etype:has_latitude "46.1514234"^^xsd:decimal ;
+    etype:has_longitude "11.0969815"^^xsd:decimal ;
+    etype:has_name "Terre d'Adige" ;
+    etype:has_osmId "relation/9171190" .
+
+municipality:Terzolas a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.3616048"^^xsd:decimal ;
+    etype:has_longitude "10.9260882"^^xsd:decimal ;
+    etype:has_name "Terzolas" ;
+    etype:has_osmId "relation/47134" .
+
+municipality:Tesero a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme ;
+    etype:has_latitude "46.290416"^^xsd:decimal ;
+    etype:has_longitude "11.511977"^^xsd:decimal ;
+    etype:has_name "Tesero" ;
+    etype:has_osmId "relation/47037" .
+
+municipality:Tione_di_Trento a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.0363045"^^xsd:decimal ;
+    etype:has_longitude "10.7269092"^^xsd:decimal ;
+    etype:has_name "Tione di Trento" ;
+    etype:has_osmId "relation/46601" .
+
+municipality:Ton a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.2654118"^^xsd:decimal ;
+    etype:has_longitude "11.0868217"^^xsd:decimal ;
+    etype:has_name "Ton" ;
+    etype:has_osmId "relation/47050" .
+
+municipality:Torcegno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino ;
+    etype:has_latitude "46.074307"^^xsd:decimal ;
+    etype:has_longitude "11.449787"^^xsd:decimal ;
+    etype:has_name "Torcegno" ;
+    etype:has_osmId "relation/46818" .
+
+municipality:Trambileno a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.869925"^^xsd:decimal ;
+    etype:has_longitude "11.0735338"^^xsd:decimal ;
+    etype:has_name "Trambileno" ;
+    etype:has_osmId "relation/46135" .
+
+municipality:Tre_Ville a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "46.0536"^^xsd:decimal ;
+    etype:has_longitude "10.777272"^^xsd:decimal ;
+    etype:has_name "Tre Ville" ;
+    etype:has_osmId "relation/46784" .
+
+municipality:Trento a etype:Municipality ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige ;
+    etype:has_latitude "46.0664228"^^xsd:decimal ;
+    etype:has_longitude "11.1257601"^^xsd:decimal ;
+    etype:has_name "Trento" ;
+    etype:has_osmId "relation/46663" .
+
+municipality:Valdaone a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie ;
+    etype:has_latitude "45.9471215"^^xsd:decimal ;
+    etype:has_longitude "10.6210857"^^xsd:decimal ;
+    etype:has_name "Valdaone" ;
+    etype:has_osmId "relation/46526" .
+
+municipality:Valfloriana a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme ;
+    etype:has_latitude "46.2498461"^^xsd:decimal ;
+    etype:has_longitude "11.3431769"^^xsd:decimal ;
+    etype:has_name "Valfloriana" ;
+    etype:has_osmId "relation/46970" .
+
+municipality:Vallarsa a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.782675"^^xsd:decimal ;
+    etype:has_longitude "11.1186786"^^xsd:decimal ;
+    etype:has_name "Vallarsa" ;
+    etype:has_osmId "relation/45924" .
+
+municipality:Vallelaghi a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi ;
+    etype:has_latitude "46.0787914"^^xsd:decimal ;
+    etype:has_longitude "10.9994069"^^xsd:decimal ;
+    etype:has_name "Vallelaghi" ;
+    etype:has_osmId "relation/46813" .
+
+municipality:Vermiglio a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole ;
+    etype:has_latitude "46.296905"^^xsd:decimal ;
+    etype:has_longitude "10.691365"^^xsd:decimal ;
+    etype:has_name "Vermiglio" ;
+    etype:has_osmId "relation/47048" .
+
+municipality:Vignola_Falesina a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol ;
+    etype:has_latitude "46.0444545"^^xsd:decimal ;
+    etype:has_longitude "11.2776917"^^xsd:decimal ;
+    etype:has_name "Vignola Falesina" ;
+    etype:has_osmId "relation/46773" .
+
+municipality:Villa_Lagarina a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.9149896"^^xsd:decimal ;
+    etype:has_longitude "11.0330024"^^xsd:decimal ;
+    etype:has_name "Villa Lagarina" ;
+    etype:has_osmId "relation/46493" .
+
+municipality:Ville_d_Anaunia a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non ;
+    etype:has_latitude "46.328909"^^xsd:decimal ;
+    etype:has_longitude "11.022972"^^xsd:decimal ;
+    etype:has_name "Ville d'Anaunia" ;
+    etype:has_osmId "relation/46999" .
+
+municipality:Ville_di_Fiemme a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme ;
+    etype:has_latitude "46.3009636"^^xsd:decimal ;
+    etype:has_longitude "11.4474653"^^xsd:decimal ;
+    etype:has_name "Ville di Fiemme" ;
+    etype:has_osmId "relation/10521316" .
+
+municipality:Volano a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina ;
+    etype:has_latitude "45.9171787"^^xsd:decimal ;
+    etype:has_longitude "11.0608033"^^xsd:decimal ;
+    etype:has_name "Volano" ;
+    etype:has_osmId "relation/46500" .
+
+municipality:Ziano_di_Fiemme a etype:Municipality ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme ;
+    etype:has_latitude "46.2865173"^^xsd:decimal ;
+    etype:has_longitude "11.5659762"^^xsd:decimal ;
+    etype:has_name "Ziano di Fiemme" ;
+    etype:has_osmId "relation/47051" .

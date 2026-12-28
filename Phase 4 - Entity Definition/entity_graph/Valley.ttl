@@ -1,0 +1,66 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix valley: <http://knowdive.disi.unitn.it/hmkg/valley/> .
+
+valley:Comun_General_de_Fascia a etype:Valley ;
+    etype:has_name "Comun General de Fascia" ;
+    etype:has_osmId "relation/1590879" .
+
+valley:Comunita_Alta_Valsugana_e_Bersntol a etype:Valley ;
+    etype:has_name "Comunità Alta Valsugana e Bersntol" ;
+    etype:has_osmId "relation/6536032" .
+
+valley:Comunita_Alto_Garda_e_Ledro a etype:Valley ;
+    etype:has_name "Comunità Alto Garda e Ledro" ;
+    etype:has_osmId "relation/6535603" .
+
+valley:Comunita_Rotaliana-Konigsberg a etype:Valley ;
+    etype:has_name "Comunità Rotaliana-Königsberg" ;
+    etype:has_osmId "relation/1786401" .
+
+valley:Comunita_Valsugana_e_Tesino a etype:Valley ;
+    etype:has_name "Comunità Valsugana e Tesino" ;
+    etype:has_osmId "relation/6261382" .
+
+valley:Comunita_della_Paganella a etype:Valley ;
+    etype:has_name "Comunità della Paganella" ;
+    etype:has_osmId "relation/6535674" .
+
+valley:Comunita_della_Val_di_Non a etype:Valley ;
+    etype:has_name "Comunità della Val di Non" ;
+    etype:has_osmId "relation/6525197" .
+
+valley:Comunita_della_Vallagarina a etype:Valley ;
+    etype:has_name "Comunità della Vallagarina" ;
+    etype:has_osmId "relation/6536061" .
+
+valley:Comunita_della_Valle_dei_Laghi a etype:Valley ;
+    etype:has_name "Comunità della Valle dei Laghi" ;
+    etype:has_osmId "relation/6535942" .
+
+valley:Comunita_della_Valle_di_Cembra a etype:Valley ;
+    etype:has_name "Comunità della Valle di Cembra" ;
+    etype:has_osmId "relation/6535915" .
+
+valley:Comunita_della_Valle_di_Sole a etype:Valley ;
+    etype:has_name "Comunità della Valle di Sole" ;
+    etype:has_osmId "relation/6527375" .
+
+valley:Comunita_delle_Giudicarie a etype:Valley ;
+    etype:has_name "Comunità delle Giudicarie" ;
+    etype:has_osmId "relation/6535671" .
+
+valley:Comunita_di_Primiero a etype:Valley ;
+    etype:has_name "Comunità di Primiero" ;
+    etype:has_osmId "relation/1590405" .
+
+valley:Comunita_territoriale_della_Val_di_Fiemme a etype:Valley ;
+    etype:has_name "Comunità territoriale della Val di Fiemme" ;
+    etype:has_osmId "relation/1590676" .
+
+valley:Magnifica_Comunita_degli_Altipiani_Cimbri a etype:Valley ;
+    etype:has_name "Magnifica Comunità degli Altipiani Cimbri" ;
+    etype:has_osmId "relation/6535968" .
+
+valley:Territorio_Val_d_Adige a etype:Valley ;
+    etype:has_name "Territorio Val d'Adige" ;
+    etype:has_osmId "relation/6536067" .

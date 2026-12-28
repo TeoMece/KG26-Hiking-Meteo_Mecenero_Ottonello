@@ -54,7 +54,7 @@ The classes are the domain and the range of the property in the ontology (only `
 
 ## In Karma
 
-Tried in December with Karma 2.5.8: `Municipality`, `Route` and the model of the weather observations (Matteo), the 21 files of trails, places and links (Thomas). The RDF is in `karma/rdf/<file>.ttl`, the model in `karma/r2rml/<file>-model.ttl`.
+Done in December with Karma: the 21 files of trails, places and links (Thomas), the other 9 files and the weather observations (Matteo). The RDF is in `karma/rdf/<file>.ttl`, the model in `karma/r2rml/<file>-model.ttl`. The last 7 files and the weather were done by applying in Karma (*Apply R2RML Model*) a model written from the columns of the CSV in the format of the models before, and publishing RDF and model from Karma.
 
 - **Base URI:** `http://knowdive.disi.unitn.it/hmkg/`, to set for every file (Karma proposes a localhost one).
 - **Two columns with the same class** (`connectsTo`, `isNear`, `startsAt` and `endsAt`): two nodes, for example `Place1` and `Place2`.
@@ -108,7 +108,29 @@ Done again on 16/12, after the decisions of the team.
 3. CQ9, CQ22, CQ35 and CQ37 answered from these files only: the same results as on the data of the steps before.
 4. The 9 durations and 2 elevation gains computed for the routes, done again without the functions of the project: the same values.
 5. `hmkg.owl` against `hmkg.owx`: the same classes, properties, domains, ranges, keys and disjoint classes.
+6. On 26/12, the RDF of the 21 files mapped by Thomas compared with the CSVs in two ways (every triple, and column by column with pandas): 182,285 triples counted file by file, 151,655 different ones, the same as the CSVs except for the name with the backslash.
+7. On 28/12, `check_karma.py`, which takes the classes and the datatypes from `hmkg.owl`, on all the 30 files without the weather: 585,895 different triples, the same as the CSVs except for the name with the backslash. No place has only the class Place, no path only HikingPath, and every entity that is linked has a class. The same script with `--weather` checks the weather files: the 1,596,911 observations are the same as in the CSVs, 11,178,377 triples. With the other files the entity graph has 11,764,272 different triples.
 
-6. On 26/12, the RDF of the 21 files mapped by Thomas compared with the CSVs in two ways (every triple, and column by column with pandas): 182,285 different triples, the same as the CSVs except for the name with the backslash. Together with `Route` and `Municipality` every entity that is linked has a class.
+```bash
+python3 check_karma.py             # the 30 files
+python3 check_karma.py --weather   # the 19 weather files
+python3 add_prefixes.py            # entity_graph/
+```
 
-**Not done yet:** the RDF of the other files (`Parking`, `PublicTransportStop`, `WeatherPoint`, `Valley`, `MountainGroup`, `CarJourney`, `PublicTransportJourney`) and of 18 of the 19 weather files. The RDF of the weather is about 130 MB for each file, so it stays out of the repository.
+## Files with the prefixes
+
+Karma writes one triple for each line, with the whole uris. `add_prefixes.py` writes the 30 files again in `entity_graph/` with the namespace prefixes, as in slides 73-75 of lecture 21 (there with Protégé): 47 MB instead of 282. Read again with rdflib, they have the same triples as the files of `karma/rdf/`. These are the files to load in GraphDB, with `hmkg.owl`.
+
+The RDF of the weather is about 130 MB for each file (2.1 GB in all), so it stays out of the repository.
+
+## Problems met in Karma
+
+| Problem | Cause | Solution |
+|---|---|---|
+| Base URI `http://localhost:8080/source/` in the first model of the weather | Karma proposes it and it had not been changed | Set to `http://knowdive.disi.unitn.it/hmkg/` in the model, published again. The RDF did not change, because all the uris are already whole in the CSVs |
+| Rows after the first 10,000 would be left out | Default of *Rows to import* | 0 for every file; the check compares all the rows |
+| Weather too big for one file | Karma keeps the whole file in memory | 19 files with at most 100,000 rows, each worksheet deleted after publishing |
+| Last character of `La Scala Bistrò /=\` lost | Karma reads the backslash as an escape | Left as it is, one value of 585,895 triples |
+| 182,285 triples in the first check, 151,655 really different | The same triple (often the class of a linked entity) is in more than one file | The check counts the different triples; GraphDB does the same |
+
+Screenshots of the models in Karma: `karma/screenshots/`. Queries for GraphDB, with the expected results: `graphdb_checks.md`.

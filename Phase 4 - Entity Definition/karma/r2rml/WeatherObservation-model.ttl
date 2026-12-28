@@ -6,15 +6,53 @@
 @prefix rr: <http://www.w3.org/ns/r2rml#> .
 @prefix km-dev: <http://isi.edu/integration/karma/dev#> .
 
-_:node1kahnqm09x1 a km-dev:R2RMLMapping ;
+_:node1kaum940cx1 a km-dev:R2RMLMapping ;
 	km-dev:sourceName "WeatherObservation_sample.csv" ;
-	km-dev:modelPublicationTime "1798039230473"^^xsd:long ;
+	km-dev:modelPublicationTime "1798473814030"^^xsd:long ;
 	km-dev:modelVersion "1.7" ;
-	km-dev:hasInputColumns "[[{\"columnName\":\"observedAt\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"date\"}],[{\"columnName\":\"value\"}],[{\"columnName\":\"observationType\"}],[{\"columnName\":\"source\"}],[{\"columnName\":\"unit\"}]]" ;
-	km-dev:hasOutputColumns "[[{\"columnName\":\"observedAt\"}],[{\"columnName\":\"uri\"}],[{\"columnName\":\"date\"}],[{\"columnName\":\"value\"}],[{\"columnName\":\"observationType\"}],[{\"columnName\":\"source\"}],[{\"columnName\":\"unit\"}]]" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"uri\"}],[{\"columnName\":\"source\"}],[{\"columnName\":\"unit\"}],[{\"columnName\":\"value\"}],[{\"columnName\":\"observationType\"}],[{\"columnName\":\"date\"}],[{\"columnName\":\"observedAt\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"uri\"}],[{\"columnName\":\"source\"}],[{\"columnName\":\"unit\"}],[{\"columnName\":\"value\"}],[{\"columnName\":\"observationType\"}],[{\"columnName\":\"date\"}],[{\"columnName\":\"observedAt\"}]]" ;
 	km-dev:hasModelLabel "WeatherObservation_sample.csv" ;
-	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasBaseURI "http://knowdive.disi.unitn.it/hmkg/" ;
 	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SetWorksheetPropertiesCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"properties\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"graphLabel\": \"\",
+                    \"hasBaseURI\": true,
+                    \"baseURI\": \"http://knowdive.disi.unitn.it/hmkg/\",
+                    \"hasPrefix\": false,
+                    \"hasServiceProperties\": false
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
     {
         \"commandName\": \"SetMetaPropertyCommand\",
         \"model\": \"new\",
@@ -85,80 +123,6 @@ _:node1kahnqm09x1 a km-dev:R2RMLMapping ;
                 \"name\": \"outputColumns\",
                 \"type\": \"hNodeIdList\",
                 \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"uri\\\"}]}]\"
-            }
-        ],
-        \"tags\": [\"SemanticType\"]
-    },
-    {
-        \"commandName\": \"SetMetaPropertyCommand\",
-        \"model\": \"new\",
-        \"inputParameters\": [
-            {
-                \"name\": \"hNodeId\",
-                \"type\": \"hNodeId\",
-                \"value\": [{\"columnName\": \"observedAt\"}]
-            },
-            {
-                \"name\": \"worksheetId\",
-                \"type\": \"worksheetId\",
-                \"value\": \"W\"
-            },
-            {
-                \"name\": \"selectionName\",
-                \"type\": \"other\",
-                \"value\": \"DEFAULT_TEST\"
-            },
-            {
-                \"name\": \"metaPropertyName\",
-                \"type\": \"other\",
-                \"value\": \"isUriOfClass\"
-            },
-            {
-                \"name\": \"metaPropertyUri\",
-                \"type\": \"other\",
-                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint\"
-            },
-            {
-                \"name\": \"metaPropertyId\",
-                \"type\": \"other\",
-                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint1\"
-            },
-            {
-                \"name\": \"SemanticTypesArray\",
-                \"type\": \"other\",
-                \"value\": [{
-                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint\",
-                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint1\",
-                    \"isPrimary\": true,
-                    \"isProvenance\": false,
-                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
-                    \"DomainLabel\": \"etype:WeatherPoint1 (add)\"
-                }]
-            },
-            {
-                \"name\": \"trainAndShowUpdates\",
-                \"type\": \"other\",
-                \"value\": true
-            },
-            {
-                \"name\": \"rdfLiteralType\",
-                \"type\": \"other\",
-                \"value\": \"\"
-            },
-            {
-                \"name\": \"language\",
-                \"type\": \"other\",
-                \"value\": \"\"
-            },
-            {
-                \"name\": \"inputColumns\",
-                \"type\": \"hNodeIdList\",
-                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"observedAt\\\"}]}]\"
-            },
-            {
-                \"name\": \"outputColumns\",
-                \"type\": \"hNodeIdList\",
-                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"observedAt\\\"}]}]\"
             }
         ],
         \"tags\": [\"SemanticType\"]
@@ -459,6 +423,80 @@ _:node1kahnqm09x1 a km-dev:R2RMLMapping ;
         \"tags\": [\"SemanticType\"]
     },
     {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"observedAt\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"etype:WeatherPoint1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"observedAt\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"observedAt\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
         \"commandName\": \"AddLinkCommand\",
         \"model\": \"new\",
         \"inputParameters\": [
@@ -471,8 +509,8 @@ _:node1kahnqm09x1 a km-dev:R2RMLMapping ;
                 \"name\": \"edge\",
                 \"type\": \"other\",
                 \"value\": {
-                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint1\",
                     \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_observedAt\",
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint1\",
                     \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#WeatherPoint\",
                     \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#WeatherObservation1\",
                     \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#WeatherObservation\"
@@ -493,152 +531,152 @@ _:node1kahnqm09x1 a km-dev:R2RMLMapping ;
     }
 ]""" .
 
-km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 a rr:TriplesMap .
+km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 a rr:TriplesMap .
 
-_:node1kahnqm09x1 km-dev:hasTriplesMap km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 .
+_:node1kaum940cx1 km-dev:hasTriplesMap km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 .
 
-km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 km-dev:isPartOfMapping _:node1kahnqm09x1 .
+km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x2 rr:tableName "WeatherObservation_sample.csv" ;
+_:node1kaum940cx2 rr:tableName "WeatherObservation_sample.csv" ;
 	a rr:LogicalTable ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasLogicalTable _:node1kahnqm09x2 .
+_:node1kaum940cx1 km-dev:hasLogicalTable _:node1kaum940cx2 .
 
-km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 rr:logicalTable _:node1kahnqm09x2 ;
-	rr:subjectMap _:node1kahnqm09x3 .
+km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 rr:logicalTable _:node1kaum940cx2 ;
+	rr:subjectMap _:node1kaum940cx3 .
 
-_:node1kahnqm09x1 km-dev:hasSubjectMap _:node1kahnqm09x3 .
+_:node1kaum940cx1 km-dev:hasSubjectMap _:node1kaum940cx3 .
 
-_:node1kahnqm09x3 km-dev:isPartOfMapping _:node1kahnqm09x1 ;
+_:node1kaum940cx3 km-dev:isPartOfMapping _:node1kaum940cx1 ;
 	a rr:SubjectMap ;
 	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#WeatherObservation1" ;
 	rr:class etype:WeatherObservation ;
 	rr:template "{uri}" ;
 	a km-dev:steinerTreeRootNode .
 
-km-dev:PredicateObjectMap_1fde5b07-cf83-469b-9983-630666632df8 rr:predicate etype:has_date .
+km-dev:PredicateObjectMap_c5011b42-c146-413f-a5d1-ed39a2beb461 rr:predicate etype:has_observationType .
 
-_:node1kahnqm09x4 rr:column "date" ;
+_:node1kaum940cx4 rr:column "observationType" ;
 	a rr:ObjectMap ;
-	rr:datatype "http://www.w3.org/2001/XMLSchema#dateTime" ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasObjectMap _:node1kahnqm09x4 .
+_:node1kaum940cx1 km-dev:hasObjectMap _:node1kaum940cx4 .
 
-km-dev:PredicateObjectMap_1fde5b07-cf83-469b-9983-630666632df8 rr:objectMap _:node1kahnqm09x4 .
+km-dev:PredicateObjectMap_c5011b42-c146-413f-a5d1-ed39a2beb461 rr:objectMap _:node1kaum940cx4 .
 
-km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 rr:predicateObjectMap km-dev:PredicateObjectMap_1fde5b07-cf83-469b-9983-630666632df8 .
+km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 rr:predicateObjectMap km-dev:PredicateObjectMap_c5011b42-c146-413f-a5d1-ed39a2beb461 .
 
-km-dev:PredicateObjectMap_1fde5b07-cf83-469b-9983-630666632df8 a rr:PredicateObjectMap ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+km-dev:PredicateObjectMap_c5011b42-c146-413f-a5d1-ed39a2beb461 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_1fde5b07-cf83-469b-9983-630666632df8 .
+_:node1kaum940cx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_c5011b42-c146-413f-a5d1-ed39a2beb461 .
 
-km-dev:PredicateObjectMap_6252f7a9-40d2-4669-acf6-bbb7de215c7f rr:predicate etype:has_observationType .
+km-dev:PredicateObjectMap_48c8f324-5fdc-414f-86ea-2fd756a656b7 rr:predicate etype:has_observedAt .
 
-_:node1kahnqm09x5 rr:column "observationType" ;
+km-dev:RefObjectMap_1db1f29b-bed2-452f-8966-a5e8e26bed45 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_f40f1f34-ac56-4e7e-b416-d6519c9845f7 ;
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
+
+_:node1kaum940cx1 km-dev:hasObjectMap km-dev:RefObjectMap_1db1f29b-bed2-452f-8966-a5e8e26bed45 .
+
+km-dev:PredicateObjectMap_48c8f324-5fdc-414f-86ea-2fd756a656b7 rr:objectMap km-dev:RefObjectMap_1db1f29b-bed2-452f-8966-a5e8e26bed45 .
+
+km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 rr:predicateObjectMap km-dev:PredicateObjectMap_48c8f324-5fdc-414f-86ea-2fd756a656b7 .
+
+km-dev:PredicateObjectMap_48c8f324-5fdc-414f-86ea-2fd756a656b7 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
+
+_:node1kaum940cx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_48c8f324-5fdc-414f-86ea-2fd756a656b7 .
+
+km-dev:PredicateObjectMap_608f4b59-b8bf-47cb-a35a-e350f925cc0a rr:predicate etype:has_source .
+
+_:node1kaum940cx5 rr:column "source" ;
 	a rr:ObjectMap ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasObjectMap _:node1kahnqm09x5 .
+_:node1kaum940cx1 km-dev:hasObjectMap _:node1kaum940cx5 .
 
-km-dev:PredicateObjectMap_6252f7a9-40d2-4669-acf6-bbb7de215c7f rr:objectMap _:node1kahnqm09x5 .
+km-dev:PredicateObjectMap_608f4b59-b8bf-47cb-a35a-e350f925cc0a rr:objectMap _:node1kaum940cx5 .
 
-km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 rr:predicateObjectMap km-dev:PredicateObjectMap_6252f7a9-40d2-4669-acf6-bbb7de215c7f .
+km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 rr:predicateObjectMap km-dev:PredicateObjectMap_608f4b59-b8bf-47cb-a35a-e350f925cc0a .
 
-km-dev:PredicateObjectMap_6252f7a9-40d2-4669-acf6-bbb7de215c7f a rr:PredicateObjectMap ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+km-dev:PredicateObjectMap_608f4b59-b8bf-47cb-a35a-e350f925cc0a a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_6252f7a9-40d2-4669-acf6-bbb7de215c7f .
+_:node1kaum940cx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_608f4b59-b8bf-47cb-a35a-e350f925cc0a .
 
-km-dev:PredicateObjectMap_aea9a775-c7c3-4e16-91d3-2f54eefe055f rr:predicate etype:has_value .
+km-dev:PredicateObjectMap_c17cedcf-c577-43ec-bde8-6932097ffbd4 rr:predicate etype:has_unit .
 
-_:node1kahnqm09x6 rr:column "value" ;
+_:node1kaum940cx6 rr:column "unit" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
+
+_:node1kaum940cx1 km-dev:hasObjectMap _:node1kaum940cx6 .
+
+km-dev:PredicateObjectMap_c17cedcf-c577-43ec-bde8-6932097ffbd4 rr:objectMap _:node1kaum940cx6 .
+
+km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 rr:predicateObjectMap km-dev:PredicateObjectMap_c17cedcf-c577-43ec-bde8-6932097ffbd4 .
+
+km-dev:PredicateObjectMap_c17cedcf-c577-43ec-bde8-6932097ffbd4 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
+
+_:node1kaum940cx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_c17cedcf-c577-43ec-bde8-6932097ffbd4 .
+
+km-dev:PredicateObjectMap_d1add58a-064f-4057-b780-1eb5c5aa6200 rr:predicate etype:has_value .
+
+_:node1kaum940cx7 rr:column "value" ;
 	a rr:ObjectMap ;
 	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasObjectMap _:node1kahnqm09x6 .
+_:node1kaum940cx1 km-dev:hasObjectMap _:node1kaum940cx7 .
 
-km-dev:PredicateObjectMap_aea9a775-c7c3-4e16-91d3-2f54eefe055f rr:objectMap _:node1kahnqm09x6 .
+km-dev:PredicateObjectMap_d1add58a-064f-4057-b780-1eb5c5aa6200 rr:objectMap _:node1kaum940cx7 .
 
-km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 rr:predicateObjectMap km-dev:PredicateObjectMap_aea9a775-c7c3-4e16-91d3-2f54eefe055f .
+km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 rr:predicateObjectMap km-dev:PredicateObjectMap_d1add58a-064f-4057-b780-1eb5c5aa6200 .
 
-km-dev:PredicateObjectMap_aea9a775-c7c3-4e16-91d3-2f54eefe055f a rr:PredicateObjectMap ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+km-dev:PredicateObjectMap_d1add58a-064f-4057-b780-1eb5c5aa6200 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_aea9a775-c7c3-4e16-91d3-2f54eefe055f .
+_:node1kaum940cx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_d1add58a-064f-4057-b780-1eb5c5aa6200 .
 
-km-dev:PredicateObjectMap_f8dedaa9-42d5-4de9-a4fb-0d89f3f58e4b rr:predicate etype:has_unit .
+km-dev:PredicateObjectMap_23042e88-675d-47fb-af15-0bd114bb75b6 rr:predicate etype:has_date .
 
-_:node1kahnqm09x7 rr:column "unit" ;
+_:node1kaum940cx8 rr:column "date" ;
 	a rr:ObjectMap ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+	rr:datatype "http://www.w3.org/2001/XMLSchema#dateTime" ;
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasObjectMap _:node1kahnqm09x7 .
+_:node1kaum940cx1 km-dev:hasObjectMap _:node1kaum940cx8 .
 
-km-dev:PredicateObjectMap_f8dedaa9-42d5-4de9-a4fb-0d89f3f58e4b rr:objectMap _:node1kahnqm09x7 .
+km-dev:PredicateObjectMap_23042e88-675d-47fb-af15-0bd114bb75b6 rr:objectMap _:node1kaum940cx8 .
 
-km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 rr:predicateObjectMap km-dev:PredicateObjectMap_f8dedaa9-42d5-4de9-a4fb-0d89f3f58e4b .
+km-dev:TriplesMap_b3ff1863-71cc-43be-8453-739bdbe3a819 rr:predicateObjectMap km-dev:PredicateObjectMap_23042e88-675d-47fb-af15-0bd114bb75b6 .
 
-km-dev:PredicateObjectMap_f8dedaa9-42d5-4de9-a4fb-0d89f3f58e4b a rr:PredicateObjectMap ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+km-dev:PredicateObjectMap_23042e88-675d-47fb-af15-0bd114bb75b6 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_f8dedaa9-42d5-4de9-a4fb-0d89f3f58e4b .
+_:node1kaum940cx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_23042e88-675d-47fb-af15-0bd114bb75b6 .
 
-km-dev:PredicateObjectMap_5cdcf6c8-67a0-49e7-b436-98f14828113f rr:predicate etype:has_source .
+km-dev:TriplesMap_f40f1f34-ac56-4e7e-b416-d6519c9845f7 a rr:TriplesMap .
 
-_:node1kahnqm09x8 rr:column "source" ;
-	a rr:ObjectMap ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+_:node1kaum940cx1 km-dev:hasTriplesMap km-dev:TriplesMap_f40f1f34-ac56-4e7e-b416-d6519c9845f7 .
 
-_:node1kahnqm09x1 km-dev:hasObjectMap _:node1kahnqm09x8 .
+km-dev:TriplesMap_f40f1f34-ac56-4e7e-b416-d6519c9845f7 km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-km-dev:PredicateObjectMap_5cdcf6c8-67a0-49e7-b436-98f14828113f rr:objectMap _:node1kahnqm09x8 .
-
-km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 rr:predicateObjectMap km-dev:PredicateObjectMap_5cdcf6c8-67a0-49e7-b436-98f14828113f .
-
-km-dev:PredicateObjectMap_5cdcf6c8-67a0-49e7-b436-98f14828113f a rr:PredicateObjectMap ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
-
-_:node1kahnqm09x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_5cdcf6c8-67a0-49e7-b436-98f14828113f .
-
-km-dev:PredicateObjectMap_5261120d-1403-4d4e-8a9e-048139af3a27 rr:predicate etype:has_observedAt .
-
-km-dev:RefObjectMap_8bcf728a-d7fe-48a6-b268-48111811fc13 a rr:RefObjectMap , rr:ObjectMap ;
-	rr:parentTriplesMap km-dev:TriplesMap_a18a9e69-387b-4104-9804-b34f98133611 ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
-
-_:node1kahnqm09x1 km-dev:hasObjectMap km-dev:RefObjectMap_8bcf728a-d7fe-48a6-b268-48111811fc13 .
-
-km-dev:PredicateObjectMap_5261120d-1403-4d4e-8a9e-048139af3a27 rr:objectMap km-dev:RefObjectMap_8bcf728a-d7fe-48a6-b268-48111811fc13 .
-
-km-dev:TriplesMap_4c277e6e-f435-4ed1-82ad-695f21e54929 rr:predicateObjectMap km-dev:PredicateObjectMap_5261120d-1403-4d4e-8a9e-048139af3a27 .
-
-km-dev:PredicateObjectMap_5261120d-1403-4d4e-8a9e-048139af3a27 a rr:PredicateObjectMap ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
-
-_:node1kahnqm09x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_5261120d-1403-4d4e-8a9e-048139af3a27 .
-
-km-dev:TriplesMap_a18a9e69-387b-4104-9804-b34f98133611 a rr:TriplesMap .
-
-_:node1kahnqm09x1 km-dev:hasTriplesMap km-dev:TriplesMap_a18a9e69-387b-4104-9804-b34f98133611 .
-
-km-dev:TriplesMap_a18a9e69-387b-4104-9804-b34f98133611 km-dev:isPartOfMapping _:node1kahnqm09x1 .
-
-_:node1kahnqm09x9 rr:tableName "WeatherObservation_sample.csv" ;
+_:node1kaum940cx9 rr:tableName "WeatherObservation_sample.csv" ;
 	a rr:LogicalTable ;
-	km-dev:isPartOfMapping _:node1kahnqm09x1 .
+	km-dev:isPartOfMapping _:node1kaum940cx1 .
 
-_:node1kahnqm09x1 km-dev:hasLogicalTable _:node1kahnqm09x9 .
+_:node1kaum940cx1 km-dev:hasLogicalTable _:node1kaum940cx9 .
 
-km-dev:TriplesMap_a18a9e69-387b-4104-9804-b34f98133611 rr:logicalTable _:node1kahnqm09x9 ;
-	rr:subjectMap _:node1kahnqm09x10 .
+km-dev:TriplesMap_f40f1f34-ac56-4e7e-b416-d6519c9845f7 rr:logicalTable _:node1kaum940cx9 ;
+	rr:subjectMap _:node1kaum940cx10 .
 
-_:node1kahnqm09x1 km-dev:hasSubjectMap _:node1kahnqm09x10 .
+_:node1kaum940cx1 km-dev:hasSubjectMap _:node1kaum940cx10 .
 
-_:node1kahnqm09x10 km-dev:isPartOfMapping _:node1kahnqm09x1 ;
+_:node1kaum940cx10 km-dev:isPartOfMapping _:node1kaum940cx1 ;
 	a rr:SubjectMap ;
 	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#WeatherPoint1" ;
 	rr:class etype:WeatherPoint ;

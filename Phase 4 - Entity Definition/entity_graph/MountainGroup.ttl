@@ -1,0 +1,200 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix mountaingroup: <http://knowdive.disi.unitn.it/hmkg/mountaingroup/> .
+
+mountaingroup:ADAMELLO_Care_Alto_-_Lares_-_Monte_Ospedale a etype:MountainGroup ;
+    etype:has_name "ADAMELLO / Carè Alto - Làres - Monte Ospedale" .
+
+mountaingroup:ADAMELLO_Mandron_-_Lobbia_-_Buciaga a etype:MountainGroup ;
+    etype:has_name "ADAMELLO / Mandron - Lobbia - Buciaga" .
+
+mountaingroup:ADAMELLO_Monte_Corona_-_Cop_di_Breguzzo a etype:MountainGroup ;
+    etype:has_name "ADAMELLO / Monte Corona - Cop di Breguzzo" .
+
+mountaingroup:ADAMELLO_Re_di_Castello_-_Bruffione a etype:MountainGroup ;
+    etype:has_name "ADAMELLO / Re di Castello - Bruffione" .
+
+mountaingroup:AGARO_-_COPPOLO_-_LAN a etype:MountainGroup ;
+    etype:has_name "AGARO - CÒPPOLO - LAN" .
+
+mountaingroup:ALTOPIANO_DI_LAVARONE_-_VEZZENA a etype:MountainGroup ;
+    etype:has_name "ALTOPIANO DI LAVARONE - VÉZZENA" .
+
+mountaingroup:BONDONE_-_TRE_CIME a etype:MountainGroup ;
+    etype:has_name "BONDONE - TRE CIME" .
+
+mountaingroup:CALISIO a etype:MountainGroup ;
+    etype:has_name "CALISIO" .
+
+mountaingroup:CAREGA_-_PICCOLE_DOLOMITI a etype:MountainGroup ;
+    etype:has_name "CARÉGA - PICCOLE DOLOMITI" .
+
+mountaingroup:CASALE_-_BRENTO_-_MISONE a etype:MountainGroup ;
+    etype:has_name "CASALE - BRENTO - MISONE" .
+
+mountaingroup:CATINACCIO a etype:MountainGroup ;
+    etype:has_name "CATINACCIO" .
+
+mountaingroup:CEVEDALE_Boai_-_Redival_-_Albiolo a etype:MountainGroup ;
+    etype:has_name "CEVEDALE / Boai - Redival - Albiolo" .
+
+mountaingroup:CEVEDALE_Cima_Venezia a etype:MountainGroup ;
+    etype:has_name "CEVEDALE / Cima Venezia" .
+
+mountaingroup:CEVEDALE_Corno_Tre_Signori_-_San_Matteo a etype:MountainGroup ;
+    etype:has_name "CEVEDALE / Corno Tre Signori - San Matteo" .
+
+mountaingroup:CEVEDALE_Sternai_-_Collecchio a etype:MountainGroup ;
+    etype:has_name "CEVEDALE / Sternai - Collecchio" .
+
+mountaingroup:CEVEDALE_Vegaia_-_Tremenesca a etype:MountainGroup ;
+    etype:has_name "CEVEDALE / Vegaia - Tremenesca" .
+
+mountaingroup:CIMA_D_ASTA_Cime_di_Rava a etype:MountainGroup ;
+    etype:has_name "CIMA D'ASTA / Cime di Rava" .
+
+mountaingroup:CIMA_D_ASTA_Tolva_-_Cima_Orena a etype:MountainGroup ;
+    etype:has_name "CIMA D'ASTA / Tolvà - Cima Oréna" .
+
+mountaingroup:CIMA_D_ASTA_Zimon_-_Campagnassa a etype:MountainGroup ;
+    etype:has_name "CIMA D'ASTA / Zimon - Campagnassa" .
+
+mountaingroup:CIMA_DODICI_-_ORTIGARA a etype:MountainGroup ;
+    etype:has_name "CIMA DODICI - ORTIGARA" .
+
+mountaingroup:CORNACCI_-_MONTE_AGNELLO a etype:MountainGroup ;
+    etype:has_name "CORNACCI - MONTE AGNELLO" .
+
+mountaingroup:CORNO_NERO_-_PALA_DI_SANTA a etype:MountainGroup ;
+    etype:has_name "CORNO NERO - PALA DI SANTA" .
+
+mountaingroup:DOLOMITI_DI_BRENTA_centrale a etype:MountainGroup ;
+    etype:has_name "DOLOMITI DI BRENTA centrale" .
+
+mountaingroup:DOLOMITI_DI_BRENTA_est a etype:MountainGroup ;
+    etype:has_name "DOLOMITI DI BRENTA est" .
+
+mountaingroup:DOLOMITI_DI_BRENTA_nord a etype:MountainGroup ;
+    etype:has_name "DOLOMITI DI BRENTA nord" .
+
+mountaingroup:DOLOMITI_DI_BRENTA_sud a etype:MountainGroup ;
+    etype:has_name "DOLOMITI DI BRENTA sud" .
+
+mountaingroup:FINONCHIO_-_MONTE_MAGGIO a etype:MountainGroup ;
+    etype:has_name "FINÓNCHIO - MONTE MAGGIO" .
+
+mountaingroup:LAGORAI_Cauriol_-_Cece_-_Colbricon a etype:MountainGroup ;
+    etype:has_name "LAGORAI / Cauriòl - Céce - Colbricon" .
+
+mountaingroup:LAGORAI_Costalta_-_Croce a etype:MountainGroup ;
+    etype:has_name "LAGORAI / Costalta - Croce" .
+
+mountaingroup:LAGORAI_Fravort_-_Sette_Selle a etype:MountainGroup ;
+    etype:has_name "LAGORAI / Fravòrt - Sette Selle" .
+
+mountaingroup:LAGORAI_Manghen_-_Stellune_-_Sadole a etype:MountainGroup ;
+    etype:has_name "LAGORAI / Mànghen - Stellune - Sàdole" .
+
+mountaingroup:LAGORAI_Tognola_-_Scanaiol a etype:MountainGroup ;
+    etype:has_name "LAGORAI / Tognòla - Scanaiòl" .
+
+mountaingroup:LATEMAR a etype:MountainGroup ;
+    etype:has_name "LATEMAR" .
+
+mountaingroup:LE_VETTE_FELTRINE a etype:MountainGroup ;
+    etype:has_name "LE VETTE FELTRINE" .
+
+mountaingroup:LEDRENSI_Cadria_-_Stigolo a etype:MountainGroup ;
+    etype:has_name "LEDRENSI / Càdria - Stigòlo" .
+
+mountaingroup:LEDRENSI_Pichea_-_Gavardina_-_Cogorna a etype:MountainGroup ;
+    etype:has_name "LEDRENSI / Pichèa - Gavardina - Cogorna" .
+
+mountaingroup:LEDRENSI_Rocchetta_-_Cima_Pari a etype:MountainGroup ;
+    etype:has_name "LEDRENSI / Rocchetta - Cima Parì" .
+
+mountaingroup:LEDRENSI_Tombea_-_Tremalzo_-_Carone a etype:MountainGroup ;
+    etype:has_name "LEDRENSI / Tombèa - Tremalzo - Caróne" .
+
+mountaingroup:MADDALENE_Binasia_-_Monte_Pin a etype:MountainGroup ;
+    etype:has_name "MADDALENE / Binasia - Monte Pin" .
+
+mountaingroup:MADDALENE_Stubele_-_Olmi_-_Luco a etype:MountainGroup ;
+    etype:has_name "MADDALENE / Stubele - Olmi - Luco" .
+
+mountaingroup:MADDALENE_Tuatti_-_Castel_Pagano_-_Le_Mandrie a etype:MountainGroup ;
+    etype:has_name "MADDALENE / Tuatti - Castel Pagano - Le Mandrie" .
+
+mountaingroup:MARMOLADA_Colac_-_Bufaure_-_L_Aut a etype:MountainGroup ;
+    etype:has_name "MARMOLADA / Colac' - Bufaure - L'Aut" .
+
+mountaingroup:MARMOLADA_Costabela_-_Cima_Uomo a etype:MountainGroup ;
+    etype:has_name "MARMOLADA / Costabela - Cima Uomo" .
+
+mountaingroup:MARMOLADA_Marmolada_-_Ombreta a etype:MountainGroup ;
+    etype:has_name "MARMOLADA / Marmolada - Ombreta" .
+
+mountaingroup:MARMOLADA_Monzoni_-_Valacia a etype:MountainGroup ;
+    etype:has_name "MARMOLADA / Monzoni - Valacia" .
+
+mountaingroup:MARZOLA a etype:MountainGroup ;
+    etype:has_name "MARZÒLA" .
+
+mountaingroup:MONTE_BALDO_-_MONTE_ALTISSIMO a etype:MountainGroup ;
+    etype:has_name "MONTE BALDO - MONTE ALTISSIMO" .
+
+mountaingroup:MONTE_MEZZA_-_CISMON_-_LEFRE a etype:MountainGroup ;
+    etype:has_name "MONTE MÈZZA - CISMÓN - LÉFRE" .
+
+mountaingroup:MONTE_STIVO a etype:MountainGroup ;
+    etype:has_name "MONTE STIVO" .
+
+mountaingroup:MONTI_D_ANAUNIA_Cime_di_Vigo_-_Craunel a etype:MountainGroup ;
+    etype:has_name "MONTI D'ANAUNIA / Cime di Vigo - Craunèl" .
+
+mountaingroup:MONTI_D_ANAUNIA_Macaion_-_Penegal a etype:MountainGroup ;
+    etype:has_name "MONTI D'ANAUNIA / Macaión - Penegal" .
+
+mountaingroup:MONTI_D_ANAUNIA_Roen_-_Corno_Tres a etype:MountainGroup ;
+    etype:has_name "MONTI D'ANAUNIA / Roèn - Corno Tres" .
+
+mountaingroup:MONTI_DI_CEMBRA a etype:MountainGroup ;
+    etype:has_name "MONTI DI CEMBRA" .
+
+mountaingroup:MONTI_LESSINI a etype:MountainGroup ;
+    etype:has_name "MONTI LESSINI" .
+
+mountaingroup:PADON a etype:MountainGroup ;
+    etype:has_name "PADON" .
+
+mountaingroup:PAGANELLA_-_MONTE_GAZZA a etype:MountainGroup ;
+    etype:has_name "PAGANELLA - MONTE GAZZA" .
+
+mountaingroup:PALE_DI_SAN_MARTINO_nord a etype:MountainGroup ;
+    etype:has_name "PALE DI SAN MARTINO nord" .
+
+mountaingroup:PALE_DI_SAN_MARTINO_sud a etype:MountainGroup ;
+    etype:has_name "PALE DI SAN MARTINO sud" .
+
+mountaingroup:PASUBIO_-_COLSANTO a etype:MountainGroup ;
+    etype:has_name "PASUBIO - COLSANTO" .
+
+mountaingroup:PIZ_DE_SAGRON_-_CIMONEGA a etype:MountainGroup ;
+    etype:has_name "PIZ DE SAGRON - CIMONEGA" .
+
+mountaingroup:PRESANELLA_Giner_-_Nambino_-_Serodoli a etype:MountainGroup ;
+    etype:has_name "PRESANELLA / Giner - Nambino - Serodoli" .
+
+mountaingroup:PRESANELLA_Presena_-_Presanella_-_Scarpaco a etype:MountainGroup ;
+    etype:has_name "PRESANELLA / Presena - Presanella - Scarpacò" .
+
+mountaingroup:SASSOLUNGO a etype:MountainGroup ;
+    etype:has_name "SASSOLUNGO" .
+
+mountaingroup:SELLA a etype:MountainGroup ;
+    etype:has_name "SELLA" .
+
+mountaingroup:VIEZZENA_-_BOCCHE a etype:MountainGroup ;
+    etype:has_name "VIEZZENA - BOCCHE" .
+
+mountaingroup:VIGOLANA a etype:MountainGroup ;
+    etype:has_name "VIGOLANA" .

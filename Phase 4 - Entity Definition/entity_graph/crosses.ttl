@@ -1,0 +1,3557 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix hikingpath: <http://knowdive.disi.unitn.it/hmkg/hikingpath/> .
+@prefix municipality: <http://knowdive.disi.unitn.it/hmkg/municipality/> .
+
+hikingpath:sat_E101 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+municipality:Trambileno a etype:Municipality .
+
+hikingpath:sat_E102 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno, municipality:Vallarsa .
+
+municipality:Vallarsa a etype:Municipality .
+
+hikingpath:sat_E102A a etype:Trail ;
+    etype:has_crosses municipality:Trambileno, municipality:Vallarsa .
+
+hikingpath:sat_E102B a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E103 a etype:Trail ;
+    etype:has_crosses municipality:Rovereto .
+
+municipality:Rovereto a etype:Municipality .
+
+municipality:Folgaria a etype:Municipality .
+
+hikingpath:sat_E104 a etype:Trail ;
+    etype:has_crosses municipality:Folgaria, municipality:Rovereto, municipality:Terragnolo .
+
+municipality:Terragnolo a etype:Municipality .
+
+hikingpath:sat_E104B a etype:Trail ;
+    etype:has_crosses municipality:Folgaria, municipality:Terragnolo .
+
+hikingpath:sat_E105 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+municipality:Ala a etype:Municipality .
+
+hikingpath:sat_E106 a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E107 a etype:Trail ;
+    etype:has_crosses municipality:Rovereto, municipality:Terragnolo .
+
+hikingpath:sat_E108 a etype:Trail ;
+    etype:has_crosses municipality:Ala, municipality:Vallarsa .
+
+hikingpath:sat_E108B a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E109 a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E110 a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E111 a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E112 a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E113 a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E114 a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E114B a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E115 a etype:Trail ;
+    etype:has_crosses municipality:Ala, municipality:Rovereto, municipality:Vallarsa .
+
+hikingpath:sat_E116 a etype:Trail ;
+    etype:has_crosses municipality:Ala .
+
+hikingpath:sat_E117 a etype:Trail ;
+    etype:has_crosses municipality:Ala, municipality:Vallarsa .
+
+hikingpath:sat_E118 a etype:Trail ;
+    etype:has_crosses municipality:Rovereto, municipality:Vallarsa .
+
+hikingpath:sat_E119 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E119B a etype:Trail ;
+    etype:has_crosses municipality:Trambileno, municipality:Vallarsa .
+
+hikingpath:sat_E120 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E121 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E122 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno, municipality:Vallarsa .
+
+hikingpath:sat_E122A a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E122B a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E122C a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E123 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno, municipality:Vallarsa .
+
+hikingpath:sat_E124 a etype:Trail ;
+    etype:has_crosses municipality:Folgaria, municipality:Terragnolo .
+
+hikingpath:sat_E131 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E131A a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E132 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E132B a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E133 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E133A a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E134 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E135 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno, municipality:Vallarsa .
+
+hikingpath:sat_E136 a etype:Trail ;
+    etype:has_crosses municipality:Folgaria, municipality:Terragnolo .
+
+hikingpath:sat_E137 a etype:Trail ;
+    etype:has_crosses municipality:Folgaria, municipality:Terragnolo .
+
+hikingpath:sat_E138 a etype:Trail ;
+    etype:has_crosses municipality:Terragnolo .
+
+hikingpath:sat_E139 a etype:Trail ;
+    etype:has_crosses municipality:Folgaria, municipality:Terragnolo .
+
+hikingpath:sat_E140 a etype:Trail ;
+    etype:has_crosses municipality:Folgaria, municipality:Terragnolo .
+
+hikingpath:sat_E141 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E142 a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E142A a etype:Trail ;
+    etype:has_crosses municipality:Trambileno .
+
+hikingpath:sat_E143 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E144 a etype:Trail ;
+    etype:has_crosses municipality:Terragnolo, municipality:Trambileno .
+
+hikingpath:sat_E145 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E146 a etype:Trail ;
+    etype:has_crosses municipality:Ala, municipality:Vallarsa .
+
+hikingpath:sat_E147 a etype:Trail ;
+    etype:has_crosses municipality:Terragnolo, municipality:Trambileno .
+
+hikingpath:sat_E148 a etype:Trail ;
+    etype:has_crosses municipality:Terragnolo .
+
+hikingpath:sat_E151 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E152 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E153 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E157 a etype:Trail ;
+    etype:has_crosses municipality:Ala, municipality:Vallarsa .
+
+hikingpath:sat_E157A a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E160 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E162 a etype:Trail ;
+    etype:has_crosses municipality:Ala, municipality:Vallarsa .
+
+hikingpath:sat_E170 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E173 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E175 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E176 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E177 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+hikingpath:sat_E179 a etype:Trail ;
+    etype:has_crosses municipality:Vallarsa .
+
+municipality:Caldonazzo a etype:Municipality .
+
+hikingpath:sat_E201 a etype:Trail ;
+    etype:has_crosses municipality:Caldonazzo, municipality:Levico_Terme .
+
+municipality:Levico_Terme a etype:Municipality .
+
+hikingpath:sat_E202 a etype:Trail ;
+    etype:has_crosses municipality:Caldonazzo .
+
+hikingpath:sat_E203 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana, municipality:Levico_Terme .
+
+municipality:Borgo_Valsugana a etype:Municipality .
+
+hikingpath:sat_E204 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana .
+
+hikingpath:sat_E204A a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana .
+
+hikingpath:sat_E205 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana, municipality:Levico_Terme .
+
+hikingpath:sat_E206 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana, municipality:Castelnuovo .
+
+municipality:Castelnuovo a etype:Municipality .
+
+hikingpath:sat_E207 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana, municipality:Levico_Terme .
+
+hikingpath:sat_E207A a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana .
+
+hikingpath:sat_E208 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana .
+
+hikingpath:sat_E208A a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana .
+
+hikingpath:sat_E209 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana .
+
+hikingpath:sat_E210 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana .
+
+hikingpath:sat_E211 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana .
+
+hikingpath:sat_E217 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Caldonazzo, municipality:Folgaria, municipality:Lavarone .
+
+municipality:Altopiano_della_Vigolana a etype:Municipality .
+
+municipality:Lavarone a etype:Municipality .
+
+hikingpath:sat_E218 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Caldonazzo, municipality:Lavarone .
+
+hikingpath:sat_E220 a etype:Trail ;
+    etype:has_crosses municipality:Caldonazzo, municipality:Lavarone .
+
+hikingpath:sat_E221 a etype:Trail ;
+    etype:has_crosses municipality:Folgaria, municipality:Lavarone .
+
+hikingpath:sat_E222 a etype:Trail ;
+    etype:has_crosses municipality:Caldonazzo, municipality:Lavarone .
+
+hikingpath:sat_E223 a etype:Trail ;
+    etype:has_crosses municipality:Lavarone .
+
+hikingpath:sat_E224 a etype:Trail ;
+    etype:has_crosses municipality:Lavarone .
+
+hikingpath:sat_E225 a etype:Trail ;
+    etype:has_crosses municipality:Caldonazzo .
+
+hikingpath:sat_E226 a etype:Trail ;
+    etype:has_crosses municipality:Caldonazzo .
+
+hikingpath:sat_E231 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Valsugana .
+
+hikingpath:sat_E233 a etype:Trail ;
+    etype:has_crosses municipality:Caldonazzo, municipality:Levico_Terme .
+
+hikingpath:sat_E235 a etype:Trail ;
+    etype:has_crosses municipality:Lavarone, municipality:Levico_Terme, municipality:Lusern_-_Luserna .
+
+municipality:Lusern_-_Luserna a etype:Municipality .
+
+hikingpath:sat_E242 a etype:Trail ;
+    etype:has_crosses municipality:Grigno .
+
+municipality:Grigno a etype:Municipality .
+
+hikingpath:sat_E295 a etype:Trail ;
+    etype:has_crosses municipality:Folgaria, municipality:Lavarone .
+
+hikingpath:sat_E297 a etype:Trail ;
+    etype:has_crosses municipality:Lavarone .
+
+hikingpath:sat_E297A a etype:Trail ;
+    etype:has_crosses municipality:Lavarone .
+
+hikingpath:sat_E298 a etype:Trail ;
+    etype:has_crosses municipality:Lavarone .
+
+hikingpath:sat_E299 a etype:Trail ;
+    etype:has_crosses municipality:Caldonazzo, municipality:Lavarone .
+
+hikingpath:sat_E301 a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino, municipality:Ziano_di_Fiemme .
+
+municipality:Pieve_Tesino a etype:Municipality .
+
+municipality:Ziano_di_Fiemme a etype:Municipality .
+
+municipality:Canal_San_Bovo a etype:Municipality .
+
+hikingpath:sat_E302 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Pieve_Tesino, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E303 a etype:Trail ;
+    etype:has_crosses municipality:Levico_Terme, municipality:Vignola_Falesina .
+
+municipality:Vignola_Falesina a etype:Municipality .
+
+hikingpath:sat_E305 a etype:Trail ;
+    etype:has_crosses municipality:Levico_Terme .
+
+hikingpath:sat_E308 a etype:Trail ;
+    etype:has_crosses municipality:Frassilongo_-_Garait, municipality:Levico_Terme, municipality:Novaledo, municipality:Pergine_Valsugana .
+
+municipality:Frassilongo_-_Garait a etype:Municipality .
+
+municipality:Novaledo a etype:Municipality .
+
+municipality:Pergine_Valsugana a etype:Municipality .
+
+hikingpath:sat_E309 a etype:Trail ;
+    etype:has_crosses municipality:Levico_Terme, municipality:Pergine_Valsugana .
+
+hikingpath:sat_E310 a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Telve .
+
+municipality:Castello-Molina_di_Fiemme a etype:Municipality .
+
+municipality:Telve a etype:Municipality .
+
+hikingpath:sat_E310A a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Telve .
+
+hikingpath:sat_E310B a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Telve .
+
+municipality:Palu_del_Fersina_-_Palai_en_Bersntol a etype:Municipality .
+
+hikingpath:sat_E311 a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Torcegno .
+
+municipality:Torcegno a etype:Municipality .
+
+hikingpath:sat_E312 a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Telve_di_Sopra, municipality:Torcegno .
+
+municipality:Telve_di_Sopra a etype:Municipality .
+
+hikingpath:sat_E313 a etype:Trail ;
+    etype:has_crosses municipality:Pergine_Valsugana, municipality:Vignola_Falesina .
+
+hikingpath:sat_E314 a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Telve, municipality:Valfloriana .
+
+municipality:Valfloriana a etype:Municipality .
+
+hikingpath:sat_E314A a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme .
+
+hikingpath:sat_E315 a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Telve, municipality:Telve_di_Sopra .
+
+hikingpath:sat_E316 a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino, municipality:Scurelle, municipality:Tesero .
+
+municipality:Scurelle a etype:Municipality .
+
+municipality:Tesero a etype:Municipality .
+
+hikingpath:sat_E317 a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Cavalese, municipality:Pieve_Tesino, municipality:Scurelle .
+
+municipality:Cavalese a etype:Municipality .
+
+hikingpath:sat_E317A a etype:Trail ;
+    etype:has_crosses municipality:Cavalese .
+
+hikingpath:sat_E317B a etype:Trail ;
+    etype:has_crosses municipality:Cavalese .
+
+hikingpath:sat_E318 a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Pieve_Tesino .
+
+municipality:Panchia a etype:Municipality .
+
+hikingpath:sat_E319 a etype:Trail ;
+    etype:has_crosses municipality:Panchia, municipality:Tesero .
+
+hikingpath:sat_E319A a etype:Trail ;
+    etype:has_crosses municipality:Tesero .
+
+hikingpath:sat_E320 a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E321 a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Cavalese, municipality:Panchia, municipality:Pieve_Tesino, municipality:Tesero, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E321A a etype:Trail ;
+    etype:has_crosses municipality:Cavalese .
+
+hikingpath:sat_E322 a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Telve .
+
+hikingpath:sat_E322A a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme .
+
+hikingpath:sat_E322B a etype:Trail ;
+    etype:has_crosses municipality:Telve .
+
+hikingpath:sat_E322C a etype:Trail ;
+    etype:has_crosses municipality:Telve .
+
+hikingpath:sat_E322D a etype:Trail ;
+    etype:has_crosses municipality:Telve .
+
+hikingpath:sat_E323 a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Roncegno_Terme, municipality:Ronchi_Valsugana, municipality:Torcegno .
+
+municipality:Roncegno_Terme a etype:Municipality .
+
+municipality:Ronchi_Valsugana a etype:Municipality .
+
+hikingpath:sat_E323B a etype:Trail ;
+    etype:has_crosses municipality:Ronchi_Valsugana, municipality:Torcegno .
+
+hikingpath:sat_E324 a etype:Trail ;
+    etype:has_crosses municipality:Fierozzo_-_Vlarotz, municipality:Palu_del_Fersina_-_Palai_en_Bersntol .
+
+municipality:Fierozzo_-_Vlarotz a etype:Municipality .
+
+hikingpath:sat_E324A a etype:Trail ;
+    etype:has_crosses municipality:Fierozzo_-_Vlarotz .
+
+hikingpath:sat_E325 a etype:Trail ;
+    etype:has_crosses municipality:Fierozzo_-_Vlarotz, municipality:Frassilongo_-_Garait, municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Pergine_Valsugana, municipality:Roncegno_Terme, municipality:Torcegno .
+
+hikingpath:sat_E325A a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol .
+
+hikingpath:sat_E326 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino, municipality:Pieve_Tesino, municipality:Scurelle .
+
+municipality:Castello_Tesino a etype:Municipality .
+
+hikingpath:sat_E327 a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino .
+
+hikingpath:sat_E327B a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino .
+
+municipality:Bieno a etype:Municipality .
+
+hikingpath:sat_E328 a etype:Trail ;
+    etype:has_crosses municipality:Bieno, municipality:Pieve_Tesino .
+
+hikingpath:sat_E329 a etype:Trail ;
+    etype:has_crosses municipality:Castel_Ivano .
+
+municipality:Castel_Ivano a etype:Municipality .
+
+hikingpath:sat_E330 a etype:Trail ;
+    etype:has_crosses municipality:Castel_Ivano, municipality:Pieve_Tesino .
+
+hikingpath:sat_E331 a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino .
+
+hikingpath:sat_E331A a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino .
+
+hikingpath:sat_E331B a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino .
+
+hikingpath:sat_E332 a etype:Trail ;
+    etype:has_crosses municipality:Bieno, municipality:Castel_Ivano, municipality:Scurelle .
+
+hikingpath:sat_E332B a etype:Trail ;
+    etype:has_crosses municipality:Bieno, municipality:Castel_Ivano .
+
+hikingpath:sat_E333 a etype:Trail ;
+    etype:has_crosses municipality:Castel_Ivano, municipality:Scurelle .
+
+hikingpath:sat_E334 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo, municipality:Ziano_di_Fiemme .
+
+municipality:Predazzo a etype:Municipality .
+
+hikingpath:sat_E335 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Pieve_Tesino, municipality:Predazzo .
+
+hikingpath:sat_E335A a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo .
+
+hikingpath:sat_E335B a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo .
+
+hikingpath:sat_E336 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Predazzo .
+
+hikingpath:sat_E337 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo, municipality:Primiero_San_Martino_di_Castrozza .
+
+municipality:Primiero_San_Martino_di_Castrozza a etype:Municipality .
+
+hikingpath:sat_E338 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Castello_Tesino .
+
+hikingpath:sat_E339 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Predazzo, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E340 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Telve .
+
+municipality:Baselga_di_Pine a etype:Municipality .
+
+hikingpath:sat_E340A a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Telve, municipality:Telve_di_Sopra .
+
+hikingpath:sat_E341 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo .
+
+hikingpath:sat_E341B a etype:Trail ;
+    etype:has_crosses municipality:Predazzo .
+
+hikingpath:sat_E342 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo .
+
+hikingpath:sat_E342B a etype:Trail ;
+    etype:has_crosses municipality:Predazzo .
+
+hikingpath:sat_E343 a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Torcegno .
+
+hikingpath:sat_E343A a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Torcegno .
+
+hikingpath:sat_E343B a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol .
+
+hikingpath:sat_E344 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo .
+
+hikingpath:sat_E345 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo .
+
+hikingpath:sat_E345A a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo .
+
+hikingpath:sat_E345B a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo .
+
+hikingpath:sat_E346 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Imer .
+
+municipality:Imer a etype:Municipality .
+
+hikingpath:sat_E347 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Mezzano, municipality:Primiero_San_Martino_di_Castrozza .
+
+municipality:Mezzano a etype:Municipality .
+
+hikingpath:sat_E348 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E349 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Predazzo, municipality:Primiero_San_Martino_di_Castrozza, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E349B a etype:Trail ;
+    etype:has_crosses municipality:Predazzo .
+
+hikingpath:sat_E350 a etype:Trail ;
+    etype:has_crosses municipality:Imer, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E350A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E351 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E351A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E352 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Mezzano, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E353 a etype:Trail ;
+    etype:has_crosses municipality:Cavalese, municipality:Tesero .
+
+hikingpath:sat_E353A a etype:Trail ;
+    etype:has_crosses municipality:Cavalese, municipality:Tesero .
+
+hikingpath:sat_E354 a etype:Trail ;
+    etype:has_crosses municipality:Panchia, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E355 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E356 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E358 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E358B a etype:Trail ;
+    etype:has_crosses municipality:Mezzano .
+
+hikingpath:sat_E359 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E360 a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino, municipality:Scurelle .
+
+hikingpath:sat_E361 a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Telve .
+
+hikingpath:sat_E362 a etype:Trail ;
+    etype:has_crosses municipality:Castello-Molina_di_Fiemme, municipality:Scurelle, municipality:Telve .
+
+hikingpath:sat_E363 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Castello_Tesino .
+
+hikingpath:sat_E364 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino, municipality:Pieve_Tesino .
+
+hikingpath:sat_E365 a etype:Trail ;
+    etype:has_crosses municipality:Bieno, municipality:Castel_Ivano, municipality:Pieve_Tesino .
+
+hikingpath:sat_E365A a etype:Trail ;
+    etype:has_crosses municipality:Bieno .
+
+hikingpath:sat_E366 a etype:Trail ;
+    etype:has_crosses municipality:Bieno, municipality:Castel_Ivano .
+
+hikingpath:sat_E366B a etype:Trail ;
+    etype:has_crosses municipality:Bieno, municipality:Pieve_Tesino .
+
+hikingpath:sat_E367 a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino .
+
+hikingpath:sat_E368 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E368A a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo .
+
+hikingpath:sat_E369 a etype:Trail ;
+    etype:has_crosses municipality:Bieno, municipality:Pieve_Tesino .
+
+hikingpath:sat_E370 a etype:Trail ;
+    etype:has_crosses municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Telve .
+
+hikingpath:sat_E371 a etype:Trail ;
+    etype:has_crosses municipality:Fierozzo_-_Vlarotz, municipality:Roncegno_Terme .
+
+hikingpath:sat_E372 a etype:Trail ;
+    etype:has_crosses municipality:Frassilongo_-_Garait, municipality:Novaledo, municipality:Roncegno_Terme .
+
+hikingpath:sat_E372B a etype:Trail ;
+    etype:has_crosses municipality:Frassilongo_-_Garait, municipality:Novaledo, municipality:Roncegno_Terme .
+
+hikingpath:sat_E373 a etype:Trail ;
+    etype:has_crosses municipality:Pieve_Tesino, municipality:Scurelle .
+
+hikingpath:sat_E373A a etype:Trail ;
+    etype:has_crosses municipality:Scurelle .
+
+hikingpath:sat_E374 a etype:Trail ;
+    etype:has_crosses municipality:Telve, municipality:Telve_di_Sopra .
+
+hikingpath:sat_E375 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino, municipality:Pieve_Tesino .
+
+hikingpath:sat_E376 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E377 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E377A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E378 a etype:Trail ;
+    etype:has_crosses municipality:Imer, municipality:Mezzano .
+
+hikingpath:sat_E379 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano .
+
+hikingpath:sat_E380 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino, municipality:Pieve_Tesino .
+
+hikingpath:sat_E380B a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino, municipality:Pieve_Tesino .
+
+hikingpath:sat_E381 a etype:Trail ;
+    etype:has_crosses municipality:Telve, municipality:Telve_di_Sopra .
+
+hikingpath:sat_E382 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino, municipality:Pieve_Tesino .
+
+hikingpath:sat_E383 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Castello_Tesino .
+
+hikingpath:sat_E384 a etype:Trail ;
+    etype:has_crosses municipality:Castel_Ivano, municipality:Samone, municipality:Scurelle .
+
+municipality:Samone a etype:Municipality .
+
+hikingpath:sat_E386 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino, municipality:Pieve_Tesino .
+
+hikingpath:sat_E387 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino .
+
+hikingpath:sat_E388 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo .
+
+hikingpath:sat_E390 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Imer, municipality:Mezzano .
+
+hikingpath:sat_E391 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino .
+
+hikingpath:sat_E392 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino, municipality:Pieve_Tesino .
+
+hikingpath:sat_E393 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino, municipality:Cinte_Tesino .
+
+municipality:Cinte_Tesino a etype:Municipality .
+
+hikingpath:sat_E393A a etype:Trail ;
+    etype:has_crosses municipality:Cinte_Tesino .
+
+hikingpath:sat_E394 a etype:Trail ;
+    etype:has_crosses municipality:Canal_San_Bovo, municipality:Predazzo, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E395 a etype:Trail ;
+    etype:has_crosses municipality:Cinte_Tesino, municipality:Ospedaletto .
+
+municipality:Ospedaletto a etype:Municipality .
+
+hikingpath:sat_E396 a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino .
+
+hikingpath:sat_E396A a etype:Trail ;
+    etype:has_crosses municipality:Castello_Tesino .
+
+hikingpath:sat_E397 a etype:Trail ;
+    etype:has_crosses municipality:Castel_Ivano, municipality:Cinte_Tesino, municipality:Ospedaletto, municipality:Pieve_Tesino .
+
+hikingpath:sat_E397A a etype:Trail ;
+    etype:has_crosses municipality:Cinte_Tesino .
+
+hikingpath:sat_E397B a etype:Trail ;
+    etype:has_crosses municipality:Cinte_Tesino, municipality:Pieve_Tesino .
+
+hikingpath:sat_E398 a etype:Trail ;
+    etype:has_crosses municipality:Telve .
+
+hikingpath:sat_E401 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+municipality:Trento a etype:Municipality .
+
+hikingpath:sat_E401A a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E402 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E402B a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E403 a etype:Trail ;
+    etype:has_crosses municipality:Civezzano, municipality:Trento .
+
+municipality:Civezzano a etype:Municipality .
+
+hikingpath:sat_E403A a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E403B a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E404 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Bedollo, municipality:Sant_Orsola_Terme .
+
+municipality:Bedollo a etype:Municipality .
+
+municipality:Sant_Orsola_Terme a etype:Municipality .
+
+hikingpath:sat_E404A a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine .
+
+hikingpath:sat_E405 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Sant_Orsola_Terme .
+
+hikingpath:sat_E406 a etype:Trail ;
+    etype:has_crosses municipality:Bedollo .
+
+hikingpath:sat_E406B a etype:Trail ;
+    etype:has_crosses municipality:Bedollo, municipality:Segonzano .
+
+municipality:Segonzano a etype:Municipality .
+
+hikingpath:sat_E407 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Bedollo, municipality:Lona-Lases, municipality:Telve .
+
+municipality:Lona-Lases a etype:Municipality .
+
+hikingpath:sat_E408 a etype:Trail ;
+    etype:has_crosses municipality:San_Michele_all_Adige .
+
+municipality:San_Michele_all_Adige a etype:Municipality .
+
+hikingpath:sat_E408A a etype:Trail ;
+    etype:has_crosses municipality:Giovo, municipality:San_Michele_all_Adige .
+
+municipality:Giovo a etype:Municipality .
+
+hikingpath:sat_E408B a etype:Trail ;
+    etype:has_crosses municipality:San_Michele_all_Adige .
+
+hikingpath:sat_E409 a etype:Trail ;
+    etype:has_crosses municipality:Altavalle, municipality:Cembra_Lisignago, municipality:Giovo, municipality:San_Michele_all_Adige .
+
+municipality:Altavalle a etype:Municipality .
+
+municipality:Cembra_Lisignago a etype:Municipality .
+
+hikingpath:sat_E409A a etype:Trail ;
+    etype:has_crosses municipality:Cembra_Lisignago, municipality:Giovo .
+
+hikingpath:sat_E409B a etype:Trail ;
+    etype:has_crosses municipality:Giovo .
+
+hikingpath:sat_E410 a etype:Trail ;
+    etype:has_crosses municipality:Cembra_Lisignago .
+
+hikingpath:sat_E411 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Pergine_Valsugana, municipality:Trento .
+
+hikingpath:sat_E411A a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Pergine_Valsugana, municipality:Trento .
+
+hikingpath:sat_E412 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Trento .
+
+hikingpath:sat_E412A a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Trento .
+
+hikingpath:sat_E412B a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E413 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E414 a etype:Trail ;
+    etype:has_crosses municipality:Cembra_Lisignago, municipality:Giovo, municipality:San_Michele_all_Adige .
+
+hikingpath:sat_E415 a etype:Trail ;
+    etype:has_crosses municipality:Altavalle, municipality:Cembra_Lisignago .
+
+hikingpath:sat_E415A a etype:Trail ;
+    etype:has_crosses municipality:Altavalle .
+
+hikingpath:sat_E416 a etype:Trail ;
+    etype:has_crosses municipality:Cembra_Lisignago .
+
+hikingpath:sat_E416A a etype:Trail ;
+    etype:has_crosses municipality:Cembra_Lisignago .
+
+hikingpath:sat_E417 a etype:Trail ;
+    etype:has_crosses municipality:Cembra_Lisignago, municipality:Giovo .
+
+hikingpath:sat_E418 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E419 a etype:Trail ;
+    etype:has_crosses municipality:Civezzano, municipality:Trento .
+
+hikingpath:sat_E419A a etype:Trail ;
+    etype:has_crosses municipality:Civezzano, municipality:Trento .
+
+hikingpath:sat_E420 a etype:Trail ;
+    etype:has_crosses municipality:Civezzano, municipality:Trento .
+
+hikingpath:sat_E420A a etype:Trail ;
+    etype:has_crosses municipality:Civezzano .
+
+hikingpath:sat_E421 a etype:Trail ;
+    etype:has_crosses municipality:Albiano, municipality:Civezzano, municipality:Fornace, municipality:Trento .
+
+municipality:Albiano a etype:Municipality .
+
+municipality:Fornace a etype:Municipality .
+
+hikingpath:sat_E421A a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E422 a etype:Trail ;
+    etype:has_crosses municipality:Civezzano, municipality:Trento .
+
+hikingpath:sat_E423 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Castello-Molina_di_Fiemme, municipality:Valfloriana .
+
+hikingpath:sat_E424 a etype:Trail ;
+    etype:has_crosses municipality:Civezzano, municipality:Trento .
+
+hikingpath:sat_E424B a etype:Trail ;
+    etype:has_crosses municipality:Civezzano, municipality:Trento .
+
+hikingpath:sat_E425 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Besenello, municipality:Folgaria .
+
+municipality:Besenello a etype:Municipality .
+
+hikingpath:sat_E425B a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Folgaria .
+
+hikingpath:sat_E426 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E427 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E428 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Caldonazzo .
+
+hikingpath:sat_E429 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Trento .
+
+hikingpath:sat_E430 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E431 a etype:Trail ;
+    etype:has_crosses municipality:Besenello, municipality:Calliano .
+
+municipality:Calliano a etype:Municipality .
+
+hikingpath:sat_E431B a etype:Trail ;
+    etype:has_crosses municipality:Besenello, municipality:Calliano, municipality:Trento .
+
+hikingpath:sat_E432 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E433 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Pergine_Valsugana .
+
+hikingpath:sat_E434 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Besenello .
+
+hikingpath:sat_E434B a etype:Trail ;
+    etype:has_crosses municipality:Besenello .
+
+hikingpath:sat_E435 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E435B a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E436 a etype:Trail ;
+    etype:has_crosses municipality:Pergine_Valsugana, municipality:Trento .
+
+hikingpath:sat_E437 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E438 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E439 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E440 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E441 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E441A a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E442 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Besenello .
+
+hikingpath:sat_E442A a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E443 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Bedollo .
+
+hikingpath:sat_E443A a etype:Trail ;
+    etype:has_crosses municipality:Bedollo .
+
+hikingpath:sat_E443B a etype:Trail ;
+    etype:has_crosses municipality:Bedollo .
+
+hikingpath:sat_E444 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E445 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E446 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Besenello, municipality:Trento .
+
+hikingpath:sat_E446A a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Trento .
+
+hikingpath:sat_E446B a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Trento .
+
+hikingpath:sat_E447 a etype:Trail ;
+    etype:has_crosses municipality:Besenello, municipality:Trento .
+
+hikingpath:sat_E447B a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E448 a etype:Trail ;
+    etype:has_crosses municipality:Besenello .
+
+hikingpath:sat_E449 a etype:Trail ;
+    etype:has_crosses municipality:Besenello .
+
+hikingpath:sat_E450 a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Besenello .
+
+hikingpath:sat_E450B a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana .
+
+hikingpath:sat_E451 a etype:Trail ;
+    etype:has_crosses municipality:Folgaria .
+
+hikingpath:sat_E452 a etype:Trail ;
+    etype:has_crosses municipality:Besenello .
+
+hikingpath:sat_E453 a etype:Trail ;
+    etype:has_crosses municipality:Besenello, municipality:Folgaria .
+
+hikingpath:sat_E453A a etype:Trail ;
+    etype:has_crosses municipality:Altopiano_della_Vigolana, municipality:Besenello .
+
+hikingpath:sat_E454 a etype:Trail ;
+    etype:has_crosses municipality:Besenello, municipality:Calliano .
+
+hikingpath:sat_E455 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E456 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E457 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Bedollo .
+
+hikingpath:sat_E457A a etype:Trail ;
+    etype:has_crosses municipality:Bedollo, municipality:Sant_Orsola_Terme .
+
+hikingpath:sat_E460 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Telve, municipality:Valfloriana .
+
+hikingpath:sat_E460A a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Palu_del_Fersina_-_Palai_en_Bersntol, municipality:Telve .
+
+hikingpath:sat_E461 a etype:Trail ;
+    etype:has_crosses municipality:Telve .
+
+hikingpath:sat_E462 a etype:Trail ;
+    etype:has_crosses municipality:Bedollo, municipality:Palu_del_Fersina_-_Palai_en_Bersntol .
+
+hikingpath:sat_E463 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Cembra_Lisignago, municipality:Lona-Lases .
+
+hikingpath:sat_E464 a etype:Trail ;
+    etype:has_crosses municipality:Giovo, municipality:Lavis .
+
+municipality:Lavis a etype:Municipality .
+
+hikingpath:sat_E468 a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Lona-Lases, municipality:Sover .
+
+municipality:Sover a etype:Municipality .
+
+hikingpath:sat_E468A a etype:Trail ;
+    etype:has_crosses municipality:Baselga_di_Pine, municipality:Lona-Lases .
+
+hikingpath:sat_E468B a etype:Trail ;
+    etype:has_crosses municipality:Sover .
+
+hikingpath:sat_E469 a etype:Trail ;
+    etype:has_crosses municipality:Sover .
+
+hikingpath:sat_E469A a etype:Trail ;
+    etype:has_crosses municipality:Lona-Lases, municipality:Sover .
+
+hikingpath:sat_E470 a etype:Trail ;
+    etype:has_crosses municipality:Lona-Lases, municipality:Valfloriana .
+
+hikingpath:sat_E471 a etype:Trail ;
+    etype:has_crosses municipality:Civezzano, municipality:Fornace .
+
+hikingpath:sat_E472 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_E473 a etype:Trail ;
+    etype:has_crosses municipality:Albiano, municipality:Civezzano .
+
+hikingpath:sat_E473A a etype:Trail ;
+    etype:has_crosses municipality:Albiano, municipality:Fornace .
+
+hikingpath:sat_E474 a etype:Trail ;
+    etype:has_crosses municipality:Albiano, municipality:Fornace, municipality:Lona-Lases .
+
+hikingpath:sat_E474A a etype:Trail ;
+    etype:has_crosses municipality:Fornace, municipality:Lona-Lases .
+
+hikingpath:sat_E480 a etype:Trail ;
+    etype:has_crosses municipality:Altavalle .
+
+hikingpath:sat_E481 a etype:Trail ;
+    etype:has_crosses municipality:Altavalle, municipality:Capriana .
+
+municipality:Capriana a etype:Municipality .
+
+hikingpath:sat_E481A a etype:Trail ;
+    etype:has_crosses municipality:Capriana .
+
+hikingpath:sat_E482 a etype:Trail ;
+    etype:has_crosses municipality:Capriana .
+
+hikingpath:sat_E482A a etype:Trail ;
+    etype:has_crosses municipality:Capriana .
+
+hikingpath:sat_E483 a etype:Trail ;
+    etype:has_crosses municipality:Capriana .
+
+hikingpath:sat_E489 a etype:Trail ;
+    etype:has_crosses municipality:San_Michele_all_Adige .
+
+hikingpath:sat_E490 a etype:Trail ;
+    etype:has_crosses municipality:San_Michele_all_Adige .
+
+hikingpath:sat_E490A a etype:Trail ;
+    etype:has_crosses municipality:San_Michele_all_Adige .
+
+municipality:Ville_di_Fiemme a etype:Municipality .
+
+hikingpath:sat_E502 a etype:Trail ;
+    etype:has_crosses municipality:Ville_di_Fiemme .
+
+hikingpath:sat_E503 a etype:Trail ;
+    etype:has_crosses municipality:Tesero, municipality:Ville_di_Fiemme .
+
+hikingpath:sat_E503A a etype:Trail ;
+    etype:has_crosses municipality:Tesero, municipality:Ville_di_Fiemme .
+
+hikingpath:sat_E503B a etype:Trail ;
+    etype:has_crosses municipality:Tesero, municipality:Ville_di_Fiemme .
+
+hikingpath:sat_E504 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo, municipality:Tesero .
+
+hikingpath:sat_E509 a etype:Trail ;
+    etype:has_crosses municipality:Panchia, municipality:Tesero, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E509A a etype:Trail ;
+    etype:has_crosses municipality:Tesero .
+
+hikingpath:sat_E510 a etype:Trail ;
+    etype:has_crosses municipality:Panchia, municipality:Tesero, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E511 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo .
+
+hikingpath:sat_E513 a etype:Trail ;
+    etype:has_crosses municipality:Panchia, municipality:Tesero .
+
+hikingpath:sat_E514 a etype:Trail ;
+    etype:has_crosses municipality:Tesero .
+
+hikingpath:sat_E515 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo, municipality:Tesero, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E515B a etype:Trail ;
+    etype:has_crosses municipality:Predazzo, municipality:Ziano_di_Fiemme .
+
+municipality:Moena a etype:Municipality .
+
+hikingpath:sat_E516 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Predazzo, municipality:Tesero .
+
+hikingpath:sat_E516B a etype:Trail ;
+    etype:has_crosses municipality:Predazzo .
+
+hikingpath:sat_E517 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+municipality:San_Giovanni_di_Fassa_-_Sen_Jan a etype:Municipality .
+
+hikingpath:sat_E517B a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E518 a etype:Trail ;
+    etype:has_crosses municipality:Panchia, municipality:Tesero .
+
+hikingpath:sat_E518A a etype:Trail ;
+    etype:has_crosses municipality:Tesero .
+
+hikingpath:sat_E519 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E519A a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E520 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan, municipality:Soraga_di_Fassa .
+
+municipality:Soraga_di_Fassa a etype:Municipality .
+
+hikingpath:sat_E521 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E521A a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E521B a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E522 a etype:Trail ;
+    etype:has_crosses municipality:Panchia, municipality:Predazzo, municipality:Tesero, municipality:Ziano_di_Fiemme .
+
+hikingpath:sat_E523 a etype:Trail ;
+    etype:has_crosses municipality:Tesero .
+
+hikingpath:sat_E524 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E525 a etype:Trail ;
+    etype:has_crosses municipality:Tesero .
+
+hikingpath:sat_E528 a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa .
+
+municipality:Campitello_di_Fassa a etype:Municipality .
+
+hikingpath:sat_E529 a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa .
+
+hikingpath:sat_E530 a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa, municipality:Canazei .
+
+municipality:Canazei a etype:Municipality .
+
+hikingpath:sat_E532 a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa .
+
+hikingpath:sat_E533 a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa .
+
+hikingpath:sat_E533A a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa .
+
+hikingpath:sat_E539 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E540 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E541 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E542 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E543 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E543B a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E544 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E544B a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E545 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E546 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E547 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E548 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E549 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E550 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E551 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E552 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E555 a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa .
+
+hikingpath:sat_E556 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan, municipality:Soraga_di_Fassa .
+
+hikingpath:sat_E556B a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan, municipality:Soraga_di_Fassa .
+
+hikingpath:sat_E557 a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa, municipality:Canazei .
+
+hikingpath:sat_E571 a etype:Trail ;
+    etype:has_crosses municipality:Soraga_di_Fassa .
+
+hikingpath:sat_E572 a etype:Trail ;
+    etype:has_crosses municipality:Ville_di_Fiemme .
+
+hikingpath:sat_E573 a etype:Trail ;
+    etype:has_crosses municipality:Ville_di_Fiemme .
+
+hikingpath:sat_E574 a etype:Trail ;
+    etype:has_crosses municipality:Tesero, municipality:Ville_di_Fiemme .
+
+municipality:Mazzin a etype:Municipality .
+
+hikingpath:sat_E577 a etype:Trail ;
+    etype:has_crosses municipality:Mazzin .
+
+hikingpath:sat_E578 a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa, municipality:Mazzin .
+
+hikingpath:sat_E579 a etype:Trail ;
+    etype:has_crosses municipality:Mazzin, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E580 a etype:Trail ;
+    etype:has_crosses municipality:Mazzin .
+
+hikingpath:sat_E583 a etype:Trail ;
+    etype:has_crosses municipality:Mazzin, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E583B a etype:Trail ;
+    etype:has_crosses municipality:Mazzin, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E584 a etype:Trail ;
+    etype:has_crosses municipality:Mazzin, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E585 a etype:Trail ;
+    etype:has_crosses municipality:Mazzin, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E594 a etype:Trail ;
+    etype:has_crosses municipality:Campitello_di_Fassa .
+
+hikingpath:sat_E601 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E601A a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E602 a etype:Trail ;
+    etype:has_crosses municipality:Canazei, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E602A a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E603 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E603A a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E603B a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E604 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E604A a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E604B a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E605 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E606 a etype:Trail ;
+    etype:has_crosses municipality:Canazei, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E607 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan, municipality:Soraga_di_Fassa .
+
+hikingpath:sat_E608 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E609 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E610 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E612 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E612B a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E613 a etype:Trail ;
+    etype:has_crosses municipality:Canazei, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E613B a etype:Trail ;
+    etype:has_crosses municipality:Canazei, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E614 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Predazzo .
+
+hikingpath:sat_E615 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E615B a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E616 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Soraga_di_Fassa .
+
+hikingpath:sat_E616A a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E616B a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E617 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E618 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E619 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E620 a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E621 a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E622 a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E623 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Predazzo, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E624 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E624B a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E625 a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E626 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Predazzo, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E627 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E627A a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E628 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E628A a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E629 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E630 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E630A a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan, municipality:Soraga_di_Fassa .
+
+hikingpath:sat_E631 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E632 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Predazzo .
+
+hikingpath:sat_E633 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Predazzo, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E634 a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E634A a etype:Trail ;
+    etype:has_crosses municipality:Moena .
+
+hikingpath:sat_E635 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E636 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E636A a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E637 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E637B a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E638 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E639 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan, municipality:Soraga_di_Fassa .
+
+hikingpath:sat_E640 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E640A a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E641 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E642 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan, municipality:Soraga_di_Fassa .
+
+hikingpath:sat_E643 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E644 a etype:Trail ;
+    etype:has_crosses municipality:Canazei, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E644B a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E645 a etype:Trail ;
+    etype:has_crosses municipality:Canazei, municipality:Mazzin .
+
+hikingpath:sat_E646 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E647 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E647A a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E648 a etype:Trail ;
+    etype:has_crosses municipality:Canazei, municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E649 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E650 a etype:Trail ;
+    etype:has_crosses municipality:San_Giovanni_di_Fassa_-_Sen_Jan .
+
+hikingpath:sat_E655 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E656 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E658 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Primiero_San_Martino_di_Castrozza, municipality:Soraga_di_Fassa .
+
+hikingpath:sat_E659 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo .
+
+hikingpath:sat_E660 a etype:Trail ;
+    etype:has_crosses municipality:Predazzo .
+
+hikingpath:sat_E666 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E680 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E680A a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E695 a etype:Trail ;
+    etype:has_crosses municipality:Moena, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E698 a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E698A a etype:Trail ;
+    etype:has_crosses municipality:Canazei .
+
+hikingpath:sat_E701A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E703 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E707 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E708 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E709 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E709A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E710 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E710A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E711 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E711A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E711B a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E712 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E713 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E714 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E715 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E716 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E717 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E718 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza, municipality:Sagron_Mis .
+
+municipality:Sagron_Mis a etype:Municipality .
+
+hikingpath:sat_E719 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E720 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E721 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E723 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E725 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E726 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano .
+
+hikingpath:sat_E727 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E727A a etype:Trail ;
+    etype:has_crosses municipality:Mezzano .
+
+hikingpath:sat_E728 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano .
+
+hikingpath:sat_E728A a etype:Trail ;
+    etype:has_crosses municipality:Mezzano .
+
+hikingpath:sat_E729 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E731 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E732 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E733 a etype:Trail ;
+    etype:has_crosses municipality:Imer, municipality:Mezzano .
+
+hikingpath:sat_E734 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E734A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E735 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano .
+
+hikingpath:sat_E736 a etype:Trail ;
+    etype:has_crosses municipality:Imer .
+
+hikingpath:sat_E738 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E739 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E739A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E739B a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E742 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E743 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E744 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E744A a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E745 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E747 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E748 a etype:Trail ;
+    etype:has_crosses municipality:Mezzano, municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E749 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza .
+
+hikingpath:sat_E801 a etype:Trail ;
+    etype:has_crosses municipality:Primiero_San_Martino_di_Castrozza, municipality:Sagron_Mis .
+
+hikingpath:sat_E801A a etype:Trail ;
+    etype:has_crosses municipality:Sagron_Mis .
+
+hikingpath:sat_E801B a etype:Trail ;
+    etype:has_crosses municipality:Sagron_Mis .
+
+hikingpath:sat_O101 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+municipality:Rabbi a etype:Municipality .
+
+municipality:Peio a etype:Municipality .
+
+hikingpath:sat_O102 a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O103 a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O104 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Rabbi .
+
+hikingpath:sat_O104A a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Rabbi .
+
+hikingpath:sat_O105 a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O105A a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O106 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O107 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O108 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O109 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Rabbi .
+
+hikingpath:sat_O109B a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O110 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Pellizzano .
+
+municipality:Pellizzano a etype:Municipality .
+
+hikingpath:sat_O110B a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O111 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Vermiglio .
+
+municipality:Vermiglio a etype:Municipality .
+
+hikingpath:sat_O111A a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O111B a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+municipality:Bresimo a etype:Municipality .
+
+hikingpath:sat_O112 a etype:Trail ;
+    etype:has_crosses municipality:Bresimo .
+
+hikingpath:sat_O113 a etype:Trail ;
+    etype:has_crosses municipality:Rumo .
+
+municipality:Rumo a etype:Municipality .
+
+hikingpath:sat_O113A a etype:Trail ;
+    etype:has_crosses municipality:Rumo .
+
+hikingpath:sat_O113B a etype:Trail ;
+    etype:has_crosses municipality:Rumo .
+
+hikingpath:sat_O114 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia, municipality:Novella .
+
+municipality:Borgo_d_Anaunia a etype:Municipality .
+
+municipality:Novella a etype:Municipality .
+
+hikingpath:sat_O115 a etype:Trail ;
+    etype:has_crosses municipality:Bresimo .
+
+hikingpath:sat_O115A a etype:Trail ;
+    etype:has_crosses municipality:Bresimo .
+
+hikingpath:sat_O115B a etype:Trail ;
+    etype:has_crosses municipality:Bresimo .
+
+hikingpath:sat_O116 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O117 a etype:Trail ;
+    etype:has_crosses municipality:Bresimo, municipality:Male .
+
+municipality:Male a etype:Municipality .
+
+municipality:Caldes a etype:Municipality .
+
+hikingpath:sat_O117A a etype:Trail ;
+    etype:has_crosses municipality:Caldes, municipality:Male, municipality:Terzolas .
+
+municipality:Terzolas a etype:Municipality .
+
+hikingpath:sat_O117B a etype:Trail ;
+    etype:has_crosses municipality:Male .
+
+hikingpath:sat_O118 a etype:Trail ;
+    etype:has_crosses municipality:Bresimo, municipality:Male, municipality:Rabbi .
+
+hikingpath:sat_O118A a etype:Trail ;
+    etype:has_crosses municipality:Bresimo .
+
+hikingpath:sat_O119 a etype:Trail ;
+    etype:has_crosses municipality:Commezzadura, municipality:Male, municipality:Rabbi .
+
+municipality:Commezzadura a etype:Municipality .
+
+hikingpath:sat_O119B a etype:Trail ;
+    etype:has_crosses municipality:Male .
+
+hikingpath:sat_O120 a etype:Trail ;
+    etype:has_crosses municipality:Commezzadura, municipality:Dimaro_Folgarida, municipality:Male, municipality:Rabbi .
+
+municipality:Dimaro_Folgarida a etype:Municipality .
+
+hikingpath:sat_O121 a etype:Trail ;
+    etype:has_crosses municipality:Mezzana, municipality:Rabbi .
+
+municipality:Mezzana a etype:Municipality .
+
+hikingpath:sat_O121A a etype:Trail ;
+    etype:has_crosses municipality:Mezzana .
+
+hikingpath:sat_O122 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Pellizzano .
+
+hikingpath:sat_O122B a etype:Trail ;
+    etype:has_crosses municipality:Pellizzano .
+
+hikingpath:sat_O123 a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O124 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Pellizzano .
+
+hikingpath:sat_O124B a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O125 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Pellizzano .
+
+hikingpath:sat_O126 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Vermiglio .
+
+hikingpath:sat_O126B a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O127 a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O128 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O129 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Pellizzano .
+
+hikingpath:sat_O129B a etype:Trail ;
+    etype:has_crosses municipality:Pellizzano .
+
+hikingpath:sat_O130 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O131 a etype:Trail ;
+    etype:has_crosses municipality:Bresimo, municipality:Livo, municipality:Rumo .
+
+municipality:Livo a etype:Municipality .
+
+hikingpath:sat_O131B a etype:Trail ;
+    etype:has_crosses municipality:Bresimo .
+
+hikingpath:sat_O132 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Rabbi .
+
+hikingpath:sat_O133 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia, municipality:Bresimo, municipality:Rabbi, municipality:Rumo .
+
+hikingpath:sat_O133A a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O133B a etype:Trail ;
+    etype:has_crosses municipality:Bresimo, municipality:Caldes, municipality:Cis, municipality:Male .
+
+municipality:Cis a etype:Municipality .
+
+hikingpath:sat_O134 a etype:Trail ;
+    etype:has_crosses municipality:Rumo .
+
+hikingpath:sat_O135 a etype:Trail ;
+    etype:has_crosses municipality:Bresimo, municipality:Rabbi .
+
+hikingpath:sat_O136 a etype:Trail ;
+    etype:has_crosses municipality:Bresimo .
+
+hikingpath:sat_O137 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Vermiglio .
+
+hikingpath:sat_O137A a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O137B a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O138 a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O139 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Pellizzano .
+
+hikingpath:sat_O139B a etype:Trail ;
+    etype:has_crosses municipality:Pellizzano .
+
+hikingpath:sat_O140 a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O140B a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O141 a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O141A a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O142 a etype:Trail ;
+    etype:has_crosses municipality:Rumo .
+
+hikingpath:sat_O144 a etype:Trail ;
+    etype:has_crosses municipality:Peio, municipality:Vermiglio .
+
+hikingpath:sat_O144A a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O145 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O146 a etype:Trail ;
+    etype:has_crosses municipality:Peio .
+
+hikingpath:sat_O147 a etype:Trail ;
+    etype:has_crosses municipality:Rumo .
+
+hikingpath:sat_O148 a etype:Trail ;
+    etype:has_crosses municipality:Rumo .
+
+hikingpath:sat_O149 a etype:Trail ;
+    etype:has_crosses municipality:Bresimo, municipality:Livo, municipality:Rumo .
+
+municipality:Ossana a etype:Municipality .
+
+hikingpath:sat_O152 a etype:Trail ;
+    etype:has_crosses municipality:Ossana, municipality:Peio, municipality:Pellizzano .
+
+hikingpath:sat_O157 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O158 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O160 a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O161 a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O171 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O171A a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O172 a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O172A a etype:Trail ;
+    etype:has_crosses municipality:Rabbi .
+
+hikingpath:sat_O201 a etype:Trail ;
+    etype:has_crosses municipality:Commezzadura, municipality:Mezzana, municipality:Pinzolo .
+
+municipality:Pinzolo a etype:Municipality .
+
+hikingpath:sat_O202 a etype:Trail ;
+    etype:has_crosses municipality:Commezzadura, municipality:Mezzana, municipality:Pinzolo .
+
+hikingpath:sat_O202A a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O203 a etype:Trail ;
+    etype:has_crosses municipality:Pellizzano, municipality:Pinzolo .
+
+hikingpath:sat_O204 a etype:Trail ;
+    etype:has_crosses municipality:Ossana, municipality:Vermiglio .
+
+hikingpath:sat_O205 a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O206 a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+municipality:Spiazzo a etype:Municipality .
+
+hikingpath:sat_O207 a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo, municipality:Strembo .
+
+municipality:Strembo a etype:Municipality .
+
+hikingpath:sat_O209 a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo, municipality:Vermiglio .
+
+hikingpath:sat_O209A a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo, municipality:Vermiglio .
+
+hikingpath:sat_O210 a etype:Trail ;
+    etype:has_crosses municipality:Carisolo, municipality:Giustino .
+
+municipality:Carisolo a etype:Municipality .
+
+municipality:Giustino a etype:Municipality .
+
+hikingpath:sat_O211 a etype:Trail ;
+    etype:has_crosses municipality:Carisolo, municipality:Giustino, municipality:Pinzolo .
+
+hikingpath:sat_O211B a etype:Trail ;
+    etype:has_crosses municipality:Giustino .
+
+hikingpath:sat_O212 a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo .
+
+municipality:Pelugo a etype:Municipality .
+
+hikingpath:sat_O213 a etype:Trail ;
+    etype:has_crosses municipality:Pelugo, municipality:Spiazzo .
+
+hikingpath:sat_O213A a etype:Trail ;
+    etype:has_crosses municipality:Pelugo .
+
+municipality:Massimeno a etype:Municipality .
+
+hikingpath:sat_O214 a etype:Trail ;
+    etype:has_crosses municipality:Massimeno, municipality:Pelugo, municipality:Strembo .
+
+hikingpath:sat_O215 a etype:Trail ;
+    etype:has_crosses municipality:Giustino, municipality:Pelugo, municipality:Spiazzo .
+
+hikingpath:sat_O215B a etype:Trail ;
+    etype:has_crosses municipality:Pelugo, municipality:Spiazzo .
+
+hikingpath:sat_O216 a etype:Trail ;
+    etype:has_crosses municipality:Carisolo, municipality:Giustino, municipality:Ossana .
+
+hikingpath:sat_O216A a etype:Trail ;
+    etype:has_crosses municipality:Ossana .
+
+hikingpath:sat_O216B a etype:Trail ;
+    etype:has_crosses municipality:Ossana .
+
+hikingpath:sat_O217 a etype:Trail ;
+    etype:has_crosses municipality:Carisolo, municipality:Pinzolo .
+
+hikingpath:sat_O217A a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O218 a etype:Trail ;
+    etype:has_crosses municipality:Pelugo .
+
+hikingpath:sat_O218A a etype:Trail ;
+    etype:has_crosses municipality:Pelugo .
+
+hikingpath:sat_O219 a etype:Trail ;
+    etype:has_crosses municipality:Giustino .
+
+hikingpath:sat_O220 a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo, municipality:Strembo, municipality:Vermiglio .
+
+municipality:Caderzone_Terme a etype:Municipality .
+
+hikingpath:sat_O221 a etype:Trail ;
+    etype:has_crosses municipality:Caderzone_Terme, municipality:Spiazzo .
+
+hikingpath:sat_O222 a etype:Trail ;
+    etype:has_crosses municipality:Pelugo, municipality:Porte_di_Rendena, municipality:Valdaone .
+
+municipality:Porte_di_Rendena a etype:Municipality .
+
+municipality:Valdaone a etype:Municipality .
+
+hikingpath:sat_O222A a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O223 a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie, municipality:Valdaone .
+
+municipality:Sella_Giudicarie a etype:Municipality .
+
+hikingpath:sat_O223A a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie .
+
+hikingpath:sat_O223B a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie .
+
+hikingpath:sat_O224 a etype:Trail ;
+    etype:has_crosses municipality:Porte_di_Rendena .
+
+hikingpath:sat_O225 a etype:Trail ;
+    etype:has_crosses municipality:Porte_di_Rendena, municipality:Tione_di_Trento .
+
+municipality:Tione_di_Trento a etype:Municipality .
+
+hikingpath:sat_O225A a etype:Trail ;
+    etype:has_crosses municipality:Tione_di_Trento .
+
+hikingpath:sat_O225B a etype:Trail ;
+    etype:has_crosses municipality:Tione_di_Trento .
+
+hikingpath:sat_O225C a etype:Trail ;
+    etype:has_crosses municipality:Tione_di_Trento .
+
+hikingpath:sat_O226 a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O226B a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O227 a etype:Trail ;
+    etype:has_crosses municipality:Strembo .
+
+hikingpath:sat_O228 a etype:Trail ;
+    etype:has_crosses municipality:Carisolo .
+
+hikingpath:sat_O229 a etype:Trail ;
+    etype:has_crosses municipality:Carisolo, municipality:Giustino .
+
+hikingpath:sat_O230 a etype:Trail ;
+    etype:has_crosses municipality:Caderzone_Terme, municipality:Carisolo, municipality:Pinzolo .
+
+hikingpath:sat_O231 a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo .
+
+hikingpath:sat_O232 a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O233 a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O234 a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O235 a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie, municipality:Tione_di_Trento .
+
+hikingpath:sat_O235A a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie, municipality:Tione_di_Trento .
+
+hikingpath:sat_O236 a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo .
+
+hikingpath:sat_O238 a etype:Trail ;
+    etype:has_crosses municipality:Carisolo .
+
+hikingpath:sat_O239 a etype:Trail ;
+    etype:has_crosses municipality:Carisolo, municipality:Pinzolo .
+
+hikingpath:sat_O239A a etype:Trail ;
+    etype:has_crosses municipality:Carisolo .
+
+hikingpath:sat_O240 a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O241 a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo .
+
+hikingpath:sat_O242 a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O243 a etype:Trail ;
+    etype:has_crosses municipality:Pellizzano .
+
+hikingpath:sat_O244 a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo .
+
+hikingpath:sat_O245 a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O245A a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O246 a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O247 a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O248 a etype:Trail ;
+    etype:has_crosses municipality:Porte_di_Rendena, municipality:Valdaone .
+
+hikingpath:sat_O248B a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O249 a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie, municipality:Valdaone .
+
+hikingpath:sat_O249B a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+municipality:Borgo_Chiese a etype:Municipality .
+
+hikingpath:sat_O250 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese, municipality:Valdaone .
+
+hikingpath:sat_O250A a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O250B a etype:Trail ;
+    etype:has_crosses municipality:Valdaone .
+
+hikingpath:sat_O251 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese, municipality:Castel_Condino, municipality:Valdaone .
+
+municipality:Castel_Condino a etype:Municipality .
+
+hikingpath:sat_O252 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese, municipality:Castel_Condino, municipality:Valdaone .
+
+hikingpath:sat_O253 a etype:Trail ;
+    etype:has_crosses municipality:Porte_di_Rendena, municipality:Sella_Giudicarie .
+
+hikingpath:sat_O253A a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie .
+
+hikingpath:sat_O254 a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie .
+
+hikingpath:sat_O254A a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie .
+
+hikingpath:sat_O257 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese .
+
+hikingpath:sat_O257B a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese, municipality:Valdaone .
+
+hikingpath:sat_O258 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese, municipality:Storo, municipality:Valdaone .
+
+municipality:Storo a etype:Municipality .
+
+hikingpath:sat_O258A a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese .
+
+hikingpath:sat_O259 a etype:Trail ;
+    etype:has_crosses municipality:Storo .
+
+hikingpath:sat_O259B a etype:Trail ;
+    etype:has_crosses municipality:Storo .
+
+hikingpath:sat_O260 a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie, municipality:Tione_di_Trento .
+
+hikingpath:sat_O261 a etype:Trail ;
+    etype:has_crosses municipality:Porte_di_Rendena, municipality:Sella_Giudicarie .
+
+hikingpath:sat_O261A a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie .
+
+hikingpath:sat_O262 a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie, municipality:Valdaone .
+
+hikingpath:sat_O262B a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie .
+
+hikingpath:sat_O263 a etype:Trail ;
+    etype:has_crosses municipality:Porte_di_Rendena, municipality:Tione_di_Trento .
+
+hikingpath:sat_O264 a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie, municipality:Tione_di_Trento .
+
+hikingpath:sat_O264A a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie .
+
+hikingpath:sat_O265 a etype:Trail ;
+    etype:has_crosses municipality:Dimaro_Folgarida, municipality:Pinzolo .
+
+hikingpath:sat_O266 a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O266A a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O267 a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O267A a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O267B a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O268 a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+hikingpath:sat_O269 a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O270 a etype:Trail ;
+    etype:has_crosses municipality:Sella_Giudicarie, municipality:Valdaone .
+
+hikingpath:sat_O277 a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O278 a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O278B a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo .
+
+hikingpath:sat_O281 a etype:Trail ;
+    etype:has_crosses municipality:Vermiglio .
+
+municipality:Bocenago a etype:Municipality .
+
+hikingpath:sat_O300 a etype:Trail ;
+    etype:has_crosses municipality:Bocenago, municipality:Caderzone_Terme, municipality:Carisolo, municipality:Pelugo, municipality:Pinzolo, municipality:Porte_di_Rendena, municipality:San_Lorenzo_Dorsino, municipality:Spiazzo, municipality:Stenico, municipality:Tre_Ville .
+
+municipality:San_Lorenzo_Dorsino a etype:Municipality .
+
+municipality:Stenico a etype:Municipality .
+
+municipality:Tre_Ville a etype:Municipality .
+
+hikingpath:sat_O300A a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O301 a etype:Trail ;
+    etype:has_crosses municipality:Andalo, municipality:Cavedago, municipality:Spormaggiore, municipality:Tre_Ville, municipality:Ville_d_Anaunia .
+
+municipality:Andalo a etype:Municipality .
+
+municipality:Cavedago a etype:Municipality .
+
+municipality:Spormaggiore a etype:Municipality .
+
+municipality:Ville_d_Anaunia a etype:Municipality .
+
+hikingpath:sat_O302 a etype:Trail ;
+    etype:has_crosses municipality:Cavedago, municipality:Spormaggiore .
+
+hikingpath:sat_O303 a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:Tre_Ville .
+
+municipality:Molveno a etype:Municipality .
+
+hikingpath:sat_O304 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino, municipality:Stenico .
+
+hikingpath:sat_O305 a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:Tre_Ville, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O305A a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:Tre_Ville .
+
+hikingpath:sat_O305B a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O305C a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:Tre_Ville .
+
+municipality:Cles a etype:Municipality .
+
+hikingpath:sat_O306 a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O307 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:Giustino, municipality:Stenico .
+
+municipality:Comano_Terme a etype:Municipality .
+
+hikingpath:sat_O307B a etype:Trail ;
+    etype:has_crosses municipality:Giustino, municipality:Pinzolo .
+
+hikingpath:sat_O308 a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Croviana, municipality:Dimaro_Folgarida, municipality:Male .
+
+municipality:Croviana a etype:Municipality .
+
+hikingpath:sat_O308B a etype:Trail ;
+    etype:has_crosses municipality:Croviana, municipality:Male .
+
+hikingpath:sat_O309 a etype:Trail ;
+    etype:has_crosses municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O310 a etype:Trail ;
+    etype:has_crosses municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O311 a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O312 a etype:Trail ;
+    etype:has_crosses municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O313 a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O313A a etype:Trail ;
+    etype:has_crosses municipality:Cles .
+
+hikingpath:sat_O313B a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O314 a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O315 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O316 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O317 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O317B a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O318 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O318A a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:San_Lorenzo_Dorsino, municipality:Tre_Ville .
+
+hikingpath:sat_O319 a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O320 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O320B a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O321 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:San_Lorenzo_Dorsino, municipality:Stenico .
+
+hikingpath:sat_O322 a etype:Trail ;
+    etype:has_crosses municipality:Molveno .
+
+hikingpath:sat_O323 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O324 a etype:Trail ;
+    etype:has_crosses municipality:Stenico, municipality:Tre_Ville .
+
+hikingpath:sat_O325 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O325B a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O326 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O327 a etype:Trail ;
+    etype:has_crosses municipality:Stenico, municipality:Tre_Ville .
+
+hikingpath:sat_O328 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O329 a etype:Trail ;
+    etype:has_crosses municipality:Dimaro_Folgarida, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O329B a etype:Trail ;
+    etype:has_crosses municipality:Dimaro_Folgarida .
+
+hikingpath:sat_O330 a etype:Trail ;
+    etype:has_crosses municipality:Campodenno, municipality:Denno, municipality:Ville_d_Anaunia .
+
+municipality:Campodenno a etype:Municipality .
+
+municipality:Denno a etype:Municipality .
+
+hikingpath:sat_O330A a etype:Trail ;
+    etype:has_crosses municipality:Campodenno .
+
+hikingpath:sat_O331 a etype:Trail ;
+    etype:has_crosses municipality:Pinzolo, municipality:Tre_Ville, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O332 a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O332A a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O333 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme .
+
+hikingpath:sat_O334 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O335 a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Dimaro_Folgarida .
+
+hikingpath:sat_O336 a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Dimaro_Folgarida, municipality:Tre_Ville, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O336A a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Dimaro_Folgarida .
+
+hikingpath:sat_O337 a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O338 a etype:Trail ;
+    etype:has_crosses municipality:Campodenno, municipality:Spormaggiore .
+
+hikingpath:sat_O339 a etype:Trail ;
+    etype:has_crosses municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O340 a etype:Trail ;
+    etype:has_crosses municipality:Molveno .
+
+hikingpath:sat_O340B a etype:Trail ;
+    etype:has_crosses municipality:Molveno .
+
+hikingpath:sat_O341 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:Stenico .
+
+hikingpath:sat_O341A a etype:Trail ;
+    etype:has_crosses municipality:Stenico .
+
+hikingpath:sat_O341B a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme .
+
+hikingpath:sat_O342 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O344 a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:Spormaggiore .
+
+hikingpath:sat_O344B a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:Spormaggiore .
+
+hikingpath:sat_O345 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O345A a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O345B a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O346 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:Stenico .
+
+hikingpath:sat_O346A a etype:Trail ;
+    etype:has_crosses municipality:Stenico .
+
+hikingpath:sat_O346B a etype:Trail ;
+    etype:has_crosses municipality:Stenico .
+
+hikingpath:sat_O347 a etype:Trail ;
+    etype:has_crosses municipality:Stenico .
+
+hikingpath:sat_O348 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino, municipality:Stenico .
+
+hikingpath:sat_O349 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O349B a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:San_Lorenzo_Dorsino, municipality:Stenico .
+
+hikingpath:sat_O350 a etype:Trail ;
+    etype:has_crosses municipality:Bocenago, municipality:Comano_Terme, municipality:Massimeno, municipality:Tre_Ville .
+
+hikingpath:sat_O351 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O351B a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino .
+
+hikingpath:sat_O352 a etype:Trail ;
+    etype:has_crosses municipality:Cavedago, municipality:Molveno .
+
+hikingpath:sat_O352A a etype:Trail ;
+    etype:has_crosses municipality:Molveno .
+
+hikingpath:sat_O352B a etype:Trail ;
+    etype:has_crosses municipality:Molveno .
+
+hikingpath:sat_O353 a etype:Trail ;
+    etype:has_crosses municipality:Cavedago, municipality:Spormaggiore .
+
+hikingpath:sat_O354 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:Massimeno, municipality:Stenico .
+
+hikingpath:sat_O355 a etype:Trail ;
+    etype:has_crosses municipality:Dimaro_Folgarida, municipality:Pinzolo, municipality:Tre_Ville .
+
+hikingpath:sat_O356 a etype:Trail ;
+    etype:has_crosses municipality:Bocenago, municipality:Spiazzo, municipality:Tre_Ville .
+
+hikingpath:sat_O356A a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O356B a etype:Trail ;
+    etype:has_crosses municipality:Spiazzo, municipality:Tre_Ville .
+
+hikingpath:sat_O357 a etype:Trail ;
+    etype:has_crosses municipality:Giustino, municipality:Pinzolo, municipality:Stenico .
+
+hikingpath:sat_O358 a etype:Trail ;
+    etype:has_crosses municipality:San_Lorenzo_Dorsino, municipality:Tre_Ville .
+
+hikingpath:sat_O360 a etype:Trail ;
+    etype:has_crosses municipality:Campodenno, municipality:Spormaggiore, municipality:Sporminore .
+
+municipality:Sporminore a etype:Municipality .
+
+hikingpath:sat_O361 a etype:Trail ;
+    etype:has_crosses municipality:Campodenno, municipality:Sporminore .
+
+hikingpath:sat_O361A a etype:Trail ;
+    etype:has_crosses municipality:Campodenno .
+
+hikingpath:sat_O362 a etype:Trail ;
+    etype:has_crosses municipality:Campodenno .
+
+hikingpath:sat_O363 a etype:Trail ;
+    etype:has_crosses municipality:Campodenno, municipality:Sporminore .
+
+hikingpath:sat_O365 a etype:Trail ;
+    etype:has_crosses municipality:Dimaro_Folgarida .
+
+hikingpath:sat_O365B a etype:Trail ;
+    etype:has_crosses municipality:Dimaro_Folgarida .
+
+hikingpath:sat_O368 a etype:Trail ;
+    etype:has_crosses municipality:Conta, municipality:Denno .
+
+municipality:Conta a etype:Municipality .
+
+hikingpath:sat_O369 a etype:Trail ;
+    etype:has_crosses municipality:Campodenno, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O370 a etype:Trail ;
+    etype:has_crosses municipality:Campodenno, municipality:Denno .
+
+hikingpath:sat_O371 a etype:Trail ;
+    etype:has_crosses municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O371B a etype:Trail ;
+    etype:has_crosses municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O373 a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O374 a etype:Trail ;
+    etype:has_crosses municipality:Cles, municipality:Male, municipality:Terzolas .
+
+hikingpath:sat_O380 a etype:Trail ;
+    etype:has_crosses municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O382 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O390 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O391 a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O391A a etype:Trail ;
+    etype:has_crosses municipality:Tre_Ville .
+
+hikingpath:sat_O396 a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:Tre_Ville .
+
+municipality:Arco a etype:Municipality .
+
+hikingpath:sat_O401 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Riva_del_Garda, municipality:Tenno .
+
+municipality:Riva_del_Garda a etype:Municipality .
+
+municipality:Tenno a etype:Municipality .
+
+municipality:Ledro a etype:Municipality .
+
+hikingpath:sat_O402 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O403 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O404 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O404A a etype:Trail ;
+    etype:has_crosses municipality:Riva_del_Garda .
+
+hikingpath:sat_O404B a etype:Trail ;
+    etype:has_crosses municipality:Riva_del_Garda .
+
+hikingpath:sat_O405 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O405B a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+municipality:Fiave a etype:Municipality .
+
+hikingpath:sat_O406 a etype:Trail ;
+    etype:has_crosses municipality:Fiave, municipality:Tenno .
+
+hikingpath:sat_O406A a etype:Trail ;
+    etype:has_crosses municipality:Tenno .
+
+hikingpath:sat_O406B a etype:Trail ;
+    etype:has_crosses municipality:Tenno .
+
+hikingpath:sat_O407 a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O407A a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O408 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Comano_Terme, municipality:Dro .
+
+municipality:Dro a etype:Municipality .
+
+hikingpath:sat_O408B a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Comano_Terme, municipality:Dro .
+
+hikingpath:sat_O409 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Tenno .
+
+hikingpath:sat_O409B a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O410 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:Tenno .
+
+hikingpath:sat_O411 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme .
+
+hikingpath:sat_O412 a etype:Trail ;
+    etype:has_crosses municipality:Tenno .
+
+hikingpath:sat_O413 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O414 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Lares, municipality:Ledro .
+
+municipality:Borgo_Lares a etype:Municipality .
+
+hikingpath:sat_O414B a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O415 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O416 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O417 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O417A a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O418 a etype:Trail ;
+    etype:has_crosses municipality:Riva_del_Garda .
+
+hikingpath:sat_O419 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O420 a etype:Trail ;
+    etype:has_crosses municipality:Fiave, municipality:Ledro, municipality:Riva_del_Garda, municipality:Tenno .
+
+hikingpath:sat_O420A a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O421 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O422 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O422A a etype:Trail ;
+    etype:has_crosses municipality:Riva_del_Garda .
+
+hikingpath:sat_O422B a etype:Trail ;
+    etype:has_crosses municipality:Riva_del_Garda .
+
+hikingpath:sat_O423 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Pieve_di_Bono-Prezzo .
+
+municipality:Pieve_di_Bono-Prezzo a etype:Municipality .
+
+hikingpath:sat_O424 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O425 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Comano_Terme, municipality:Dro .
+
+hikingpath:sat_O426 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:Dro .
+
+hikingpath:sat_O426A a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme .
+
+hikingpath:sat_O427 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:Dro, municipality:Madruzzo .
+
+municipality:Madruzzo a etype:Municipality .
+
+hikingpath:sat_O427B a etype:Trail ;
+    etype:has_crosses municipality:Madruzzo .
+
+hikingpath:sat_O428 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Dro .
+
+hikingpath:sat_O428B a etype:Trail ;
+    etype:has_crosses municipality:Dro .
+
+hikingpath:sat_O429 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O429A a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O430 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O430A a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O430B a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O431 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Dro .
+
+hikingpath:sat_O431B a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O432 a etype:Trail ;
+    etype:has_crosses municipality:Fiave .
+
+hikingpath:sat_O433 a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme, municipality:Fiave, municipality:Tenno .
+
+hikingpath:sat_O434 a etype:Trail ;
+    etype:has_crosses municipality:Riva_del_Garda .
+
+hikingpath:sat_O435 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O436 a etype:Trail ;
+    etype:has_crosses municipality:Pieve_di_Bono-Prezzo .
+
+hikingpath:sat_O443 a etype:Trail ;
+    etype:has_crosses municipality:Storo .
+
+municipality:Bondone a etype:Municipality .
+
+hikingpath:sat_O444 a etype:Trail ;
+    etype:has_crosses municipality:Bondone, municipality:Ledro, municipality:Storo .
+
+hikingpath:sat_O445 a etype:Trail ;
+    etype:has_crosses municipality:Riva_del_Garda, municipality:Tenno .
+
+hikingpath:sat_O448 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Pieve_di_Bono-Prezzo .
+
+hikingpath:sat_O449 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese, municipality:Ledro .
+
+hikingpath:sat_O449A a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O450 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese, municipality:Ledro, municipality:Pieve_di_Bono-Prezzo .
+
+hikingpath:sat_O451 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+hikingpath:sat_O452 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O452B a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O453 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O454 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Riva_del_Garda .
+
+municipality:Bleggio_Superiore a etype:Municipality .
+
+hikingpath:sat_O455 a etype:Trail ;
+    etype:has_crosses municipality:Bleggio_Superiore, municipality:Borgo_Lares, municipality:Fiave, municipality:Ledro, municipality:Pieve_di_Bono-Prezzo, municipality:Tenno, municipality:Tione_di_Trento .
+
+hikingpath:sat_O456 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O456B a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O457 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O457B a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O458 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Chiese, municipality:Ledro .
+
+hikingpath:sat_O459 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O459B a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O460 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O460B a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O461 a etype:Trail ;
+    etype:has_crosses municipality:Bleggio_Superiore, municipality:Fiave .
+
+hikingpath:sat_O462 a etype:Trail ;
+    etype:has_crosses municipality:Bleggio_Superiore, municipality:Fiave .
+
+hikingpath:sat_O462B a etype:Trail ;
+    etype:has_crosses municipality:Bleggio_Superiore, municipality:Fiave .
+
+hikingpath:sat_O463 a etype:Trail ;
+    etype:has_crosses municipality:Bleggio_Superiore, municipality:Borgo_Lares, municipality:Tione_di_Trento .
+
+hikingpath:sat_O464 a etype:Trail ;
+    etype:has_crosses municipality:Bleggio_Superiore, municipality:Fiave .
+
+hikingpath:sat_O465 a etype:Trail ;
+    etype:has_crosses municipality:Bleggio_Superiore, municipality:Comano_Terme .
+
+hikingpath:sat_O465B a etype:Trail ;
+    etype:has_crosses municipality:Comano_Terme .
+
+hikingpath:sat_O466 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_Lares .
+
+hikingpath:sat_O467 a etype:Trail ;
+    etype:has_crosses municipality:Ledro, municipality:Storo .
+
+hikingpath:sat_O470 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O471 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O471A a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O472 a etype:Trail ;
+    etype:has_crosses municipality:Ledro .
+
+hikingpath:sat_O480 a etype:Trail ;
+    etype:has_crosses municipality:Tenno .
+
+hikingpath:sat_O480A a etype:Trail ;
+    etype:has_crosses municipality:Tenno .
+
+hikingpath:sat_O500 a etype:Trail ;
+    etype:has_crosses municipality:Amblar-Don, municipality:Borgo_d_Anaunia, municipality:Cavareno, municipality:Mezzocorona, municipality:Predaia, municipality:Ronzone, municipality:Rovere_della_Luna, municipality:Ruffre-Mendola, municipality:Sarnonico, municipality:Sfruz, municipality:Ton .
+
+municipality:Amblar-Don a etype:Municipality .
+
+municipality:Cavareno a etype:Municipality .
+
+municipality:Mezzocorona a etype:Municipality .
+
+municipality:Predaia a etype:Municipality .
+
+municipality:Ronzone a etype:Municipality .
+
+municipality:Rovere_della_Luna a etype:Municipality .
+
+municipality:Ruffre-Mendola a etype:Municipality .
+
+municipality:Sarnonico a etype:Municipality .
+
+municipality:Sfruz a etype:Municipality .
+
+municipality:Ton a etype:Municipality .
+
+hikingpath:sat_O501 a etype:Trail ;
+    etype:has_crosses municipality:Predaia, municipality:Sfruz .
+
+hikingpath:sat_O502 a etype:Trail ;
+    etype:has_crosses municipality:Rovere_della_Luna .
+
+hikingpath:sat_O502A a etype:Trail ;
+    etype:has_crosses municipality:Rovere_della_Luna .
+
+hikingpath:sat_O502B a etype:Trail ;
+    etype:has_crosses municipality:Rovere_della_Luna .
+
+hikingpath:sat_O503 a etype:Trail ;
+    etype:has_crosses municipality:Predaia .
+
+hikingpath:sat_O503A a etype:Trail ;
+    etype:has_crosses municipality:Predaia .
+
+hikingpath:sat_O504 a etype:Trail ;
+    etype:has_crosses municipality:Predaia, municipality:Sanzeno .
+
+municipality:Sanzeno a etype:Municipality .
+
+hikingpath:sat_O505 a etype:Trail ;
+    etype:has_crosses municipality:Mezzocorona .
+
+hikingpath:sat_O505A a etype:Trail ;
+    etype:has_crosses municipality:Mezzocorona .
+
+hikingpath:sat_O506 a etype:Trail ;
+    etype:has_crosses municipality:Mezzocorona .
+
+hikingpath:sat_O507 a etype:Trail ;
+    etype:has_crosses municipality:Mezzocorona, municipality:Rovere_della_Luna .
+
+hikingpath:sat_O508 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia, municipality:Ruffre-Mendola, municipality:Sarnonico .
+
+hikingpath:sat_O509 a etype:Trail ;
+    etype:has_crosses municipality:Ton .
+
+hikingpath:sat_O509A a etype:Trail ;
+    etype:has_crosses municipality:Ton .
+
+hikingpath:sat_O509B a etype:Trail ;
+    etype:has_crosses municipality:Ton .
+
+hikingpath:sat_O510 a etype:Trail ;
+    etype:has_crosses municipality:Ton .
+
+hikingpath:sat_O511 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O511A a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O511B a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O512 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O513 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O514 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia, municipality:Ronzone, municipality:Ruffre-Mendola, municipality:Sarnonico .
+
+hikingpath:sat_O515 a etype:Trail ;
+    etype:has_crosses municipality:Ronzone, municipality:Ruffre-Mendola, municipality:Sarnonico .
+
+hikingpath:sat_O516 a etype:Trail ;
+    etype:has_crosses municipality:Mezzocorona, municipality:Ton .
+
+hikingpath:sat_O516A a etype:Trail ;
+    etype:has_crosses municipality:Ton .
+
+hikingpath:sat_O516B a etype:Trail ;
+    etype:has_crosses municipality:Ton .
+
+hikingpath:sat_O517 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O518 a etype:Trail ;
+    etype:has_crosses municipality:Mezzocorona, municipality:Rovere_della_Luna .
+
+hikingpath:sat_O522 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O524 a etype:Trail ;
+    etype:has_crosses municipality:Predaia .
+
+hikingpath:sat_O525 a etype:Trail ;
+    etype:has_crosses municipality:Predaia .
+
+hikingpath:sat_O526 a etype:Trail ;
+    etype:has_crosses municipality:Predaia .
+
+hikingpath:sat_O527 a etype:Trail ;
+    etype:has_crosses municipality:Cavareno, municipality:Ruffre-Mendola .
+
+hikingpath:sat_O528 a etype:Trail ;
+    etype:has_crosses municipality:Amblar-Don, municipality:Predaia, municipality:Sfruz .
+
+hikingpath:sat_O528A a etype:Trail ;
+    etype:has_crosses municipality:Amblar-Don, municipality:Predaia, municipality:Sfruz .
+
+hikingpath:sat_O529 a etype:Trail ;
+    etype:has_crosses municipality:Predaia, municipality:Ville_d_Anaunia .
+
+hikingpath:sat_O530 a etype:Trail ;
+    etype:has_crosses municipality:Predaia .
+
+hikingpath:sat_O531 a etype:Trail ;
+    etype:has_crosses municipality:Amblar-Don .
+
+hikingpath:sat_O533 a etype:Trail ;
+    etype:has_crosses municipality:Predaia .
+
+hikingpath:sat_O535 a etype:Trail ;
+    etype:has_crosses municipality:Predaia, municipality:Romeno .
+
+municipality:Romeno a etype:Municipality .
+
+hikingpath:sat_O537 a etype:Trail ;
+    etype:has_crosses municipality:Amblar-Don, municipality:Predaia .
+
+hikingpath:sat_O539 a etype:Trail ;
+    etype:has_crosses municipality:Amblar-Don, municipality:Predaia, municipality:Romeno .
+
+hikingpath:sat_O541 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O541A a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O542 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O543 a etype:Trail ;
+    etype:has_crosses municipality:Borgo_d_Anaunia .
+
+hikingpath:sat_O601 a etype:Trail ;
+    etype:has_crosses municipality:Brentonico, municipality:Nago-Torbole .
+
+municipality:Brentonico a etype:Municipality .
+
+municipality:Nago-Torbole a etype:Municipality .
+
+hikingpath:sat_O601A a etype:Trail ;
+    etype:has_crosses municipality:Nago-Torbole .
+
+hikingpath:sat_O601B a etype:Trail ;
+    etype:has_crosses municipality:Brentonico, municipality:Mori, municipality:Nago-Torbole .
+
+municipality:Mori a etype:Municipality .
+
+hikingpath:sat_O601C a etype:Trail ;
+    etype:has_crosses municipality:Brentonico, municipality:Nago-Torbole .
+
+hikingpath:sat_O602 a etype:Trail ;
+    etype:has_crosses municipality:Vallelaghi .
+
+municipality:Vallelaghi a etype:Municipality .
+
+hikingpath:sat_O602B a etype:Trail ;
+    etype:has_crosses municipality:Fai_della_Paganella, municipality:Mezzolombardo .
+
+municipality:Fai_della_Paganella a etype:Municipality .
+
+municipality:Mezzolombardo a etype:Municipality .
+
+hikingpath:sat_O602C a etype:Trail ;
+    etype:has_crosses municipality:Mezzolombardo .
+
+hikingpath:sat_O603 a etype:Trail ;
+    etype:has_crosses municipality:Fai_della_Paganella, municipality:Mezzolombardo, municipality:Spormaggiore .
+
+hikingpath:sat_O603A a etype:Trail ;
+    etype:has_crosses municipality:Fai_della_Paganella, municipality:Spormaggiore .
+
+hikingpath:sat_O603B a etype:Trail ;
+    etype:has_crosses municipality:Mezzolombardo, municipality:Spormaggiore .
+
+hikingpath:sat_O604 a etype:Trail ;
+    etype:has_crosses municipality:Fai_della_Paganella, municipality:Mezzolombardo .
+
+hikingpath:sat_O604A a etype:Trail ;
+    etype:has_crosses municipality:Fai_della_Paganella .
+
+hikingpath:sat_O606 a etype:Trail ;
+    etype:has_crosses municipality:Vallelaghi .
+
+municipality:Cavedine a etype:Municipality .
+
+hikingpath:sat_O607 a etype:Trail ;
+    etype:has_crosses municipality:Cavedine, municipality:Trento .
+
+hikingpath:sat_O608 a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O608B a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Ronzo-Chienis .
+
+municipality:Ronzo-Chienis a etype:Municipality .
+
+hikingpath:sat_O609 a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O610 a etype:Trail ;
+    etype:has_crosses municipality:Vallelaghi .
+
+hikingpath:sat_O611 a etype:Trail ;
+    etype:has_crosses municipality:Trento, municipality:Vallelaghi .
+
+hikingpath:sat_O612 a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:Vallelaghi .
+
+hikingpath:sat_O612B a etype:Trail ;
+    etype:has_crosses municipality:Vallelaghi .
+
+hikingpath:sat_O613 a etype:Trail ;
+    etype:has_crosses municipality:Madruzzo, municipality:San_Lorenzo_Dorsino, municipality:Vallelaghi .
+
+municipality:Garniga_Terme a etype:Municipality .
+
+hikingpath:sat_O614 a etype:Trail ;
+    etype:has_crosses municipality:Garniga_Terme, municipality:Trento .
+
+hikingpath:sat_O615 a etype:Trail ;
+    etype:has_crosses municipality:Vallelaghi .
+
+hikingpath:sat_O617 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Cavedine, municipality:Drena, municipality:Ronzo-Chienis, municipality:Villa_Lagarina .
+
+municipality:Drena a etype:Municipality .
+
+municipality:Villa_Lagarina a etype:Municipality .
+
+hikingpath:sat_O617B a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Ronzo-Chienis .
+
+hikingpath:sat_O618 a etype:Trail ;
+    etype:has_crosses municipality:Cavedine, municipality:Madruzzo, municipality:Trento, municipality:Vallelaghi .
+
+hikingpath:sat_O619 a etype:Trail ;
+    etype:has_crosses municipality:Madruzzo .
+
+hikingpath:sat_O619B a etype:Trail ;
+    etype:has_crosses municipality:Madruzzo, municipality:Vallelaghi .
+
+hikingpath:sat_O621 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_O622 a etype:Trail ;
+    etype:has_crosses municipality:Brentonico .
+
+hikingpath:sat_O623 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Isera, municipality:Ronzo-Chienis, municipality:Villa_Lagarina .
+
+municipality:Isera a etype:Municipality .
+
+hikingpath:sat_O623B a etype:Trail ;
+    etype:has_crosses municipality:Villa_Lagarina .
+
+hikingpath:sat_O624 a etype:Trail ;
+    etype:has_crosses municipality:Brentonico, municipality:Nago-Torbole .
+
+hikingpath:sat_O624B a etype:Trail ;
+    etype:has_crosses municipality:Brentonico .
+
+hikingpath:sat_O625 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_O626 a etype:Trail ;
+    etype:has_crosses municipality:Garniga_Terme, municipality:Trento .
+
+hikingpath:sat_O627 a etype:Trail ;
+    etype:has_crosses municipality:Trento, municipality:Vallelaghi .
+
+hikingpath:sat_O627B a etype:Trail ;
+    etype:has_crosses municipality:Vallelaghi .
+
+hikingpath:sat_O628 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_O629 a etype:Trail ;
+    etype:has_crosses municipality:Aldeno .
+
+municipality:Aldeno a etype:Municipality .
+
+hikingpath:sat_O630 a etype:Trail ;
+    etype:has_crosses municipality:Aldeno, municipality:Cimone, municipality:Garniga_Terme, municipality:Trento .
+
+municipality:Cimone a etype:Municipality .
+
+hikingpath:sat_O630A a etype:Trail ;
+    etype:has_crosses municipality:Cimone, municipality:Garniga_Terme .
+
+hikingpath:sat_O630B a etype:Trail ;
+    etype:has_crosses municipality:Garniga_Terme .
+
+hikingpath:sat_O631 a etype:Trail ;
+    etype:has_crosses municipality:Aldeno, municipality:Garniga_Terme .
+
+hikingpath:sat_O633 a etype:Trail ;
+    etype:has_crosses municipality:Brentonico, municipality:Nago-Torbole .
+
+hikingpath:sat_O635 a etype:Trail ;
+    etype:has_crosses municipality:Cavedine .
+
+hikingpath:sat_O636 a etype:Trail ;
+    etype:has_crosses municipality:Cavedine, municipality:Cimone, municipality:Garniga_Terme, municipality:Trento .
+
+hikingpath:sat_O636A a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_O637 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Mori, municipality:Nago-Torbole, municipality:Ronzo-Chienis .
+
+hikingpath:sat_O638 a etype:Trail ;
+    etype:has_crosses municipality:Cimone, municipality:Trento .
+
+hikingpath:sat_O638A a etype:Trail ;
+    etype:has_crosses municipality:Cimone, municipality:Trento .
+
+hikingpath:sat_O640 a etype:Trail ;
+    etype:has_crosses municipality:Cavedine, municipality:Villa_Lagarina .
+
+hikingpath:sat_O642 a etype:Trail ;
+    etype:has_crosses municipality:Isera, municipality:Mori, municipality:Ronzo-Chienis .
+
+hikingpath:sat_O643 a etype:Trail ;
+    etype:has_crosses municipality:Andalo, municipality:Molveno, municipality:Vallelaghi .
+
+hikingpath:sat_O644 a etype:Trail ;
+    etype:has_crosses municipality:Molveno, municipality:San_Lorenzo_Dorsino, municipality:Vallelaghi .
+
+hikingpath:sat_O645 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_O648 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+municipality:Avio a etype:Municipality .
+
+hikingpath:sat_O649 a etype:Trail ;
+    etype:has_crosses municipality:Avio .
+
+hikingpath:sat_O650 a etype:Trail ;
+    etype:has_crosses municipality:Brentonico .
+
+hikingpath:sat_O651 a etype:Trail ;
+    etype:has_crosses municipality:Brentonico, municipality:Nago-Torbole .
+
+hikingpath:sat_O652 a etype:Trail ;
+    etype:has_crosses municipality:Avio .
+
+hikingpath:sat_O653 a etype:Trail ;
+    etype:has_crosses municipality:Avio, municipality:Brentonico .
+
+hikingpath:sat_O653B a etype:Trail ;
+    etype:has_crosses municipality:Avio, municipality:Brentonico .
+
+hikingpath:sat_O654 a etype:Trail ;
+    etype:has_crosses municipality:Brentonico .
+
+hikingpath:sat_O661 a etype:Trail ;
+    etype:has_crosses municipality:Avio .
+
+hikingpath:sat_O666 a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O666B a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O667 a etype:Trail ;
+    etype:has_crosses municipality:Arco, municipality:Dro .
+
+hikingpath:sat_O668 a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O669 a etype:Trail ;
+    etype:has_crosses municipality:Arco .
+
+hikingpath:sat_O670 a etype:Trail ;
+    etype:has_crosses municipality:Mori .
+
+hikingpath:sat_O671 a etype:Trail ;
+    etype:has_crosses municipality:Mori, municipality:Ronzo-Chienis .
+
+hikingpath:sat_O672 a etype:Trail ;
+    etype:has_crosses municipality:Ronzo-Chienis .
+
+hikingpath:sat_O673 a etype:Trail ;
+    etype:has_crosses municipality:Mori, municipality:Ronzo-Chienis .
+
+hikingpath:sat_O675 a etype:Trail ;
+    etype:has_crosses municipality:Mori .
+
+hikingpath:sat_O678 a etype:Trail ;
+    etype:has_crosses municipality:Ronzo-Chienis .
+
+hikingpath:sat_O680 a etype:Trail ;
+    etype:has_crosses municipality:Fai_della_Paganella, municipality:Terre_d_Adige .
+
+municipality:Terre_d_Adige a etype:Municipality .
+
+hikingpath:sat_O680A a etype:Trail ;
+    etype:has_crosses municipality:Terre_d_Adige .
+
+hikingpath:sat_O681 a etype:Trail ;
+    etype:has_crosses municipality:Terre_d_Adige, municipality:Vallelaghi .
+
+hikingpath:sat_O682 a etype:Trail ;
+    etype:has_crosses municipality:Fai_della_Paganella, municipality:Terre_d_Adige, municipality:Vallelaghi .
+
+hikingpath:sat_O683 a etype:Trail ;
+    etype:has_crosses municipality:Avio, municipality:Brentonico .
+
+hikingpath:sat_O684 a etype:Trail ;
+    etype:has_crosses municipality:Avio .
+
+hikingpath:sat_O685 a etype:Trail ;
+    etype:has_crosses municipality:Avio .
+
+hikingpath:sat_O686 a etype:Trail ;
+    etype:has_crosses municipality:Avio, municipality:Brentonico .
+
+hikingpath:sat_O687 a etype:Trail ;
+    etype:has_crosses municipality:Avio, municipality:Brentonico .
+
+hikingpath:sat_O689 a etype:Trail ;
+    etype:has_crosses municipality:Ala, municipality:Avio, municipality:Brentonico .
+
+hikingpath:sat_O691 a etype:Trail ;
+    etype:has_crosses municipality:Trento .
+
+hikingpath:sat_O692 a etype:Trail ;
+    etype:has_crosses municipality:Garniga_Terme .
+
+hikingpath:sat_O693 a etype:Trail ;
+    etype:has_crosses municipality:Garniga_Terme, municipality:Trento .
+
+hikingpath:sat_O693B a etype:Trail ;
+    etype:has_crosses municipality:Garniga_Terme, municipality:Trento .

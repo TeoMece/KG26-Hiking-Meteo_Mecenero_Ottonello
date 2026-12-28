@@ -1,0 +1,3839 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix hikingpath: <http://knowdive.disi.unitn.it/hmkg/hikingpath/> .
+@prefix valley: <http://knowdive.disi.unitn.it/hmkg/valley/> .
+
+valley:Comunita_Valsugana_e_Tesino a etype:Valley .
+
+hikingpath:osm_relation_10014677 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+valley:Comunita_della_Valle_di_Cembra a etype:Valley .
+
+hikingpath:osm_relation_1021024 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:osm_relation_1029179 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+valley:Comunita_territoriale_della_Val_di_Fiemme a etype:Valley .
+
+hikingpath:osm_relation_1029221 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+valley:Comunita_di_Primiero a etype:Valley .
+
+hikingpath:osm_relation_1029244 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_relation_1029260 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+valley:Comun_General_de_Fascia a etype:Valley .
+
+hikingpath:osm_relation_1029261 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_1066068 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+valley:Comunita_Alto_Garda_e_Ledro a etype:Valley .
+
+valley:Comunita_della_Vallagarina a etype:Valley .
+
+hikingpath:osm_relation_11094256 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_11189215 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+valley:Comunita_delle_Giudicarie a etype:Valley .
+
+hikingpath:osm_relation_11189292 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_11539317 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:osm_relation_11626828 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_11627481 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_11627625 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_11725851 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_12036067 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:osm_relation_12295344 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_di_Primiero .
+
+hikingpath:osm_relation_13281842 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_13484998 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_13557305 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_14046357 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:osm_relation_14046404 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_14046407 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_delle_Giudicarie .
+
+valley:Comunita_della_Paganella a etype:Valley .
+
+hikingpath:osm_relation_14054360 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Paganella .
+
+valley:Comunita_Rotaliana-Konigsberg a etype:Valley .
+
+hikingpath:osm_relation_14054431 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Val_di_Non .
+
+valley:Comunita_della_Val_di_Non a etype:Valley .
+
+hikingpath:osm_relation_14056126 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_14056174 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_14056194 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_14730695 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_Valsugana_e_Tesino, valley:Comunita_della_Valle_di_Cembra, valley:Territorio_Val_d_Adige .
+
+valley:Comunita_Alta_Valsugana_e_Bersntol a etype:Valley .
+
+valley:Territorio_Val_d_Adige a etype:Valley .
+
+hikingpath:osm_relation_14907921 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_1524702 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_15698788 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_15698789 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_15698790 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_16011397 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_16013612 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_16066233 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_16148539 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_16148596 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_16148597 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_16148627 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_16148628 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_16148629 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_16148630 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_16148671 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_16150721 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_16151667 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_16226698 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_relation_16226804 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_relation_16226945 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_relation_16227060 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_relation_16229098 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_16229125 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_16229233 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_16393683 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+valley:Comunita_della_Valle_di_Sole a etype:Valley .
+
+hikingpath:osm_relation_16393812 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_16393861 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_16570024 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:osm_relation_16623499 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Rotaliana-Konigsberg, valley:Territorio_Val_d_Adige .
+
+hikingpath:osm_relation_16635126 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:osm_relation_16641812 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:osm_relation_16867356 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:osm_relation_16868565 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:osm_relation_16946669 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_17017471 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_17017699 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_17017754 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_17046257 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_17051109 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_17051110 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_relation_17051182 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_17147407 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:osm_relation_17147408 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Territorio_Val_d_Adige .
+
+valley:Comunita_della_Valle_dei_Laghi a etype:Valley .
+
+hikingpath:osm_relation_17147409 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Territorio_Val_d_Adige .
+
+hikingpath:osm_relation_17147416 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17147433 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17147434 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17147435 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17164724 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17164725 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17164760 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17164761 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17174345 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_17174346 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_17174384 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_17174391 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_17174417 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Paganella, valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:osm_relation_17174484 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Territorio_Val_d_Adige .
+
+hikingpath:osm_relation_17187699 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:osm_relation_17187700 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:osm_relation_17187701 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:osm_relation_17187702 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:osm_relation_17187703 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:osm_relation_17245007 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17245051 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_1736379 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_17582413 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_17902110 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_18010099 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_18293739 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:osm_relation_19323550 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_19323551 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_19428306 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:osm_relation_19434038 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:osm_relation_19434247 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:osm_relation_19436389 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:osm_relation_19439215 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:osm_relation_19567416 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra, valley:Territorio_Val_d_Adige .
+
+hikingpath:osm_relation_2063160 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_2063657 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Paganella, valley:Comunita_della_Val_di_Non, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_21422132 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:osm_relation_21627322 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:osm_relation_253619 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_2939860 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:osm_relation_2945917 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_2945926 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_2948294 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_2950997 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_3161210 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:osm_relation_3312655 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_Valsugana_e_Tesino, valley:Comunita_della_Valle_di_Cembra, valley:Territorio_Val_d_Adige .
+
+hikingpath:osm_relation_3477430 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_Valsugana_e_Tesino, valley:Comunita_della_Vallagarina, valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie, valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+valley:Magnifica_Comunita_degli_Altipiani_Cimbri a etype:Valley .
+
+hikingpath:osm_relation_404914 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_di_Primiero .
+
+hikingpath:osm_relation_5481171 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:osm_relation_5487056 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:osm_relation_5976653 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_5976654 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_5978051 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_5979514 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:osm_relation_5995455 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:osm_relation_6323454 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:osm_relation_6892714 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_di_Primiero .
+
+hikingpath:osm_relation_6892715 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_6897278 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:osm_relation_6897292 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_6899726 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_6899864 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_6900797 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:osm_relation_6900798 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_6900853 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:osm_relation_6900863 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:osm_relation_7027992 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_relation_7396852 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:osm_relation_7719882 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:osm_relation_8123541 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:osm_relation_8677663 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_8688052 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_relation_9349718 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_9349748 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_relation_9349887 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_relation_934999 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino, valley:Comunita_della_Vallagarina, valley:Comunita_della_Valle_di_Cembra, valley:Comunita_territoriale_della_Val_di_Fiemme, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:osm_way_1204275731 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_way_1212802228 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:osm_way_1300261877 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:osm_way_1311115923 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_1314015152 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_way_131405751 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_1324145796 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:osm_way_1331563960 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:osm_way_1351203021 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_way_1356265075 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:osm_way_1383371931 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_1419242140 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_1531214648 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_1531214650 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_1567330012 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:osm_way_173045188 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:osm_way_191712301 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_way_215267487 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:osm_way_216057454 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_way_27701977 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:osm_way_297961978 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_367092275 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:osm_way_368606796 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_383799924 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_way_39406914 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_42037102 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:osm_way_507815487 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_600466122 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:osm_way_601311704 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_646094087 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:osm_way_680716110 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:osm_way_697169262 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_way_700847609 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:osm_way_717070353 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:osm_way_76746744 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:osm_way_77015497 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:osm_way_932877045 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E101 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E102 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E102A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E102B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E103 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E104 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E104B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E105 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E106 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E107 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E108 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E108B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E109 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E110 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E111 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E112 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E113 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E114 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E114B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E115 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E116 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E117 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E118 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E119 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E119B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E120 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E121 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E122 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E122A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E122B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E122C a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E123 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E124 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E131 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E131A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E132 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E132B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E133 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E133A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E134 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E135 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E136 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E137 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E138 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E139 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E140 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E141 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E142 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E142A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E143 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E144 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E145 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E146 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E147 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E148 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E151 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E152 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E153 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E157 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E157A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E160 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E162 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E170 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E173 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E175 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E176 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E177 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E179 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E201 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E202 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E203 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E204 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E204A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E205 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E206 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E207 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E207A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E208 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E208A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E209 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E210 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E211 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E217 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E218 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E220 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E221 a etype:HikingPath ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E222 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E223 a etype:HikingPath ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E224 a etype:HikingPath ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E225 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E226 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E231 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E233 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E235 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E242 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E295 a etype:HikingPath ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E297 a etype:HikingPath ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E297A a etype:HikingPath ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E298 a etype:HikingPath ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E299 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E301 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E302 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E303 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E305 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E308 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E309 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E310 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E310A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E310B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E311 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E312 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E313 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E314 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E314A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E315 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E316 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E317 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E317A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E317B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E318 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E319 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E319A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E320 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E321 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E321A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E322 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E322A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E322B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E322C a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E322D a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E323 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E323B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E324 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E324A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E325 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E325A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E326 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E327 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E327B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E328 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E329 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E330 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E331 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E331A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E331B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E332 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E332B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E333 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E334 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E335 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E335A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E335B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E336 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E337 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E338 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_di_Primiero .
+
+hikingpath:sat_E339 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E340 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E340A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E341 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E341B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E342 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E342B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E343 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E343A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E343B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E344 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E345 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E345A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E345B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E346 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E347 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E348 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E349 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E349B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E350 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E350A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E351 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E351A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E352 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E353 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E353A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E354 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E355 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E356 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E358 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E358B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E359 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E360 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E361 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E362 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E363 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E364 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E365 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E365A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E366 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E366B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E367 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E368 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E368A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E369 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E370 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E371 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E372 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E372B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E373 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E373A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E374 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E375 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E376 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E377 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E377A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E378 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E379 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E380 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E380B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E381 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E382 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E383 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino, valley:Comunita_di_Primiero .
+
+hikingpath:sat_E384 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E386 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E387 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E388 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E390 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E391 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E392 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E393 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E393A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E394 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E395 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E396 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E396A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E397 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E397A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E397B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E398 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E401 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E401A a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E402 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E402B a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E403 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E403A a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E403B a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E404 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E404A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E405 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E406 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E406B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E407 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E408 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_E408A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_E408B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_E409 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E409A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E409B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E410 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E411 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E411A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E412 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E412A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E412B a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E413 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E414 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E415 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E415A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E416 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E416A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E417 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E418 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E419 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E419A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E420 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E420A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E421 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Valle_di_Cembra, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E421A a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E422 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E423 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E424 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E424B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E425 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Vallagarina, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E425B a etype:HikingPath ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E426 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E427 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E428 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E429 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E430 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E431 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E431B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E432 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E433 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E434 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E434B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E435 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E435B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E436 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E437 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E438 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E439 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E440 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E441 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E441A a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E442 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E442A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E443 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E443A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E443B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E444 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E445 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E446 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Vallagarina, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E446A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E446B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E447 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E447B a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E448 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E449 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E450 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E450B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E451 a etype:HikingPath ;
+    etype:has_isInValley valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E452 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E453 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina, valley:Magnifica_Comunita_degli_Altipiani_Cimbri .
+
+hikingpath:sat_E453A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E454 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_E455 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E456 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E457 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E457A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E460 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E460A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E461 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_Valsugana_e_Tesino .
+
+hikingpath:sat_E462 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E463 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E464 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E468 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E468A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E468B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E469 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E469A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E470 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E471 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol .
+
+hikingpath:sat_E472 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_E473 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E473A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E474 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E474A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alta_Valsugana_e_Bersntol, valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E480 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra .
+
+hikingpath:sat_E481 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Cembra, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E481A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E482 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E482A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E483 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E489 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_E490 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_E490A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_E502 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E503 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E503A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E503B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E504 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E509 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E509A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E510 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E511 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E513 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E514 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E515 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E515B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E516 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E516B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E517 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E517B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E518 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E518A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E519 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E519A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E520 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E521 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E521A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E521B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E522 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E523 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E524 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E525 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E528 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E529 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E530 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E532 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E533 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E533A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E539 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E540 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E541 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E542 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E543 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E543B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E544 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E544B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E545 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E546 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E547 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E548 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E549 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E550 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E551 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E552 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E555 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E556 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E556B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E557 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E571 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E572 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E573 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E574 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E577 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E578 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E579 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E580 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E583 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E583B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E584 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E585 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E594 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E601 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E601A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E602 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E602A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E603 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E603A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E603B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E604 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E604A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E604B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E605 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E606 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E607 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E608 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E609 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E610 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E612 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E612B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E613 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E613B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E614 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E615 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E615B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E616 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E616A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E616B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E617 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E618 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E619 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E620 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E621 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E622 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E623 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_di_Primiero .
+
+hikingpath:sat_E624 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E624B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E625 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E626 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_di_Primiero, valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E627 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E627A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E628 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_di_Primiero .
+
+hikingpath:sat_E628A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E629 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_di_Primiero .
+
+hikingpath:sat_E630 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E630A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E631 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E632 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E633 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_di_Primiero .
+
+hikingpath:sat_E634 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E634A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E635 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E636 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E636A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E637 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E637B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E638 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E639 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E640 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E640A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E641 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E642 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E643 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E644 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E644B a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E645 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E646 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E647 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E647A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E648 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E649 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E650 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E655 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E656 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E658 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_di_Primiero .
+
+hikingpath:sat_E659 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E660 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_territoriale_della_Val_di_Fiemme .
+
+hikingpath:sat_E666 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E680 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E680A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E695 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia, valley:Comunita_di_Primiero .
+
+hikingpath:sat_E698 a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E698A a etype:HikingPath ;
+    etype:has_isInValley valley:Comun_General_de_Fascia .
+
+hikingpath:sat_E701A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E703 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E707 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E708 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E709 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E709A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E710 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E710A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E711 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E711A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E711B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E712 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E713 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E714 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E715 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E716 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E717 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E718 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E719 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E720 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E721 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E723 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E725 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E726 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E727 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E727A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E728 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E728A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E729 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E731 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E732 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E733 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E734 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E734A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E735 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E736 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E738 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E739 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E739A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E739B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E742 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E743 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E744 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E744A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E745 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E747 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E748 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E749 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E801 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E801A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_E801B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_di_Primiero .
+
+hikingpath:sat_O101 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O102 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O103 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O104 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O104A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O105 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O105A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O106 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O107 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O108 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O109 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O109B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O110 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O110B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O111 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O111A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O111B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O112 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O113 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O113A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O113B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O114 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O115 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O115A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O115B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O116 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O117 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O117A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O117B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O118 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O118A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O119 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O119B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O120 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O121 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O121A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O122 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O122B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O123 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O124 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O124B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O125 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O126 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O126B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O127 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O128 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O129 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O129B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O130 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O131 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O131B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O132 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O133 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O133A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O133B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O134 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O135 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O136 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O137 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O137A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O137B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O138 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O139 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O139B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O140 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O140B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O141 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O141A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O142 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O144 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O144A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O145 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O146 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O147 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O148 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O149 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O152 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O157 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O158 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O160 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O161 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O171 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O171A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O172 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O172A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O201 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O202 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O202A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O203 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O204 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O205 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O206 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O207 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O209 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O209A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O210 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O211 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O211B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O212 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O213 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O213A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O214 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O215 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O215B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O216 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O216A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O216B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O217 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O217A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O218 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O218A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O219 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O220 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O221 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O222 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O222A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O223 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O223A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O223B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O224 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O225 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O225A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O225B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O225C a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O226 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O226B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O227 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O228 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O229 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O230 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O231 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O232 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O233 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O234 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O235 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O235A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O236 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O238 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O239 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O239A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O240 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O241 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O242 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O243 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O244 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O245 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O245A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O246 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O247 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O248 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O248B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O249 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O249B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O250 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O250A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O250B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O251 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O252 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O253 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O253A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O254 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O254A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O257 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O257B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O258 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O258A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O259 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O259B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O260 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O261 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O261A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O262 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O262B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O263 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O264 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O264A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O265 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O266 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O266A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O267 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O267A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O267B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O268 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O269 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O270 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O277 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O278 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O278B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O281 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O300 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O300A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O301 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_della_Val_di_Non, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O302 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O303 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O304 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O305 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_della_Val_di_Non, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O305A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O305B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O305C a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O306 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O307 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O307B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O308 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O308B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O309 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O310 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O311 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O312 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O313 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O313A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O313B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O314 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O315 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O316 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O317 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O317B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O318 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O318A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O319 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O320 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O320B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O321 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O322 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O323 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O324 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O325 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O325B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O326 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O327 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O328 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O329 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O329B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O330 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O330A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O331 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O332 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O332A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O333 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O334 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O335 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O336 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O336A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O337 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O338 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O339 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O340 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O340B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O341 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O341A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O341B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O342 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O344 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O344B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O345 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O345A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O345B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O346 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O346A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O346B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O347 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O348 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O349 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O349B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O350 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O351 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O351B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O352 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O352A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O352B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O353 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O354 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O355 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O356 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O356A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O356B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O357 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O358 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O360 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O361 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O361A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O362 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O363 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O365 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O365B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O368 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O369 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O370 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O371 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O371B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O373 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O374 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_della_Valle_di_Sole .
+
+hikingpath:sat_O380 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O382 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O390 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O391 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O391A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O396 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O401 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O402 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O403 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O404 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O404A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O404B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O405 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O405B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O406 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O406A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O406B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O407 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O407A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O408 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O408B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O409 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O409B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O410 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O411 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O412 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O413 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O414 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O414B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O415 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O416 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O417 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O417A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O418 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O419 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O420 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O420A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O421 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O422 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O422A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O422B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O423 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O424 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O425 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O426 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O426A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O427 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Valle_dei_Laghi, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O427B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O428 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O428B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O429 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O429A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O430 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O430A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O430B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O431 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O431B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O432 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O433 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O434 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O435 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O436 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O443 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O444 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O445 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O448 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O449 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O449A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O450 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O451 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O452 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O452B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O453 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O454 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O455 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O456 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O456B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O457 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O457B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O458 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O459 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O459B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O460 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O460B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O461 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O462 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O462B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O463 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O464 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O465 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O465B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O466 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O467 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O470 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O471 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O471A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O472 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O480 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O480A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O500 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O501 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O502 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O502A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O502B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O503 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O503A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O504 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O505 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O505A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O506 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O507 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O508 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O509 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O509A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O509B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O510 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O511 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O511A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O511B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O512 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O513 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O514 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O515 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O516 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O516A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O516B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O517 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O518 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O522 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O524 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O525 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O526 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O527 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O528 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O528A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O529 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O530 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O531 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O533 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O535 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O537 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O539 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O541 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O541A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O542 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O543 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Val_di_Non .
+
+hikingpath:sat_O601 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O601A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O601B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O601C a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O602 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O602B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Paganella .
+
+hikingpath:sat_O602C a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O603 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Paganella .
+
+hikingpath:sat_O603A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O603B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Paganella .
+
+hikingpath:sat_O604 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Paganella .
+
+hikingpath:sat_O604A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella .
+
+hikingpath:sat_O606 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O607 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O608 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O608B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O609 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O610 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O611 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O612 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O612B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O613 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O614 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O615 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O617 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina, valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O617B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O618 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O619 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O619B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O621 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O622 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O623 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O623B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O624 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O624B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O625 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O626 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O627 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi, valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O627B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O628 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O629 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O630 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O630A a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O630B a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O631 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O633 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O635 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O636 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O636A a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O637 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O638 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O638A a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O640 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina, valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O642 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O643 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O644 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Paganella, valley:Comunita_della_Valle_dei_Laghi, valley:Comunita_delle_Giudicarie .
+
+hikingpath:sat_O645 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O648 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O649 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O650 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O651 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro, valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O652 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O653 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O653B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O654 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O661 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O666 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O666B a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O667 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O668 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O669 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Alto_Garda_e_Ledro .
+
+hikingpath:sat_O670 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O671 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O672 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O673 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O675 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O678 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O680 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Paganella .
+
+hikingpath:sat_O680A a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg .
+
+hikingpath:sat_O681 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O682 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_Rotaliana-Konigsberg, valley:Comunita_della_Paganella, valley:Comunita_della_Valle_dei_Laghi .
+
+hikingpath:sat_O683 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O684 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O685 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O686 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O687 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O689 a etype:HikingPath ;
+    etype:has_isInValley valley:Comunita_della_Vallagarina .
+
+hikingpath:sat_O691 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O692 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O693 a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .
+
+hikingpath:sat_O693B a etype:HikingPath ;
+    etype:has_isInValley valley:Territorio_Val_d_Adige .

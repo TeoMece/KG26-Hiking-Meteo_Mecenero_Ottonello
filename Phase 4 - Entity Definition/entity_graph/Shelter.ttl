@@ -1,0 +1,3595 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix place: <http://knowdive.disi.unitn.it/hmkg/place/> .
+@prefix municipality: <http://knowdive.disi.unitn.it/hmkg/municipality/> .
+@prefix weatherpoint: <http://knowdive.disi.unitn.it/hmkg/weatherpoint/> .
+
+place:osm_node_286290910 a etype:Shelter ;
+    etype:has_elevation "1594"^^xsd:integer ;
+    etype:has_latitude "46.260541"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ziano_di_Fiemme ;
+    etype:has_longitude "11.5986885"^^xsd:decimal ;
+    etype:has_name "Baita dell'Alpino" ;
+    etype:has_placeId "osm:node/286290910" ;
+    etype:has_weatherPoint weatherpoint:G026-035 .
+
+municipality:Ziano_di_Fiemme a etype:Municipality .
+
+weatherpoint:G026-035 a etype:WeatherPoint .
+
+place:osm_node_299927723 a etype:Shelter ;
+    etype:has_elevation "1130"^^xsd:integer ;
+    etype:has_latitude "46.1158602"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Comano_Terme ;
+    etype:has_longitude "10.8085216"^^xsd:decimal ;
+    etype:has_name "Rifugio Ghedina" ;
+    etype:has_placeId "osm:node/299927723" ;
+    etype:has_weatherPoint weatherpoint:G019-011 .
+
+weatherpoint:G019-011 a etype:WeatherPoint .
+
+municipality:Comano_Terme a etype:Municipality .
+
+place:osm_node_417322481 a etype:Shelter ;
+    etype:has_elevation "1576"^^xsd:integer ;
+    etype:has_latitude "46.0734662"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Roncegno_Terme ;
+    etype:has_longitude "11.3881872"^^xsd:decimal ;
+    etype:has_name "Rifugio Serot" ;
+    etype:has_placeId "osm:node/417322481" ;
+    etype:has_weatherPoint weatherpoint:G017-028 .
+
+weatherpoint:G017-028 a etype:WeatherPoint .
+
+municipality:Roncegno_Terme a etype:Municipality .
+
+place:osm_node_447910526 a etype:Shelter ;
+    etype:has_elevation "950"^^xsd:integer ;
+    etype:has_latitude "46.2159242"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Giovo ;
+    etype:has_longitude "11.1943338"^^xsd:decimal ;
+    etype:has_name "Rifugio Sauch" ;
+    etype:has_placeId "osm:node/447910526" ;
+    etype:has_weatherPoint weatherpoint:G024-022 .
+
+weatherpoint:G024-022 a etype:WeatherPoint .
+
+municipality:Giovo a etype:Municipality .
+
+place:osm_node_455703644 a etype:Shelter ;
+    etype:has_elevation "1480"^^xsd:integer ;
+    etype:has_latitude "46.1706042"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Molveno ;
+    etype:has_longitude "10.931698"^^xsd:decimal ;
+    etype:has_name "Rifugio Croz dell'Altissimo" ;
+    etype:has_placeId "osm:node/455703644" ;
+    etype:has_weatherPoint weatherpoint:G022-014 .
+
+municipality:Molveno a etype:Municipality .
+
+weatherpoint:G022-014 a etype:WeatherPoint .
+
+weatherpoint:G021-014 a etype:WeatherPoint .
+
+place:osm_node_554849478 a etype:Shelter ;
+    etype:has_elevation "1656"^^xsd:integer ;
+    etype:has_latitude "46.1612616"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Molveno ;
+    etype:has_longitude "10.9262935"^^xsd:decimal ;
+    etype:has_name "Rifugio Selvata" ;
+    etype:has_placeId "osm:node/554849478" ;
+    etype:has_weatherPoint weatherpoint:G021-014 .
+
+place:osm_node_739660877 a etype:Shelter ;
+    etype:has_elevation "1258"^^xsd:integer ;
+    etype:has_latitude "46.1514584"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8596467"^^xsd:decimal ;
+    etype:has_name "Rifugio Caltena" ;
+    etype:has_placeId "osm:node/739660877" ;
+    etype:has_weatherPoint weatherpoint:G021-043 .
+
+weatherpoint:G021-043 a etype:WeatherPoint .
+
+municipality:Primiero_San_Martino_di_Castrozza a etype:Municipality .
+
+place:osm_node_802567867 a etype:Shelter ;
+    etype:has_latitude "46.2796541"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predazzo ;
+    etype:has_longitude "11.6484818"^^xsd:decimal ;
+    etype:has_name "Agritur Malga Valmaggiore" ;
+    etype:has_placeId "osm:node/802567867" ;
+    etype:has_weatherPoint weatherpoint:G027-036 .
+
+weatherpoint:G027-036 a etype:WeatherPoint .
+
+municipality:Predazzo a etype:Municipality .
+
+weatherpoint:G031-041 a etype:WeatherPoint .
+
+place:osm_node_1212500269 a etype:Shelter ;
+    etype:has_elevation "2012"^^xsd:integer ;
+    etype:has_latitude "46.3849889"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Soraga_di_Fassa ;
+    etype:has_longitude "11.7980503"^^xsd:decimal ;
+    etype:has_name "Chalet Cima Uomo" ;
+    etype:has_placeId "osm:node/1212500269" ;
+    etype:has_weatherPoint weatherpoint:G031-041 .
+
+municipality:Soraga_di_Fassa a etype:Municipality .
+
+place:osm_node_1361631209 a etype:Shelter ;
+    etype:has_elevation "1265"^^xsd:integer ;
+    etype:has_latitude "46.1832514"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Sagron_Mis ;
+    etype:has_longitude "11.9462178"^^xsd:decimal ;
+    etype:has_name "Rifugio Forestale \"Val delle Moneghe\"" ;
+    etype:has_placeId "osm:node/1361631209" ;
+    etype:has_weatherPoint weatherpoint:G022-045 .
+
+weatherpoint:G022-045 a etype:WeatherPoint .
+
+municipality:Sagron_Mis a etype:Municipality .
+
+municipality:Predaia a etype:Municipality .
+
+place:osm_node_3096744951 a etype:Shelter ;
+    etype:has_elevation "1400"^^xsd:integer ;
+    etype:has_latitude "46.3149489"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predaia ;
+    etype:has_longitude "11.1523097"^^xsd:decimal ;
+    etype:has_name "Rifugio Predaia «ai Todes ci»" ;
+    etype:has_placeId "osm:node/3096744951" ;
+    etype:has_weatherPoint weatherpoint:G028-021 .
+
+weatherpoint:G028-021 a etype:WeatherPoint .
+
+place:osm_node_3317504695 a etype:Shelter ;
+    etype:has_elevation "1580"^^xsd:integer ;
+    etype:has_latitude "45.8839736"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ronzo-Chienis ;
+    etype:has_longitude "10.9698623"^^xsd:decimal ;
+    etype:has_name "Capanna Biaena" ;
+    etype:has_placeId "osm:node/3317504695" ;
+    etype:has_weatherPoint weatherpoint:G009-015 .
+
+municipality:Ronzo-Chienis a etype:Municipality .
+
+weatherpoint:G009-015 a etype:WeatherPoint .
+
+place:osm_node_3683404313 a etype:Shelter ;
+    etype:has_latitude "46.2901586"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Mezzana ;
+    etype:has_longitude "10.813209"^^xsd:decimal ;
+    etype:has_name "Rifugio Orti" ;
+    etype:has_placeId "osm:node/3683404313" ;
+    etype:has_weatherPoint weatherpoint:G027-011 .
+
+municipality:Mezzana a etype:Municipality .
+
+weatherpoint:G027-011 a etype:WeatherPoint .
+
+place:osm_node_4393058908 a etype:Shelter ;
+    etype:has_elevation "2310"^^xsd:integer ;
+    etype:has_latitude "46.3806888"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.6596574"^^xsd:decimal ;
+    etype:has_name "Rifugio Doss dei Cembri / Doss dei Gembri" ;
+    etype:has_placeId "osm:node/4393058908" ;
+    etype:has_weatherPoint weatherpoint:G031-006 .
+
+municipality:Peio a etype:Municipality .
+
+weatherpoint:G031-006 a etype:WeatherPoint .
+
+place:osm_node_5331063721 a etype:Shelter ;
+    etype:has_latitude "46.2472896"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pinzolo ;
+    etype:has_longitude "10.8130599"^^xsd:decimal ;
+    etype:has_name "Rifugio Pradalago 2100" ;
+    etype:has_placeId "osm:node/5331063721" ;
+    etype:has_weatherPoint weatherpoint:G025-011 .
+
+weatherpoint:G025-011 a etype:WeatherPoint .
+
+municipality:Pinzolo a etype:Municipality .
+
+municipality:Tre_Ville a etype:Municipality .
+
+place:osm_node_6592652529 a etype:Shelter ;
+    etype:has_elevation "2259"^^xsd:integer ;
+    etype:has_latitude "46.2196548"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.8894126"^^xsd:decimal ;
+    etype:has_name "Rifugio Giorgio Graffer al Grostè" ;
+    etype:has_placeId "osm:node/6592652529" ;
+    etype:has_weatherPoint weatherpoint:G024-013 .
+
+weatherpoint:G024-013 a etype:WeatherPoint .
+
+place:osm_node_6594064625 a etype:Shelter ;
+    etype:has_elevation "2085"^^xsd:integer ;
+    etype:has_latitude "46.2260393"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.8754306"^^xsd:decimal ;
+    etype:has_name "Rifugio Boch" ;
+    etype:has_placeId "osm:node/6594064625" ;
+    etype:has_weatherPoint weatherpoint:G024-013 .
+
+place:osm_node_9951593620 a etype:Shelter ;
+    etype:has_elevation "1846"^^xsd:integer ;
+    etype:has_latitude "46.4906985"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Campitello_di_Fassa ;
+    etype:has_longitude "11.7072689"^^xsd:decimal ;
+    etype:has_name "Rifugio Micheluzzi" ;
+    etype:has_placeId "osm:node/9951593620" ;
+    etype:has_weatherPoint weatherpoint:G036-038 .
+
+weatherpoint:G036-038 a etype:WeatherPoint .
+
+municipality:Campitello_di_Fassa a etype:Municipality .
+
+weatherpoint:G023-042 a etype:WeatherPoint .
+
+place:osm_node_11010942890 a etype:Shelter ;
+    etype:has_latitude "46.2069457"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8283217"^^xsd:decimal ;
+    etype:has_name "Rifugio Petina" ;
+    etype:has_placeId "osm:node/11010942890" ;
+    etype:has_weatherPoint weatherpoint:G023-042 .
+
+municipality:Madruzzo a etype:Municipality .
+
+place:osm_node_11755659751 a etype:Shelter ;
+    etype:has_latitude "46.031474"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Madruzzo ;
+    etype:has_longitude "11.0258164"^^xsd:decimal ;
+    etype:has_name "Pra dela Lori" ;
+    etype:has_placeId "osm:node/11755659751" ;
+    etype:has_weatherPoint weatherpoint:G015-017 .
+
+weatherpoint:G015-017 a etype:WeatherPoint .
+
+weatherpoint:G015-014 a etype:WeatherPoint .
+
+place:osm_node_12389967734 a etype:Shelter ;
+    etype:has_elevation "1588"^^xsd:integer ;
+    etype:has_latitude "46.0300585"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Comano_Terme ;
+    etype:has_longitude "10.9245489"^^xsd:decimal ;
+    etype:has_name "Rifugio Don Zio Pisoni" ;
+    etype:has_placeId "osm:node/12389967734" ;
+    etype:has_weatherPoint weatherpoint:G015-014 .
+
+place:osm_node_12430843295 a etype:Shelter ;
+    etype:has_latitude "46.2377942"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pinzolo ;
+    etype:has_longitude "10.817699"^^xsd:decimal ;
+    etype:has_name "Super G Italian Mountain Club - Campiglio" ;
+    etype:has_placeId "osm:node/12430843295" ;
+    etype:has_weatherPoint weatherpoint:G025-011 .
+
+place:osm_node_12855160789 a etype:Shelter ;
+    etype:has_latitude "46.131344"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castello_Tesino ;
+    etype:has_longitude "11.6941275"^^xsd:decimal ;
+    etype:has_name "Casa Alpina Don Mario Leonardi" ;
+    etype:has_placeId "osm:node/12855160789" ;
+    etype:has_weatherPoint weatherpoint:G020-038 .
+
+municipality:Castello_Tesino a etype:Municipality .
+
+weatherpoint:G020-038 a etype:WeatherPoint .
+
+place:osm_node_13700954235 a etype:Shelter ;
+    etype:has_elevation "1350"^^xsd:integer ;
+    etype:has_latitude "45.9969081"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Comano_Terme ;
+    etype:has_longitude "10.8978707"^^xsd:decimal ;
+    etype:has_name "Chalet Brento" ;
+    etype:has_placeId "osm:node/13700954235" ;
+    etype:has_weatherPoint weatherpoint:G014-013 .
+
+weatherpoint:G014-013 a etype:WeatherPoint .
+
+place:osm_node_13839363879 a etype:Shelter ;
+    etype:has_elevation "2055"^^xsd:integer ;
+    etype:has_latitude "46.3433733"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predazzo ;
+    etype:has_longitude "11.7013185"^^xsd:decimal ;
+    etype:has_name "Rifugio Passo Lusia" ;
+    etype:has_placeId "osm:node/13839363879" ;
+    etype:has_weatherPoint weatherpoint:G029-038 .
+
+weatherpoint:G029-038 a etype:WeatherPoint .
+
+place:osm_way_29390000 a etype:Shelter ;
+    etype:has_elevation "2120"^^xsd:integer ;
+    etype:has_latitude "46.2199647"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Carisolo ;
+    etype:has_longitude "10.7382115"^^xsd:decimal ;
+    etype:has_name "Rifugio Cornisello" ;
+    etype:has_placeId "osm:way/29390000" ;
+    etype:has_weatherPoint weatherpoint:G024-008 .
+
+municipality:Carisolo a etype:Municipality .
+
+weatherpoint:G024-008 a etype:WeatherPoint .
+
+place:osm_way_29435994 a etype:Shelter ;
+    etype:has_elevation "1350"^^xsd:integer ;
+    etype:has_latitude "46.2051582"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pinzolo ;
+    etype:has_longitude "10.7534972"^^xsd:decimal ;
+    etype:has_name "Rifugio Nambrone" ;
+    etype:has_placeId "osm:way/29435994" ;
+    etype:has_weatherPoint weatherpoint:G023-009 .
+
+weatherpoint:G023-009 a etype:WeatherPoint .
+
+place:osm_way_36743997 a etype:Shelter ;
+    etype:has_elevation "1800"^^xsd:integer ;
+    etype:has_latitude "45.8272905"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Trambileno ;
+    etype:has_longitude "11.1447193"^^xsd:decimal ;
+    etype:has_name "Rifugio Alpe Pozza - Vincenzo Lancia" ;
+    etype:has_placeId "osm:way/36743997" ;
+    etype:has_weatherPoint weatherpoint:G006-021 .
+
+weatherpoint:G006-021 a etype:WeatherPoint .
+
+municipality:Trambileno a etype:Municipality .
+
+weatherpoint:G009-022 a etype:WeatherPoint .
+
+place:osm_way_37014394 a etype:Shelter ;
+    etype:has_latitude "45.8878794"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Terragnolo ;
+    etype:has_longitude "11.1755126"^^xsd:decimal ;
+    etype:has_name "Rifugio Baita Tonda" ;
+    etype:has_placeId "osm:way/37014394" ;
+    etype:has_weatherPoint weatherpoint:G009-022 .
+
+municipality:Terragnolo a etype:Municipality .
+
+place:osm_way_38510469 a etype:Shelter ;
+    etype:has_elevation "2439"^^xsd:integer ;
+    etype:has_latitude "46.2149333"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.900701"^^xsd:decimal ;
+    etype:has_name "Rifugio Stoppani" ;
+    etype:has_placeId "osm:way/38510469" ;
+    etype:has_weatherPoint weatherpoint:G024-013 .
+
+place:osm_way_38564018 a etype:Shelter ;
+    etype:has_elevation "1823"^^xsd:integer ;
+    etype:has_latitude "46.129947"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Lorenzo_Dorsino ;
+    etype:has_longitude "10.8805046"^^xsd:decimal ;
+    etype:has_name "Rifugio Cacciatore" ;
+    etype:has_placeId "osm:way/38564018" ;
+    etype:has_weatherPoint weatherpoint:G020-013 .
+
+weatherpoint:G020-013 a etype:WeatherPoint .
+
+municipality:San_Lorenzo_Dorsino a etype:Municipality .
+
+place:osm_way_38564403 a etype:Shelter ;
+    etype:has_elevation "2404"^^xsd:integer ;
+    etype:has_latitude "46.1424346"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Lorenzo_Dorsino ;
+    etype:has_longitude "10.8694778"^^xsd:decimal ;
+    etype:has_name "Rifugio Val d'Ambiez - Silvio Agostini" ;
+    etype:has_placeId "osm:way/38564403" ;
+    etype:has_weatherPoint weatherpoint:G020-012 .
+
+weatherpoint:G020-012 a etype:WeatherPoint .
+
+place:osm_way_38612573 a etype:Shelter ;
+    etype:has_elevation "2174"^^xsd:integer ;
+    etype:has_latitude "46.1752428"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.876025"^^xsd:decimal ;
+    etype:has_name "Rifugio Maria e Alberto al Brentei" ;
+    etype:has_placeId "osm:way/38612573" ;
+    etype:has_weatherPoint weatherpoint:G022-013 .
+
+weatherpoint:G022-013 a etype:WeatherPoint .
+
+place:osm_way_38613134 a etype:Shelter ;
+    etype:has_elevation "2271"^^xsd:integer ;
+    etype:has_latitude "46.1920149"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.8821454"^^xsd:decimal ;
+    etype:has_name "Rifugio Francis Fox Tuckett" ;
+    etype:has_placeId "osm:way/38613134" ;
+    etype:has_weatherPoint weatherpoint:G023-013 .
+
+weatherpoint:G023-013 a etype:WeatherPoint .
+
+place:osm_way_38912305 a etype:Shelter ;
+    etype:has_latitude "46.0232641"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Trento ;
+    etype:has_longitude "11.0378016"^^xsd:decimal ;
+    etype:has_placeId "osm:way/38912305" ;
+    etype:has_weatherPoint weatherpoint:G015-018 .
+
+municipality:Trento a etype:Municipality .
+
+weatherpoint:G015-018 a etype:WeatherPoint .
+
+place:osm_way_39687327 a etype:Shelter ;
+    etype:has_elevation "2580"^^xsd:integer ;
+    etype:has_latitude "46.1739418"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.8919996"^^xsd:decimal ;
+    etype:has_name "Rifugio Alimonta" ;
+    etype:has_placeId "osm:way/39687327" ;
+    etype:has_weatherPoint weatherpoint:G022-013 .
+
+municipality:Canazei a etype:Municipality .
+
+place:osm_way_42223145 a etype:Shelter ;
+    etype:has_elevation "3152"^^xsd:integer ;
+    etype:has_latitude "46.5089703"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8281424"^^xsd:decimal ;
+    etype:has_name "Rifugio Capanna Piz Fassa" ;
+    etype:has_placeId "osm:way/42223145" ;
+    etype:has_weatherPoint weatherpoint:G037-041 .
+
+weatherpoint:G037-041 a etype:WeatherPoint .
+
+place:osm_way_42224521 a etype:Shelter ;
+    etype:has_elevation "2869"^^xsd:integer ;
+    etype:has_latitude "46.514612"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8232878"^^xsd:decimal ;
+    etype:has_name "Rifugio Boé" ;
+    etype:has_placeId "osm:way/42224521" ;
+    etype:has_weatherPoint weatherpoint:G037-041 .
+
+place:osm_way_42253280 a etype:Shelter ;
+    etype:has_elevation "2848"^^xsd:integer ;
+    etype:has_latitude "46.5018889"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8123954"^^xsd:decimal ;
+    etype:has_name "Rifugio Forcella Pordoi" ;
+    etype:has_placeId "osm:way/42253280" ;
+    etype:has_weatherPoint weatherpoint:G036-041 .
+
+weatherpoint:G036-041 a etype:WeatherPoint .
+
+place:osm_way_42257301 a etype:Shelter ;
+    etype:has_elevation "2948"^^xsd:integer ;
+    etype:has_latitude "46.5004415"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8077105"^^xsd:decimal ;
+    etype:has_name "Rifugio Maria" ;
+    etype:has_placeId "osm:way/42257301" ;
+    etype:has_weatherPoint weatherpoint:G036-041 .
+
+place:osm_way_42375538 a etype:Shelter ;
+    etype:has_elevation "1588"^^xsd:integer ;
+    etype:has_latitude "45.9004484"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rovereto ;
+    etype:has_longitude "11.1148001"^^xsd:decimal ;
+    etype:has_name "Rifugio Finonchio Fratelli Filzi" ;
+    etype:has_placeId "osm:way/42375538" ;
+    etype:has_weatherPoint weatherpoint:G010-020 .
+
+weatherpoint:G010-020 a etype:WeatherPoint .
+
+municipality:Rovereto a etype:Municipality .
+
+place:osm_way_58507354 a etype:Shelter ;
+    etype:has_elevation "1435"^^xsd:integer ;
+    etype:has_latitude "45.7859519"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Brentonico ;
+    etype:has_longitude "10.8864191"^^xsd:decimal ;
+    etype:has_name "Rifugio Fos-ce" ;
+    etype:has_placeId "osm:way/58507354" ;
+    etype:has_weatherPoint weatherpoint:G005-013 .
+
+weatherpoint:G005-013 a etype:WeatherPoint .
+
+municipality:Brentonico a etype:Municipality .
+
+place:osm_way_59428765 a etype:Shelter ;
+    etype:has_elevation "1618"^^xsd:integer ;
+    etype:has_latitude "45.8078379"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rovereto ;
+    etype:has_longitude "11.0581094"^^xsd:decimal ;
+    etype:has_name "Rifugio Coni Zugna" ;
+    etype:has_placeId "osm:way/59428765" ;
+    etype:has_weatherPoint weatherpoint:G006-018 .
+
+weatherpoint:G006-018 a etype:WeatherPoint .
+
+place:osm_way_59701053 a etype:Shelter ;
+    etype:has_elevation "1648"^^xsd:integer ;
+    etype:has_latitude "46.0501398"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Sella_Giudicarie ;
+    etype:has_longitude "10.6124392"^^xsd:decimal ;
+    etype:has_name "Rifugio Trivena" ;
+    etype:has_placeId "osm:way/59701053" ;
+    etype:has_weatherPoint weatherpoint:G016-004 .
+
+municipality:Sella_Giudicarie a etype:Municipality .
+
+weatherpoint:G016-004 a etype:WeatherPoint .
+
+place:osm_way_59721521 a etype:Shelter ;
+    etype:has_elevation "1324"^^xsd:integer ;
+    etype:has_latitude "46.1210008"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Imer ;
+    etype:has_longitude "11.7951696"^^xsd:decimal ;
+    etype:has_name "Rifugio Vederna" ;
+    etype:has_placeId "osm:way/59721521" ;
+    etype:has_weatherPoint weatherpoint:G019-041 .
+
+weatherpoint:G019-041 a etype:WeatherPoint .
+
+municipality:Imer a etype:Municipality .
+
+place:osm_way_60208512 a etype:Shelter ;
+    etype:has_elevation "1470"^^xsd:integer ;
+    etype:has_latitude "45.8292234"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Mori ;
+    etype:has_longitude "10.9177538"^^xsd:decimal ;
+    etype:has_name "Rifugio Malga Campei" ;
+    etype:has_placeId "osm:way/60208512" ;
+    etype:has_weatherPoint weatherpoint:G006-014 .
+
+municipality:Mori a etype:Municipality .
+
+weatherpoint:G006-014 a etype:WeatherPoint .
+
+place:osm_way_60442163 a etype:Shelter ;
+    etype:has_elevation "2057"^^xsd:integer ;
+    etype:has_latitude "45.8103804"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Brentonico ;
+    etype:has_longitude "10.8903784"^^xsd:decimal ;
+    etype:has_name "Rifugio Altissimo \"Damiano Chiesa\"" ;
+    etype:has_placeId "osm:way/60442163" ;
+    etype:has_weatherPoint weatherpoint:G006-013 .
+
+weatherpoint:G006-013 a etype:WeatherPoint .
+
+place:osm_way_60888512 a etype:Shelter ;
+    etype:has_elevation "1600"^^xsd:integer ;
+    etype:has_latitude "45.9266112"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Riva_del_Garda ;
+    etype:has_longitude "10.7686823"^^xsd:decimal ;
+    etype:has_name "Rifugio Bocca di Trat \"Nino Pernici\"" ;
+    etype:has_placeId "osm:way/60888512" ;
+    etype:has_weatherPoint weatherpoint:G011-009 .
+
+weatherpoint:G011-009 a etype:WeatherPoint .
+
+municipality:Riva_del_Garda a etype:Municipality .
+
+municipality:Arco a etype:Municipality .
+
+place:osm_way_61376550 a etype:Shelter ;
+    etype:has_elevation "2012"^^xsd:integer ;
+    etype:has_latitude "45.9211403"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Arco ;
+    etype:has_longitude "10.9619155"^^xsd:decimal ;
+    etype:has_name "Rifugio Stivo Prospero Marchetti" ;
+    etype:has_placeId "osm:way/61376550" ;
+    etype:has_weatherPoint weatherpoint:G011-015 .
+
+weatherpoint:G011-015 a etype:WeatherPoint .
+
+weatherpoint:G011-011 a etype:WeatherPoint .
+
+place:osm_way_61972114 a etype:Shelter ;
+    etype:has_elevation "972"^^xsd:integer ;
+    etype:has_latitude "45.9327447"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tenno ;
+    etype:has_longitude "10.8386438"^^xsd:decimal ;
+    etype:has_name "Rifugio San Pietro" ;
+    etype:has_placeId "osm:way/61972114" ;
+    etype:has_weatherPoint weatherpoint:G011-011 .
+
+municipality:Tenno a etype:Municipality .
+
+place:osm_way_62030411 a etype:Shelter ;
+    etype:has_elevation "2450"^^xsd:integer ;
+    etype:has_latitude "46.1076518"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pelugo ;
+    etype:has_longitude "10.6261035"^^xsd:decimal ;
+    etype:has_name "Rifugio Carè Alto" ;
+    etype:has_placeId "osm:way/62030411" ;
+    etype:has_weatherPoint weatherpoint:G019-005 .
+
+municipality:Pelugo a etype:Municipality .
+
+weatherpoint:G019-005 a etype:WeatherPoint .
+
+place:osm_way_65400061 a etype:Shelter ;
+    etype:has_elevation "2395"^^xsd:integer ;
+    etype:has_latitude "46.4966886"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Campitello_di_Fassa ;
+    etype:has_longitude "11.7516217"^^xsd:decimal ;
+    etype:has_name "Rifugio Des Alpes" ;
+    etype:has_placeId "osm:way/65400061" ;
+    etype:has_weatherPoint weatherpoint:G036-040 .
+
+weatherpoint:G036-040 a etype:WeatherPoint .
+
+municipality:Spiazzo a etype:Municipality .
+
+place:osm_way_66296759 a etype:Shelter ;
+    etype:has_elevation "2444"^^xsd:integer ;
+    etype:has_latitude "46.2025653"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Spiazzo ;
+    etype:has_longitude "10.5711758"^^xsd:decimal ;
+    etype:has_name "Rifugio Mandrone" ;
+    etype:has_placeId "osm:way/66296759" ;
+    etype:has_weatherPoint weatherpoint:G023-003 .
+
+weatherpoint:G023-003 a etype:WeatherPoint .
+
+place:osm_way_66387405 a etype:Shelter ;
+    etype:has_elevation "2474"^^xsd:integer ;
+    etype:has_latitude "46.1703065"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pieve_Tesino ;
+    etype:has_longitude "11.6043945"^^xsd:decimal ;
+    etype:has_name "Rifugio Cima d'Asta Ottone Brentari" ;
+    etype:has_placeId "osm:way/66387405" ;
+    etype:has_weatherPoint weatherpoint:G022-035 .
+
+weatherpoint:G022-035 a etype:WeatherPoint .
+
+municipality:Pieve_Tesino a etype:Municipality .
+
+weatherpoint:G027-040 a etype:WeatherPoint .
+
+place:osm_way_66403605 a etype:Shelter ;
+    etype:has_elevation "1927"^^xsd:integer ;
+    etype:has_latitude "46.2817551"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.7666968"^^xsd:decimal ;
+    etype:has_name "Rifugio Laghi di Colbricon" ;
+    etype:has_placeId "osm:way/66403605" ;
+    etype:has_weatherPoint weatherpoint:G027-040 .
+
+weatherpoint:G007-007 a etype:WeatherPoint .
+
+place:osm_way_66761907 a etype:Shelter ;
+    etype:has_elevation "1521"^^xsd:integer ;
+    etype:has_latitude "45.8440478"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ledro ;
+    etype:has_longitude "10.6810262"^^xsd:decimal ;
+    etype:has_name "Rifugio Garibaldi" ;
+    etype:has_placeId "osm:way/66761907" ;
+    etype:has_weatherPoint weatherpoint:G007-007 .
+
+municipality:Ledro a etype:Municipality .
+
+place:osm_way_67493498 a etype:Shelter ;
+    etype:has_elevation "1435"^^xsd:integer ;
+    etype:has_latitude "46.1336536"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pieve_Tesino ;
+    etype:has_longitude "11.5989327"^^xsd:decimal ;
+    etype:has_name "Rifugio Malga Sorgazza" ;
+    etype:has_placeId "osm:way/67493498" ;
+    etype:has_weatherPoint weatherpoint:G020-035 .
+
+weatherpoint:G020-035 a etype:WeatherPoint .
+
+place:osm_way_68826696 a etype:Shelter ;
+    etype:has_latitude "46.4983051"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.7912887"^^xsd:decimal ;
+    etype:has_name "Monti Pallidi" ;
+    etype:has_placeId "osm:way/68826696" ;
+    etype:has_weatherPoint weatherpoint:G036-041 .
+
+place:osm_way_68827782 a etype:Shelter ;
+    etype:has_elevation "2214"^^xsd:integer ;
+    etype:has_latitude "46.505959"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.7573656"^^xsd:decimal ;
+    etype:has_name "Carlo Valentini" ;
+    etype:has_placeId "osm:way/68827782" ;
+    etype:has_weatherPoint weatherpoint:G036-040 .
+
+place:osm_way_70144248 a etype:Shelter ;
+    etype:has_latitude "46.1487667"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Scurelle ;
+    etype:has_longitude "11.5143138"^^xsd:decimal ;
+    etype:has_name "Hotel SAT Lagorai" ;
+    etype:has_placeId "osm:way/70144248" ;
+    etype:has_weatherPoint weatherpoint:G021-032 .
+
+weatherpoint:G021-032 a etype:WeatherPoint .
+
+municipality:Scurelle a etype:Municipality .
+
+place:osm_way_71663201 a etype:Shelter ;
+    etype:has_latitude "46.2462742"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ton ;
+    etype:has_longitude "11.1083444"^^xsd:decimal ;
+    etype:has_name "Rifugio Rododendro" ;
+    etype:has_placeId "osm:way/71663201" ;
+    etype:has_weatherPoint weatherpoint:G025-020 .
+
+municipality:Ton a etype:Municipality .
+
+weatherpoint:G025-020 a etype:WeatherPoint .
+
+place:osm_way_74324575 a etype:Shelter ;
+    etype:has_elevation "2489"^^xsd:integer ;
+    etype:has_latitude "46.1506526"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Stenico ;
+    etype:has_longitude "10.8474143"^^xsd:decimal ;
+    etype:has_name "Rifugio XII Apostoli" ;
+    etype:has_placeId "osm:way/74324575" ;
+    etype:has_weatherPoint weatherpoint:G021-012 .
+
+municipality:Stenico a etype:Municipality .
+
+weatherpoint:G021-012 a etype:WeatherPoint .
+
+municipality:Mazzin a etype:Municipality .
+
+place:osm_way_74495656 a etype:Shelter ;
+    etype:has_elevation "2492"^^xsd:integer ;
+    etype:has_latitude "46.4770349"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Mazzin ;
+    etype:has_longitude "11.6639322"^^xsd:decimal ;
+    etype:has_name "Rifugio Antermoia" ;
+    etype:has_placeId "osm:way/74495656" ;
+    etype:has_weatherPoint weatherpoint:G035-037 .
+
+weatherpoint:G035-037 a etype:WeatherPoint .
+
+place:osm_way_74495662 a etype:Shelter ;
+    etype:has_elevation "2243"^^xsd:integer ;
+    etype:has_latitude "46.4580086"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.632589"^^xsd:decimal ;
+    etype:has_name "Rifugio Paul Preuss" ;
+    etype:has_placeId "osm:way/74495662" ;
+    etype:has_weatherPoint weatherpoint:G034-036 .
+
+municipality:San_Giovanni_di_Fassa_-_Sen_Jan a etype:Municipality .
+
+weatherpoint:G034-036 a etype:WeatherPoint .
+
+place:osm_way_74495667 a etype:Shelter ;
+    etype:has_elevation "2247"^^xsd:integer ;
+    etype:has_latitude "46.458555"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6327282"^^xsd:decimal ;
+    etype:has_name "Rifugio Vajolet" ;
+    etype:has_placeId "osm:way/74495667" ;
+    etype:has_weatherPoint weatherpoint:G034-036 .
+
+place:osm_way_75117105 a etype:Shelter ;
+    etype:has_latitude "45.845166"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Nago-Torbole ;
+    etype:has_longitude "10.8951416"^^xsd:decimal ;
+    etype:has_name "Capanna Caduti del Monte Baldo" ;
+    etype:has_placeId "osm:way/75117105" ;
+    etype:has_weatherPoint weatherpoint:G007-013 .
+
+weatherpoint:G007-013 a etype:WeatherPoint .
+
+municipality:Nago-Torbole a etype:Municipality .
+
+place:osm_way_76139910 a etype:Shelter ;
+    etype:has_elevation "3530"^^xsd:integer ;
+    etype:has_latitude "46.399201"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.6357799"^^xsd:decimal ;
+    etype:has_name "Rifugio Mantova al Vioz" ;
+    etype:has_placeId "osm:way/76139910" ;
+    etype:has_weatherPoint weatherpoint:G032-005 .
+
+weatherpoint:G032-005 a etype:WeatherPoint .
+
+place:osm_way_82967465 a etype:Shelter ;
+    etype:has_elevation "1911"^^xsd:integer ;
+    etype:has_latitude "46.0844697"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Valdaone ;
+    etype:has_longitude "10.5625311"^^xsd:decimal ;
+    etype:has_name "Rifugio Val Di Fumo" ;
+    etype:has_placeId "osm:way/82967465" ;
+    etype:has_weatherPoint weatherpoint:G018-003 .
+
+weatherpoint:G018-003 a etype:WeatherPoint .
+
+municipality:Valdaone a etype:Municipality .
+
+place:osm_way_84653322 a etype:Shelter ;
+    etype:has_latitude "46.4454166"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.7709939"^^xsd:decimal ;
+    etype:has_name "Rifugio Ciampac" ;
+    etype:has_placeId "osm:way/84653322" ;
+    etype:has_weatherPoint weatherpoint:G034-040 .
+
+weatherpoint:G034-040 a etype:WeatherPoint .
+
+place:osm_way_84653328 a etype:Shelter ;
+    etype:has_latitude "46.44473"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.7698914"^^xsd:decimal ;
+    etype:has_name "Rifugio Tobià del Giagher" ;
+    etype:has_placeId "osm:way/84653328" ;
+    etype:has_weatherPoint weatherpoint:G034-040 .
+
+municipality:Ala a etype:Municipality .
+
+place:osm_way_87793181 a etype:Shelter ;
+    etype:has_elevation "2221"^^xsd:integer ;
+    etype:has_latitude "45.7236204"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ala ;
+    etype:has_longitude "11.1290037"^^xsd:decimal ;
+    etype:has_name "Rifugio Mario Fraccaroli" ;
+    etype:has_placeId "osm:way/87793181" ;
+    etype:has_weatherPoint weatherpoint:G002-020 .
+
+weatherpoint:G002-020 a etype:WeatherPoint .
+
+place:osm_way_87793189 a etype:Shelter ;
+    etype:has_elevation "1767"^^xsd:integer ;
+    etype:has_latitude "45.7110694"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ala ;
+    etype:has_longitude "11.1400699"^^xsd:decimal ;
+    etype:has_name "Rifugio Pompeo Scalorbi" ;
+    etype:has_placeId "osm:way/87793189" ;
+    etype:has_weatherPoint weatherpoint:G001-020 .
+
+weatherpoint:G001-020 a etype:WeatherPoint .
+
+place:osm_way_87793196 a etype:Shelter ;
+    etype:has_elevation "1530"^^xsd:integer ;
+    etype:has_latitude "45.7034213"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ala ;
+    etype:has_longitude "11.1159372"^^xsd:decimal ;
+    etype:has_name "Rifugio Passo Pertica" ;
+    etype:has_placeId "osm:way/87793196" ;
+    etype:has_weatherPoint weatherpoint:G001-020 .
+
+place:osm_way_88060120 a etype:Shelter ;
+    etype:has_latitude "46.2301625"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pinzolo ;
+    etype:has_longitude "10.8178304"^^xsd:decimal ;
+    etype:has_name "Rifugio Patascoss" ;
+    etype:has_placeId "osm:way/88060120" ;
+    etype:has_weatherPoint weatherpoint:G024-011 .
+
+weatherpoint:G024-011 a etype:WeatherPoint .
+
+place:osm_way_88073995 a etype:Shelter ;
+    etype:has_latitude "46.2226014"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.8484219"^^xsd:decimal ;
+    etype:has_name "Rifugio Spinale" ;
+    etype:has_placeId "osm:way/88073995" ;
+    etype:has_weatherPoint weatherpoint:G024-012 .
+
+weatherpoint:G024-012 a etype:WeatherPoint .
+
+municipality:Dimaro_Folgarida a etype:Municipality .
+
+place:osm_way_94520109 a etype:Shelter ;
+    etype:has_latitude "46.2896444"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Dimaro_Folgarida ;
+    etype:has_longitude "10.8479115"^^xsd:decimal ;
+    etype:has_name "Rosalpina" ;
+    etype:has_placeId "osm:way/94520109" ;
+    etype:has_weatherPoint weatherpoint:G027-012 .
+
+weatherpoint:G027-012 a etype:WeatherPoint .
+
+place:osm_way_94750442 a etype:Shelter ;
+    etype:has_elevation "2372"^^xsd:integer ;
+    etype:has_latitude "46.2092377"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Giustino ;
+    etype:has_longitude "10.7107991"^^xsd:decimal ;
+    etype:has_name "Rifugio Segantini" ;
+    etype:has_placeId "osm:way/94750442" ;
+    etype:has_weatherPoint weatherpoint:G023-007 .
+
+weatherpoint:G023-007 a etype:WeatherPoint .
+
+municipality:Giustino a etype:Municipality .
+
+place:osm_way_94816268 a etype:Shelter ;
+    etype:has_latitude "46.227668"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Vermiglio ;
+    etype:has_longitude "10.5798471"^^xsd:decimal ;
+    etype:has_name "Capanna Presena" ;
+    etype:has_placeId "osm:way/94816268" ;
+    etype:has_weatherPoint weatherpoint:G024-004 .
+
+municipality:Vermiglio a etype:Municipality .
+
+weatherpoint:G024-004 a etype:WeatherPoint .
+
+place:osm_way_94835545 a etype:Shelter ;
+    etype:has_elevation "1956"^^xsd:integer ;
+    etype:has_latitude "46.1448945"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Caderzone_Terme ;
+    etype:has_longitude "10.7047547"^^xsd:decimal ;
+    etype:has_name "Rifugio San Giuliano" ;
+    etype:has_placeId "osm:way/94835545" ;
+    etype:has_weatherPoint weatherpoint:G021-007 .
+
+municipality:Caderzone_Terme a etype:Municipality .
+
+weatherpoint:G021-007 a etype:WeatherPoint .
+
+place:osm_way_95420781 a etype:Shelter ;
+    etype:has_latitude "46.4837908"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.7905778"^^xsd:decimal ;
+    etype:has_name "Rifugio Ciampolin" ;
+    etype:has_placeId "osm:way/95420781" ;
+    etype:has_weatherPoint weatherpoint:G036-041 .
+
+place:osm_way_95420782 a etype:Shelter ;
+    etype:has_elevation "2225"^^xsd:integer ;
+    etype:has_latitude "46.5036876"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.752035"^^xsd:decimal ;
+    etype:has_name "Rifugio Salei" ;
+    etype:has_placeId "osm:way/95420782" ;
+    etype:has_weatherPoint weatherpoint:G036-040 .
+
+place:osm_way_95467392 a etype:Shelter ;
+    etype:has_elevation "1925"^^xsd:integer ;
+    etype:has_latitude "46.4762149"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rumo ;
+    etype:has_longitude "10.9856532"^^xsd:decimal ;
+    etype:has_name "Rifugio Maddalene" ;
+    etype:has_placeId "osm:way/95467392" ;
+    etype:has_weatherPoint weatherpoint:G035-016 .
+
+municipality:Rumo a etype:Municipality .
+
+weatherpoint:G035-016 a etype:WeatherPoint .
+
+weatherpoint:G032-007 a etype:WeatherPoint .
+
+place:osm_way_95592069 a etype:Shelter ;
+    etype:has_latitude "46.3998433"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.6906527"^^xsd:decimal ;
+    etype:has_name "Rifugio Torbi" ;
+    etype:has_placeId "osm:way/95592069" ;
+    etype:has_weatherPoint weatherpoint:G032-007 .
+
+place:osm_way_95877357 a etype:Shelter ;
+    etype:has_elevation "2301"^^xsd:integer ;
+    etype:has_latitude "46.2434159"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Vermiglio ;
+    etype:has_longitude "10.6552368"^^xsd:decimal ;
+    etype:has_name "Rifugio Stavèl Francesco Denza" ;
+    etype:has_placeId "osm:way/95877357" ;
+    etype:has_weatherPoint weatherpoint:G025-006 .
+
+weatherpoint:G025-006 a etype:WeatherPoint .
+
+municipality:Cles a etype:Municipality .
+
+place:osm_way_96109724 a etype:Shelter ;
+    etype:has_elevation "1988"^^xsd:integer ;
+    etype:has_latitude "46.3221978"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Cles ;
+    etype:has_longitude "10.9526937"^^xsd:decimal ;
+    etype:has_name "Rifugio Peller" ;
+    etype:has_placeId "osm:way/96109724" ;
+    etype:has_weatherPoint weatherpoint:G028-015 .
+
+weatherpoint:G028-015 a etype:WeatherPoint .
+
+place:osm_way_97502116 a etype:Shelter ;
+    etype:has_elevation "1205"^^xsd:integer ;
+    etype:has_latitude "46.3186557"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predaia ;
+    etype:has_longitude "11.1352296"^^xsd:decimal ;
+    etype:has_name "Rifugio Sores" ;
+    etype:has_placeId "osm:way/97502116" ;
+    etype:has_weatherPoint weatherpoint:G028-021 .
+
+place:osm_way_97941683 a etype:Shelter ;
+    etype:has_elevation "2304"^^xsd:integer ;
+    etype:has_latitude "46.5044298"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Campitello_di_Fassa ;
+    etype:has_longitude "11.7009175"^^xsd:decimal ;
+    etype:has_name "Plattkofelhütte - Rifugio Sasso Piatto" ;
+    etype:has_placeId "osm:way/97941683" ;
+    etype:has_weatherPoint weatherpoint:G036-038 .
+
+place:osm_way_99249959 a etype:Shelter ;
+    etype:has_latitude "45.9637897"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Aldeno ;
+    etype:has_longitude "11.0729193"^^xsd:decimal ;
+    etype:has_name "Rifugio Valstornada" ;
+    etype:has_placeId "osm:way/99249959" ;
+    etype:has_weatherPoint weatherpoint:G012-019 .
+
+municipality:Aldeno a etype:Municipality .
+
+weatherpoint:G012-019 a etype:WeatherPoint .
+
+place:osm_way_99249960 a etype:Shelter ;
+    etype:has_elevation "1008"^^xsd:integer ;
+    etype:has_latitude "45.9635476"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Aldeno ;
+    etype:has_longitude "11.0726334"^^xsd:decimal ;
+    etype:has_name "Rifugio Cacciatori Aldeno" ;
+    etype:has_placeId "osm:way/99249960" ;
+    etype:has_weatherPoint weatherpoint:G012-019 .
+
+weatherpoint:G022-033 a etype:WeatherPoint .
+
+place:osm_way_103589635 a etype:Shelter ;
+    etype:has_elevation "1846"^^xsd:integer ;
+    etype:has_latitude "46.1704086"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Scurelle ;
+    etype:has_longitude "11.5400074"^^xsd:decimal ;
+    etype:has_name "Rifugio Malga Consèria" ;
+    etype:has_placeId "osm:way/103589635" ;
+    etype:has_weatherPoint weatherpoint:G022-033 .
+
+weatherpoint:G034-043 a etype:WeatherPoint .
+
+place:osm_way_107175590 a etype:Shelter ;
+    etype:has_elevation "2700"^^xsd:integer ;
+    etype:has_latitude "46.4446281"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8613462"^^xsd:decimal ;
+    etype:has_name "Rifugio Capanna al Ghiacciaio" ;
+    etype:has_placeId "osm:way/107175590" ;
+    etype:has_weatherPoint weatherpoint:G034-043 .
+
+place:osm_way_107176081 a etype:Shelter ;
+    etype:has_elevation "2090"^^xsd:integer ;
+    etype:has_latitude "46.4577172"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8648072"^^xsd:decimal ;
+    etype:has_name "Rifugio Cima Undici" ;
+    etype:has_placeId "osm:way/107176081" ;
+    etype:has_weatherPoint weatherpoint:G034-043 .
+
+place:osm_way_107176085 a etype:Shelter ;
+    etype:has_latitude "46.463453"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8619958"^^xsd:decimal ;
+    etype:has_name "Rifugio Marmolada Castiglioni" ;
+    etype:has_placeId "osm:way/107176085" ;
+    etype:has_weatherPoint weatherpoint:G035-043 .
+
+weatherpoint:G035-043 a etype:WeatherPoint .
+
+place:osm_way_114275538 a etype:Shelter ;
+    etype:has_elevation "1719"^^xsd:integer ;
+    etype:has_latitude "46.0538318"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Novaledo ;
+    etype:has_longitude "11.3412837"^^xsd:decimal ;
+    etype:has_name "Agriturismo Malga Masi" ;
+    etype:has_placeId "osm:way/114275538" ;
+    etype:has_weatherPoint weatherpoint:G016-027 .
+
+weatherpoint:G016-027 a etype:WeatherPoint .
+
+municipality:Novaledo a etype:Municipality .
+
+municipality:Moena a etype:Municipality .
+
+place:osm_way_116380592 a etype:Shelter ;
+    etype:has_latitude "46.356253"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Moena ;
+    etype:has_longitude "11.6937262"^^xsd:decimal ;
+    etype:has_name "Rifugio la Rezila" ;
+    etype:has_placeId "osm:way/116380592" ;
+    etype:has_weatherPoint weatherpoint:G030-038 .
+
+weatherpoint:G030-038 a etype:WeatherPoint .
+
+place:osm_way_116506300 a etype:Shelter ;
+    etype:has_elevation "2050"^^xsd:integer ;
+    etype:has_latitude "46.428526"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.7234908"^^xsd:decimal ;
+    etype:has_name "Rifugio Buffaure" ;
+    etype:has_placeId "osm:way/116506300" ;
+    etype:has_weatherPoint weatherpoint:G033-039 .
+
+weatherpoint:G033-039 a etype:WeatherPoint .
+
+place:osm_way_116507550 a etype:Shelter ;
+    etype:has_elevation "2213"^^xsd:integer ;
+    etype:has_latitude "46.4288207"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.7315409"^^xsd:decimal ;
+    etype:has_name "Baita Cuz" ;
+    etype:has_placeId "osm:way/116507550" ;
+    etype:has_weatherPoint weatherpoint:G033-039 .
+
+place:osm_way_117124409 a etype:Shelter ;
+    etype:has_elevation "1246"^^xsd:integer ;
+    etype:has_latitude "46.4757758"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Borgo_d_Anaunia ;
+    etype:has_longitude "11.1058961"^^xsd:decimal ;
+    etype:has_name "Trattoria Arnica" ;
+    etype:has_placeId "osm:way/117124409" ;
+    etype:has_weatherPoint weatherpoint:G035-020 .
+
+municipality:Borgo_d_Anaunia a etype:Municipality .
+
+weatherpoint:G035-020 a etype:WeatherPoint .
+
+place:osm_way_118218390 a etype:Shelter ;
+    etype:has_elevation "568"^^xsd:integer ;
+    etype:has_latitude "45.8839248"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Riva_del_Garda ;
+    etype:has_longitude "10.8300583"^^xsd:decimal ;
+    etype:has_name "Capanna Santa Barbara" ;
+    etype:has_placeId "osm:way/118218390" ;
+    etype:has_weatherPoint weatherpoint:G009-011 .
+
+weatherpoint:G009-011 a etype:WeatherPoint .
+
+place:osm_way_118394979 a etype:Shelter ;
+    etype:has_elevation "615"^^xsd:integer ;
+    etype:has_latitude "46.0361712"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Trento ;
+    etype:has_longitude "11.1539403"^^xsd:decimal ;
+    etype:has_name "Rifugio Bindesi - Pino Prati" ;
+    etype:has_placeId "osm:way/118394979" ;
+    etype:has_weatherPoint weatherpoint:G016-021 .
+
+weatherpoint:G016-021 a etype:WeatherPoint .
+
+place:osm_way_119917913 a etype:Shelter ;
+    etype:has_elevation "1770"^^xsd:integer ;
+    etype:has_latitude "46.2416207"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pinzolo ;
+    etype:has_longitude "10.8002244"^^xsd:decimal ;
+    etype:has_name "Rifugio Lago di Nambino" ;
+    etype:has_placeId "osm:way/119917913" ;
+    etype:has_weatherPoint weatherpoint:G025-010 .
+
+weatherpoint:G025-010 a etype:WeatherPoint .
+
+municipality:Pellizzano a etype:Municipality .
+
+place:osm_way_120201443 a etype:Shelter ;
+    etype:has_latitude "46.2980106"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pellizzano ;
+    etype:has_longitude "10.7630928"^^xsd:decimal ;
+    etype:has_name "Rifugio Alpino Fazzon" ;
+    etype:has_placeId "osm:way/120201443" ;
+    etype:has_weatherPoint weatherpoint:G027-009 .
+
+weatherpoint:G027-009 a etype:WeatherPoint .
+
+place:osm_way_120229927 a etype:Shelter ;
+    etype:has_elevation "2426"^^xsd:integer ;
+    etype:has_latitude "46.4403844"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rabbi ;
+    etype:has_longitude "10.8208383"^^xsd:decimal ;
+    etype:has_name "Rifugio Stella Alpina Al Lago Corvo" ;
+    etype:has_placeId "osm:way/120229927" ;
+    etype:has_weatherPoint weatherpoint:G033-011 .
+
+weatherpoint:G033-011 a etype:WeatherPoint .
+
+municipality:Rabbi a etype:Municipality .
+
+place:osm_way_121064776 a etype:Shelter ;
+    etype:has_elevation "1825"^^xsd:integer ;
+    etype:has_latitude "46.1998063"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.85813"^^xsd:decimal ;
+    etype:has_name "Rifugio Casinei" ;
+    etype:has_placeId "osm:way/121064776" ;
+    etype:has_weatherPoint weatherpoint:G023-012 .
+
+weatherpoint:G023-012 a etype:WeatherPoint .
+
+place:osm_way_121238252 a etype:Shelter ;
+    etype:has_latitude "46.0885887"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Lorenzo_Dorsino ;
+    etype:has_longitude "10.9111494"^^xsd:decimal ;
+    etype:has_name "Alpenrose" ;
+    etype:has_placeId "osm:way/121238252" ;
+    etype:has_weatherPoint weatherpoint:G018-014 .
+
+weatherpoint:G018-014 a etype:WeatherPoint .
+
+place:osm_way_121260857 a etype:Shelter ;
+    etype:has_elevation "1426"^^xsd:integer ;
+    etype:has_latitude "46.0526256"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Roncegno_Terme ;
+    etype:has_longitude "11.3595986"^^xsd:decimal ;
+    etype:has_name "Rifugio Erterle" ;
+    etype:has_placeId "osm:way/121260857" ;
+    etype:has_weatherPoint weatherpoint:G016-028 .
+
+weatherpoint:G016-028 a etype:WeatherPoint .
+
+place:osm_way_121789060 a etype:Shelter ;
+    etype:has_elevation "1575"^^xsd:integer ;
+    etype:has_latitude "46.1572244"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Molveno ;
+    etype:has_longitude "10.9546275"^^xsd:decimal ;
+    etype:has_name "Rifugio La Montanara" ;
+    etype:has_placeId "osm:way/121789060" ;
+    etype:has_weatherPoint weatherpoint:G021-015 .
+
+weatherpoint:G021-015 a etype:WeatherPoint .
+
+place:osm_way_121812828 a etype:Shelter ;
+    etype:has_elevation "3021"^^xsd:integer ;
+    etype:has_latitude "46.1686646"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Spiazzo ;
+    etype:has_longitude "10.5648842"^^xsd:decimal ;
+    etype:has_name "Rifugio ai Caduti dell'Adamello" ;
+    etype:has_placeId "osm:way/121812828" ;
+    etype:has_weatherPoint weatherpoint:G022-003 .
+
+weatherpoint:G022-003 a etype:WeatherPoint .
+
+place:osm_way_122023472 a etype:Shelter ;
+    etype:has_elevation "1949"^^xsd:integer ;
+    etype:has_latitude "46.4471951"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6401112"^^xsd:decimal ;
+    etype:has_name "Rifugio Gardeccia" ;
+    etype:has_placeId "osm:way/122023472" ;
+    etype:has_weatherPoint weatherpoint:G034-036 .
+
+place:osm_way_122118920 a etype:Shelter ;
+    etype:has_latitude "46.4474911"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6391872"^^xsd:decimal ;
+    etype:has_name "Rifugio Stella Alpina" ;
+    etype:has_placeId "osm:way/122118920" ;
+    etype:has_weatherPoint weatherpoint:G034-036 .
+
+place:osm_way_122374773 a etype:Shelter ;
+    etype:has_elevation "2530"^^xsd:integer ;
+    etype:has_latitude "46.3967405"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.7625526"^^xsd:decimal ;
+    etype:has_name "Rifugio Passo delle Selle" ;
+    etype:has_placeId "osm:way/122374773" ;
+    etype:has_weatherPoint weatherpoint:G032-040 .
+
+weatherpoint:G032-040 a etype:WeatherPoint .
+
+weatherpoint:G032-039 a etype:WeatherPoint .
+
+place:osm_way_122374780 a etype:Shelter ;
+    etype:has_elevation "2041"^^xsd:integer ;
+    etype:has_latitude "46.3946206"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.7403115"^^xsd:decimal ;
+    etype:has_name "Rifugio Taramelli" ;
+    etype:has_placeId "osm:way/122374780" ;
+    etype:has_weatherPoint weatherpoint:G032-039 .
+
+place:osm_way_125155395 a etype:Shelter ;
+    etype:has_elevation "1792"^^xsd:integer ;
+    etype:has_latitude "46.1346583"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Scurelle ;
+    etype:has_longitude "11.5445048"^^xsd:decimal ;
+    etype:has_name "Rifugio Malga Caldenave \"Claudio e Renzo\"" ;
+    etype:has_placeId "osm:way/125155395" ;
+    etype:has_weatherPoint weatherpoint:G020-033 .
+
+weatherpoint:G020-033 a etype:WeatherPoint .
+
+place:osm_way_125474653 a etype:Shelter ;
+    etype:has_latitude "46.3427159"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.7476073"^^xsd:decimal ;
+    etype:has_placeId "osm:way/125474653" ;
+    etype:has_weatherPoint weatherpoint:G029-009 .
+
+weatherpoint:G029-009 a etype:WeatherPoint .
+
+place:osm_way_125480046 a etype:Shelter ;
+    etype:has_elevation "1295"^^xsd:integer ;
+    etype:has_latitude "46.2348813"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Altavalle ;
+    etype:has_longitude "11.2515553"^^xsd:decimal ;
+    etype:has_name "Rifugio Potzmauer" ;
+    etype:has_placeId "osm:way/125480046" ;
+    etype:has_weatherPoint weatherpoint:G024-024 .
+
+weatherpoint:G024-024 a etype:WeatherPoint .
+
+municipality:Altavalle a etype:Municipality .
+
+place:osm_way_127204295 a etype:Shelter ;
+    etype:has_elevation "2182"^^xsd:integer ;
+    etype:has_latitude "46.2985848"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8043575"^^xsd:decimal ;
+    etype:has_name "Baita Segantini" ;
+    etype:has_placeId "osm:way/127204295" ;
+    etype:has_weatherPoint weatherpoint:G027-041 .
+
+weatherpoint:G027-041 a etype:WeatherPoint .
+
+place:osm_way_127204302 a etype:Shelter ;
+    etype:has_elevation "2084"^^xsd:integer ;
+    etype:has_latitude "46.3006569"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.7925601"^^xsd:decimal ;
+    etype:has_name "Capanna Cervino" ;
+    etype:has_placeId "osm:way/127204302" ;
+    etype:has_weatherPoint weatherpoint:G027-041 .
+
+place:osm_way_129947081 a etype:Shelter ;
+    etype:has_elevation "2280"^^xsd:integer ;
+    etype:has_latitude "46.2442914"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8543039"^^xsd:decimal ;
+    etype:has_name "Rifugio Pradidali" ;
+    etype:has_placeId "osm:way/129947081" ;
+    etype:has_weatherPoint weatherpoint:G025-043 .
+
+weatherpoint:G025-043 a etype:WeatherPoint .
+
+place:osm_way_130038304 a etype:Shelter ;
+    etype:has_elevation "2484"^^xsd:integer ;
+    etype:has_latitude "46.4953947"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Campitello_di_Fassa ;
+    etype:has_longitude "11.7480485"^^xsd:decimal ;
+    etype:has_name "Rifugio Col Rodella" ;
+    etype:has_placeId "osm:way/130038304" ;
+    etype:has_weatherPoint weatherpoint:G036-040 .
+
+place:osm_way_145271608 a etype:Shelter ;
+    etype:has_latitude "46.2803436"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Conta ;
+    etype:has_longitude "11.0060357"^^xsd:decimal ;
+    etype:has_name "Rifugio Fontana" ;
+    etype:has_placeId "osm:way/145271608" ;
+    etype:has_weatherPoint weatherpoint:G027-017 .
+
+weatherpoint:G027-017 a etype:WeatherPoint .
+
+municipality:Conta a etype:Municipality .
+
+place:osm_way_145590826 a etype:Shelter ;
+    etype:has_elevation "930"^^xsd:integer ;
+    etype:has_latitude "46.2445063"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ton ;
+    etype:has_longitude "11.0826807"^^xsd:decimal ;
+    etype:has_name "Baita Portolo" ;
+    etype:has_placeId "osm:way/145590826" ;
+    etype:has_weatherPoint weatherpoint:G025-019 .
+
+weatherpoint:G025-019 a etype:WeatherPoint .
+
+place:osm_way_148232848 a etype:Shelter ;
+    etype:has_latitude "46.2774964"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ton ;
+    etype:has_longitude "11.1060712"^^xsd:decimal ;
+    etype:has_name "Prima Baita Malachino" ;
+    etype:has_placeId "osm:way/148232848" ;
+    etype:has_weatherPoint weatherpoint:G026-020 .
+
+weatherpoint:G026-020 a etype:WeatherPoint .
+
+weatherpoint:G035-036 a etype:WeatherPoint .
+
+place:osm_way_152250683 a etype:Shelter ;
+    etype:has_elevation "2600"^^xsd:integer ;
+    etype:has_latitude "46.474036"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6387736"^^xsd:decimal ;
+    etype:has_name "Rifugio Passo Principe - Grasleitenpasshütte" ;
+    etype:has_placeId "osm:way/152250683" ;
+    etype:has_weatherPoint weatherpoint:G035-036 .
+
+place:osm_way_160080025 a etype:Shelter ;
+    etype:has_elevation "2250"^^xsd:integer ;
+    etype:has_latitude "46.2812137"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Vermiglio ;
+    etype:has_longitude "10.5797846"^^xsd:decimal ;
+    etype:has_name "Rifugio Malga Valbiolo" ;
+    etype:has_placeId "osm:way/160080025" ;
+    etype:has_weatherPoint weatherpoint:G027-004 .
+
+weatherpoint:G027-004 a etype:WeatherPoint .
+
+weatherpoint:G022-010 a etype:WeatherPoint .
+
+place:osm_way_162774975 a etype:Shelter ;
+    etype:has_elevation "2100"^^xsd:integer ;
+    etype:has_latitude "46.1671243"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Giustino ;
+    etype:has_longitude "10.8063331"^^xsd:decimal ;
+    etype:has_name "Rifugio Doss del Sabion" ;
+    etype:has_placeId "osm:way/162774975" ;
+    etype:has_weatherPoint weatherpoint:G022-010 .
+
+place:osm_way_165309363 a etype:Shelter ;
+    etype:has_elevation "1455"^^xsd:integer ;
+    etype:has_latitude "45.920396"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Lusern_-_Luserna ;
+    etype:has_longitude "11.3381194"^^xsd:decimal ;
+    etype:has_name "Khesar von Kåmp - Malga Campo" ;
+    etype:has_placeId "osm:way/165309363" ;
+    etype:has_weatherPoint weatherpoint:G011-027 .
+
+municipality:Lusern_-_Luserna a etype:Municipality .
+
+weatherpoint:G011-027 a etype:WeatherPoint .
+
+place:osm_way_168485242 a etype:Shelter ;
+    etype:has_elevation "2008"^^xsd:integer ;
+    etype:has_latitude "46.3703908"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.66101"^^xsd:decimal ;
+    etype:has_name "Rifugio Scoiattolo" ;
+    etype:has_placeId "osm:way/168485242" ;
+    etype:has_weatherPoint weatherpoint:G031-006 .
+
+place:osm_way_172769987 a etype:Shelter ;
+    etype:has_elevation "2432"^^xsd:integer ;
+    etype:has_latitude "46.4742837"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8341765"^^xsd:decimal ;
+    etype:has_name "Rifugio Vièl dal Pan - Bindelweghütte" ;
+    etype:has_placeId "osm:way/172769987" ;
+    etype:has_weatherPoint weatherpoint:G035-042 .
+
+weatherpoint:G035-042 a etype:WeatherPoint .
+
+place:osm_way_172785016 a etype:Shelter ;
+    etype:has_elevation "2280"^^xsd:integer ;
+    etype:has_latitude "46.4198542"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6307056"^^xsd:decimal ;
+    etype:has_name "Baita Marino Pederiva" ;
+    etype:has_placeId "osm:way/172785016" ;
+    etype:has_weatherPoint weatherpoint:G033-036 .
+
+weatherpoint:G033-036 a etype:WeatherPoint .
+
+place:osm_way_172785021 a etype:Shelter ;
+    etype:has_elevation "2129"^^xsd:integer ;
+    etype:has_latitude "46.4154803"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6146017"^^xsd:decimal ;
+    etype:has_name "Rifugio Paolina" ;
+    etype:has_placeId "osm:way/172785021" ;
+    etype:has_weatherPoint weatherpoint:G033-036 .
+
+place:osm_way_172896399 a etype:Shelter ;
+    etype:has_elevation "2011"^^xsd:integer ;
+    etype:has_latitude "46.4297615"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.8158914"^^xsd:decimal ;
+    etype:has_name "Rifugio Contrin" ;
+    etype:has_placeId "osm:way/172896399" ;
+    etype:has_weatherPoint weatherpoint:G033-042 .
+
+weatherpoint:G033-042 a etype:WeatherPoint .
+
+place:osm_way_173506566 a etype:Shelter ;
+    etype:has_elevation "2085"^^xsd:integer ;
+    etype:has_latitude "46.2494182"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pinzolo ;
+    etype:has_longitude "10.8143425"^^xsd:decimal ;
+    etype:has_name "Rifugio Viviani Pradalago" ;
+    etype:has_placeId "osm:way/173506566" ;
+    etype:has_weatherPoint weatherpoint:G025-011 .
+
+place:osm_way_174538914 a etype:Shelter ;
+    etype:has_elevation "1973"^^xsd:integer ;
+    etype:has_latitude "46.3427936"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.7317656"^^xsd:decimal ;
+    etype:has_name "Nestalp - Malga Campo" ;
+    etype:has_placeId "osm:way/174538914" ;
+    etype:has_weatherPoint weatherpoint:G029-008 .
+
+weatherpoint:G029-008 a etype:WeatherPoint .
+
+place:osm_way_180727615 a etype:Shelter ;
+    etype:has_latitude "46.2413904"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.7777444"^^xsd:decimal ;
+    etype:has_name "Tognola" ;
+    etype:has_placeId "osm:way/180727615" ;
+    etype:has_weatherPoint weatherpoint:G025-040 .
+
+weatherpoint:G025-040 a etype:WeatherPoint .
+
+place:osm_way_181210538 a etype:Shelter ;
+    etype:has_elevation "1638"^^xsd:integer ;
+    etype:has_latitude "46.1976276"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Spiazzo ;
+    etype:has_longitude "10.5967385"^^xsd:decimal ;
+    etype:has_name "Rifugio Adamello Collini al Bedole" ;
+    etype:has_placeId "osm:way/181210538" ;
+    etype:has_weatherPoint weatherpoint:G023-004 .
+
+weatherpoint:G023-004 a etype:WeatherPoint .
+
+place:osm_way_183878988 a etype:Shelter ;
+    etype:has_elevation "2489"^^xsd:integer ;
+    etype:has_latitude "46.1541551"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Lorenzo_Dorsino ;
+    etype:has_longitude "10.8987399"^^xsd:decimal ;
+    etype:has_name "Rifugio Tommaso Pedrotti" ;
+    etype:has_placeId "osm:way/183878988" ;
+    etype:has_weatherPoint weatherpoint:G021-013 .
+
+weatherpoint:G021-013 a etype:WeatherPoint .
+
+place:osm_way_191101601 a etype:Shelter ;
+    etype:has_elevation "1838"^^xsd:integer ;
+    etype:has_latitude "46.1527201"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Fai_della_Paganella ;
+    etype:has_longitude "11.0433473"^^xsd:decimal ;
+    etype:has_name "Rifugio Dosso Larici" ;
+    etype:has_placeId "osm:way/191101601" ;
+    etype:has_weatherPoint weatherpoint:G021-018 .
+
+weatherpoint:G021-018 a etype:WeatherPoint .
+
+municipality:Fai_della_Paganella a etype:Municipality .
+
+place:osm_way_199486712 a etype:Shelter ;
+    etype:has_latitude "46.3801425"^^xsd:decimal ;
+    etype:has_longitude "11.8331158"^^xsd:decimal ;
+    etype:has_name "Rifugio Flora Alpina" ;
+    etype:has_placeId "osm:way/199486712" ;
+    etype:has_weatherPoint weatherpoint:G031-042 .
+
+weatherpoint:G031-042 a etype:WeatherPoint .
+
+place:osm_way_199516790 a etype:Shelter ;
+    etype:has_elevation "2370"^^xsd:integer ;
+    etype:has_latitude "46.4774012"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8147502"^^xsd:decimal ;
+    etype:has_name "Rifugio Fredarola Harbor" ;
+    etype:has_placeId "osm:way/199516790" ;
+    etype:has_weatherPoint weatherpoint:G035-042 .
+
+place:osm_way_199516795 a etype:Shelter ;
+    etype:has_elevation "2423"^^xsd:integer ;
+    etype:has_latitude "46.4784192"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8127004"^^xsd:decimal ;
+    etype:has_name "Rifugio Sass Becè" ;
+    etype:has_placeId "osm:way/199516795" ;
+    etype:has_weatherPoint weatherpoint:G035-042 .
+
+place:osm_way_199519380 a etype:Shelter ;
+    etype:has_elevation "2478"^^xsd:integer ;
+    etype:has_latitude "46.4730404"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8680189"^^xsd:decimal ;
+    etype:has_name "Rifugio Luigi Gorza" ;
+    etype:has_placeId "osm:way/199519380" ;
+    etype:has_weatherPoint weatherpoint:G035-043 .
+
+place:osm_way_199553709 a etype:Shelter ;
+    etype:has_elevation "1982"^^xsd:integer ;
+    etype:has_latitude "46.3926987"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Soraga_di_Fassa ;
+    etype:has_longitude "11.8280579"^^xsd:decimal ;
+    etype:has_name "Rifugio Fuciade" ;
+    etype:has_placeId "osm:way/199553709" ;
+    etype:has_weatherPoint weatherpoint:G032-042 .
+
+weatherpoint:G032-042 a etype:WeatherPoint .
+
+place:osm_way_203462698 a etype:Shelter ;
+    etype:has_elevation "2671"^^xsd:integer ;
+    etype:has_latitude "46.3609254"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predazzo ;
+    etype:has_longitude "11.5595511"^^xsd:decimal ;
+    etype:has_name "Rifugio Torre di Pisa" ;
+    etype:has_placeId "osm:way/203462698" ;
+    etype:has_weatherPoint weatherpoint:G030-034 .
+
+weatherpoint:G030-034 a etype:WeatherPoint .
+
+place:osm_way_203593404 a etype:Shelter ;
+    etype:has_elevation "2064"^^xsd:integer ;
+    etype:has_latitude "46.2259329"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pinzolo ;
+    etype:has_longitude "10.8010824"^^xsd:decimal ;
+    etype:has_name "Baita Natalia" ;
+    etype:has_placeId "osm:way/203593404" ;
+    etype:has_weatherPoint weatherpoint:G024-010 .
+
+weatherpoint:G024-010 a etype:WeatherPoint .
+
+place:osm_way_203593405 a etype:Shelter ;
+    etype:has_elevation "1369"^^xsd:integer ;
+    etype:has_latitude "46.1451007"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Molveno ;
+    etype:has_longitude "10.9437683"^^xsd:decimal ;
+    etype:has_name "Rifugio Malga Andalo" ;
+    etype:has_placeId "osm:way/203593405" ;
+    etype:has_weatherPoint weatherpoint:G021-015 .
+
+place:osm_way_210004305 a etype:Shelter ;
+    etype:has_elevation "1630"^^xsd:integer ;
+    etype:has_latitude "46.2368222"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.9029066"^^xsd:decimal ;
+    etype:has_name "Rifugio Treviso" ;
+    etype:has_placeId "osm:way/210004305" ;
+    etype:has_weatherPoint weatherpoint:G025-044 .
+
+weatherpoint:G025-044 a etype:WeatherPoint .
+
+place:osm_way_211169010 a etype:Shelter ;
+    etype:has_elevation "2100"^^xsd:integer ;
+    etype:has_latitude "46.4820844"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Mazzin ;
+    etype:has_longitude "11.6977417"^^xsd:decimal ;
+    etype:has_name "Rifugio Dona" ;
+    etype:has_placeId "osm:way/211169010" ;
+    etype:has_weatherPoint weatherpoint:G036-038 .
+
+municipality:Folgaria a etype:Municipality .
+
+place:osm_way_225334512 a etype:Shelter ;
+    etype:has_elevation "1417"^^xsd:integer ;
+    etype:has_latitude "45.9134977"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Folgaria ;
+    etype:has_longitude "11.2337046"^^xsd:decimal ;
+    etype:has_name "Hotel Forte Cherle" ;
+    etype:has_placeId "osm:way/225334512" ;
+    etype:has_weatherPoint weatherpoint:G010-024 .
+
+weatherpoint:G010-024 a etype:WeatherPoint .
+
+place:osm_way_228057067 a etype:Shelter ;
+    etype:has_elevation "2120"^^xsd:integer ;
+    etype:has_latitude "46.1424518"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Fai_della_Paganella ;
+    etype:has_longitude "11.036931"^^xsd:decimal ;
+    etype:has_name "Rifugio La Roda" ;
+    etype:has_placeId "osm:way/228057067" ;
+    etype:has_weatherPoint weatherpoint:G020-018 .
+
+weatherpoint:G020-018 a etype:WeatherPoint .
+
+place:osm_way_228433692 a etype:Shelter ;
+    etype:has_elevation "1351"^^xsd:integer ;
+    etype:has_latitude "45.9799387"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Grigno ;
+    etype:has_longitude "11.5914212"^^xsd:decimal ;
+    etype:has_name "Rifugio Barricata" ;
+    etype:has_placeId "osm:way/228433692" ;
+    etype:has_weatherPoint weatherpoint:G013-035 .
+
+municipality:Grigno a etype:Municipality .
+
+weatherpoint:G013-035 a etype:WeatherPoint .
+
+place:osm_way_228873234 a etype:Shelter ;
+    etype:has_elevation "2607"^^xsd:integer ;
+    etype:has_latitude "46.436916"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.6659939"^^xsd:decimal ;
+    etype:has_name "Rifugio Guido Larcher al Cevedale" ;
+    etype:has_placeId "osm:way/228873234" ;
+    etype:has_weatherPoint weatherpoint:G034-006 .
+
+weatherpoint:G034-006 a etype:WeatherPoint .
+
+place:osm_way_232381119 a etype:Shelter ;
+    etype:has_elevation "2437"^^xsd:integer ;
+    etype:has_latitude "46.4606258"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rabbi ;
+    etype:has_longitude "10.7519346"^^xsd:decimal ;
+    etype:has_name "Rifugio Silvio Dorigoni" ;
+    etype:has_placeId "osm:way/232381119" ;
+    etype:has_weatherPoint weatherpoint:G035-009 .
+
+weatherpoint:G035-009 a etype:WeatherPoint .
+
+place:osm_way_240938276 a etype:Shelter ;
+    etype:has_elevation "2575"^^xsd:integer ;
+    etype:has_latitude "46.2674386"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8390215"^^xsd:decimal ;
+    etype:has_name "Rifugio Rosetta \"Giovanni Pedrotti\"" ;
+    etype:has_placeId "osm:way/240938276" ;
+    etype:has_weatherPoint weatherpoint:G026-042 .
+
+weatherpoint:G026-042 a etype:WeatherPoint .
+
+place:osm_way_250271465 a etype:Shelter ;
+    etype:has_elevation "1300"^^xsd:integer ;
+    etype:has_latitude "46.0605263"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castel_Ivano ;
+    etype:has_longitude "11.5521222"^^xsd:decimal ;
+    etype:has_name "Rifugio Monte Lefre" ;
+    etype:has_placeId "osm:way/250271465" ;
+    etype:has_weatherPoint weatherpoint:G017-033 .
+
+weatherpoint:G017-033 a etype:WeatherPoint .
+
+municipality:Castel_Ivano a etype:Municipality .
+
+place:osm_way_255119472 a etype:Shelter ;
+    etype:has_elevation "1947"^^xsd:integer ;
+    etype:has_latitude "46.3414971"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.7902774"^^xsd:decimal ;
+    etype:has_placeId "osm:way/255119472" ;
+    etype:has_weatherPoint weatherpoint:G029-041 .
+
+weatherpoint:G029-041 a etype:WeatherPoint .
+
+place:osm_way_256733995 a etype:Shelter ;
+    etype:has_latitude "46.2902722"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Dimaro_Folgarida ;
+    etype:has_longitude "10.8505432"^^xsd:decimal ;
+    etype:has_name "Rifugio Dario Albasini" ;
+    etype:has_placeId "osm:way/256733995" ;
+    etype:has_weatherPoint weatherpoint:G027-012 .
+
+place:osm_way_262121200 a etype:Shelter ;
+    etype:has_elevation "1536"^^xsd:integer ;
+    etype:has_latitude "45.8964932"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Folgaria ;
+    etype:has_longitude "11.1950373"^^xsd:decimal ;
+    etype:has_name "Stella d'Italia" ;
+    etype:has_placeId "osm:way/262121200" ;
+    etype:has_weatherPoint weatherpoint:G009-022 .
+
+place:osm_way_266025884 a etype:Shelter ;
+    etype:has_elevation "1890"^^xsd:integer ;
+    etype:has_latitude "46.2666309"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pinzolo ;
+    etype:has_longitude "10.8223671"^^xsd:decimal ;
+    etype:has_name "Rifugio Malghette" ;
+    etype:has_placeId "osm:way/266025884" ;
+    etype:has_weatherPoint weatherpoint:G026-011 .
+
+weatherpoint:G026-011 a etype:WeatherPoint .
+
+municipality:Palu_del_Fersina_-_Palai_en_Bersntol a etype:Municipality .
+
+place:osm_way_289394722 a etype:Shelter ;
+    etype:has_elevation "1974"^^xsd:integer ;
+    etype:has_latitude "46.1323304"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Palu_del_Fersina_-_Palai_en_Bersntol ;
+    etype:has_longitude "11.392362"^^xsd:decimal ;
+    etype:has_name "Rifugio Sette Selle" ;
+    etype:has_placeId "osm:way/289394722" ;
+    etype:has_weatherPoint weatherpoint:G020-029 .
+
+weatherpoint:G020-029 a etype:WeatherPoint .
+
+place:osm_way_290693229 a etype:Shelter ;
+    etype:has_latitude "46.4332826"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6645447"^^xsd:decimal ;
+    etype:has_name "Baita La Zondra" ;
+    etype:has_placeId "osm:way/290693229" ;
+    etype:has_weatherPoint weatherpoint:G033-037 .
+
+weatherpoint:G033-037 a etype:WeatherPoint .
+
+weatherpoint:G036-039 a etype:WeatherPoint .
+
+place:osm_way_291725843 a etype:Shelter ;
+    etype:has_elevation "2300"^^xsd:integer ;
+    etype:has_latitude "46.5020842"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Campitello_di_Fassa ;
+    etype:has_longitude "11.7246156"^^xsd:decimal ;
+    etype:has_name "Rifugio Sandro Pertini" ;
+    etype:has_placeId "osm:way/291725843" ;
+    etype:has_weatherPoint weatherpoint:G036-039 .
+
+place:osm_way_292970157 a etype:Shelter ;
+    etype:has_elevation "2281"^^xsd:integer ;
+    etype:has_latitude "46.4201666"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.630125"^^xsd:decimal ;
+    etype:has_name "Rifugio Roda di Vael" ;
+    etype:has_placeId "osm:way/292970157" ;
+    etype:has_weatherPoint weatherpoint:G033-036 .
+
+municipality:Tesero a etype:Municipality .
+
+place:osm_way_293908116 a etype:Shelter ;
+    etype:has_latitude "46.3336659"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tesero ;
+    etype:has_longitude "11.5477882"^^xsd:decimal ;
+    etype:has_name "Rifugio Monte Agnello" ;
+    etype:has_placeId "osm:way/293908116" ;
+    etype:has_weatherPoint weatherpoint:G029-033 .
+
+weatherpoint:G029-033 a etype:WeatherPoint .
+
+municipality:Mezzano a etype:Municipality .
+
+place:osm_way_303193375 a etype:Shelter ;
+    etype:has_elevation "1102"^^xsd:integer ;
+    etype:has_latitude "46.1392164"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Mezzano ;
+    etype:has_longitude "11.8572842"^^xsd:decimal ;
+    etype:has_name "Rifugio Fonteghi" ;
+    etype:has_placeId "osm:way/303193375" ;
+    etype:has_weatherPoint weatherpoint:G020-043 .
+
+weatherpoint:G020-043 a etype:WeatherPoint .
+
+place:osm_way_319933171 a etype:Shelter ;
+    etype:has_elevation "1325"^^xsd:integer ;
+    etype:has_latitude "46.058813"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castello_Tesino ;
+    etype:has_longitude "11.649146"^^xsd:decimal ;
+    etype:has_name "Maso Picosta" ;
+    etype:has_placeId "osm:way/319933171" ;
+    etype:has_weatherPoint weatherpoint:G017-036 .
+
+weatherpoint:G017-036 a etype:WeatherPoint .
+
+weatherpoint:G015-022 a etype:WeatherPoint .
+
+place:osm_way_320980323 a etype:Shelter ;
+    etype:has_elevation "1069"^^xsd:integer ;
+    etype:has_latitude "46.0276086"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Trento ;
+    etype:has_longitude "11.1656518"^^xsd:decimal ;
+    etype:has_name "Rifugio Maranza" ;
+    etype:has_placeId "osm:way/320980323" ;
+    etype:has_weatherPoint weatherpoint:G015-022 .
+
+place:osm_way_355326941 a etype:Shelter ;
+    etype:has_elevation "2329"^^xsd:integer ;
+    etype:has_latitude "46.231342"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8427414"^^xsd:decimal ;
+    etype:has_name "Velo della Madonna" ;
+    etype:has_placeId "osm:way/355326941" ;
+    etype:has_weatherPoint weatherpoint:G024-042 .
+
+weatherpoint:G024-042 a etype:WeatherPoint .
+
+place:osm_way_355347068 a etype:Shelter ;
+    etype:has_elevation "1572"^^xsd:integer ;
+    etype:has_latitude "45.9544206"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Altopiano_della_Vigolana ;
+    etype:has_longitude "11.195496"^^xsd:decimal ;
+    etype:has_name "Rifugio Casarota" ;
+    etype:has_placeId "osm:way/355347068" ;
+    etype:has_weatherPoint weatherpoint:G012-022 .
+
+municipality:Altopiano_della_Vigolana a etype:Municipality .
+
+weatherpoint:G012-022 a etype:WeatherPoint .
+
+place:osm_way_361715944 a etype:Shelter ;
+    etype:has_elevation "1600"^^xsd:integer ;
+    etype:has_latitude "46.2603156"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ziano_di_Fiemme ;
+    etype:has_longitude "11.5989586"^^xsd:decimal ;
+    etype:has_name "Rifugio Baita Monte Cauriol" ;
+    etype:has_placeId "osm:way/361715944" ;
+    etype:has_weatherPoint weatherpoint:G026-035 .
+
+place:osm_way_363001211 a etype:Shelter ;
+    etype:has_elevation "1920"^^xsd:integer ;
+    etype:has_latitude "46.3806445"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Soraga_di_Fassa ;
+    etype:has_longitude "11.8029495"^^xsd:decimal ;
+    etype:has_name "Rifugio Albergo Miralago" ;
+    etype:has_placeId "osm:way/363001211" ;
+    etype:has_weatherPoint weatherpoint:G031-041 .
+
+place:osm_way_363936658 a etype:Shelter ;
+    etype:has_elevation "2300"^^xsd:integer ;
+    etype:has_latitude "46.5004073"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Campitello_di_Fassa ;
+    etype:has_longitude "11.7451847"^^xsd:decimal ;
+    etype:has_name "Rifugio Federico Augusto" ;
+    etype:has_placeId "osm:way/363936658" ;
+    etype:has_weatherPoint weatherpoint:G036-039 .
+
+weatherpoint:G025-004 a etype:WeatherPoint .
+
+place:osm_way_364308783 a etype:Shelter ;
+    etype:has_latitude "46.2389949"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Vermiglio ;
+    etype:has_longitude "10.5805177"^^xsd:decimal ;
+    etype:has_name "Rifugio Passo Paradiso" ;
+    etype:has_placeId "osm:way/364308783" ;
+    etype:has_weatherPoint weatherpoint:G025-004 .
+
+place:osm_way_378752744 a etype:Shelter ;
+    etype:has_elevation "2227"^^xsd:integer ;
+    etype:has_latitude "46.2677764"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.759768"^^xsd:decimal ;
+    etype:has_name "Rifugio Punta Ces" ;
+    etype:has_placeId "osm:way/378752744" ;
+    etype:has_weatherPoint weatherpoint:G026-040 .
+
+weatherpoint:G026-040 a etype:WeatherPoint .
+
+place:osm_way_399458941 a etype:Shelter ;
+    etype:has_elevation "1101"^^xsd:integer ;
+    etype:has_latitude "46.216315"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castello_Tesino ;
+    etype:has_longitude "11.623456"^^xsd:decimal ;
+    etype:has_name "Rifugio Refavaie" ;
+    etype:has_placeId "osm:way/399458941" ;
+    etype:has_weatherPoint weatherpoint:G024-036 .
+
+weatherpoint:G024-036 a etype:WeatherPoint .
+
+place:osm_way_433056659 a etype:Shelter ;
+    etype:has_latitude "46.3363267"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Moena ;
+    etype:has_longitude "11.7070813"^^xsd:decimal ;
+    etype:has_name "Devil's bite" ;
+    etype:has_placeId "osm:way/433056659" ;
+    etype:has_weatherPoint weatherpoint:G029-038 .
+
+weatherpoint:G013-023 a etype:WeatherPoint .
+
+place:osm_way_487174724 a etype:Shelter ;
+    etype:has_elevation "1059"^^xsd:integer ;
+    etype:has_latitude "45.9712677"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Altopiano_della_Vigolana ;
+    etype:has_longitude "11.2244053"^^xsd:decimal ;
+    etype:has_name "Rifugio Paludei" ;
+    etype:has_placeId "osm:way/487174724" ;
+    etype:has_weatherPoint weatherpoint:G013-023 .
+
+place:osm_way_514999294 a etype:Shelter ;
+    etype:has_elevation "2340"^^xsd:integer ;
+    etype:has_latitude "46.4216136"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.7931604"^^xsd:decimal ;
+    etype:has_name "Rifugio Passo di San Nicolo" ;
+    etype:has_placeId "osm:way/514999294" ;
+    etype:has_weatherPoint weatherpoint:G033-041 .
+
+weatherpoint:G033-041 a etype:WeatherPoint .
+
+place:osm_way_534302143 a etype:Shelter ;
+    etype:has_elevation "2275"^^xsd:integer ;
+    etype:has_latitude "46.3974976"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.7207583"^^xsd:decimal ;
+    etype:has_name "Rifugio Vallaccia" ;
+    etype:has_placeId "osm:way/534302143" ;
+    etype:has_weatherPoint weatherpoint:G032-039 .
+
+place:osm_way_627387259 a etype:Shelter ;
+    etype:has_elevation "2011"^^xsd:integer ;
+    etype:has_latitude "46.4161205"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.7821606"^^xsd:decimal ;
+    etype:has_name "Baita alle Cascate" ;
+    etype:has_placeId "osm:way/627387259" ;
+    etype:has_weatherPoint weatherpoint:G033-041 .
+
+place:osm_way_664282658 a etype:Shelter ;
+    etype:has_elevation "1988"^^xsd:integer ;
+    etype:has_latitude "46.4332587"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6639943"^^xsd:decimal ;
+    etype:has_name "Rifugio Baita Checco" ;
+    etype:has_placeId "osm:way/664282658" ;
+    etype:has_weatherPoint weatherpoint:G033-037 .
+
+place:osm_way_664282659 a etype:Shelter ;
+    etype:has_elevation "1986"^^xsd:integer ;
+    etype:has_latitude "46.433734"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6617635"^^xsd:decimal ;
+    etype:has_name "Rifugio Negritella" ;
+    etype:has_placeId "osm:way/664282659" ;
+    etype:has_weatherPoint weatherpoint:G033-037 .
+
+place:osm_way_1092213079 a etype:Shelter ;
+    etype:has_elevation "1998"^^xsd:integer ;
+    etype:has_latitude "46.4338655"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6642725"^^xsd:decimal ;
+    etype:has_name "Rifugio Ciampedie" ;
+    etype:has_placeId "osm:way/1092213079" ;
+    etype:has_weatherPoint weatherpoint:G033-037 .
+
+place:osm_way_1207369723 a etype:Shelter ;
+    etype:has_elevation "2985"^^xsd:integer ;
+    etype:has_latitude "46.3838444"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.6314749"^^xsd:decimal ;
+    etype:has_name "Rifugio Mythe Peio 3000" ;
+    etype:has_placeId "osm:way/1207369723" ;
+    etype:has_weatherPoint weatherpoint:G031-005 .
+
+weatherpoint:G031-005 a etype:WeatherPoint .
+
+place:osm_way_1414138413 a etype:Shelter ;
+    etype:has_latitude "46.1754782"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.8759502"^^xsd:decimal ;
+    etype:has_name "Bivacco Detassis" ;
+    etype:has_placeId "osm:way/1414138413" ;
+    etype:has_weatherPoint weatherpoint:G022-013 .
+
+place:osm_node_440669848 a etype:Shelter ;
+    etype:has_latitude "46.0968642"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Lorenzo_Dorsino ;
+    etype:has_longitude "10.9042741"^^xsd:decimal ;
+    etype:has_name "Bivacco dei Dorsini" ;
+    etype:has_placeId "osm:node/440669848" ;
+    etype:has_weatherPoint weatherpoint:G018-013 .
+
+weatherpoint:G018-013 a etype:WeatherPoint .
+
+place:osm_node_765948541 a etype:Shelter ;
+    etype:has_latitude "46.1808333"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Baselga_di_Pine ;
+    etype:has_longitude "11.3652947"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Fregasoga" ;
+    etype:has_placeId "osm:node/765948541" ;
+    etype:has_weatherPoint weatherpoint:G022-028 .
+
+weatherpoint:G022-028 a etype:WeatherPoint .
+
+municipality:Baselga_di_Pine a etype:Municipality .
+
+place:osm_node_1259738821 a etype:Shelter ;
+    etype:has_elevation "2634"^^xsd:integer ;
+    etype:has_latitude "46.381586"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predazzo ;
+    etype:has_longitude "11.5806382"^^xsd:decimal ;
+    etype:has_name "Bivacco Mario Rigatti" ;
+    etype:has_placeId "osm:node/1259738821" ;
+    etype:has_weatherPoint weatherpoint:G031-034 .
+
+weatherpoint:G031-034 a etype:WeatherPoint .
+
+place:osm_node_1992861127 a etype:Shelter ;
+    etype:has_elevation "2780"^^xsd:integer ;
+    etype:has_latitude "46.2538169"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Dimaro_Folgarida ;
+    etype:has_longitude "10.8921961"^^xsd:decimal ;
+    etype:has_name "Bivacco Fratelli Bonvecchio" ;
+    etype:has_placeId "osm:node/1992861127" ;
+    etype:has_weatherPoint weatherpoint:G025-013 .
+
+weatherpoint:G025-013 a etype:WeatherPoint .
+
+weatherpoint:G013-018 a etype:WeatherPoint .
+
+municipality:Villa_Lagarina a etype:Municipality .
+
+place:osm_node_4199168349 a etype:Shelter ;
+    etype:has_elevation "1552"^^xsd:integer ;
+    etype:has_latitude "45.9779266"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Villa_Lagarina ;
+    etype:has_longitude "11.0354908"^^xsd:decimal ;
+    etype:has_placeId "osm:node/4199168349" ;
+    etype:has_weatherPoint weatherpoint:G013-018 .
+
+place:osm_node_4208866263 a etype:Shelter ;
+    etype:has_elevation "1809"^^xsd:integer ;
+    etype:has_latitude "46.0168288"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Borgo_Valsugana ;
+    etype:has_longitude "11.4883649"^^xsd:decimal ;
+    etype:has_name "Baito Campivelo" ;
+    etype:has_placeId "osm:node/4208866263" ;
+    etype:has_weatherPoint weatherpoint:G015-031 .
+
+weatherpoint:G015-031 a etype:WeatherPoint .
+
+municipality:Borgo_Valsugana a etype:Municipality .
+
+place:osm_node_4308975128 a etype:Shelter ;
+    etype:has_elevation "2384"^^xsd:integer ;
+    etype:has_latitude "46.3745936"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predazzo ;
+    etype:has_longitude "11.5706957"^^xsd:decimal ;
+    etype:has_name "Bivacco Latemar Attilio Sieff" ;
+    etype:has_placeId "osm:node/4308975128" ;
+    etype:has_weatherPoint weatherpoint:G031-034 .
+
+place:osm_node_4944766111 a etype:Shelter ;
+    etype:has_latitude "46.163343"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Molveno ;
+    etype:has_longitude "10.9387277"^^xsd:decimal ;
+    etype:has_placeId "osm:node/4944766111" ;
+    etype:has_weatherPoint weatherpoint:G021-015 .
+
+place:osm_node_5129934767 a etype:Shelter ;
+    etype:has_latitude "46.0255962"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Altopiano_della_Vigolana ;
+    etype:has_longitude "11.1989012"^^xsd:decimal ;
+    etype:has_name "Baito del Gusto" ;
+    etype:has_placeId "osm:node/5129934767" ;
+    etype:has_weatherPoint weatherpoint:G015-023 .
+
+weatherpoint:G015-023 a etype:WeatherPoint .
+
+place:osm_node_7015155900 a etype:Shelter ;
+    etype:has_latitude "46.1612321"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.8696384"^^xsd:decimal ;
+    etype:has_name "Bivacco Castiglioni" ;
+    etype:has_placeId "osm:node/7015155900" ;
+    etype:has_weatherPoint weatherpoint:G021-012 .
+
+weatherpoint:G008-018 a etype:WeatherPoint .
+
+place:osm_node_7112994525 a etype:Shelter ;
+    etype:has_latitude "45.8712862"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rovereto ;
+    etype:has_longitude "11.0433356"^^xsd:decimal ;
+    etype:has_placeId "osm:node/7112994525" ;
+    etype:has_weatherPoint weatherpoint:G008-018 .
+
+place:osm_node_8151727207 a etype:Shelter ;
+    etype:has_latitude "46.1646383"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Strembo ;
+    etype:has_longitude "10.6394213"^^xsd:decimal ;
+    etype:has_name "Baita Cioc" ;
+    etype:has_placeId "osm:node/8151727207" ;
+    etype:has_weatherPoint weatherpoint:G021-005 .
+
+weatherpoint:G021-005 a etype:WeatherPoint .
+
+municipality:Strembo a etype:Municipality .
+
+place:osm_node_8599711278 a etype:Shelter ;
+    etype:has_latitude "46.0767529"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Stenico ;
+    etype:has_longitude "10.858576"^^xsd:decimal ;
+    etype:has_placeId "osm:node/8599711278" ;
+    etype:has_weatherPoint weatherpoint:G017-012 .
+
+weatherpoint:G017-012 a etype:WeatherPoint .
+
+place:osm_node_9069984725 a etype:Shelter ;
+    etype:has_latitude "46.1022327"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Samone ;
+    etype:has_longitude "11.5233809"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Cima" ;
+    etype:has_placeId "osm:node/9069984725" ;
+    etype:has_weatherPoint weatherpoint:G019-033 .
+
+municipality:Samone a etype:Municipality .
+
+weatherpoint:G019-033 a etype:WeatherPoint .
+
+place:osm_node_11081826146 a etype:Shelter ;
+    etype:has_latitude "46.2491574"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canal_San_Bovo ;
+    etype:has_longitude "11.6974994"^^xsd:decimal ;
+    etype:has_placeId "osm:node/11081826146" ;
+    etype:has_weatherPoint weatherpoint:G025-038 .
+
+municipality:Canal_San_Bovo a etype:Municipality .
+
+weatherpoint:G025-038 a etype:WeatherPoint .
+
+place:osm_node_11101614885 a etype:Shelter ;
+    etype:has_elevation "1890"^^xsd:integer ;
+    etype:has_latitude "46.3417351"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Commezzadura ;
+    etype:has_longitude "10.8331966"^^xsd:decimal ;
+    etype:has_name "Bait la Plantola" ;
+    etype:has_placeId "osm:node/11101614885" ;
+    etype:has_weatherPoint weatherpoint:G029-011 .
+
+weatherpoint:G029-011 a etype:WeatherPoint .
+
+municipality:Commezzadura a etype:Municipality .
+
+place:osm_node_11138924815 a etype:Shelter ;
+    etype:has_latitude "46.4316173"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rabbi ;
+    etype:has_longitude "10.775713"^^xsd:decimal ;
+    etype:has_name "Bait Mandrio Buse" ;
+    etype:has_placeId "osm:node/11138924815" ;
+    etype:has_weatherPoint weatherpoint:G033-009 .
+
+weatherpoint:G033-009 a etype:WeatherPoint .
+
+place:osm_node_11138929607 a etype:Shelter ;
+    etype:has_latitude "46.4316462"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rabbi ;
+    etype:has_longitude "10.7757554"^^xsd:decimal ;
+    etype:has_placeId "osm:node/11138929607" ;
+    etype:has_weatherPoint weatherpoint:G033-009 .
+
+weatherpoint:G021-004 a etype:WeatherPoint .
+
+place:osm_node_11164927634 a etype:Shelter ;
+    etype:has_elevation "2909"^^xsd:integer ;
+    etype:has_latitude "46.1642022"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Spiazzo ;
+    etype:has_longitude "10.5927936"^^xsd:decimal ;
+    etype:has_name "Bivacco Begey" ;
+    etype:has_placeId "osm:node/11164927634" ;
+    etype:has_weatherPoint weatherpoint:G021-004 .
+
+place:osm_node_11250433837 a etype:Shelter ;
+    etype:has_latitude "46.1008618"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Torcegno ;
+    etype:has_longitude "11.3820876"^^xsd:decimal ;
+    etype:has_name "Servizio Foreste 2022 (chiuso)" ;
+    etype:has_placeId "osm:node/11250433837" ;
+    etype:has_weatherPoint weatherpoint:G019-028 .
+
+municipality:Torcegno a etype:Municipality .
+
+weatherpoint:G019-028 a etype:WeatherPoint .
+
+place:osm_node_11407409873 a etype:Shelter ;
+    etype:has_latitude "46.3900576"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rabbi ;
+    etype:has_longitude "10.769596"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Fassa" ;
+    etype:has_placeId "osm:node/11407409873" ;
+    etype:has_weatherPoint weatherpoint:G031-009 .
+
+weatherpoint:G031-009 a etype:WeatherPoint .
+
+place:osm_node_12040158050 a etype:Shelter ;
+    etype:has_latitude "46.1172778"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Torcegno ;
+    etype:has_longitude "11.4012661"^^xsd:decimal ;
+    etype:has_name "Servizio foreste 2023 (chiuso)" ;
+    etype:has_placeId "osm:node/12040158050" ;
+    etype:has_weatherPoint weatherpoint:G019-029 .
+
+weatherpoint:G019-029 a etype:WeatherPoint .
+
+place:osm_node_12533599534 a etype:Shelter ;
+    etype:has_latitude "46.0179652"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Bleggio_Superiore ;
+    etype:has_longitude "10.778044"^^xsd:decimal ;
+    etype:has_placeId "osm:node/12533599534" ;
+    etype:has_weatherPoint weatherpoint:G015-010 .
+
+weatherpoint:G015-010 a etype:WeatherPoint .
+
+municipality:Bleggio_Superiore a etype:Municipality .
+
+place:osm_node_12738954989 a etype:Shelter ;
+    etype:has_latitude "46.3025516"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predazzo ;
+    etype:has_longitude "11.635433"^^xsd:decimal ;
+    etype:has_name "Bait dele Fontane" ;
+    etype:has_placeId "osm:node/12738954989" ;
+    etype:has_weatherPoint weatherpoint:G028-036 .
+
+weatherpoint:G028-036 a etype:WeatherPoint .
+
+place:osm_node_13031438527 a etype:Shelter ;
+    etype:has_latitude "46.0300599"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Comano_Terme ;
+    etype:has_longitude "10.9244843"^^xsd:decimal ;
+    etype:has_placeId "osm:node/13031438527" ;
+    etype:has_weatherPoint weatherpoint:G015-014 .
+
+municipality:Cavedine a etype:Municipality .
+
+place:osm_way_34960158 a etype:Shelter ;
+    etype:has_latitude "46.0075171"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Cavedine ;
+    etype:has_longitude "11.0253524"^^xsd:decimal ;
+    etype:has_placeId "osm:way/34960158" ;
+    etype:has_weatherPoint weatherpoint:G014-017 .
+
+weatherpoint:G014-017 a etype:WeatherPoint .
+
+place:osm_way_44030338 a etype:Shelter ;
+    etype:has_elevation "1817"^^xsd:integer ;
+    etype:has_latitude "45.8741889"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Storo ;
+    etype:has_longitude "10.5202245"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Vacil" ;
+    etype:has_placeId "osm:way/44030338" ;
+    etype:has_weatherPoint weatherpoint:G008-002 .
+
+municipality:Storo a etype:Municipality .
+
+weatherpoint:G008-002 a etype:WeatherPoint .
+
+place:osm_way_56096108 a etype:Shelter ;
+    etype:has_elevation "1940"^^xsd:integer ;
+    etype:has_latitude "45.7842637"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Trambileno ;
+    etype:has_longitude "11.185721"^^xsd:decimal ;
+    etype:has_name "Bivacco Marzotto-Sacchi" ;
+    etype:has_placeId "osm:way/56096108" ;
+    etype:has_weatherPoint weatherpoint:G005-022 .
+
+weatherpoint:G005-022 a etype:WeatherPoint .
+
+place:osm_way_59278202 a etype:Shelter ;
+    etype:has_latitude "45.9094813"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Borgo_Chiese ;
+    etype:has_longitude "10.5374305"^^xsd:decimal ;
+    etype:has_name "Casine de Pere" ;
+    etype:has_placeId "osm:way/59278202" ;
+    etype:has_weatherPoint weatherpoint:G010-002 .
+
+municipality:Borgo_Chiese a etype:Municipality .
+
+weatherpoint:G010-002 a etype:WeatherPoint .
+
+place:osm_way_59608064 a etype:Shelter ;
+    etype:has_latitude "45.8633416"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ledro ;
+    etype:has_longitude "10.6266182"^^xsd:decimal ;
+    etype:has_name "Bivacco malga Stigolo" ;
+    etype:has_placeId "osm:way/59608064" ;
+    etype:has_weatherPoint weatherpoint:G008-005 .
+
+weatherpoint:G008-005 a etype:WeatherPoint .
+
+place:osm_way_59700859 a etype:Shelter ;
+    etype:has_elevation "1919"^^xsd:integer ;
+    etype:has_latitude "46.049076"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tione_di_Trento ;
+    etype:has_longitude "10.6624982"^^xsd:decimal ;
+    etype:has_name "Baito Fontana delle Laste" ;
+    etype:has_placeId "osm:way/59700859" ;
+    etype:has_weatherPoint weatherpoint:G016-006 .
+
+municipality:Tione_di_Trento a etype:Municipality .
+
+weatherpoint:G016-006 a etype:WeatherPoint .
+
+place:osm_way_60132987 a etype:Shelter ;
+    etype:has_elevation "858"^^xsd:integer ;
+    etype:has_latitude "45.869832"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ledro ;
+    etype:has_longitude "10.8201995"^^xsd:decimal ;
+    etype:has_name "Bivacco Arcioni" ;
+    etype:has_placeId "osm:way/60132987" ;
+    etype:has_weatherPoint weatherpoint:G008-011 .
+
+weatherpoint:G008-011 a etype:WeatherPoint .
+
+place:osm_way_60134014 a etype:Shelter ;
+    etype:has_elevation "1534"^^xsd:integer ;
+    etype:has_latitude "45.9492169"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pieve_di_Bono-Prezzo ;
+    etype:has_longitude "10.6925359"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Pura" ;
+    etype:has_placeId "osm:way/60134014" ;
+    etype:has_weatherPoint weatherpoint:G012-007 .
+
+municipality:Pieve_di_Bono-Prezzo a etype:Municipality .
+
+weatherpoint:G012-007 a etype:WeatherPoint .
+
+place:osm_way_60889719 a etype:Shelter ;
+    etype:has_latitude "45.9107017"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Riva_del_Garda ;
+    etype:has_longitude "10.7664869"^^xsd:decimal ;
+    etype:has_name "Baita Mirella" ;
+    etype:has_placeId "osm:way/60889719" ;
+    etype:has_weatherPoint weatherpoint:G010-009 .
+
+weatherpoint:G010-009 a etype:WeatherPoint .
+
+place:osm_way_72785844 a etype:Shelter ;
+    etype:has_latitude "46.1756786"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castello-Molina_di_Fiemme ;
+    etype:has_longitude "11.4161339"^^xsd:decimal ;
+    etype:has_placeId "osm:way/72785844" ;
+    etype:has_weatherPoint weatherpoint:G022-029 .
+
+weatherpoint:G022-029 a etype:WeatherPoint .
+
+municipality:Castello-Molina_di_Fiemme a etype:Municipality .
+
+place:osm_way_80974451 a etype:Shelter ;
+    etype:has_latitude "45.9264067"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Riva_del_Garda ;
+    etype:has_longitude "10.7687583"^^xsd:decimal ;
+    etype:has_placeId "osm:way/80974451" ;
+    etype:has_weatherPoint weatherpoint:G011-009 .
+
+place:osm_way_81084047 a etype:Shelter ;
+    etype:has_elevation "1551"^^xsd:integer ;
+    etype:has_latitude "46.2519081"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8222818"^^xsd:decimal ;
+    etype:has_name "Rifugio Forestale" ;
+    etype:has_placeId "osm:way/81084047" ;
+    etype:has_weatherPoint weatherpoint:G025-042 .
+
+weatherpoint:G025-042 a etype:WeatherPoint .
+
+place:osm_way_81112166 a etype:Shelter ;
+    etype:has_latitude "46.2401024"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.817475"^^xsd:decimal ;
+    etype:has_name "Casa Forestale delle Laste" ;
+    etype:has_placeId "osm:way/81112166" ;
+    etype:has_weatherPoint weatherpoint:G025-042 .
+
+place:osm_way_81246071 a etype:Shelter ;
+    etype:has_latitude "46.3288481"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8061387"^^xsd:decimal ;
+    etype:has_name "Baita El Coston" ;
+    etype:has_placeId "osm:way/81246071" ;
+    etype:has_weatherPoint weatherpoint:G029-041 .
+
+place:osm_way_83604244 a etype:Shelter ;
+    etype:has_elevation "1483"^^xsd:integer ;
+    etype:has_latitude "45.8536507"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ledro ;
+    etype:has_longitude "10.6983066"^^xsd:decimal ;
+    etype:has_name "Bivacco malga Pertega" ;
+    etype:has_placeId "osm:way/83604244" ;
+    etype:has_weatherPoint weatherpoint:G008-007 .
+
+weatherpoint:G008-007 a etype:WeatherPoint .
+
+place:osm_way_88488964 a etype:Shelter ;
+    etype:has_latitude "45.7343948"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ala ;
+    etype:has_longitude "11.1075943"^^xsd:decimal ;
+    etype:has_name "Bivacco Sinel" ;
+    etype:has_placeId "osm:way/88488964" ;
+    etype:has_weatherPoint weatherpoint:G002-020 .
+
+place:osm_way_88488966 a etype:Shelter ;
+    etype:has_elevation "2000"^^xsd:integer ;
+    etype:has_latitude "45.7342833"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ala ;
+    etype:has_longitude "11.1077667"^^xsd:decimal ;
+    etype:has_name "Capanna Sinel" ;
+    etype:has_placeId "osm:way/88488966" ;
+    etype:has_weatherPoint weatherpoint:G002-020 .
+
+place:osm_way_93670069 a etype:Shelter ;
+    etype:has_elevation "1120"^^xsd:integer ;
+    etype:has_latitude "46.0550269"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Trento ;
+    etype:has_longitude "11.0349906"^^xsd:decimal ;
+    etype:has_name "Malghet" ;
+    etype:has_placeId "osm:way/93670069" ;
+    etype:has_weatherPoint weatherpoint:G017-017 .
+
+weatherpoint:G017-017 a etype:WeatherPoint .
+
+municipality:Fiave a etype:Municipality .
+
+place:osm_way_94190311 a etype:Shelter ;
+    etype:has_latitude "45.9673593"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Fiave ;
+    etype:has_longitude "10.8326059"^^xsd:decimal ;
+    etype:has_name "Ex Rifugio Monte Misone" ;
+    etype:has_placeId "osm:way/94190311" ;
+    etype:has_weatherPoint weatherpoint:G013-011 .
+
+weatherpoint:G013-011 a etype:WeatherPoint .
+
+place:osm_way_94355999 a etype:Shelter ;
+    etype:has_elevation "1369"^^xsd:integer ;
+    etype:has_latitude "45.7276509"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Avio ;
+    etype:has_longitude "10.9024489"^^xsd:decimal ;
+    etype:has_name "Bivacco Lavacchio" ;
+    etype:has_placeId "osm:way/94355999" ;
+    etype:has_weatherPoint weatherpoint:G002-013 .
+
+municipality:Avio a etype:Municipality .
+
+weatherpoint:G002-013 a etype:WeatherPoint .
+
+place:osm_way_95540954 a etype:Shelter ;
+    etype:has_latitude "46.3906057"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rabbi ;
+    etype:has_longitude "10.7695503"^^xsd:decimal ;
+    etype:has_placeId "osm:way/95540954" ;
+    etype:has_weatherPoint weatherpoint:G031-009 .
+
+place:osm_way_95877649 a etype:Shelter ;
+    etype:has_latitude "46.2750209"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Vermiglio ;
+    etype:has_longitude "10.7084237"^^xsd:decimal ;
+    etype:has_placeId "osm:way/95877649" ;
+    etype:has_weatherPoint weatherpoint:G026-007 .
+
+weatherpoint:G026-007 a etype:WeatherPoint .
+
+place:osm_way_96109726 a etype:Shelter ;
+    etype:has_latitude "46.3078658"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Cles ;
+    etype:has_longitude "10.9270191"^^xsd:decimal ;
+    etype:has_name "Bivacco delle Salare" ;
+    etype:has_placeId "osm:way/96109726" ;
+    etype:has_weatherPoint weatherpoint:G028-014 .
+
+weatherpoint:G028-014 a etype:WeatherPoint .
+
+place:osm_way_96192698 a etype:Shelter ;
+    etype:has_latitude "46.2812032"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Mezzana ;
+    etype:has_longitude "10.8085964"^^xsd:decimal ;
+    etype:has_name "Malghetto Copai" ;
+    etype:has_placeId "osm:way/96192698" ;
+    etype:has_weatherPoint weatherpoint:G027-011 .
+
+weatherpoint:G030-012 a etype:WeatherPoint .
+
+place:osm_way_96248145 a etype:Shelter ;
+    etype:has_elevation "2056"^^xsd:integer ;
+    etype:has_latitude "46.3564444"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Male ;
+    etype:has_longitude "10.8627479"^^xsd:decimal ;
+    etype:has_name "Bivacco Dino Marinelli" ;
+    etype:has_placeId "osm:way/96248145" ;
+    etype:has_weatherPoint weatherpoint:G030-012 .
+
+municipality:Male a etype:Municipality .
+
+municipality:Frassilongo_-_Garait a etype:Municipality .
+
+place:osm_way_114275389 a etype:Shelter ;
+    etype:has_latitude "46.0612111"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Frassilongo_-_Garait ;
+    etype:has_longitude "11.3393359"^^xsd:decimal ;
+    etype:has_name "Baracca Battaglione Zillertal" ;
+    etype:has_placeId "osm:way/114275389" ;
+    etype:has_weatherPoint weatherpoint:G017-027 .
+
+weatherpoint:G017-027 a etype:WeatherPoint .
+
+municipality:Telve a etype:Municipality .
+
+place:osm_way_116268507 a etype:Shelter ;
+    etype:has_latitude "46.1178361"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Telve ;
+    etype:has_longitude "11.461035"^^xsd:decimal ;
+    etype:has_placeId "osm:way/116268507" ;
+    etype:has_weatherPoint weatherpoint:G019-031 .
+
+weatherpoint:G019-031 a etype:WeatherPoint .
+
+place:osm_way_119930961 a etype:Shelter ;
+    etype:has_elevation "2385"^^xsd:integer ;
+    etype:has_latitude "46.2464897"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pinzolo ;
+    etype:has_longitude "10.778262"^^xsd:decimal ;
+    etype:has_name "Bivacco Serodoli" ;
+    etype:has_placeId "osm:way/119930961" ;
+    etype:has_weatherPoint weatherpoint:G025-010 .
+
+weatherpoint:G033-014 a etype:WeatherPoint .
+
+place:osm_way_123034726 a etype:Shelter ;
+    etype:has_elevation "1989"^^xsd:integer ;
+    etype:has_latitude "46.4146881"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Bresimo ;
+    etype:has_longitude "10.9294222"^^xsd:decimal ;
+    etype:has_name "Bivacco Pozze" ;
+    etype:has_placeId "osm:way/123034726" ;
+    etype:has_weatherPoint weatherpoint:G033-014 .
+
+municipality:Bresimo a etype:Municipality .
+
+place:osm_way_129947077 a etype:Shelter ;
+    etype:has_elevation "2294"^^xsd:integer ;
+    etype:has_latitude "46.2436279"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8781784"^^xsd:decimal ;
+    etype:has_name "Bivacco Carlo Minazio" ;
+    etype:has_placeId "osm:way/129947077" ;
+    etype:has_weatherPoint weatherpoint:G025-044 .
+
+place:osm_way_136446670 a etype:Shelter ;
+    etype:has_elevation "1185"^^xsd:integer ;
+    etype:has_latitude "45.9768879"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Arco ;
+    etype:has_longitude "10.8872364"^^xsd:decimal ;
+    etype:has_name "Baita Cargoni" ;
+    etype:has_placeId "osm:way/136446670" ;
+    etype:has_weatherPoint weatherpoint:G013-013 .
+
+weatherpoint:G013-013 a etype:WeatherPoint .
+
+place:osm_way_152409700 a etype:Shelter ;
+    etype:has_elevation "2077"^^xsd:integer ;
+    etype:has_latitude "46.4043467"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.7091895"^^xsd:decimal ;
+    etype:has_name "Bivacco Donato Zeni" ;
+    etype:has_placeId "osm:way/152409700" ;
+    etype:has_weatherPoint weatherpoint:G032-038 .
+
+weatherpoint:G032-038 a etype:WeatherPoint .
+
+place:osm_way_155511927 a etype:Shelter ;
+    etype:has_elevation "1622"^^xsd:integer ;
+    etype:has_latitude "46.0233247"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Altopiano_della_Vigolana ;
+    etype:has_longitude "11.1812998"^^xsd:decimal ;
+    etype:has_name "Bivacco Raffaele Bailoni" ;
+    etype:has_placeId "osm:way/155511927" ;
+    etype:has_weatherPoint weatherpoint:G015-022 .
+
+place:osm_way_164951885 a etype:Shelter ;
+    etype:has_latitude "45.7625729"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Avio ;
+    etype:has_longitude "10.9623441"^^xsd:decimal ;
+    etype:has_name "Bivacco Vignolet" ;
+    etype:has_placeId "osm:way/164951885" ;
+    etype:has_weatherPoint weatherpoint:G003-015 .
+
+weatherpoint:G003-015 a etype:WeatherPoint .
+
+place:osm_way_168511335 a etype:Shelter ;
+    etype:has_latitude "46.3303463"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Male ;
+    etype:has_longitude "10.9379692"^^xsd:decimal ;
+    etype:has_name "Rifugio Mezol" ;
+    etype:has_placeId "osm:way/168511335" ;
+    etype:has_weatherPoint weatherpoint:G029-014 .
+
+weatherpoint:G029-014 a etype:WeatherPoint .
+
+place:osm_way_170790525 a etype:Shelter ;
+    etype:has_elevation "1991"^^xsd:integer ;
+    etype:has_latitude "46.1591949"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Scurelle ;
+    etype:has_longitude "11.5576531"^^xsd:decimal ;
+    etype:has_name "Baito Cengello" ;
+    etype:has_placeId "osm:way/170790525" ;
+    etype:has_weatherPoint weatherpoint:G021-034 .
+
+weatherpoint:G021-034 a etype:WeatherPoint .
+
+place:osm_way_173349464 a etype:Shelter ;
+    etype:has_latitude "45.9653236"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Dro ;
+    etype:has_longitude "10.9016817"^^xsd:decimal ;
+    etype:has_name "Bivacco Crozolam" ;
+    etype:has_placeId "osm:way/173349464" ;
+    etype:has_weatherPoint weatherpoint:G013-013 .
+
+municipality:Dro a etype:Municipality .
+
+place:osm_way_174538912 a etype:Shelter ;
+    etype:has_latitude "46.3540155"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.7285822"^^xsd:decimal ;
+    etype:has_name "Baito del Cadinel" ;
+    etype:has_placeId "osm:way/174538912" ;
+    etype:has_weatherPoint weatherpoint:G030-008 .
+
+weatherpoint:G030-008 a etype:WeatherPoint .
+
+place:osm_way_183361959 a etype:Shelter ;
+    etype:has_elevation "2080"^^xsd:integer ;
+    etype:has_latitude "46.1687775"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Telve ;
+    etype:has_longitude "11.4238402"^^xsd:decimal ;
+    etype:has_name "Bivacco al Manghenéto" ;
+    etype:has_placeId "osm:way/183361959" ;
+    etype:has_weatherPoint weatherpoint:G022-029 .
+
+place:osm_way_183361960 a etype:Shelter ;
+    etype:has_elevation "2080"^^xsd:integer ;
+    etype:has_latitude "46.1686476"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Telve ;
+    etype:has_longitude "11.4237462"^^xsd:decimal ;
+    etype:has_name "Bivacco ANA Telve" ;
+    etype:has_placeId "osm:way/183361960" ;
+    etype:has_weatherPoint weatherpoint:G022-029 .
+
+place:osm_way_183408222 a etype:Shelter ;
+    etype:has_latitude "46.1076611"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castel_Ivano ;
+    etype:has_longitude "11.5431467"^^xsd:decimal ;
+    etype:has_name "Bivacco Argentino Vanin" ;
+    etype:has_placeId "osm:way/183408222" ;
+    etype:has_weatherPoint weatherpoint:G019-033 .
+
+place:osm_way_183483884 a etype:Shelter ;
+    etype:has_latitude "45.980349"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Altopiano_della_Vigolana ;
+    etype:has_longitude "11.1679274"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Derocca" ;
+    etype:has_placeId "osm:way/183483884" ;
+    etype:has_weatherPoint weatherpoint:G013-022 .
+
+weatherpoint:G013-022 a etype:WeatherPoint .
+
+place:osm_way_199053150 a etype:Shelter ;
+    etype:has_elevation "2650"^^xsd:integer ;
+    etype:has_latitude "46.2472815"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.9234933"^^xsd:decimal ;
+    etype:has_name "Bivacco Renato Reali" ;
+    etype:has_placeId "osm:way/199053150" ;
+    etype:has_weatherPoint weatherpoint:G025-045 .
+
+weatherpoint:G025-045 a etype:WeatherPoint .
+
+place:osm_way_199505920 a etype:Shelter ;
+    etype:has_elevation "2721"^^xsd:integer ;
+    etype:has_latitude "46.4291801"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.8452751"^^xsd:decimal ;
+    etype:has_name "Bivacco Marco Dal Bianco" ;
+    etype:has_placeId "osm:way/199505920" ;
+    etype:has_weatherPoint weatherpoint:G033-042 .
+
+place:osm_way_199506056 a etype:Shelter ;
+    etype:has_elevation "3340"^^xsd:integer ;
+    etype:has_latitude "46.4343255"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canazei ;
+    etype:has_longitude "11.8505206"^^xsd:decimal ;
+    etype:has_name "Capanna Punta Penia" ;
+    etype:has_placeId "osm:way/199506056" ;
+    etype:has_weatherPoint weatherpoint:G034-043 .
+
+place:osm_way_209289200 a etype:Shelter ;
+    etype:has_latitude "46.167409"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8862971"^^xsd:decimal ;
+    etype:has_name "Cascina Forestale" ;
+    etype:has_placeId "osm:way/209289200" ;
+    etype:has_weatherPoint weatherpoint:G022-044 .
+
+weatherpoint:G022-044 a etype:WeatherPoint .
+
+place:osm_way_213244240 a etype:Shelter ;
+    etype:has_latitude "46.2535388"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.8513902"^^xsd:decimal ;
+    etype:has_name "Bivacco Guide Alpine di San Martino" ;
+    etype:has_placeId "osm:way/213244240" ;
+    etype:has_weatherPoint weatherpoint:G025-043 .
+
+municipality:Sover a etype:Municipality .
+
+place:osm_way_216511629 a etype:Shelter ;
+    etype:has_latitude "46.2235574"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Sover ;
+    etype:has_longitude "11.3202468"^^xsd:decimal ;
+    etype:has_name "Bait dei Nìcioli" ;
+    etype:has_placeId "osm:way/216511629" ;
+    etype:has_weatherPoint weatherpoint:G024-026 .
+
+weatherpoint:G024-026 a etype:WeatherPoint .
+
+place:osm_way_217901782 a etype:Shelter ;
+    etype:has_elevation "2100"^^xsd:integer ;
+    etype:has_latitude "46.5264306"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Borgo_d_Anaunia ;
+    etype:has_longitude "11.07937"^^xsd:decimal ;
+    etype:has_name "Bait dal Batista" ;
+    etype:has_placeId "osm:way/217901782" ;
+    etype:has_weatherPoint weatherpoint:G037-019 .
+
+weatherpoint:G037-019 a etype:WeatherPoint .
+
+place:osm_way_228420324 a etype:Shelter ;
+    etype:has_elevation "2360"^^xsd:integer ;
+    etype:has_latitude "46.0831881"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Porte_di_Rendena ;
+    etype:has_longitude "10.6077212"^^xsd:decimal ;
+    etype:has_name "Bivacco Dosson" ;
+    etype:has_placeId "osm:way/228420324" ;
+    etype:has_weatherPoint weatherpoint:G018-004 .
+
+weatherpoint:G018-004 a etype:WeatherPoint .
+
+municipality:Porte_di_Rendena a etype:Municipality .
+
+place:osm_way_230358758 a etype:Shelter ;
+    etype:has_latitude "45.9569232"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ledro ;
+    etype:has_longitude "10.7575777"^^xsd:decimal ;
+    etype:has_name "Baita di Pasoria" ;
+    etype:has_placeId "osm:way/230358758" ;
+    etype:has_weatherPoint weatherpoint:G012-009 .
+
+weatherpoint:G012-009 a etype:WeatherPoint .
+
+place:osm_way_230358759 a etype:Shelter ;
+    etype:has_latitude "45.9606373"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ledro ;
+    etype:has_longitude "10.7518421"^^xsd:decimal ;
+    etype:has_name "Bivacco malga Cap dei Gui" ;
+    etype:has_placeId "osm:way/230358759" ;
+    etype:has_weatherPoint weatherpoint:G012-009 .
+
+place:osm_way_232224971 a etype:Shelter ;
+    etype:has_latitude "46.1626674"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Strembo ;
+    etype:has_longitude "10.6311118"^^xsd:decimal ;
+    etype:has_name "Baita Folgorida" ;
+    etype:has_placeId "osm:way/232224971" ;
+    etype:has_weatherPoint weatherpoint:G021-005 .
+
+weatherpoint:G011-006 a etype:WeatherPoint .
+
+place:osm_way_232781304 a etype:Shelter ;
+    etype:has_latitude "45.9268689"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ledro ;
+    etype:has_longitude "10.6693106"^^xsd:decimal ;
+    etype:has_name "Bivacco malga Campel" ;
+    etype:has_placeId "osm:way/232781304" ;
+    etype:has_weatherPoint weatherpoint:G011-006 .
+
+weatherpoint:G026-013 a etype:WeatherPoint .
+
+place:osm_way_234881372 a etype:Shelter ;
+    etype:has_elevation "2362"^^xsd:integer ;
+    etype:has_latitude "46.2789473"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Dimaro_Folgarida ;
+    etype:has_longitude "10.8956577"^^xsd:decimal ;
+    etype:has_name "Bivacco Claudio Costanzi Albasini" ;
+    etype:has_placeId "osm:way/234881372" ;
+    etype:has_weatherPoint weatherpoint:G026-013 .
+
+place:osm_way_248979875 a etype:Shelter ;
+    etype:has_elevation "1645"^^xsd:integer ;
+    etype:has_latitude "46.1585345"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castello_Tesino ;
+    etype:has_longitude "11.6855566"^^xsd:decimal ;
+    etype:has_name "Rifugio Forestale Costa Gusela" ;
+    etype:has_placeId "osm:way/248979875" ;
+    etype:has_weatherPoint weatherpoint:G021-038 .
+
+weatherpoint:G021-038 a etype:WeatherPoint .
+
+weatherpoint:G026-034 a etype:WeatherPoint .
+
+place:osm_way_249383142 a etype:Shelter ;
+    etype:has_latitude "46.2722775"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ziano_di_Fiemme ;
+    etype:has_longitude "11.5832129"^^xsd:decimal ;
+    etype:has_name "Baito Bambesta" ;
+    etype:has_placeId "osm:way/249383142" ;
+    etype:has_weatherPoint weatherpoint:G026-034 .
+
+place:osm_way_253873689 a etype:Shelter ;
+    etype:has_elevation "3495"^^xsd:integer ;
+    etype:has_latitude "46.4297147"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.6163252"^^xsd:decimal ;
+    etype:has_name "Bivacco Colombo" ;
+    etype:has_placeId "osm:way/253873689" ;
+    etype:has_weatherPoint weatherpoint:G033-005 .
+
+weatherpoint:G033-005 a etype:WeatherPoint .
+
+place:osm_way_256167232 a etype:Shelter ;
+    etype:has_elevation "2207"^^xsd:integer ;
+    etype:has_latitude "46.192101"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Giustino ;
+    etype:has_longitude "10.6959222"^^xsd:decimal ;
+    etype:has_name "Bivacco Roberti" ;
+    etype:has_placeId "osm:way/256167232" ;
+    etype:has_weatherPoint weatherpoint:G023-007 .
+
+place:osm_way_256570306 a etype:Shelter ;
+    etype:has_latitude "45.9492513"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ledro ;
+    etype:has_longitude "10.7199598"^^xsd:decimal ;
+    etype:has_name "Baita Sadri" ;
+    etype:has_placeId "osm:way/256570306" ;
+    etype:has_weatherPoint weatherpoint:G012-008 .
+
+weatherpoint:G012-008 a etype:WeatherPoint .
+
+place:osm_way_264651054 a etype:Shelter ;
+    etype:has_elevation "3160"^^xsd:integer ;
+    etype:has_latitude "46.2228904"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Spiazzo ;
+    etype:has_longitude "10.57028"^^xsd:decimal ;
+    etype:has_name "Capanna Lagoscuro" ;
+    etype:has_placeId "osm:way/264651054" ;
+    etype:has_weatherPoint weatherpoint:G024-004 .
+
+place:osm_way_267850400 a etype:Shelter ;
+    etype:has_latitude "46.2869882"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pellizzano ;
+    etype:has_longitude "10.7756657"^^xsd:decimal ;
+    etype:has_name "Baita Regina del Bosco" ;
+    etype:has_placeId "osm:way/267850400" ;
+    etype:has_weatherPoint weatherpoint:G027-009 .
+
+place:osm_way_273772731 a etype:Shelter ;
+    etype:has_elevation "1537"^^xsd:integer ;
+    etype:has_latitude "46.1883072"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castello_Tesino ;
+    etype:has_longitude "11.5719508"^^xsd:decimal ;
+    etype:has_name "Rifugio Forestale Socede" ;
+    etype:has_placeId "osm:way/273772731" ;
+    etype:has_weatherPoint weatherpoint:G022-034 .
+
+weatherpoint:G022-034 a etype:WeatherPoint .
+
+place:osm_way_286955749 a etype:Shelter ;
+    etype:has_latitude "45.994368"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Borgo_Valsugana ;
+    etype:has_longitude "11.4368069"^^xsd:decimal ;
+    etype:has_name "Bivacco Aldo e Mario" ;
+    etype:has_placeId "osm:way/286955749" ;
+    etype:has_weatherPoint weatherpoint:G014-030 .
+
+weatherpoint:G014-030 a etype:WeatherPoint .
+
+place:osm_way_287389890 a etype:Shelter ;
+    etype:has_latitude "46.0146302"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castelnuovo ;
+    etype:has_longitude "11.4981761"^^xsd:decimal ;
+    etype:has_name "Baito de medo" ;
+    etype:has_placeId "osm:way/287389890" ;
+    etype:has_weatherPoint weatherpoint:G015-032 .
+
+weatherpoint:G015-032 a etype:WeatherPoint .
+
+municipality:Castelnuovo a etype:Municipality .
+
+place:osm_way_287389891 a etype:Shelter ;
+    etype:has_elevation "1579"^^xsd:integer ;
+    etype:has_latitude "46.0178244"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castelnuovo ;
+    etype:has_longitude "11.5065139"^^xsd:decimal ;
+    etype:has_name "Baito dell'Aia di Val Caldiera" ;
+    etype:has_placeId "osm:way/287389891" ;
+    etype:has_weatherPoint weatherpoint:G015-032 .
+
+place:osm_way_291155611 a etype:Shelter ;
+    etype:has_elevation "1523"^^xsd:integer ;
+    etype:has_latitude "46.1405156"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Mezzano ;
+    etype:has_longitude "11.8871367"^^xsd:decimal ;
+    etype:has_name "Casera Scaorin" ;
+    etype:has_placeId "osm:way/291155611" ;
+    etype:has_weatherPoint weatherpoint:G020-044 .
+
+weatherpoint:G020-044 a etype:WeatherPoint .
+
+place:osm_way_304817714 a etype:Shelter ;
+    etype:has_latitude "46.1736154"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Primiero_San_Martino_di_Castrozza ;
+    etype:has_longitude "11.9024789"^^xsd:decimal ;
+    etype:has_name "Rifugio Forestale" ;
+    etype:has_placeId "osm:way/304817714" ;
+    etype:has_weatherPoint weatherpoint:G022-044 .
+
+place:osm_way_308903127 a etype:Shelter ;
+    etype:has_elevation "2079"^^xsd:integer ;
+    etype:has_latitude "46.0012011"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Borgo_Valsugana ;
+    etype:has_longitude "11.480558"^^xsd:decimal ;
+    etype:has_name "Bivacco Busa delle Dodese \"Roger Lenzi\"" ;
+    etype:has_placeId "osm:way/308903127" ;
+    etype:has_weatherPoint weatherpoint:G014-031 .
+
+weatherpoint:G014-031 a etype:WeatherPoint .
+
+place:osm_way_310244672 a etype:Shelter ;
+    etype:has_latitude "46.3160429"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Dimaro_Folgarida ;
+    etype:has_longitude "10.8904713"^^xsd:decimal ;
+    etype:has_name "Malghetta" ;
+    etype:has_placeId "osm:way/310244672" ;
+    etype:has_weatherPoint weatherpoint:G028-013 .
+
+weatherpoint:G028-013 a etype:WeatherPoint .
+
+place:osm_way_318979634 a etype:Shelter ;
+    etype:has_latitude "45.9917725"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Sella_Giudicarie ;
+    etype:has_longitude "10.707199"^^xsd:decimal ;
+    etype:has_placeId "osm:way/318979634" ;
+    etype:has_weatherPoint weatherpoint:G014-007 .
+
+weatherpoint:G014-007 a etype:WeatherPoint .
+
+place:osm_way_318979643 a etype:Shelter ;
+    etype:has_latitude "45.990307"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Sella_Giudicarie ;
+    etype:has_longitude "10.7109729"^^xsd:decimal ;
+    etype:has_placeId "osm:way/318979643" ;
+    etype:has_weatherPoint weatherpoint:G014-007 .
+
+place:osm_way_334299055 a etype:Shelter ;
+    etype:has_elevation "3191"^^xsd:integer ;
+    etype:has_latitude "46.1395542"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Valdaone ;
+    etype:has_longitude "10.5873595"^^xsd:decimal ;
+    etype:has_name "Bivacco Gualtiero Laeng" ;
+    etype:has_placeId "osm:way/334299055" ;
+    etype:has_weatherPoint weatherpoint:G020-004 .
+
+weatherpoint:G020-004 a etype:WeatherPoint .
+
+place:osm_way_355435751 a etype:Shelter ;
+    etype:has_latitude "46.1236539"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castel_Ivano ;
+    etype:has_longitude "11.534279"^^xsd:decimal ;
+    etype:has_name "Bivacco Tadina" ;
+    etype:has_placeId "osm:way/355435751" ;
+    etype:has_weatherPoint weatherpoint:G020-033 .
+
+place:osm_way_355470717 a etype:Shelter ;
+    etype:has_latitude "46.2822664"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predazzo ;
+    etype:has_longitude "11.669976"^^xsd:decimal ;
+    etype:has_name "Bait Lago di Cece" ;
+    etype:has_placeId "osm:way/355470717" ;
+    etype:has_weatherPoint weatherpoint:G027-037 .
+
+weatherpoint:G027-037 a etype:WeatherPoint .
+
+place:osm_way_367464095 a etype:Shelter ;
+    etype:has_elevation "2245"^^xsd:integer ;
+    etype:has_latitude "46.0707798"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Porte_di_Rendena ;
+    etype:has_longitude "10.6250017"^^xsd:decimal ;
+    etype:has_name "Bivacco Cunella" ;
+    etype:has_placeId "osm:way/367464095" ;
+    etype:has_weatherPoint weatherpoint:G017-005 .
+
+weatherpoint:G017-005 a etype:WeatherPoint .
+
+weatherpoint:G025-007 a etype:WeatherPoint .
+
+place:osm_way_368282820 a etype:Shelter ;
+    etype:has_elevation "2474"^^xsd:integer ;
+    etype:has_latitude "46.2483408"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ossana ;
+    etype:has_longitude "10.7041927"^^xsd:decimal ;
+    etype:has_name "Bivacco Jack Canali" ;
+    etype:has_placeId "osm:way/368282820" ;
+    etype:has_weatherPoint weatherpoint:G025-007 .
+
+municipality:Ossana a etype:Municipality .
+
+place:osm_way_368283752 a etype:Shelter ;
+    etype:has_elevation "2153"^^xsd:integer ;
+    etype:has_latitude "46.2554691"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ossana ;
+    etype:has_longitude "10.7373195"^^xsd:decimal ;
+    etype:has_name "Bivacco - Caldura baito" ;
+    etype:has_placeId "osm:way/368283752" ;
+    etype:has_weatherPoint weatherpoint:G025-008 .
+
+weatherpoint:G025-008 a etype:WeatherPoint .
+
+weatherpoint:G026-036 a etype:WeatherPoint .
+
+place:osm_way_373482275 a etype:Shelter ;
+    etype:has_elevation "2163"^^xsd:integer ;
+    etype:has_latitude "46.2595958"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canal_San_Bovo ;
+    etype:has_longitude "11.6244733"^^xsd:decimal ;
+    etype:has_name "Bivacco Forcella Coldosè" ;
+    etype:has_placeId "osm:way/373482275" ;
+    etype:has_weatherPoint weatherpoint:G026-036 .
+
+weatherpoint:G006-004 a etype:WeatherPoint .
+
+place:osm_way_395173857 a etype:Shelter ;
+    etype:has_latitude "45.8144223"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Storo ;
+    etype:has_longitude "10.5873383"^^xsd:decimal ;
+    etype:has_name "Bivacco malga Alpo di Storo" ;
+    etype:has_placeId "osm:way/395173857" ;
+    etype:has_weatherPoint weatherpoint:G006-004 .
+
+place:osm_way_397478877 a etype:Shelter ;
+    etype:has_elevation "1391"^^xsd:integer ;
+    etype:has_latitude "45.9419116"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pieve_di_Bono-Prezzo ;
+    etype:has_longitude "10.6787112"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Ringia" ;
+    etype:has_placeId "osm:way/397478877" ;
+    etype:has_weatherPoint weatherpoint:G011-006 .
+
+place:osm_way_397519537 a etype:Shelter ;
+    etype:has_latitude "45.8333436"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ledro ;
+    etype:has_longitude "10.6359414"^^xsd:decimal ;
+    etype:has_name "Baita Bragone" ;
+    etype:has_placeId "osm:way/397519537" ;
+    etype:has_weatherPoint weatherpoint:G007-005 .
+
+weatherpoint:G007-005 a etype:WeatherPoint .
+
+weatherpoint:G023-036 a etype:WeatherPoint .
+
+place:osm_way_402332427 a etype:Shelter ;
+    etype:has_elevation "1420"^^xsd:integer ;
+    etype:has_latitude "46.2086982"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castello_Tesino ;
+    etype:has_longitude "11.6259106"^^xsd:decimal ;
+    etype:has_name "Rifugio Forestale Renato Sordo" ;
+    etype:has_placeId "osm:way/402332427" ;
+    etype:has_weatherPoint weatherpoint:G023-036 .
+
+place:osm_way_402615800 a etype:Shelter ;
+    etype:has_elevation "1712"^^xsd:integer ;
+    etype:has_latitude "46.1780245"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canal_San_Bovo ;
+    etype:has_longitude "11.6615779"^^xsd:decimal ;
+    etype:has_name "Bivacco Baita Reganel" ;
+    etype:has_placeId "osm:way/402615800" ;
+    etype:has_weatherPoint weatherpoint:G022-037 .
+
+weatherpoint:G022-037 a etype:WeatherPoint .
+
+place:osm_way_430236699 a etype:Shelter ;
+    etype:has_elevation "2114"^^xsd:integer ;
+    etype:has_latitude "46.334227"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Peio ;
+    etype:has_longitude "10.6295393"^^xsd:decimal ;
+    etype:has_name "Baito Pudria" ;
+    etype:has_placeId "osm:way/430236699" ;
+    etype:has_weatherPoint weatherpoint:G029-005 .
+
+weatherpoint:G029-005 a etype:WeatherPoint .
+
+place:osm_way_433017365 a etype:Shelter ;
+    etype:has_latitude "46.2672773"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predazzo ;
+    etype:has_longitude "11.6354569"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Moregna" ;
+    etype:has_placeId "osm:way/433017365" ;
+    etype:has_weatherPoint weatherpoint:G026-036 .
+
+place:osm_way_434794288 a etype:Shelter ;
+    etype:has_latitude "46.2510518"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Cavalese ;
+    etype:has_longitude "11.4402584"^^xsd:decimal ;
+    etype:has_name "Baito Novo de la Storta" ;
+    etype:has_placeId "osm:way/434794288" ;
+    etype:has_weatherPoint weatherpoint:G025-030 .
+
+weatherpoint:G025-030 a etype:WeatherPoint .
+
+municipality:Cavalese a etype:Municipality .
+
+place:osm_way_436634231 a etype:Shelter ;
+    etype:has_elevation "1848"^^xsd:integer ;
+    etype:has_latitude "46.2617187"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ossana ;
+    etype:has_longitude "10.7274931"^^xsd:decimal ;
+    etype:has_name "Bivacco Stalon De Bon" ;
+    etype:has_placeId "osm:way/436634231" ;
+    etype:has_weatherPoint weatherpoint:G026-008 .
+
+weatherpoint:G026-008 a etype:WeatherPoint .
+
+weatherpoint:G028-033 a etype:WeatherPoint .
+
+place:osm_way_438248493 a etype:Shelter ;
+    etype:has_elevation "1922"^^xsd:integer ;
+    etype:has_latitude "46.3173856"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tesero ;
+    etype:has_longitude "11.5360054"^^xsd:decimal ;
+    etype:has_name "Bato de Valvassoi" ;
+    etype:has_placeId "osm:way/438248493" ;
+    etype:has_weatherPoint weatherpoint:G028-033 .
+
+place:osm_way_442474994 a etype:Shelter ;
+    etype:has_elevation "3050"^^xsd:integer ;
+    etype:has_latitude "46.098856"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Porte_di_Rendena ;
+    etype:has_longitude "10.5945104"^^xsd:decimal ;
+    etype:has_name "Bivacco Eugenio Segalla" ;
+    etype:has_placeId "osm:way/442474994" ;
+    etype:has_weatherPoint weatherpoint:G018-004 .
+
+place:osm_way_445101957 a etype:Shelter ;
+    etype:has_elevation "1992"^^xsd:integer ;
+    etype:has_latitude "46.0882223"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Roncegno_Terme ;
+    etype:has_longitude "11.3668839"^^xsd:decimal ;
+    etype:has_name "Baito della Portela" ;
+    etype:has_placeId "osm:way/445101957" ;
+    etype:has_weatherPoint weatherpoint:G018-028 .
+
+weatherpoint:G018-028 a etype:WeatherPoint .
+
+place:osm_way_446102622 a etype:Shelter ;
+    etype:has_elevation "1700"^^xsd:integer ;
+    etype:has_latitude "46.4036376"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.6900122"^^xsd:decimal ;
+    etype:has_name "Rifugio Pociace" ;
+    etype:has_placeId "osm:way/446102622" ;
+    etype:has_weatherPoint weatherpoint:G032-038 .
+
+place:osm_way_448279918 a etype:Shelter ;
+    etype:has_latitude "46.4305115"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Bresimo ;
+    etype:has_longitude "10.9086748"^^xsd:decimal ;
+    etype:has_name "Rifugio Santa Barbara" ;
+    etype:has_placeId "osm:way/448279918" ;
+    etype:has_weatherPoint weatherpoint:G033-014 .
+
+weatherpoint:G029-031 a etype:WeatherPoint .
+
+place:osm_way_457171919 a etype:Shelter ;
+    etype:has_elevation "1971"^^xsd:integer ;
+    etype:has_latitude "46.3278283"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ville_di_Fiemme ;
+    etype:has_longitude "11.4704003"^^xsd:decimal ;
+    etype:has_name "Baita Pozzi" ;
+    etype:has_placeId "osm:way/457171919" ;
+    etype:has_weatherPoint weatherpoint:G029-031 .
+
+municipality:Ville_di_Fiemme a etype:Municipality .
+
+place:osm_way_461447344 a etype:Shelter ;
+    etype:has_elevation "1935"^^xsd:integer ;
+    etype:has_latitude "46.1446097"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Telve ;
+    etype:has_longitude "11.4150346"^^xsd:decimal ;
+    etype:has_name "Bivacco Caseròte" ;
+    etype:has_placeId "osm:way/461447344" ;
+    etype:has_weatherPoint weatherpoint:G021-029 .
+
+weatherpoint:G021-029 a etype:WeatherPoint .
+
+place:osm_way_470292146 a etype:Shelter ;
+    etype:has_latitude "46.1360476"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Scurelle ;
+    etype:has_longitude "11.5495023"^^xsd:decimal ;
+    etype:has_name "Aia della Pesa" ;
+    etype:has_placeId "osm:way/470292146" ;
+    etype:has_weatherPoint weatherpoint:G020-033 .
+
+place:osm_way_470494799 a etype:Shelter ;
+    etype:has_elevation "1955"^^xsd:integer ;
+    etype:has_latitude "46.2609906"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ziano_di_Fiemme ;
+    etype:has_longitude "11.5904883"^^xsd:decimal ;
+    etype:has_name "Baito dei Slavazi" ;
+    etype:has_placeId "osm:way/470494799" ;
+    etype:has_weatherPoint weatherpoint:G026-035 .
+
+place:osm_way_476171140 a etype:Shelter ;
+    etype:has_elevation "1752"^^xsd:integer ;
+    etype:has_latitude "46.3187666"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Panchia ;
+    etype:has_longitude "11.5450285"^^xsd:decimal ;
+    etype:has_name "Baito Casera Vecchia" ;
+    etype:has_placeId "osm:way/476171140" ;
+    etype:has_weatherPoint weatherpoint:G028-033 .
+
+municipality:Panchia a etype:Municipality .
+
+place:osm_way_476242683 a etype:Shelter ;
+    etype:has_latitude "46.1856846"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castello_Tesino ;
+    etype:has_longitude "11.5840036"^^xsd:decimal ;
+    etype:has_placeId "osm:way/476242683" ;
+    etype:has_weatherPoint weatherpoint:G022-034 .
+
+place:osm_way_484073982 a etype:Shelter ;
+    etype:has_latitude "46.3581418"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Moena ;
+    etype:has_longitude "11.7007194"^^xsd:decimal ;
+    etype:has_name "Colvere" ;
+    etype:has_placeId "osm:way/484073982" ;
+    etype:has_weatherPoint weatherpoint:G030-038 .
+
+place:osm_way_492196974 a etype:Shelter ;
+    etype:has_latitude "46.256854"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Canal_San_Bovo ;
+    etype:has_longitude "11.6649972"^^xsd:decimal ;
+    etype:has_name "Bivacco Paolo e Nicola" ;
+    etype:has_placeId "osm:way/492196974" ;
+    etype:has_weatherPoint weatherpoint:G026-037 .
+
+weatherpoint:G026-037 a etype:WeatherPoint .
+
+place:osm_way_537436016 a etype:Shelter ;
+    etype:has_latitude "46.1343731"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Scurelle ;
+    etype:has_longitude "11.5441772"^^xsd:decimal ;
+    etype:has_name "Bivacco Caldenave" ;
+    etype:has_placeId "osm:way/537436016" ;
+    etype:has_weatherPoint weatherpoint:G020-033 .
+
+place:osm_way_537438693 a etype:Shelter ;
+    etype:has_elevation "2010"^^xsd:integer ;
+    etype:has_latitude "46.1444839"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Scurelle ;
+    etype:has_longitude "11.5500998"^^xsd:decimal ;
+    etype:has_name "Baito Lastei" ;
+    etype:has_placeId "osm:way/537438693" ;
+    etype:has_weatherPoint weatherpoint:G021-033 .
+
+weatherpoint:G021-033 a etype:WeatherPoint .
+
+place:osm_way_584370992 a etype:Shelter ;
+    etype:has_elevation "828"^^xsd:integer ;
+    etype:has_latitude "46.028987"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Borgo_Valsugana ;
+    etype:has_longitude "11.4788547"^^xsd:decimal ;
+    etype:has_name "Baito Vanesi" ;
+    etype:has_placeId "osm:way/584370992" ;
+    etype:has_weatherPoint weatherpoint:G015-031 .
+
+place:osm_way_589870874 a etype:Shelter ;
+    etype:has_elevation "2139"^^xsd:integer ;
+    etype:has_latitude "46.1466892"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Scurelle ;
+    etype:has_longitude "11.554759"^^xsd:decimal ;
+    etype:has_name "Baito Scagni" ;
+    etype:has_placeId "osm:way/589870874" ;
+    etype:has_weatherPoint weatherpoint:G021-034 .
+
+place:osm_way_590860497 a etype:Shelter ;
+    etype:has_latitude "45.7278275"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Avio ;
+    etype:has_longitude "10.8846288"^^xsd:decimal ;
+    etype:has_name "Bivacco C. G. Avio - Pian della Cenere" ;
+    etype:has_placeId "osm:way/590860497" ;
+    etype:has_weatherPoint weatherpoint:G002-013 .
+
+place:osm_way_627021864 a etype:Shelter ;
+    etype:has_latitude "46.4296904"^^xsd:decimal ;
+    etype:has_locatedIn municipality:San_Giovanni_di_Fassa_-_Sen_Jan ;
+    etype:has_longitude "11.816356"^^xsd:decimal ;
+    etype:has_placeId "osm:way/627021864" ;
+    etype:has_weatherPoint weatherpoint:G033-042 .
+
+municipality:Cinte_Tesino a etype:Municipality .
+
+place:osm_way_659379663 a etype:Shelter ;
+    etype:has_latitude "46.0520896"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Cinte_Tesino ;
+    etype:has_longitude "11.5836393"^^xsd:decimal ;
+    etype:has_name "Baita della Pace" ;
+    etype:has_placeId "osm:way/659379663" ;
+    etype:has_weatherPoint weatherpoint:G016-034 .
+
+weatherpoint:G016-034 a etype:WeatherPoint .
+
+place:osm_way_713785757 a etype:Shelter ;
+    etype:has_latitude "46.3031029"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Dimaro_Folgarida ;
+    etype:has_longitude "10.918175"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Cavai" ;
+    etype:has_placeId "osm:way/713785757" ;
+    etype:has_weatherPoint weatherpoint:G028-014 .
+
+place:osm_way_734416618 a etype:Shelter ;
+    etype:has_latitude "45.7657291"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ala ;
+    etype:has_longitude "10.9829941"^^xsd:decimal ;
+    etype:has_name "Bivacco Prà dei Lazi" ;
+    etype:has_placeId "osm:way/734416618" ;
+    etype:has_weatherPoint weatherpoint:G004-016 .
+
+weatherpoint:G004-016 a etype:WeatherPoint .
+
+place:osm_way_804657591 a etype:Shelter ;
+    etype:has_latitude "46.1765502"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Strembo ;
+    etype:has_longitude "10.6218186"^^xsd:decimal ;
+    etype:has_name "Baita Stablel" ;
+    etype:has_placeId "osm:way/804657591" ;
+    etype:has_weatherPoint weatherpoint:G022-005 .
+
+weatherpoint:G022-005 a etype:WeatherPoint .
+
+place:osm_way_805586121 a etype:Shelter ;
+    etype:has_elevation "1995"^^xsd:integer ;
+    etype:has_latitude "46.2739374"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pellizzano ;
+    etype:has_longitude "10.7614096"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Baselga" ;
+    etype:has_placeId "osm:way/805586121" ;
+    etype:has_weatherPoint weatherpoint:G026-009 .
+
+weatherpoint:G026-009 a etype:WeatherPoint .
+
+weatherpoint:G023-008 a etype:WeatherPoint .
+
+place:osm_way_809179361 a etype:Shelter ;
+    etype:has_elevation "2068"^^xsd:integer ;
+    etype:has_latitude "46.1909761"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Carisolo ;
+    etype:has_longitude "10.7330832"^^xsd:decimal ;
+    etype:has_name "Bivacco Massimo Nella" ;
+    etype:has_placeId "osm:way/809179361" ;
+    etype:has_weatherPoint weatherpoint:G023-008 .
+
+place:osm_way_1041407910 a etype:Shelter ;
+    etype:has_latitude "46.0811505"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Pieve_Tesino ;
+    etype:has_longitude "11.6027147"^^xsd:decimal ;
+    etype:has_name "Baita Monte Silana" ;
+    etype:has_placeId "osm:way/1041407910" ;
+    etype:has_weatherPoint weatherpoint:G018-035 .
+
+weatherpoint:G018-035 a etype:WeatherPoint .
+
+place:osm_way_1066652942 a etype:Shelter ;
+    etype:has_latitude "46.4602121"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rumo ;
+    etype:has_longitude "10.9808745"^^xsd:decimal ;
+    etype:has_name "Maso Bernardi" ;
+    etype:has_placeId "osm:way/1066652942" ;
+    etype:has_weatherPoint weatherpoint:G035-016 .
+
+place:osm_way_1091683248 a etype:Shelter ;
+    etype:has_elevation "1830"^^xsd:integer ;
+    etype:has_latitude "46.4667029"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Rumo ;
+    etype:has_longitude "10.9753798"^^xsd:decimal ;
+    etype:has_name "Bivacco Forestale" ;
+    etype:has_placeId "osm:way/1091683248" ;
+    etype:has_weatherPoint weatherpoint:G035-016 .
+
+place:osm_way_1146405552 a etype:Shelter ;
+    etype:has_latitude "46.0730447"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Tre_Ville ;
+    etype:has_longitude "10.8046767"^^xsd:decimal ;
+    etype:has_name "Bait Cacciatori" ;
+    etype:has_placeId "osm:way/1146405552" ;
+    etype:has_weatherPoint weatherpoint:G017-010 .
+
+weatherpoint:G017-010 a etype:WeatherPoint .
+
+place:osm_way_1157676893 a etype:Shelter ;
+    etype:has_latitude "46.3714612"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predaia ;
+    etype:has_longitude "11.1479521"^^xsd:decimal ;
+    etype:has_name "Bait del Vescovo" ;
+    etype:has_placeId "osm:way/1157676893" ;
+    etype:has_weatherPoint weatherpoint:G031-021 .
+
+weatherpoint:G031-021 a etype:WeatherPoint .
+
+place:osm_way_1159313873 a etype:Shelter ;
+    etype:has_elevation "1760"^^xsd:integer ;
+    etype:has_latitude "46.099846"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castel_Ivano ;
+    etype:has_longitude "11.5390989"^^xsd:decimal ;
+    etype:has_name "Bivacco Casarotte" ;
+    etype:has_placeId "osm:way/1159313873" ;
+    etype:has_weatherPoint weatherpoint:G019-033 .
+
+place:osm_way_1163083715 a etype:Shelter ;
+    etype:has_latitude "46.3014339"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Predazzo ;
+    etype:has_longitude "11.655074"^^xsd:decimal ;
+    etype:has_name "Casa Forestale" ;
+    etype:has_placeId "osm:way/1163083715" ;
+    etype:has_weatherPoint weatherpoint:G027-037 .
+
+place:osm_way_1202709454 a etype:Shelter ;
+    etype:has_latitude "46.0759195"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Frassilongo_-_Garait ;
+    etype:has_longitude "11.3504403"^^xsd:decimal ;
+    etype:has_name "Bivacco dell'Amicizia" ;
+    etype:has_placeId "osm:way/1202709454" ;
+    etype:has_weatherPoint weatherpoint:G017-027 .
+
+place:osm_way_1212509527 a etype:Shelter ;
+    etype:has_latitude "46.3380679"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Commezzadura ;
+    etype:has_longitude "10.8346617"^^xsd:decimal ;
+    etype:has_name "Baito del Germano" ;
+    etype:has_placeId "osm:way/1212509527" ;
+    etype:has_weatherPoint weatherpoint:G029-011 .
+
+place:osm_way_1239032680 a etype:Shelter ;
+    etype:has_latitude "46.10766"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Fierozzo_-_Vlarotz ;
+    etype:has_longitude "11.3619326"^^xsd:decimal ;
+    etype:has_name "Baita dei cacciatori" ;
+    etype:has_placeId "osm:way/1239032680" ;
+    etype:has_weatherPoint weatherpoint:G019-028 .
+
+municipality:Fierozzo_-_Vlarotz a etype:Municipality .
+
+place:osm_way_1287114357 a etype:Shelter ;
+    etype:has_elevation "1989"^^xsd:integer ;
+    etype:has_latitude "45.9711042"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Altopiano_della_Vigolana ;
+    etype:has_longitude "11.1861105"^^xsd:decimal ;
+    etype:has_name "Bivacco Giacomelli alla Madonnina" ;
+    etype:has_placeId "osm:way/1287114357" ;
+    etype:has_weatherPoint weatherpoint:G013-022 .
+
+place:osm_way_1308496226 a etype:Shelter ;
+    etype:has_latitude "46.3439688"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Commezzadura ;
+    etype:has_longitude "10.8260128"^^xsd:decimal ;
+    etype:has_name "Bait de le bece" ;
+    etype:has_placeId "osm:way/1308496226" ;
+    etype:has_weatherPoint weatherpoint:G029-011 .
+
+weatherpoint:G024-006 a etype:WeatherPoint .
+
+place:osm_way_1311011229 a etype:Shelter ;
+    etype:has_elevation "3382"^^xsd:integer ;
+    etype:has_latitude "46.2170388"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Giustino ;
+    etype:has_longitude "10.6672613"^^xsd:decimal ;
+    etype:has_name "Bivacco Brigata Orobica" ;
+    etype:has_placeId "osm:way/1311011229" ;
+    etype:has_weatherPoint weatherpoint:G024-006 .
+
+municipality:Ospedaletto a etype:Municipality .
+
+place:osm_way_1333788905 a etype:Shelter ;
+    etype:has_latitude "46.0308145"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Ospedaletto ;
+    etype:has_longitude "11.54952"^^xsd:decimal ;
+    etype:has_placeId "osm:way/1333788905" ;
+    etype:has_weatherPoint weatherpoint:G015-033 .
+
+weatherpoint:G015-033 a etype:WeatherPoint .
+
+place:osm_way_1340810730 a etype:Shelter ;
+    etype:has_elevation "1210"^^xsd:integer ;
+    etype:has_latitude "46.0330897"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Trento ;
+    etype:has_longitude "11.1747001"^^xsd:decimal ;
+    etype:has_name "Bivacco Malga Nova" ;
+    etype:has_placeId "osm:way/1340810730" ;
+    etype:has_weatherPoint weatherpoint:G016-022 .
+
+weatherpoint:G016-022 a etype:WeatherPoint .
+
+place:osm_way_1355999352 a etype:Shelter ;
+    etype:has_latitude "46.1519095"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Caderzone_Terme ;
+    etype:has_longitude "10.7257961"^^xsd:decimal ;
+    etype:has_name "Casina dal Candido" ;
+    etype:has_placeId "osm:way/1355999352" ;
+    etype:has_weatherPoint weatherpoint:G021-008 .
+
+weatherpoint:G021-008 a etype:WeatherPoint .
+
+place:osm_way_1422138677 a etype:Shelter ;
+    etype:has_latitude "46.1765829"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Valfloriana ;
+    etype:has_longitude "11.3951999"^^xsd:decimal ;
+    etype:has_name "Bivacco pastori \"Le Celesti\"" ;
+    etype:has_placeId "osm:way/1422138677" ;
+    etype:has_weatherPoint weatherpoint:G022-029 .
+
+municipality:Valfloriana a etype:Municipality .
+
+place:osm_relation_16378703 a etype:Shelter ;
+    etype:has_latitude "46.0215118"^^xsd:decimal ;
+    etype:has_locatedIn municipality:Castel_Ivano ;
+    etype:has_longitude "11.5142067"^^xsd:decimal ;
+    etype:has_name "Biv. Baito Colazzo" ;
+    etype:has_placeId "osm:relation/16378703" ;
+    etype:has_weatherPoint weatherpoint:G015-032 .

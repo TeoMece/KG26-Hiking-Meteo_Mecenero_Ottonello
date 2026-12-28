@@ -1,0 +1,615 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix hikingpath: <http://knowdive.disi.unitn.it/hmkg/hikingpath/> .
+
+hikingpath:osm_relation_10014677 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E326 .
+
+hikingpath:sat_E326 a etype:Trail .
+
+hikingpath:osm_relation_1021024 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E409A, hikingpath:sat_E409B, hikingpath:sat_E415 .
+
+hikingpath:sat_E409A a etype:Trail .
+
+hikingpath:sat_E409B a etype:Trail .
+
+hikingpath:sat_E415 a etype:Trail .
+
+hikingpath:osm_relation_1029179 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E316, hikingpath:sat_E318 .
+
+hikingpath:sat_E316 a etype:Trail .
+
+hikingpath:sat_E318 a etype:Trail .
+
+hikingpath:osm_relation_1029221 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E480, hikingpath:sat_E481 .
+
+hikingpath:sat_E480 a etype:Trail .
+
+hikingpath:sat_E481 a etype:Trail .
+
+hikingpath:osm_relation_1029244 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E352 .
+
+hikingpath:sat_E352 a etype:Trail .
+
+hikingpath:osm_relation_1029260 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E607 .
+
+hikingpath:sat_E607 a etype:Trail .
+
+hikingpath:osm_relation_1029261 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E602, hikingpath:sat_E602A, hikingpath:sat_E605 .
+
+hikingpath:sat_E602 a etype:Trail .
+
+hikingpath:sat_E602A a etype:Trail .
+
+hikingpath:sat_E605 a etype:Trail .
+
+hikingpath:osm_relation_1066068 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O651 .
+
+hikingpath:sat_O651 a etype:Trail .
+
+hikingpath:osm_relation_11094256 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E557, hikingpath:sat_E594, hikingpath:sat_E638, hikingpath:sat_E647A, hikingpath:sat_E656 .
+
+hikingpath:sat_E557 a etype:Trail .
+
+hikingpath:sat_E594 a etype:Trail .
+
+hikingpath:sat_E638 a etype:Trail .
+
+hikingpath:sat_E647A a etype:Trail .
+
+hikingpath:sat_E656 a etype:Trail .
+
+hikingpath:osm_relation_11539317 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E327, hikingpath:sat_E328, hikingpath:sat_E332B, hikingpath:sat_E364, hikingpath:sat_E380B .
+
+hikingpath:sat_E327 a etype:Trail .
+
+hikingpath:sat_E328 a etype:Trail .
+
+hikingpath:sat_E332B a etype:Trail .
+
+hikingpath:sat_E364 a etype:Trail .
+
+hikingpath:sat_E380B a etype:Trail .
+
+hikingpath:osm_relation_11627481 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E552 .
+
+hikingpath:sat_E552 a etype:Trail .
+
+hikingpath:osm_relation_12036067 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E409B, hikingpath:sat_E410 .
+
+hikingpath:sat_E410 a etype:Trail .
+
+hikingpath:osm_relation_12295344 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E338 .
+
+hikingpath:sat_E338 a etype:Trail .
+
+hikingpath:osm_relation_14046357 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O401 .
+
+hikingpath:sat_O401 a etype:Trail .
+
+hikingpath:sat_O602B a etype:Trail .
+
+hikingpath:osm_relation_14054360 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O602B .
+
+hikingpath:osm_relation_14054431 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O516A .
+
+hikingpath:sat_O516A a etype:Trail .
+
+hikingpath:osm_relation_14056126 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O524 .
+
+hikingpath:sat_O524 a etype:Trail .
+
+hikingpath:sat_O504 a etype:Trail .
+
+hikingpath:osm_relation_14056174 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O504 .
+
+hikingpath:sat_E601 a etype:Trail .
+
+hikingpath:osm_relation_14907921 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E601, hikingpath:sat_E602, hikingpath:sat_E602A, hikingpath:sat_E605 .
+
+hikingpath:osm_relation_1524702 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O500 .
+
+hikingpath:sat_O500 a etype:Trail .
+
+hikingpath:osm_relation_15698788 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E613, hikingpath:sat_E645 .
+
+hikingpath:sat_E613 a etype:Trail .
+
+hikingpath:sat_E645 a etype:Trail .
+
+hikingpath:sat_E577 a etype:Trail .
+
+hikingpath:osm_relation_15698789 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E577 .
+
+hikingpath:sat_E584 a etype:Trail .
+
+hikingpath:osm_relation_15698790 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E584 .
+
+hikingpath:osm_relation_16148596 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O342, hikingpath:sat_O349 .
+
+hikingpath:sat_O342 a etype:Trail .
+
+hikingpath:sat_O349 a etype:Trail .
+
+hikingpath:osm_relation_16148597 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O320 .
+
+hikingpath:sat_O320 a etype:Trail .
+
+hikingpath:sat_O314 a etype:Trail .
+
+hikingpath:osm_relation_16148628 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O314, hikingpath:sat_O344, hikingpath:sat_O371 .
+
+hikingpath:sat_O344 a etype:Trail .
+
+hikingpath:sat_O371 a etype:Trail .
+
+hikingpath:osm_relation_16148629 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O311 .
+
+hikingpath:sat_O311 a etype:Trail .
+
+hikingpath:osm_relation_16148630 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O313B, hikingpath:sat_O373 .
+
+hikingpath:sat_O313B a etype:Trail .
+
+hikingpath:sat_O373 a etype:Trail .
+
+hikingpath:sat_E546 a etype:Trail .
+
+hikingpath:osm_relation_16150721 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E546, hikingpath:sat_E552 .
+
+hikingpath:osm_relation_16226804 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E801 .
+
+hikingpath:sat_E801 a etype:Trail .
+
+hikingpath:sat_E612 a etype:Trail .
+
+hikingpath:osm_relation_16229125 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E612 .
+
+hikingpath:osm_relation_16229233 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E680, hikingpath:sat_E680A .
+
+hikingpath:sat_E680 a etype:Trail .
+
+hikingpath:sat_E680A a etype:Trail .
+
+hikingpath:sat_O209 a etype:Trail .
+
+hikingpath:osm_relation_16393683 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O209, hikingpath:sat_O209A, hikingpath:sat_O281 .
+
+hikingpath:sat_O209A a etype:Trail .
+
+hikingpath:sat_O281 a etype:Trail .
+
+hikingpath:osm_relation_16393812 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O212, hikingpath:sat_O215 .
+
+hikingpath:sat_O212 a etype:Trail .
+
+hikingpath:sat_O215 a etype:Trail .
+
+hikingpath:sat_O224 a etype:Trail .
+
+hikingpath:osm_relation_16393861 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O224, hikingpath:sat_O261 .
+
+hikingpath:sat_O261 a etype:Trail .
+
+hikingpath:sat_E309 a etype:Trail .
+
+hikingpath:osm_relation_16867356 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E309 .
+
+hikingpath:sat_E324 a etype:Trail .
+
+hikingpath:osm_relation_16868565 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E324 .
+
+hikingpath:sat_E310 a etype:Trail .
+
+hikingpath:osm_relation_16946669 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E310, hikingpath:sat_E461 .
+
+hikingpath:sat_E461 a etype:Trail .
+
+hikingpath:osm_relation_17017471 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E316, hikingpath:sat_E322 .
+
+hikingpath:sat_E322 a etype:Trail .
+
+hikingpath:osm_relation_17017699 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E320, hikingpath:sat_E321 .
+
+hikingpath:sat_E320 a etype:Trail .
+
+hikingpath:sat_E321 a etype:Trail .
+
+hikingpath:osm_relation_17017754 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E322A .
+
+hikingpath:sat_E322A a etype:Trail .
+
+hikingpath:osm_relation_17051109 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E348, hikingpath:sat_E349 .
+
+hikingpath:sat_E348 a etype:Trail .
+
+hikingpath:sat_E349 a etype:Trail .
+
+hikingpath:sat_E394 a etype:Trail .
+
+hikingpath:osm_relation_17051110 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E394 .
+
+hikingpath:sat_E301 a etype:Trail .
+
+hikingpath:osm_relation_17051182 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E301 .
+
+hikingpath:osm_relation_17147416 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O613 .
+
+hikingpath:sat_O613 a etype:Trail .
+
+hikingpath:osm_relation_17147433 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O610, hikingpath:sat_O627 .
+
+hikingpath:sat_O610 a etype:Trail .
+
+hikingpath:sat_O627 a etype:Trail .
+
+hikingpath:sat_O300A a etype:Trail .
+
+hikingpath:osm_relation_17164725 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O300A .
+
+hikingpath:osm_relation_17174345 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O511 .
+
+hikingpath:sat_O511 a etype:Trail .
+
+hikingpath:sat_O535 a etype:Trail .
+
+hikingpath:osm_relation_17174346 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O535 .
+
+hikingpath:osm_relation_17174391 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O509 .
+
+hikingpath:sat_O509 a etype:Trail .
+
+hikingpath:osm_relation_17174417 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O602B, hikingpath:sat_O680, hikingpath:sat_O681 .
+
+hikingpath:sat_O680 a etype:Trail .
+
+hikingpath:sat_O681 a etype:Trail .
+
+hikingpath:osm_relation_17174484 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O615 .
+
+hikingpath:sat_O615 a etype:Trail .
+
+hikingpath:sat_E462 a etype:Trail .
+
+hikingpath:osm_relation_17187699 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E462 .
+
+hikingpath:osm_relation_17187700 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E340 .
+
+hikingpath:sat_E340 a etype:Trail .
+
+hikingpath:osm_relation_17187701 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E323, hikingpath:sat_E372B .
+
+hikingpath:sat_E323 a etype:Trail .
+
+hikingpath:sat_E372B a etype:Trail .
+
+hikingpath:osm_relation_17187702 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E325A .
+
+hikingpath:sat_E325A a etype:Trail .
+
+hikingpath:osm_relation_17187703 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E372 .
+
+hikingpath:sat_E372 a etype:Trail .
+
+hikingpath:sat_O411 a etype:Trail .
+
+hikingpath:osm_relation_17245007 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O411 .
+
+hikingpath:osm_relation_17245051 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O406, hikingpath:sat_O406B, hikingpath:sat_O412, hikingpath:sat_O432 .
+
+hikingpath:sat_O406 a etype:Trail .
+
+hikingpath:sat_O406B a etype:Trail .
+
+hikingpath:sat_O412 a etype:Trail .
+
+hikingpath:sat_O432 a etype:Trail .
+
+hikingpath:osm_relation_1736379 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E601, hikingpath:sat_E627, hikingpath:sat_E647A, hikingpath:sat_E666 .
+
+hikingpath:sat_E627 a etype:Trail .
+
+hikingpath:sat_E666 a etype:Trail .
+
+hikingpath:osm_relation_17582413 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O300A .
+
+hikingpath:sat_O253A a etype:Trail .
+
+hikingpath:osm_relation_18010099 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O253A .
+
+hikingpath:osm_relation_2063657 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O401, hikingpath:sat_O504, hikingpath:sat_O516A, hikingpath:sat_O524, hikingpath:sat_O535, hikingpath:sat_O602B .
+
+hikingpath:osm_relation_2939860 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O404, hikingpath:sat_O413 .
+
+hikingpath:sat_O404 a etype:Trail .
+
+hikingpath:sat_O413 a etype:Trail .
+
+hikingpath:osm_relation_2945917 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O463, hikingpath:sat_O465, hikingpath:sat_O465B .
+
+hikingpath:sat_O463 a etype:Trail .
+
+hikingpath:sat_O465 a etype:Trail .
+
+hikingpath:sat_O465B a etype:Trail .
+
+hikingpath:osm_relation_2948294 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O346 .
+
+hikingpath:sat_O346 a etype:Trail .
+
+hikingpath:osm_relation_2950997 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O325B, hikingpath:sat_O349B, hikingpath:sat_O351 .
+
+hikingpath:sat_O325B a etype:Trail .
+
+hikingpath:sat_O349B a etype:Trail .
+
+hikingpath:sat_O351 a etype:Trail .
+
+hikingpath:osm_relation_3161210 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E157 .
+
+hikingpath:sat_E157 a etype:Trail .
+
+hikingpath:sat_E102B a etype:Trail .
+
+hikingpath:osm_relation_3477430 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E102B, hikingpath:sat_E105, hikingpath:sat_E147, hikingpath:sat_E157, hikingpath:sat_E170, hikingpath:sat_E173, hikingpath:sat_E179, hikingpath:sat_E201, hikingpath:sat_E297, hikingpath:sat_E301, hikingpath:sat_E309, hikingpath:sat_E323, hikingpath:sat_E323B, hikingpath:sat_E326, hikingpath:sat_E352, hikingpath:sat_E372, hikingpath:sat_E603, hikingpath:sat_E603A, hikingpath:sat_E604, hikingpath:sat_E609, hikingpath:sat_E610, hikingpath:sat_E626, hikingpath:sat_E628, hikingpath:sat_E641, hikingpath:sat_O209, hikingpath:sat_O209A, hikingpath:sat_O212, hikingpath:sat_O215, hikingpath:sat_O224, hikingpath:sat_O254, hikingpath:sat_O261, hikingpath:sat_O262B, hikingpath:sat_O281, hikingpath:sat_O413, hikingpath:sat_O448, hikingpath:sat_O455, hikingpath:sat_O601, hikingpath:sat_O633, hikingpath:sat_O678 .
+
+hikingpath:sat_E105 a etype:Trail .
+
+hikingpath:sat_E147 a etype:Trail .
+
+hikingpath:sat_E170 a etype:Trail .
+
+hikingpath:sat_E173 a etype:Trail .
+
+hikingpath:sat_E179 a etype:Trail .
+
+hikingpath:sat_E201 a etype:Trail .
+
+hikingpath:sat_E297 a etype:Trail .
+
+hikingpath:sat_E323B a etype:Trail .
+
+hikingpath:sat_E603 a etype:Trail .
+
+hikingpath:sat_E603A a etype:Trail .
+
+hikingpath:sat_E604 a etype:Trail .
+
+hikingpath:sat_E609 a etype:Trail .
+
+hikingpath:sat_E610 a etype:Trail .
+
+hikingpath:sat_E626 a etype:Trail .
+
+hikingpath:sat_E628 a etype:Trail .
+
+hikingpath:sat_E641 a etype:Trail .
+
+hikingpath:sat_O254 a etype:Trail .
+
+hikingpath:sat_O262B a etype:Trail .
+
+hikingpath:sat_O448 a etype:Trail .
+
+hikingpath:sat_O455 a etype:Trail .
+
+hikingpath:sat_O601 a etype:Trail .
+
+hikingpath:sat_O633 a etype:Trail .
+
+hikingpath:sat_O678 a etype:Trail .
+
+hikingpath:osm_relation_404914 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E601, hikingpath:sat_E605, hikingpath:sat_E606, hikingpath:sat_E607, hikingpath:sat_E618, hikingpath:sat_E627, hikingpath:sat_E627A, hikingpath:sat_E647A, hikingpath:sat_E658, hikingpath:sat_E666, hikingpath:sat_E703, hikingpath:sat_E711, hikingpath:sat_E711A, hikingpath:sat_E715, hikingpath:sat_E718, hikingpath:sat_E801 .
+
+hikingpath:sat_E606 a etype:Trail .
+
+hikingpath:sat_E618 a etype:Trail .
+
+hikingpath:sat_E627A a etype:Trail .
+
+hikingpath:sat_E658 a etype:Trail .
+
+hikingpath:sat_E703 a etype:Trail .
+
+hikingpath:sat_E711 a etype:Trail .
+
+hikingpath:sat_E711A a etype:Trail .
+
+hikingpath:sat_E715 a etype:Trail .
+
+hikingpath:sat_E718 a etype:Trail .
+
+hikingpath:osm_relation_5487056 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O135 .
+
+hikingpath:sat_O135 a etype:Trail .
+
+hikingpath:sat_O450 a etype:Trail .
+
+hikingpath:osm_relation_5976653 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O450, hikingpath:sat_O467 .
+
+hikingpath:sat_O467 a etype:Trail .
+
+hikingpath:sat_O444 a etype:Trail .
+
+hikingpath:osm_relation_5976654 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O444 .
+
+hikingpath:osm_relation_5978051 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O455 .
+
+hikingpath:osm_relation_5979514 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O413, hikingpath:sat_O417A, hikingpath:sat_O460B .
+
+hikingpath:sat_O417A a etype:Trail .
+
+hikingpath:sat_O460B a etype:Trail .
+
+hikingpath:osm_relation_5995455 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O470 .
+
+hikingpath:sat_O470 a etype:Trail .
+
+hikingpath:osm_relation_6892714 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E658, hikingpath:sat_E710A, hikingpath:sat_E749 .
+
+hikingpath:sat_E710A a etype:Trail .
+
+hikingpath:sat_E749 a etype:Trail .
+
+hikingpath:osm_relation_6892715 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E680, hikingpath:sat_E698 .
+
+hikingpath:sat_E698 a etype:Trail .
+
+hikingpath:sat_O502A a etype:Trail .
+
+hikingpath:osm_relation_6897278 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O502A, hikingpath:sat_O502B .
+
+hikingpath:sat_O502B a etype:Trail .
+
+hikingpath:osm_relation_6899726 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O515 .
+
+hikingpath:sat_O515 a etype:Trail .
+
+hikingpath:sat_O114 a etype:Trail .
+
+hikingpath:osm_relation_6899864 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O114 .
+
+hikingpath:sat_O108 a etype:Trail .
+
+hikingpath:osm_relation_6900797 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O108, hikingpath:sat_O135 .
+
+hikingpath:sat_O115 a etype:Trail .
+
+hikingpath:osm_relation_6900798 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O115, hikingpath:sat_O115B, hikingpath:sat_O148, hikingpath:sat_O149 .
+
+hikingpath:sat_O115B a etype:Trail .
+
+hikingpath:sat_O148 a etype:Trail .
+
+hikingpath:sat_O149 a etype:Trail .
+
+hikingpath:sat_O140B a etype:Trail .
+
+hikingpath:osm_relation_6900853 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O140B .
+
+hikingpath:sat_O124 a etype:Trail .
+
+hikingpath:osm_relation_6900863 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O124, hikingpath:sat_O124B, hikingpath:sat_O125 .
+
+hikingpath:sat_O124B a etype:Trail .
+
+hikingpath:sat_O125 a etype:Trail .
+
+hikingpath:osm_relation_7027992 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O300 .
+
+hikingpath:sat_O300 a etype:Trail .
+
+hikingpath:osm_relation_7396852 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O133 .
+
+hikingpath:sat_O133 a etype:Trail .
+
+hikingpath:osm_relation_8123541 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O454, hikingpath:sat_O456 .
+
+hikingpath:sat_O454 a etype:Trail .
+
+hikingpath:sat_O456 a etype:Trail .
+
+hikingpath:osm_relation_8677663 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_O542 .
+
+hikingpath:sat_O542 a etype:Trail .
+
+hikingpath:osm_relation_9349887 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E594 .
+
+hikingpath:osm_relation_934999 a etype:Route ;
+    etype:has_composedOf hikingpath:sat_E105, hikingpath:sat_E124, hikingpath:sat_E142, hikingpath:sat_E147, hikingpath:sat_E157, hikingpath:sat_E170, hikingpath:sat_E179, hikingpath:sat_E201, hikingpath:sat_E305, hikingpath:sat_E309, hikingpath:sat_E406B, hikingpath:sat_E410, hikingpath:sat_E415, hikingpath:sat_E462 .
+
+hikingpath:sat_E124 a etype:Trail .
+
+hikingpath:sat_E142 a etype:Trail .
+
+hikingpath:sat_E305 a etype:Trail .
+
+hikingpath:sat_E406B a etype:Trail .

@@ -1,0 +1,3812 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix hikingpath: <http://knowdive.disi.unitn.it/hmkg/hikingpath/> .
+
+hikingpath:osm_relation_10014677 a etype:HikingPath ;
+    etype:has_osmId "relation/10014677" .
+
+hikingpath:osm_relation_1021024 a etype:HikingPath ;
+    etype:has_osmId "relation/1021024" .
+
+hikingpath:osm_relation_1029179 a etype:HikingPath ;
+    etype:has_osmId "relation/1029179" .
+
+hikingpath:osm_relation_1029221 a etype:HikingPath ;
+    etype:has_osmId "relation/1029221" .
+
+hikingpath:osm_relation_1029244 a etype:HikingPath ;
+    etype:has_osmId "relation/1029244" .
+
+hikingpath:osm_relation_1029260 a etype:HikingPath ;
+    etype:has_osmId "relation/1029260" .
+
+hikingpath:osm_relation_1029261 a etype:HikingPath ;
+    etype:has_osmId "relation/1029261" .
+
+hikingpath:osm_relation_1066068 a etype:HikingPath ;
+    etype:has_osmId "relation/1066068" .
+
+hikingpath:osm_relation_11094256 a etype:HikingPath ;
+    etype:has_osmId "relation/11094256" .
+
+hikingpath:osm_relation_11189215 a etype:HikingPath ;
+    etype:has_osmId "relation/11189215" .
+
+hikingpath:osm_relation_11189292 a etype:HikingPath ;
+    etype:has_osmId "relation/11189292" .
+
+hikingpath:osm_relation_11539317 a etype:HikingPath ;
+    etype:has_osmId "relation/11539317" .
+
+hikingpath:osm_relation_11626828 a etype:HikingPath ;
+    etype:has_osmId "relation/11626828" .
+
+hikingpath:osm_relation_11627481 a etype:HikingPath ;
+    etype:has_osmId "relation/11627481" .
+
+hikingpath:osm_relation_11627625 a etype:HikingPath ;
+    etype:has_osmId "relation/11627625" .
+
+hikingpath:osm_relation_11725851 a etype:HikingPath ;
+    etype:has_osmId "relation/11725851" .
+
+hikingpath:osm_relation_12036067 a etype:HikingPath ;
+    etype:has_osmId "relation/12036067" .
+
+hikingpath:osm_relation_12295344 a etype:HikingPath ;
+    etype:has_osmId "relation/12295344" .
+
+hikingpath:osm_relation_13281842 a etype:HikingPath ;
+    etype:has_osmId "relation/13281842" .
+
+hikingpath:osm_relation_13484998 a etype:HikingPath ;
+    etype:has_osmId "relation/13484998" .
+
+hikingpath:osm_relation_13557305 a etype:HikingPath ;
+    etype:has_osmId "relation/13557305" .
+
+hikingpath:osm_relation_14046357 a etype:HikingPath ;
+    etype:has_osmId "relation/14046357" .
+
+hikingpath:osm_relation_14046404 a etype:HikingPath ;
+    etype:has_osmId "relation/14046404" .
+
+hikingpath:osm_relation_14046407 a etype:HikingPath ;
+    etype:has_osmId "relation/14046407" .
+
+hikingpath:osm_relation_14054360 a etype:HikingPath ;
+    etype:has_osmId "relation/14054360" .
+
+hikingpath:osm_relation_14054431 a etype:HikingPath ;
+    etype:has_osmId "relation/14054431" .
+
+hikingpath:osm_relation_14056126 a etype:HikingPath ;
+    etype:has_osmId "relation/14056126" .
+
+hikingpath:osm_relation_14056174 a etype:HikingPath ;
+    etype:has_osmId "relation/14056174" .
+
+hikingpath:osm_relation_14056194 a etype:HikingPath ;
+    etype:has_osmId "relation/14056194" .
+
+hikingpath:osm_relation_14730695 a etype:HikingPath ;
+    etype:has_osmId "relation/14730695" .
+
+hikingpath:osm_relation_14907921 a etype:HikingPath ;
+    etype:has_osmId "relation/14907921" .
+
+hikingpath:osm_relation_1524702 a etype:HikingPath ;
+    etype:has_osmId "relation/1524702" .
+
+hikingpath:osm_relation_15698788 a etype:HikingPath ;
+    etype:has_osmId "relation/15698788" .
+
+hikingpath:osm_relation_15698789 a etype:HikingPath ;
+    etype:has_osmId "relation/15698789" .
+
+hikingpath:osm_relation_15698790 a etype:HikingPath ;
+    etype:has_osmId "relation/15698790" .
+
+hikingpath:osm_relation_16011397 a etype:HikingPath ;
+    etype:has_osmId "relation/16011397" .
+
+hikingpath:osm_relation_16013612 a etype:HikingPath ;
+    etype:has_osmId "relation/16013612" .
+
+hikingpath:osm_relation_16066233 a etype:HikingPath ;
+    etype:has_osmId "relation/16066233" .
+
+hikingpath:osm_relation_16148539 a etype:HikingPath ;
+    etype:has_osmId "relation/16148539" .
+
+hikingpath:osm_relation_16148596 a etype:HikingPath ;
+    etype:has_osmId "relation/16148596" .
+
+hikingpath:osm_relation_16148597 a etype:HikingPath ;
+    etype:has_osmId "relation/16148597" .
+
+hikingpath:osm_relation_16148627 a etype:HikingPath ;
+    etype:has_osmId "relation/16148627" .
+
+hikingpath:osm_relation_16148628 a etype:HikingPath ;
+    etype:has_osmId "relation/16148628" .
+
+hikingpath:osm_relation_16148629 a etype:HikingPath ;
+    etype:has_osmId "relation/16148629" .
+
+hikingpath:osm_relation_16148630 a etype:HikingPath ;
+    etype:has_osmId "relation/16148630" .
+
+hikingpath:osm_relation_16148671 a etype:HikingPath ;
+    etype:has_osmId "relation/16148671" .
+
+hikingpath:osm_relation_16150721 a etype:HikingPath ;
+    etype:has_osmId "relation/16150721" .
+
+hikingpath:osm_relation_16151667 a etype:HikingPath ;
+    etype:has_osmId "relation/16151667" .
+
+hikingpath:osm_relation_16226698 a etype:HikingPath ;
+    etype:has_osmId "relation/16226698" .
+
+hikingpath:osm_relation_16226804 a etype:HikingPath ;
+    etype:has_osmId "relation/16226804" .
+
+hikingpath:osm_relation_16226945 a etype:HikingPath ;
+    etype:has_osmId "relation/16226945" .
+
+hikingpath:osm_relation_16227060 a etype:HikingPath ;
+    etype:has_osmId "relation/16227060" .
+
+hikingpath:osm_relation_16229098 a etype:HikingPath ;
+    etype:has_osmId "relation/16229098" .
+
+hikingpath:osm_relation_16229125 a etype:HikingPath ;
+    etype:has_osmId "relation/16229125" .
+
+hikingpath:osm_relation_16229233 a etype:HikingPath ;
+    etype:has_osmId "relation/16229233" .
+
+hikingpath:osm_relation_16393683 a etype:HikingPath ;
+    etype:has_osmId "relation/16393683" .
+
+hikingpath:osm_relation_16393812 a etype:HikingPath ;
+    etype:has_osmId "relation/16393812" .
+
+hikingpath:osm_relation_16393861 a etype:HikingPath ;
+    etype:has_osmId "relation/16393861" .
+
+hikingpath:osm_relation_16570024 a etype:HikingPath ;
+    etype:has_osmId "relation/16570024" .
+
+hikingpath:osm_relation_16623499 a etype:HikingPath ;
+    etype:has_osmId "relation/16623499" .
+
+hikingpath:osm_relation_16635126 a etype:HikingPath ;
+    etype:has_osmId "relation/16635126" .
+
+hikingpath:osm_relation_16641812 a etype:HikingPath ;
+    etype:has_osmId "relation/16641812" .
+
+hikingpath:osm_relation_16867356 a etype:HikingPath ;
+    etype:has_osmId "relation/16867356" .
+
+hikingpath:osm_relation_16868565 a etype:HikingPath ;
+    etype:has_osmId "relation/16868565" .
+
+hikingpath:osm_relation_16946669 a etype:HikingPath ;
+    etype:has_osmId "relation/16946669" .
+
+hikingpath:osm_relation_17017471 a etype:HikingPath ;
+    etype:has_osmId "relation/17017471" .
+
+hikingpath:osm_relation_17017699 a etype:HikingPath ;
+    etype:has_osmId "relation/17017699" .
+
+hikingpath:osm_relation_17017754 a etype:HikingPath ;
+    etype:has_osmId "relation/17017754" .
+
+hikingpath:osm_relation_17046257 a etype:HikingPath ;
+    etype:has_osmId "relation/17046257" .
+
+hikingpath:osm_relation_17051109 a etype:HikingPath ;
+    etype:has_osmId "relation/17051109" .
+
+hikingpath:osm_relation_17051110 a etype:HikingPath ;
+    etype:has_osmId "relation/17051110" .
+
+hikingpath:osm_relation_17051182 a etype:HikingPath ;
+    etype:has_osmId "relation/17051182" .
+
+hikingpath:osm_relation_17147407 a etype:HikingPath ;
+    etype:has_osmId "relation/17147407" .
+
+hikingpath:osm_relation_17147408 a etype:HikingPath ;
+    etype:has_osmId "relation/17147408" .
+
+hikingpath:osm_relation_17147409 a etype:HikingPath ;
+    etype:has_osmId "relation/17147409" .
+
+hikingpath:osm_relation_17147416 a etype:HikingPath ;
+    etype:has_osmId "relation/17147416" .
+
+hikingpath:osm_relation_17147433 a etype:HikingPath ;
+    etype:has_osmId "relation/17147433" .
+
+hikingpath:osm_relation_17147434 a etype:HikingPath ;
+    etype:has_osmId "relation/17147434" .
+
+hikingpath:osm_relation_17147435 a etype:HikingPath ;
+    etype:has_osmId "relation/17147435" .
+
+hikingpath:osm_relation_17164724 a etype:HikingPath ;
+    etype:has_osmId "relation/17164724" .
+
+hikingpath:osm_relation_17164725 a etype:HikingPath ;
+    etype:has_osmId "relation/17164725" .
+
+hikingpath:osm_relation_17164760 a etype:HikingPath ;
+    etype:has_osmId "relation/17164760" .
+
+hikingpath:osm_relation_17164761 a etype:HikingPath ;
+    etype:has_osmId "relation/17164761" .
+
+hikingpath:osm_relation_17174345 a etype:HikingPath ;
+    etype:has_osmId "relation/17174345" .
+
+hikingpath:osm_relation_17174346 a etype:HikingPath ;
+    etype:has_osmId "relation/17174346" .
+
+hikingpath:osm_relation_17174384 a etype:HikingPath ;
+    etype:has_osmId "relation/17174384" .
+
+hikingpath:osm_relation_17174391 a etype:HikingPath ;
+    etype:has_osmId "relation/17174391" .
+
+hikingpath:osm_relation_17174417 a etype:HikingPath ;
+    etype:has_osmId "relation/17174417" .
+
+hikingpath:osm_relation_17174484 a etype:HikingPath ;
+    etype:has_osmId "relation/17174484" .
+
+hikingpath:osm_relation_17187699 a etype:HikingPath ;
+    etype:has_osmId "relation/17187699" .
+
+hikingpath:osm_relation_17187700 a etype:HikingPath ;
+    etype:has_osmId "relation/17187700" .
+
+hikingpath:osm_relation_17187701 a etype:HikingPath ;
+    etype:has_osmId "relation/17187701" .
+
+hikingpath:osm_relation_17187702 a etype:HikingPath ;
+    etype:has_osmId "relation/17187702" .
+
+hikingpath:osm_relation_17187703 a etype:HikingPath ;
+    etype:has_osmId "relation/17187703" .
+
+hikingpath:osm_relation_17245007 a etype:HikingPath ;
+    etype:has_osmId "relation/17245007" .
+
+hikingpath:osm_relation_17245051 a etype:HikingPath ;
+    etype:has_osmId "relation/17245051" .
+
+hikingpath:osm_relation_1736379 a etype:HikingPath ;
+    etype:has_osmId "relation/1736379" .
+
+hikingpath:osm_relation_17582413 a etype:HikingPath ;
+    etype:has_osmId "relation/17582413" .
+
+hikingpath:osm_relation_17902110 a etype:HikingPath ;
+    etype:has_osmId "relation/17902110" .
+
+hikingpath:osm_relation_18010099 a etype:HikingPath ;
+    etype:has_osmId "relation/18010099" .
+
+hikingpath:osm_relation_18293739 a etype:HikingPath ;
+    etype:has_osmId "relation/18293739" .
+
+hikingpath:osm_relation_19323550 a etype:HikingPath ;
+    etype:has_osmId "relation/19323550" .
+
+hikingpath:osm_relation_19323551 a etype:HikingPath ;
+    etype:has_osmId "relation/19323551" .
+
+hikingpath:osm_relation_19428306 a etype:HikingPath ;
+    etype:has_osmId "relation/19428306" .
+
+hikingpath:osm_relation_19434038 a etype:HikingPath ;
+    etype:has_osmId "relation/19434038" .
+
+hikingpath:osm_relation_19434247 a etype:HikingPath ;
+    etype:has_osmId "relation/19434247" .
+
+hikingpath:osm_relation_19436389 a etype:HikingPath ;
+    etype:has_osmId "relation/19436389" .
+
+hikingpath:osm_relation_19439215 a etype:HikingPath ;
+    etype:has_osmId "relation/19439215" .
+
+hikingpath:osm_relation_19567416 a etype:HikingPath ;
+    etype:has_osmId "relation/19567416" .
+
+hikingpath:osm_relation_2063160 a etype:HikingPath ;
+    etype:has_osmId "relation/2063160" .
+
+hikingpath:osm_relation_2063657 a etype:HikingPath ;
+    etype:has_osmId "relation/2063657" .
+
+hikingpath:osm_relation_21422132 a etype:HikingPath ;
+    etype:has_osmId "relation/21422132" .
+
+hikingpath:osm_relation_21627322 a etype:HikingPath ;
+    etype:has_osmId "relation/21627322" .
+
+hikingpath:osm_relation_253619 a etype:HikingPath ;
+    etype:has_osmId "relation/253619" .
+
+hikingpath:osm_relation_2939860 a etype:HikingPath ;
+    etype:has_osmId "relation/2939860" .
+
+hikingpath:osm_relation_2945917 a etype:HikingPath ;
+    etype:has_osmId "relation/2945917" .
+
+hikingpath:osm_relation_2945926 a etype:HikingPath ;
+    etype:has_osmId "relation/2945926" .
+
+hikingpath:osm_relation_2948294 a etype:HikingPath ;
+    etype:has_osmId "relation/2948294" .
+
+hikingpath:osm_relation_2950997 a etype:HikingPath ;
+    etype:has_osmId "relation/2950997" .
+
+hikingpath:osm_relation_3161210 a etype:HikingPath ;
+    etype:has_osmId "relation/3161210" .
+
+hikingpath:osm_relation_3312655 a etype:HikingPath ;
+    etype:has_osmId "relation/3312655" .
+
+hikingpath:osm_relation_3477430 a etype:HikingPath ;
+    etype:has_osmId "relation/3477430" .
+
+hikingpath:osm_relation_404914 a etype:HikingPath ;
+    etype:has_osmId "relation/404914" .
+
+hikingpath:osm_relation_5481171 a etype:HikingPath ;
+    etype:has_osmId "relation/5481171" .
+
+hikingpath:osm_relation_5487056 a etype:HikingPath ;
+    etype:has_osmId "relation/5487056" .
+
+hikingpath:osm_relation_5976653 a etype:HikingPath ;
+    etype:has_osmId "relation/5976653" .
+
+hikingpath:osm_relation_5976654 a etype:HikingPath ;
+    etype:has_osmId "relation/5976654" .
+
+hikingpath:osm_relation_5978051 a etype:HikingPath ;
+    etype:has_osmId "relation/5978051" .
+
+hikingpath:osm_relation_5979514 a etype:HikingPath ;
+    etype:has_osmId "relation/5979514" .
+
+hikingpath:osm_relation_5995455 a etype:HikingPath ;
+    etype:has_osmId "relation/5995455" .
+
+hikingpath:osm_relation_6323454 a etype:HikingPath ;
+    etype:has_osmId "relation/6323454" .
+
+hikingpath:osm_relation_6892714 a etype:HikingPath ;
+    etype:has_osmId "relation/6892714" .
+
+hikingpath:osm_relation_6892715 a etype:HikingPath ;
+    etype:has_osmId "relation/6892715" .
+
+hikingpath:osm_relation_6897278 a etype:HikingPath ;
+    etype:has_osmId "relation/6897278" .
+
+hikingpath:osm_relation_6897292 a etype:HikingPath ;
+    etype:has_osmId "relation/6897292" .
+
+hikingpath:osm_relation_6899726 a etype:HikingPath ;
+    etype:has_osmId "relation/6899726" .
+
+hikingpath:osm_relation_6899864 a etype:HikingPath ;
+    etype:has_osmId "relation/6899864" .
+
+hikingpath:osm_relation_6900797 a etype:HikingPath ;
+    etype:has_osmId "relation/6900797" .
+
+hikingpath:osm_relation_6900798 a etype:HikingPath ;
+    etype:has_osmId "relation/6900798" .
+
+hikingpath:osm_relation_6900853 a etype:HikingPath ;
+    etype:has_osmId "relation/6900853" .
+
+hikingpath:osm_relation_6900863 a etype:HikingPath ;
+    etype:has_osmId "relation/6900863" .
+
+hikingpath:osm_relation_7027992 a etype:HikingPath ;
+    etype:has_osmId "relation/7027992" .
+
+hikingpath:osm_relation_7396852 a etype:HikingPath ;
+    etype:has_osmId "relation/7396852" .
+
+hikingpath:osm_relation_7719882 a etype:HikingPath ;
+    etype:has_osmId "relation/7719882" .
+
+hikingpath:osm_relation_8020784 a etype:HikingPath ;
+    etype:has_osmId "relation/8020784" .
+
+hikingpath:osm_relation_8123541 a etype:HikingPath ;
+    etype:has_osmId "relation/8123541" .
+
+hikingpath:osm_relation_8677663 a etype:HikingPath ;
+    etype:has_osmId "relation/8677663" .
+
+hikingpath:osm_relation_8688052 a etype:HikingPath ;
+    etype:has_osmId "relation/8688052" .
+
+hikingpath:osm_relation_9349718 a etype:HikingPath ;
+    etype:has_osmId "relation/9349718" .
+
+hikingpath:osm_relation_9349748 a etype:HikingPath ;
+    etype:has_osmId "relation/9349748" .
+
+hikingpath:osm_relation_9349887 a etype:HikingPath ;
+    etype:has_osmId "relation/9349887" .
+
+hikingpath:osm_relation_934999 a etype:HikingPath ;
+    etype:has_osmId "relation/934999" .
+
+hikingpath:osm_way_1204275731 a etype:HikingPath ;
+    etype:has_osmId "way/1204275731" .
+
+hikingpath:osm_way_1212802228 a etype:HikingPath ;
+    etype:has_osmId "way/1212802228" .
+
+hikingpath:osm_way_1300261877 a etype:HikingPath ;
+    etype:has_osmId "way/1300261877" .
+
+hikingpath:osm_way_1311115923 a etype:HikingPath ;
+    etype:has_osmId "way/1311115923" .
+
+hikingpath:osm_way_1314015152 a etype:HikingPath ;
+    etype:has_osmId "way/1314015152" .
+
+hikingpath:osm_way_131405751 a etype:HikingPath ;
+    etype:has_osmId "way/131405751" .
+
+hikingpath:osm_way_1324145796 a etype:HikingPath ;
+    etype:has_osmId "way/1324145796" .
+
+hikingpath:osm_way_1331563960 a etype:HikingPath ;
+    etype:has_osmId "way/1331563960" .
+
+hikingpath:osm_way_1351203021 a etype:HikingPath ;
+    etype:has_osmId "way/1351203021" .
+
+hikingpath:osm_way_1356265075 a etype:HikingPath ;
+    etype:has_osmId "way/1356265075" .
+
+hikingpath:osm_way_1383371931 a etype:HikingPath ;
+    etype:has_osmId "way/1383371931" .
+
+hikingpath:osm_way_1419242140 a etype:HikingPath ;
+    etype:has_osmId "way/1419242140" .
+
+hikingpath:osm_way_1531214648 a etype:HikingPath ;
+    etype:has_osmId "way/1531214648" .
+
+hikingpath:osm_way_1531214650 a etype:HikingPath ;
+    etype:has_osmId "way/1531214650" .
+
+hikingpath:osm_way_1567330012 a etype:HikingPath ;
+    etype:has_osmId "way/1567330012" .
+
+hikingpath:osm_way_173045188 a etype:HikingPath ;
+    etype:has_osmId "way/173045188" .
+
+hikingpath:osm_way_191712301 a etype:HikingPath ;
+    etype:has_osmId "way/191712301" .
+
+hikingpath:osm_way_215267487 a etype:HikingPath ;
+    etype:has_osmId "way/215267487" .
+
+hikingpath:osm_way_216057454 a etype:HikingPath ;
+    etype:has_osmId "way/216057454" .
+
+hikingpath:osm_way_27701977 a etype:HikingPath ;
+    etype:has_osmId "way/27701977" .
+
+hikingpath:osm_way_297961978 a etype:HikingPath ;
+    etype:has_osmId "way/297961978" .
+
+hikingpath:osm_way_367092275 a etype:HikingPath ;
+    etype:has_osmId "way/367092275" .
+
+hikingpath:osm_way_368606796 a etype:HikingPath ;
+    etype:has_osmId "way/368606796" .
+
+hikingpath:osm_way_383799924 a etype:HikingPath ;
+    etype:has_osmId "way/383799924" .
+
+hikingpath:osm_way_39406914 a etype:HikingPath ;
+    etype:has_osmId "way/39406914" .
+
+hikingpath:osm_way_40523736 a etype:HikingPath ;
+    etype:has_osmId "way/40523736" .
+
+hikingpath:osm_way_42037102 a etype:HikingPath ;
+    etype:has_osmId "way/42037102" .
+
+hikingpath:osm_way_507815487 a etype:HikingPath ;
+    etype:has_osmId "way/507815487" .
+
+hikingpath:osm_way_600466122 a etype:HikingPath ;
+    etype:has_osmId "way/600466122" .
+
+hikingpath:osm_way_601311704 a etype:HikingPath ;
+    etype:has_osmId "way/601311704" .
+
+hikingpath:osm_way_646094087 a etype:HikingPath ;
+    etype:has_osmId "way/646094087" .
+
+hikingpath:osm_way_680716110 a etype:HikingPath ;
+    etype:has_osmId "way/680716110" .
+
+hikingpath:osm_way_697169262 a etype:HikingPath ;
+    etype:has_osmId "way/697169262" .
+
+hikingpath:osm_way_700847609 a etype:HikingPath ;
+    etype:has_osmId "way/700847609" .
+
+hikingpath:osm_way_717070353 a etype:HikingPath ;
+    etype:has_osmId "way/717070353" .
+
+hikingpath:osm_way_76746744 a etype:HikingPath ;
+    etype:has_osmId "way/76746744" .
+
+hikingpath:osm_way_77015497 a etype:HikingPath ;
+    etype:has_osmId "way/77015497" .
+
+hikingpath:osm_way_891483866 a etype:HikingPath ;
+    etype:has_osmId "way/891483866" .
+
+hikingpath:osm_way_932877045 a etype:HikingPath ;
+    etype:has_osmId "way/932877045" .
+
+hikingpath:sat_E101 a etype:HikingPath ;
+    etype:has_osmId "relation/361132" .
+
+hikingpath:sat_E102 a etype:HikingPath ;
+    etype:has_osmId "relation/2728376" .
+
+hikingpath:sat_E102A a etype:HikingPath ;
+    etype:has_osmId "relation/2728375" .
+
+hikingpath:sat_E102B a etype:HikingPath ;
+    etype:has_osmId "relation/2728377" .
+
+hikingpath:sat_E103 a etype:HikingPath ;
+    etype:has_osmId "relation/356773" .
+
+hikingpath:sat_E104 a etype:HikingPath ;
+    etype:has_osmId "relation/1130765" .
+
+hikingpath:sat_E104B a etype:HikingPath ;
+    etype:has_osmId "relation/3528151" .
+
+hikingpath:sat_E105 a etype:HikingPath ;
+    etype:has_osmId "relation/2731536" .
+
+hikingpath:sat_E106 a etype:HikingPath ;
+    etype:has_osmId "relation/3536484" .
+
+hikingpath:sat_E107 a etype:HikingPath ;
+    etype:has_osmId "relation/2109548" .
+
+hikingpath:sat_E108 a etype:HikingPath ;
+    etype:has_osmId "relation/1144091" .
+
+hikingpath:sat_E108B a etype:HikingPath ;
+    etype:has_osmId "relation/3801671" .
+
+hikingpath:sat_E109 a etype:HikingPath ;
+    etype:has_osmId "relation/1144094" .
+
+hikingpath:sat_E110 a etype:HikingPath ;
+    etype:has_osmId "relation/3814651" .
+
+hikingpath:sat_E111 a etype:HikingPath ;
+    etype:has_osmId "relation/3952442" .
+
+hikingpath:sat_E112 a etype:HikingPath ;
+    etype:has_osmId "relation/5455172" .
+
+hikingpath:sat_E113 a etype:HikingPath ;
+    etype:has_osmId "relation/5455127" .
+
+hikingpath:sat_E114 a etype:HikingPath ;
+    etype:has_osmId "relation/3045708" .
+
+hikingpath:sat_E114B a etype:HikingPath ;
+    etype:has_osmId "relation/3145068" .
+
+hikingpath:sat_E115 a etype:HikingPath ;
+    etype:has_osmId "relation/388656" .
+
+hikingpath:sat_E116 a etype:HikingPath ;
+    etype:has_osmId "relation/1151142" .
+
+hikingpath:sat_E117 a etype:HikingPath ;
+    etype:has_osmId "relation/2323380" .
+
+hikingpath:sat_E118 a etype:HikingPath ;
+    etype:has_osmId "relation/2277877" .
+
+hikingpath:sat_E119 a etype:HikingPath ;
+    etype:has_osmId "relation/2728333" .
+
+hikingpath:sat_E119B a etype:HikingPath ;
+    etype:has_osmId "relation/2728341" .
+
+hikingpath:sat_E120 a etype:HikingPath ;
+    etype:has_osmId "relation/2728414" .
+
+hikingpath:sat_E121 a etype:HikingPath ;
+    etype:has_osmId "relation/6371067" .
+
+hikingpath:sat_E122 a etype:HikingPath ;
+    etype:has_osmId "relation/2726096" .
+
+hikingpath:sat_E122A a etype:HikingPath ;
+    etype:has_osmId "relation/5502479" .
+
+hikingpath:sat_E122B a etype:HikingPath ;
+    etype:has_osmId "relation/7146982" .
+
+hikingpath:sat_E122C a etype:HikingPath ;
+    etype:has_osmId "relation/5502480", "way/1322841954" .
+
+hikingpath:sat_E123 a etype:HikingPath ;
+    etype:has_osmId "relation/5503201" .
+
+hikingpath:sat_E124 a etype:HikingPath ;
+    etype:has_osmId "relation/1658583" .
+
+hikingpath:sat_E131 a etype:HikingPath ;
+    etype:has_osmId "relation/2737312" .
+
+hikingpath:sat_E131A a etype:HikingPath ;
+    etype:has_osmId "relation/2222477" .
+
+hikingpath:sat_E132 a etype:HikingPath ;
+    etype:has_osmId "relation/400880" .
+
+hikingpath:sat_E132B a etype:HikingPath ;
+    etype:has_osmId "relation/1125922" .
+
+hikingpath:sat_E133 a etype:HikingPath ;
+    etype:has_osmId "relation/2361563" .
+
+hikingpath:sat_E133A a etype:HikingPath ;
+    etype:has_osmId "relation/7149418" .
+
+hikingpath:sat_E134 a etype:HikingPath ;
+    etype:has_osmId "relation/3172417" .
+
+hikingpath:sat_E135 a etype:HikingPath ;
+    etype:has_osmId "relation/3189512" .
+
+hikingpath:sat_E136 a etype:HikingPath ;
+    etype:has_osmId "relation/3918015" .
+
+hikingpath:sat_E137 a etype:HikingPath ;
+    etype:has_osmId "relation/6818566" .
+
+hikingpath:sat_E138 a etype:HikingPath ;
+    etype:has_osmId "relation/7151840" .
+
+hikingpath:sat_E139 a etype:HikingPath ;
+    etype:has_osmId "relation/7151770" .
+
+hikingpath:sat_E140 a etype:HikingPath ;
+    etype:has_osmId "relation/7151956" .
+
+hikingpath:sat_E141 a etype:HikingPath ;
+    etype:has_osmId "relation/7143500" .
+
+hikingpath:sat_E142 a etype:HikingPath ;
+    etype:has_osmId "relation/7144390" .
+
+hikingpath:sat_E142A a etype:HikingPath ;
+    etype:has_osmId "relation/7144422" .
+
+hikingpath:sat_E143 a etype:HikingPath ;
+    etype:has_osmId "relation/7147063" .
+
+hikingpath:sat_E144 a etype:HikingPath ;
+    etype:has_osmId "relation/948944" .
+
+hikingpath:sat_E145 a etype:HikingPath ;
+    etype:has_osmId "relation/7142142" .
+
+hikingpath:sat_E146 a etype:HikingPath ;
+    etype:has_osmId "relation/7142143" .
+
+hikingpath:sat_E147 a etype:HikingPath ;
+    etype:has_osmId "relation/7144433" .
+
+hikingpath:sat_E148 a etype:HikingPath ;
+    etype:has_osmId "relation/2729854" .
+
+hikingpath:sat_E151 a etype:HikingPath ;
+    etype:has_osmId "relation/3155910" .
+
+hikingpath:sat_E152 a etype:HikingPath ;
+    etype:has_osmId "relation/7142034" .
+
+hikingpath:sat_E153 a etype:HikingPath ;
+    etype:has_osmId "relation/3155911" .
+
+hikingpath:sat_E157 a etype:HikingPath ;
+    etype:has_osmId "relation/1144000" .
+
+hikingpath:sat_E157A a etype:HikingPath ;
+    etype:has_osmId "relation/7141275" .
+
+hikingpath:sat_E160 a etype:HikingPath ;
+    etype:has_osmId "relation/7141957" .
+
+hikingpath:sat_E162 a etype:HikingPath ;
+    etype:has_osmId "relation/7142001" .
+
+hikingpath:sat_E170 a etype:HikingPath ;
+    etype:has_osmId "relation/273778" .
+
+hikingpath:sat_E173 a etype:HikingPath ;
+    etype:has_osmId "relation/6072191" .
+
+hikingpath:sat_E175 a etype:HikingPath ;
+    etype:has_osmId "relation/1144001" .
+
+hikingpath:sat_E176 a etype:HikingPath ;
+    etype:has_osmId "relation/7142229" .
+
+hikingpath:sat_E177 a etype:HikingPath ;
+    etype:has_osmId "relation/6072192" .
+
+hikingpath:sat_E179 a etype:HikingPath ;
+    etype:has_osmId "relation/961409" .
+
+hikingpath:sat_E201 a etype:HikingPath ;
+    etype:has_osmId "relation/1608369" .
+
+hikingpath:sat_E202 a etype:HikingPath ;
+    etype:has_osmId "relation/7131993" .
+
+hikingpath:sat_E203 a etype:HikingPath ;
+    etype:has_osmId "relation/7131928" .
+
+hikingpath:sat_E204 a etype:HikingPath ;
+    etype:has_osmId "relation/7062174" .
+
+hikingpath:sat_E204A a etype:HikingPath ;
+    etype:has_osmId "relation/17882320" .
+
+hikingpath:sat_E205 a etype:HikingPath ;
+    etype:has_osmId "relation/7128933" .
+
+hikingpath:sat_E206 a etype:HikingPath ;
+    etype:has_osmId "relation/7062187" .
+
+hikingpath:sat_E207 a etype:HikingPath ;
+    etype:has_osmId "relation/7062212" .
+
+hikingpath:sat_E207A a etype:HikingPath ;
+    etype:has_osmId "relation/7062227" .
+
+hikingpath:sat_E208 a etype:HikingPath ;
+    etype:has_osmId "relation/7062235" .
+
+hikingpath:sat_E208A a etype:HikingPath ;
+    etype:has_osmId "relation/15061379" .
+
+hikingpath:sat_E209 a etype:HikingPath ;
+    etype:has_osmId "relation/7062385" .
+
+hikingpath:sat_E210 a etype:HikingPath ;
+    etype:has_osmId "relation/7062560" .
+
+hikingpath:sat_E211 a etype:HikingPath ;
+    etype:has_osmId "relation/7062595" .
+
+hikingpath:sat_E217 a etype:HikingPath ;
+    etype:has_osmId "relation/7135376" .
+
+hikingpath:sat_E218 a etype:HikingPath ;
+    etype:has_osmId "relation/7815174" .
+
+hikingpath:sat_E220 a etype:HikingPath ;
+    etype:has_osmId "relation/7135294" .
+
+hikingpath:sat_E221 a etype:HikingPath ;
+    etype:has_osmId "relation/6033913" .
+
+hikingpath:sat_E222 a etype:HikingPath ;
+    etype:has_osmId "relation/7135341" .
+
+hikingpath:sat_E223 a etype:HikingPath ;
+    etype:has_osmId "relation/7134436" .
+
+hikingpath:sat_E224 a etype:HikingPath ;
+    etype:has_osmId "relation/7135283" .
+
+hikingpath:sat_E225 a etype:HikingPath ;
+    etype:has_osmId "relation/7135309" .
+
+hikingpath:sat_E226 a etype:HikingPath ;
+    etype:has_osmId "relation/7135443" .
+
+hikingpath:sat_E231 a etype:HikingPath ;
+    etype:has_osmId "relation/7064212" .
+
+hikingpath:sat_E233 a etype:HikingPath ;
+    etype:has_osmId "relation/1608370", "way/1125458153", "way/1503562669", "way/1503562676" .
+
+hikingpath:sat_E235 a etype:HikingPath ;
+    etype:has_osmId "relation/7130176" .
+
+hikingpath:sat_E242 a etype:HikingPath ;
+    etype:has_osmId "relation/7064261" .
+
+hikingpath:sat_E295 a etype:HikingPath ;
+    etype:has_osmId "relation/7134377" .
+
+hikingpath:sat_E297 a etype:HikingPath ;
+    etype:has_osmId "relation/7132938" .
+
+hikingpath:sat_E297A a etype:HikingPath ;
+    etype:has_osmId "relation/7132936" .
+
+hikingpath:sat_E298 a etype:HikingPath ;
+    etype:has_osmId "relation/7134359" .
+
+hikingpath:sat_E299 a etype:HikingPath ;
+    etype:has_osmId "relation/7132914" .
+
+hikingpath:sat_E301 a etype:HikingPath ;
+    etype:has_osmId "relation/7098683" .
+
+hikingpath:sat_E302 a etype:HikingPath ;
+    etype:has_osmId "relation/3868124" .
+
+hikingpath:sat_E303 a etype:HikingPath ;
+    etype:has_osmId "relation/3258651" .
+
+hikingpath:sat_E305 a etype:HikingPath ;
+    etype:has_osmId "relation/3258754" .
+
+hikingpath:sat_E308 a etype:HikingPath ;
+    etype:has_osmId "relation/3258778" .
+
+hikingpath:sat_E309 a etype:HikingPath ;
+    etype:has_osmId "relation/6653064" .
+
+hikingpath:sat_E310 a etype:HikingPath ;
+    etype:has_osmId "relation/7021747" .
+
+hikingpath:sat_E310A a etype:HikingPath ;
+    etype:has_osmId "relation/7034295" .
+
+hikingpath:sat_E310B a etype:HikingPath ;
+    etype:has_osmId "relation/7064274" .
+
+hikingpath:sat_E311 a etype:HikingPath ;
+    etype:has_osmId "relation/7064333" .
+
+hikingpath:sat_E312 a etype:HikingPath ;
+    etype:has_osmId "relation/7065285" .
+
+hikingpath:sat_E313 a etype:HikingPath ;
+    etype:has_osmId "relation/297178" .
+
+hikingpath:sat_E314 a etype:HikingPath ;
+    etype:has_osmId "relation/7034254" .
+
+hikingpath:sat_E314A a etype:HikingPath ;
+    etype:has_osmId "relation/15447225" .
+
+hikingpath:sat_E315 a etype:HikingPath ;
+    etype:has_osmId "relation/7065312" .
+
+hikingpath:sat_E316 a etype:HikingPath ;
+    etype:has_osmId "relation/7035165" .
+
+hikingpath:sat_E317 a etype:HikingPath ;
+    etype:has_osmId "relation/7035348" .
+
+hikingpath:sat_E317A a etype:HikingPath ;
+    etype:has_osmId "relation/7340723" .
+
+hikingpath:sat_E317B a etype:HikingPath ;
+    etype:has_osmId "relation/7070358" .
+
+hikingpath:sat_E318 a etype:HikingPath ;
+    etype:has_osmId "relation/7046894" .
+
+hikingpath:sat_E319 a etype:HikingPath ;
+    etype:has_osmId "relation/7338914" .
+
+hikingpath:sat_E319A a etype:HikingPath ;
+    etype:has_osmId "relation/7338915" .
+
+hikingpath:sat_E320 a etype:HikingPath ;
+    etype:has_osmId "relation/136322" .
+
+hikingpath:sat_E321 a etype:HikingPath ;
+    etype:has_osmId "relation/7035375" .
+
+hikingpath:sat_E321A a etype:HikingPath ;
+    etype:has_osmId "relation/7343368" .
+
+hikingpath:sat_E322 a etype:HikingPath ;
+    etype:has_osmId "relation/7035383" .
+
+hikingpath:sat_E322A a etype:HikingPath ;
+    etype:has_osmId "relation/7066262" .
+
+hikingpath:sat_E322B a etype:HikingPath ;
+    etype:has_osmId "relation/7066281" .
+
+hikingpath:sat_E322C a etype:HikingPath ;
+    etype:has_osmId "relation/15447273" .
+
+hikingpath:sat_E322D a etype:HikingPath ;
+    etype:has_osmId "relation/15447283" .
+
+hikingpath:sat_E323 a etype:HikingPath ;
+    etype:has_osmId "relation/7066296" .
+
+hikingpath:sat_E323B a etype:HikingPath ;
+    etype:has_osmId "relation/7066322" .
+
+hikingpath:sat_E324 a etype:HikingPath ;
+    etype:has_osmId "relation/7158293" .
+
+hikingpath:sat_E324A a etype:HikingPath ;
+    etype:has_osmId "relation/7158294" .
+
+hikingpath:sat_E325 a etype:HikingPath ;
+    etype:has_osmId "relation/1825712" .
+
+hikingpath:sat_E325A a etype:HikingPath ;
+    etype:has_osmId "relation/7156208" .
+
+hikingpath:sat_E326 a etype:HikingPath ;
+    etype:has_osmId "relation/7070415" .
+
+hikingpath:sat_E327 a etype:HikingPath ;
+    etype:has_osmId "relation/7087063" .
+
+hikingpath:sat_E327B a etype:HikingPath ;
+    etype:has_osmId "relation/7087037" .
+
+hikingpath:sat_E328 a etype:HikingPath ;
+    etype:has_osmId "relation/7084088" .
+
+hikingpath:sat_E329 a etype:HikingPath ;
+    etype:has_osmId "relation/7033747" .
+
+hikingpath:sat_E330 a etype:HikingPath ;
+    etype:has_osmId "relation/7035769" .
+
+hikingpath:sat_E331 a etype:HikingPath ;
+    etype:has_osmId "relation/7084221" .
+
+hikingpath:sat_E331A a etype:HikingPath ;
+    etype:has_osmId "relation/16326270" .
+
+hikingpath:sat_E331B a etype:HikingPath ;
+    etype:has_osmId "relation/17017903" .
+
+hikingpath:sat_E332 a etype:HikingPath ;
+    etype:has_osmId "relation/7034586" .
+
+hikingpath:sat_E332B a etype:HikingPath ;
+    etype:has_osmId "relation/7077142" .
+
+hikingpath:sat_E333 a etype:HikingPath ;
+    etype:has_osmId "relation/7034585" .
+
+hikingpath:sat_E334 a etype:HikingPath ;
+    etype:has_osmId "relation/2168857" .
+
+hikingpath:sat_E335 a etype:HikingPath ;
+    etype:has_osmId "relation/2168820" .
+
+hikingpath:sat_E335A a etype:HikingPath ;
+    etype:has_osmId "relation/2168821" .
+
+hikingpath:sat_E335B a etype:HikingPath ;
+    etype:has_osmId "relation/21199562" .
+
+hikingpath:sat_E336 a etype:HikingPath ;
+    etype:has_osmId "relation/2168822" .
+
+hikingpath:sat_E337 a etype:HikingPath ;
+    etype:has_osmId "relation/2168873" .
+
+hikingpath:sat_E338 a etype:HikingPath ;
+    etype:has_osmId "relation/7083729" .
+
+hikingpath:sat_E339 a etype:HikingPath ;
+    etype:has_osmId "relation/2168858" .
+
+hikingpath:sat_E340 a etype:HikingPath ;
+    etype:has_osmId "relation/6698726" .
+
+hikingpath:sat_E340A a etype:HikingPath ;
+    etype:has_osmId "relation/5410316" .
+
+hikingpath:sat_E341 a etype:HikingPath ;
+    etype:has_osmId "relation/7338930" .
+
+hikingpath:sat_E341B a etype:HikingPath ;
+    etype:has_osmId "relation/7065605" .
+
+hikingpath:sat_E342 a etype:HikingPath ;
+    etype:has_osmId "relation/2168874" .
+
+hikingpath:sat_E342B a etype:HikingPath ;
+    etype:has_osmId "relation/7338935" .
+
+hikingpath:sat_E343 a etype:HikingPath ;
+    etype:has_osmId "relation/2280401" .
+
+hikingpath:sat_E343A a etype:HikingPath ;
+    etype:has_osmId "relation/7158325" .
+
+hikingpath:sat_E343B a etype:HikingPath ;
+    etype:has_osmId "relation/7158308" .
+
+hikingpath:sat_E344 a etype:HikingPath ;
+    etype:has_osmId "relation/2174943" .
+
+hikingpath:sat_E345 a etype:HikingPath ;
+    etype:has_osmId "relation/2168801" .
+
+hikingpath:sat_E345A a etype:HikingPath ;
+    etype:has_osmId "relation/2812869" .
+
+hikingpath:sat_E345B a etype:HikingPath ;
+    etype:has_osmId "relation/2812870" .
+
+hikingpath:sat_E346 a etype:HikingPath ;
+    etype:has_osmId "relation/2168804" .
+
+hikingpath:sat_E347 a etype:HikingPath ;
+    etype:has_osmId "relation/2174945" .
+
+hikingpath:sat_E348 a etype:HikingPath ;
+    etype:has_osmId "relation/7338974" .
+
+hikingpath:sat_E349 a etype:HikingPath ;
+    etype:has_osmId "relation/15743547" .
+
+hikingpath:sat_E349B a etype:HikingPath ;
+    etype:has_osmId "relation/2168859" .
+
+hikingpath:sat_E350 a etype:HikingPath ;
+    etype:has_osmId "relation/1520033" .
+
+hikingpath:sat_E350A a etype:HikingPath ;
+    etype:has_osmId "relation/2812871" .
+
+hikingpath:sat_E351 a etype:HikingPath ;
+    etype:has_osmId "relation/2385694" .
+
+hikingpath:sat_E351A a etype:HikingPath ;
+    etype:has_osmId "relation/4466655" .
+
+hikingpath:sat_E352 a etype:HikingPath ;
+    etype:has_osmId "relation/2168865" .
+
+hikingpath:sat_E353 a etype:HikingPath ;
+    etype:has_osmId "relation/7035188" .
+
+hikingpath:sat_E353A a etype:HikingPath ;
+    etype:has_osmId "relation/7035282" .
+
+hikingpath:sat_E354 a etype:HikingPath ;
+    etype:has_osmId "relation/7338882" .
+
+hikingpath:sat_E355 a etype:HikingPath ;
+    etype:has_osmId "relation/7339000" .
+
+hikingpath:sat_E356 a etype:HikingPath ;
+    etype:has_osmId "relation/1933425" .
+
+hikingpath:sat_E358 a etype:HikingPath ;
+    etype:has_osmId "relation/2174946" .
+
+hikingpath:sat_E358B a etype:HikingPath ;
+    etype:has_osmId "relation/2174947" .
+
+hikingpath:sat_E359 a etype:HikingPath ;
+    etype:has_osmId "relation/2816028" .
+
+hikingpath:sat_E360 a etype:HikingPath ;
+    etype:has_osmId "relation/7078882" .
+
+hikingpath:sat_E361 a etype:HikingPath ;
+    etype:has_osmId "relation/7078910" .
+
+hikingpath:sat_E362 a etype:HikingPath ;
+    etype:has_osmId "relation/7079038" .
+
+hikingpath:sat_E363 a etype:HikingPath ;
+    etype:has_osmId "relation/7098785" .
+
+hikingpath:sat_E364 a etype:HikingPath ;
+    etype:has_osmId "relation/7087024" .
+
+hikingpath:sat_E365 a etype:HikingPath ;
+    etype:has_osmId "relation/7041546" .
+
+hikingpath:sat_E365A a etype:HikingPath ;
+    etype:has_osmId "relation/7041547" .
+
+hikingpath:sat_E366 a etype:HikingPath ;
+    etype:has_osmId "relation/7041607" .
+
+hikingpath:sat_E366B a etype:HikingPath ;
+    etype:has_osmId "relation/7041634" .
+
+hikingpath:sat_E367 a etype:HikingPath ;
+    etype:has_osmId "relation/7084098" .
+
+hikingpath:sat_E368 a etype:HikingPath ;
+    etype:has_osmId "relation/2168875" .
+
+hikingpath:sat_E368A a etype:HikingPath ;
+    etype:has_osmId "relation/21256304" .
+
+hikingpath:sat_E369 a etype:HikingPath ;
+    etype:has_osmId "relation/7041608" .
+
+hikingpath:sat_E370 a etype:HikingPath ;
+    etype:has_osmId "relation/7079059" .
+
+hikingpath:sat_E371 a etype:HikingPath ;
+    etype:has_osmId "relation/7079136" .
+
+hikingpath:sat_E372 a etype:HikingPath ;
+    etype:has_osmId "relation/7081738" .
+
+hikingpath:sat_E372B a etype:HikingPath ;
+    etype:has_osmId "relation/7081742" .
+
+hikingpath:sat_E373 a etype:HikingPath ;
+    etype:has_osmId "relation/7081752" .
+
+hikingpath:sat_E373A a etype:HikingPath ;
+    etype:has_osmId "relation/7081798" .
+
+hikingpath:sat_E374 a etype:HikingPath ;
+    etype:has_osmId "relation/7081803" .
+
+hikingpath:sat_E375 a etype:HikingPath ;
+    etype:has_osmId "relation/7087007" .
+
+hikingpath:sat_E376 a etype:HikingPath ;
+    etype:has_osmId "relation/2168876" .
+
+hikingpath:sat_E377 a etype:HikingPath ;
+    etype:has_osmId "relation/2816029" .
+
+hikingpath:sat_E377A a etype:HikingPath ;
+    etype:has_osmId "relation/7111310" .
+
+hikingpath:sat_E378 a etype:HikingPath ;
+    etype:has_osmId "relation/1933426" .
+
+hikingpath:sat_E379 a etype:HikingPath ;
+    etype:has_osmId "relation/1933428" .
+
+hikingpath:sat_E380 a etype:HikingPath ;
+    etype:has_osmId "relation/7083918" .
+
+hikingpath:sat_E380B a etype:HikingPath ;
+    etype:has_osmId "relation/7083878" .
+
+hikingpath:sat_E381 a etype:HikingPath ;
+    etype:has_osmId "relation/7081859" .
+
+hikingpath:sat_E382 a etype:HikingPath ;
+    etype:has_osmId "relation/7083435" .
+
+hikingpath:sat_E383 a etype:HikingPath ;
+    etype:has_osmId "relation/6902634" .
+
+hikingpath:sat_E384 a etype:HikingPath ;
+    etype:has_osmId "relation/7081918" .
+
+hikingpath:sat_E386 a etype:HikingPath ;
+    etype:has_osmId "relation/7087086" .
+
+hikingpath:sat_E387 a etype:HikingPath ;
+    etype:has_osmId "relation/7083381" .
+
+hikingpath:sat_E388 a etype:HikingPath ;
+    etype:has_osmId "relation/7102971" .
+
+hikingpath:sat_E390 a etype:HikingPath ;
+    etype:has_osmId "relation/2174948" .
+
+hikingpath:sat_E391 a etype:HikingPath ;
+    etype:has_osmId "relation/7084262" .
+
+hikingpath:sat_E392 a etype:HikingPath ;
+    etype:has_osmId "relation/7086961" .
+
+hikingpath:sat_E393 a etype:HikingPath ;
+    etype:has_osmId "relation/7082948" .
+
+hikingpath:sat_E393A a etype:HikingPath ;
+    etype:has_osmId "relation/19818059" .
+
+hikingpath:sat_E394 a etype:HikingPath ;
+    etype:has_osmId "relation/15477243" .
+
+hikingpath:sat_E395 a etype:HikingPath ;
+    etype:has_osmId "relation/7036456" .
+
+hikingpath:sat_E396 a etype:HikingPath ;
+    etype:has_osmId "relation/7082952" .
+
+hikingpath:sat_E396A a etype:HikingPath ;
+    etype:has_osmId "relation/7343380" .
+
+hikingpath:sat_E397 a etype:HikingPath ;
+    etype:has_osmId "relation/7035893" .
+
+hikingpath:sat_E397A a etype:HikingPath ;
+    etype:has_osmId "relation/7052000" .
+
+hikingpath:sat_E397B a etype:HikingPath ;
+    etype:has_osmId "relation/15066038" .
+
+hikingpath:sat_E398 a etype:HikingPath ;
+    etype:has_osmId "relation/7081948" .
+
+hikingpath:sat_E401 a etype:HikingPath ;
+    etype:has_osmId "relation/7009824" .
+
+hikingpath:sat_E401A a etype:HikingPath ;
+    etype:has_osmId "relation/7016343" .
+
+hikingpath:sat_E402 a etype:HikingPath ;
+    etype:has_osmId "relation/129334" .
+
+hikingpath:sat_E402B a etype:HikingPath ;
+    etype:has_osmId "relation/7193841" .
+
+hikingpath:sat_E403 a etype:HikingPath ;
+    etype:has_osmId "relation/129329" .
+
+hikingpath:sat_E403A a etype:HikingPath ;
+    etype:has_osmId "relation/129328" .
+
+hikingpath:sat_E403B a etype:HikingPath ;
+    etype:has_osmId "relation/1403435" .
+
+hikingpath:sat_E404 a etype:HikingPath ;
+    etype:has_osmId "relation/140557" .
+
+hikingpath:sat_E404A a etype:HikingPath ;
+    etype:has_osmId "relation/7187188" .
+
+hikingpath:sat_E405 a etype:HikingPath ;
+    etype:has_osmId "relation/2073248" .
+
+hikingpath:sat_E406 a etype:HikingPath ;
+    etype:has_osmId "relation/7187820" .
+
+hikingpath:sat_E406B a etype:HikingPath ;
+    etype:has_osmId "relation/7187817" .
+
+hikingpath:sat_E407 a etype:HikingPath ;
+    etype:has_osmId "relation/7081986" .
+
+hikingpath:sat_E408 a etype:HikingPath ;
+    etype:has_osmId "relation/7067880" .
+
+hikingpath:sat_E408A a etype:HikingPath ;
+    etype:has_osmId "relation/7205254" .
+
+hikingpath:sat_E408B a etype:HikingPath ;
+    etype:has_osmId "relation/7204128" .
+
+hikingpath:sat_E409 a etype:HikingPath ;
+    etype:has_osmId "relation/2280112" .
+
+hikingpath:sat_E409A a etype:HikingPath ;
+    etype:has_osmId "relation/7088738" .
+
+hikingpath:sat_E409B a etype:HikingPath ;
+    etype:has_osmId "relation/7075342" .
+
+hikingpath:sat_E410 a etype:HikingPath ;
+    etype:has_osmId "relation/7075310" .
+
+hikingpath:sat_E411 a etype:HikingPath ;
+    etype:has_osmId "relation/2702974" .
+
+hikingpath:sat_E411A a etype:HikingPath ;
+    etype:has_osmId "relation/7080418" .
+
+hikingpath:sat_E412 a etype:HikingPath ;
+    etype:has_osmId "relation/7182319" .
+
+hikingpath:sat_E412A a etype:HikingPath ;
+    etype:has_osmId "relation/7182366" .
+
+hikingpath:sat_E412B a etype:HikingPath ;
+    etype:has_osmId "relation/15086289" .
+
+hikingpath:sat_E413 a etype:HikingPath ;
+    etype:has_osmId "relation/2702975" .
+
+hikingpath:sat_E414 a etype:HikingPath ;
+    etype:has_osmId "relation/2279985" .
+
+hikingpath:sat_E415 a etype:HikingPath ;
+    etype:has_osmId "relation/7205535" .
+
+hikingpath:sat_E415A a etype:HikingPath ;
+    etype:has_osmId "relation/7075309" .
+
+hikingpath:sat_E416 a etype:HikingPath ;
+    etype:has_osmId "relation/7204036" .
+
+hikingpath:sat_E416A a etype:HikingPath ;
+    etype:has_osmId "relation/7204041" .
+
+hikingpath:sat_E417 a etype:HikingPath ;
+    etype:has_osmId "relation/7075311" .
+
+hikingpath:sat_E418 a etype:HikingPath ;
+    etype:has_osmId "relation/2702976", "way/160503360" .
+
+hikingpath:sat_E419 a etype:HikingPath ;
+    etype:has_osmId "relation/228016" .
+
+hikingpath:sat_E419A a etype:HikingPath ;
+    etype:has_osmId "relation/15089146" .
+
+hikingpath:sat_E420 a etype:HikingPath ;
+    etype:has_osmId "relation/7200694" .
+
+hikingpath:sat_E420A a etype:HikingPath ;
+    etype:has_osmId "relation/129319" .
+
+hikingpath:sat_E421 a etype:HikingPath ;
+    etype:has_osmId "relation/129320" .
+
+hikingpath:sat_E421A a etype:HikingPath ;
+    etype:has_osmId "relation/129324" .
+
+hikingpath:sat_E422 a etype:HikingPath ;
+    etype:has_osmId "relation/6995190" .
+
+hikingpath:sat_E423 a etype:HikingPath ;
+    etype:has_osmId "relation/2173981" .
+
+hikingpath:sat_E424 a etype:HikingPath ;
+    etype:has_osmId "relation/7080419" .
+
+hikingpath:sat_E424B a etype:HikingPath ;
+    etype:has_osmId "relation/7080420" .
+
+hikingpath:sat_E425 a etype:HikingPath ;
+    etype:has_osmId "relation/1130745" .
+
+hikingpath:sat_E425B a etype:HikingPath ;
+    etype:has_osmId "relation/7160213" .
+
+hikingpath:sat_E426 a etype:HikingPath ;
+    etype:has_osmId "relation/2703189" .
+
+hikingpath:sat_E427 a etype:HikingPath ;
+    etype:has_osmId "relation/2702977" .
+
+hikingpath:sat_E428 a etype:HikingPath ;
+    etype:has_osmId "relation/7177042" .
+
+hikingpath:sat_E429 a etype:HikingPath ;
+    etype:has_osmId "relation/7177077" .
+
+hikingpath:sat_E430 a etype:HikingPath ;
+    etype:has_osmId "relation/129332" .
+
+hikingpath:sat_E431 a etype:HikingPath ;
+    etype:has_osmId "relation/7163774" .
+
+hikingpath:sat_E431B a etype:HikingPath ;
+    etype:has_osmId "relation/593775" .
+
+hikingpath:sat_E432 a etype:HikingPath ;
+    etype:has_osmId "relation/6636569" .
+
+hikingpath:sat_E433 a etype:HikingPath ;
+    etype:has_osmId "relation/7186616" .
+
+hikingpath:sat_E434 a etype:HikingPath ;
+    etype:has_osmId "relation/7163863" .
+
+hikingpath:sat_E434B a etype:HikingPath ;
+    etype:has_osmId "relation/7163883" .
+
+hikingpath:sat_E435 a etype:HikingPath ;
+    etype:has_osmId "relation/7163970" .
+
+hikingpath:sat_E435B a etype:HikingPath ;
+    etype:has_osmId "relation/3882360" .
+
+hikingpath:sat_E436 a etype:HikingPath ;
+    etype:has_osmId "relation/7186675" .
+
+hikingpath:sat_E437 a etype:HikingPath ;
+    etype:has_osmId "relation/7186608" .
+
+hikingpath:sat_E438 a etype:HikingPath ;
+    etype:has_osmId "relation/2703194" .
+
+hikingpath:sat_E439 a etype:HikingPath ;
+    etype:has_osmId "relation/1144089" .
+
+hikingpath:sat_E440 a etype:HikingPath ;
+    etype:has_osmId "relation/7182242" .
+
+hikingpath:sat_E441 a etype:HikingPath ;
+    etype:has_osmId "relation/7182327" .
+
+hikingpath:sat_E441A a etype:HikingPath ;
+    etype:has_osmId "relation/15086350" .
+
+hikingpath:sat_E442 a etype:HikingPath ;
+    etype:has_osmId "relation/1130764" .
+
+hikingpath:sat_E442A a etype:HikingPath ;
+    etype:has_osmId "relation/15056465" .
+
+hikingpath:sat_E443 a etype:HikingPath ;
+    etype:has_osmId "relation/2351772" .
+
+hikingpath:sat_E443A a etype:HikingPath ;
+    etype:has_osmId "relation/6309683" .
+
+hikingpath:sat_E443B a etype:HikingPath ;
+    etype:has_osmId "relation/326514" .
+
+hikingpath:sat_E444 a etype:HikingPath ;
+    etype:has_osmId "relation/6636529" .
+
+hikingpath:sat_E445 a etype:HikingPath ;
+    etype:has_osmId "relation/6636531" .
+
+hikingpath:sat_E446 a etype:HikingPath ;
+    etype:has_osmId "relation/1114897" .
+
+hikingpath:sat_E446A a etype:HikingPath ;
+    etype:has_osmId "relation/3882361" .
+
+hikingpath:sat_E446B a etype:HikingPath ;
+    etype:has_osmId "relation/7172678" .
+
+hikingpath:sat_E447 a etype:HikingPath ;
+    etype:has_osmId "relation/7658476" .
+
+hikingpath:sat_E447B a etype:HikingPath ;
+    etype:has_osmId "relation/7170498" .
+
+hikingpath:sat_E448 a etype:HikingPath ;
+    etype:has_osmId "relation/7161958" .
+
+hikingpath:sat_E449 a etype:HikingPath ;
+    etype:has_osmId "relation/7161968" .
+
+hikingpath:sat_E450 a etype:HikingPath ;
+    etype:has_osmId "relation/3882362" .
+
+hikingpath:sat_E450B a etype:HikingPath ;
+    etype:has_osmId "relation/7172701" .
+
+hikingpath:sat_E451 a etype:HikingPath ;
+    etype:has_osmId "relation/1130723" .
+
+hikingpath:sat_E452 a etype:HikingPath ;
+    etype:has_osmId "relation/6398003" .
+
+hikingpath:sat_E453 a etype:HikingPath ;
+    etype:has_osmId "relation/4120463" .
+
+hikingpath:sat_E453A a etype:HikingPath ;
+    etype:has_osmId "relation/7163944" .
+
+hikingpath:sat_E454 a etype:HikingPath ;
+    etype:has_osmId "relation/7163855" .
+
+hikingpath:sat_E455 a etype:HikingPath ;
+    etype:has_osmId "relation/7186805" .
+
+hikingpath:sat_E456 a etype:HikingPath ;
+    etype:has_osmId "relation/7184935" .
+
+hikingpath:sat_E457 a etype:HikingPath ;
+    etype:has_osmId "relation/7187256" .
+
+hikingpath:sat_E457A a etype:HikingPath ;
+    etype:has_osmId "relation/17636677" .
+
+hikingpath:sat_E460 a etype:HikingPath ;
+    etype:has_osmId "relation/2173982" .
+
+hikingpath:sat_E460A a etype:HikingPath ;
+    etype:has_osmId "relation/2173983" .
+
+hikingpath:sat_E461 a etype:HikingPath ;
+    etype:has_osmId "relation/7081996" .
+
+hikingpath:sat_E462 a etype:HikingPath ;
+    etype:has_osmId "relation/2077271" .
+
+hikingpath:sat_E463 a etype:HikingPath ;
+    etype:has_osmId "relation/7191637" .
+
+hikingpath:sat_E464 a etype:HikingPath ;
+    etype:has_osmId "relation/6740735" .
+
+hikingpath:sat_E468 a etype:HikingPath ;
+    etype:has_osmId "relation/2174035" .
+
+hikingpath:sat_E468A a etype:HikingPath ;
+    etype:has_osmId "relation/7188267" .
+
+hikingpath:sat_E468B a etype:HikingPath ;
+    etype:has_osmId "relation/2163156" .
+
+hikingpath:sat_E469 a etype:HikingPath ;
+    etype:has_osmId "relation/1436889" .
+
+hikingpath:sat_E469A a etype:HikingPath ;
+    etype:has_osmId "relation/7188288" .
+
+hikingpath:sat_E470 a etype:HikingPath ;
+    etype:has_osmId "relation/2273150" .
+
+hikingpath:sat_E471 a etype:HikingPath ;
+    etype:has_osmId "relation/7200775" .
+
+hikingpath:sat_E472 a etype:HikingPath ;
+    etype:has_osmId "relation/6897319" .
+
+hikingpath:sat_E473 a etype:HikingPath ;
+    etype:has_osmId "relation/7200800" .
+
+hikingpath:sat_E473A a etype:HikingPath ;
+    etype:has_osmId "relation/7200808" .
+
+hikingpath:sat_E474 a etype:HikingPath ;
+    etype:has_osmId "relation/7200816" .
+
+hikingpath:sat_E474A a etype:HikingPath ;
+    etype:has_osmId "relation/7200818" .
+
+hikingpath:sat_E480 a etype:HikingPath ;
+    etype:has_osmId "relation/7205545" .
+
+hikingpath:sat_E481 a etype:HikingPath ;
+    etype:has_osmId "relation/7191512" .
+
+hikingpath:sat_E481A a etype:HikingPath ;
+    etype:has_osmId "relation/7191513" .
+
+hikingpath:sat_E482 a etype:HikingPath ;
+    etype:has_osmId "relation/7191562" .
+
+hikingpath:sat_E482A a etype:HikingPath ;
+    etype:has_osmId "relation/7191573" .
+
+hikingpath:sat_E483 a etype:HikingPath ;
+    etype:has_osmId "relation/7191554" .
+
+hikingpath:sat_E489 a etype:HikingPath ;
+    etype:has_osmId "relation/2120149", "relation/7069739", "way/1411644975", "way/1411644978", "way/1411644980" .
+
+hikingpath:sat_E490 a etype:HikingPath ;
+    etype:has_osmId "relation/7069739" .
+
+hikingpath:sat_E490A a etype:HikingPath ;
+    etype:has_osmId "relation/2120150" .
+
+hikingpath:sat_E502 a etype:HikingPath ;
+    etype:has_osmId "relation/7206204" .
+
+hikingpath:sat_E503 a etype:HikingPath ;
+    etype:has_osmId "relation/7206238" .
+
+hikingpath:sat_E503A a etype:HikingPath ;
+    etype:has_osmId "relation/7206212" .
+
+hikingpath:sat_E503B a etype:HikingPath ;
+    etype:has_osmId "relation/15448015" .
+
+hikingpath:sat_E504 a etype:HikingPath ;
+    etype:has_osmId "relation/140401" .
+
+hikingpath:sat_E509 a etype:HikingPath ;
+    etype:has_osmId "relation/1172242" .
+
+hikingpath:sat_E509A a etype:HikingPath ;
+    etype:has_osmId "relation/7343366" .
+
+hikingpath:sat_E510 a etype:HikingPath ;
+    etype:has_osmId "relation/7212200" .
+
+hikingpath:sat_E511 a etype:HikingPath ;
+    etype:has_osmId "relation/7220116" .
+
+hikingpath:sat_E513 a etype:HikingPath ;
+    etype:has_osmId "relation/7212194" .
+
+hikingpath:sat_E514 a etype:HikingPath ;
+    etype:has_osmId "relation/1608538" .
+
+hikingpath:sat_E515 a etype:HikingPath ;
+    etype:has_osmId "relation/7220006" .
+
+hikingpath:sat_E515B a etype:HikingPath ;
+    etype:has_osmId "relation/7220014" .
+
+hikingpath:sat_E516 a etype:HikingPath ;
+    etype:has_osmId "relation/5431497" .
+
+hikingpath:sat_E516B a etype:HikingPath ;
+    etype:has_osmId "relation/7220046" .
+
+hikingpath:sat_E517 a etype:HikingPath ;
+    etype:has_osmId "relation/7221018" .
+
+hikingpath:sat_E517B a etype:HikingPath ;
+    etype:has_osmId "relation/7221137" .
+
+hikingpath:sat_E518 a etype:HikingPath ;
+    etype:has_osmId "relation/7212218" .
+
+hikingpath:sat_E518A a etype:HikingPath ;
+    etype:has_osmId "relation/7212223" .
+
+hikingpath:sat_E519 a etype:HikingPath ;
+    etype:has_osmId "relation/3881931" .
+
+hikingpath:sat_E519A a etype:HikingPath ;
+    etype:has_osmId "relation/6532716" .
+
+hikingpath:sat_E520 a etype:HikingPath ;
+    etype:has_osmId "relation/3109779" .
+
+hikingpath:sat_E521 a etype:HikingPath ;
+    etype:has_osmId "relation/3881972" .
+
+hikingpath:sat_E521A a etype:HikingPath ;
+    etype:has_osmId "relation/7221030" .
+
+hikingpath:sat_E521B a etype:HikingPath ;
+    etype:has_osmId "relation/7221034" .
+
+hikingpath:sat_E522 a etype:HikingPath ;
+    etype:has_osmId "relation/7214637" .
+
+hikingpath:sat_E523 a etype:HikingPath ;
+    etype:has_osmId "relation/1608537" .
+
+hikingpath:sat_E524 a etype:HikingPath ;
+    etype:has_osmId "relation/3881932" .
+
+hikingpath:sat_E525 a etype:HikingPath ;
+    etype:has_osmId "relation/7212934" .
+
+hikingpath:sat_E528 a etype:HikingPath ;
+    etype:has_osmId "relation/7225459" .
+
+hikingpath:sat_E529 a etype:HikingPath ;
+    etype:has_osmId "relation/7225430" .
+
+hikingpath:sat_E530 a etype:HikingPath ;
+    etype:has_osmId "relation/7225503" .
+
+hikingpath:sat_E532 a etype:HikingPath ;
+    etype:has_osmId "relation/7224935" .
+
+hikingpath:sat_E533 a etype:HikingPath ;
+    etype:has_osmId "relation/1640018" .
+
+hikingpath:sat_E533A a etype:HikingPath ;
+    etype:has_osmId "relation/7224950" .
+
+hikingpath:sat_E539 a etype:HikingPath ;
+    etype:has_osmId "relation/7222464" .
+
+hikingpath:sat_E540 a etype:HikingPath ;
+    etype:has_osmId "relation/7224444" .
+
+hikingpath:sat_E541 a etype:HikingPath ;
+    etype:has_osmId "relation/140455" .
+
+hikingpath:sat_E542 a etype:HikingPath ;
+    etype:has_osmId "relation/140451" .
+
+hikingpath:sat_E543 a etype:HikingPath ;
+    etype:has_osmId "relation/3267351" .
+
+hikingpath:sat_E543B a etype:HikingPath ;
+    etype:has_osmId "relation/3267375" .
+
+hikingpath:sat_E544 a etype:HikingPath ;
+    etype:has_osmId "relation/3267400" .
+
+hikingpath:sat_E544B a etype:HikingPath ;
+    etype:has_osmId "relation/7224601" .
+
+hikingpath:sat_E545 a etype:HikingPath ;
+    etype:has_osmId "relation/3267682" .
+
+hikingpath:sat_E546 a etype:HikingPath ;
+    etype:has_osmId "relation/3267145" .
+
+hikingpath:sat_E547 a etype:HikingPath ;
+    etype:has_osmId "relation/2377432" .
+
+hikingpath:sat_E548 a etype:HikingPath ;
+    etype:has_osmId "relation/140476" .
+
+hikingpath:sat_E549 a etype:HikingPath ;
+    etype:has_osmId "relation/140480" .
+
+hikingpath:sat_E550 a etype:HikingPath ;
+    etype:has_osmId "relation/7224437" .
+
+hikingpath:sat_E551 a etype:HikingPath ;
+    etype:has_osmId "relation/140510" .
+
+hikingpath:sat_E552 a etype:HikingPath ;
+    etype:has_osmId "relation/7222443" .
+
+hikingpath:sat_E555 a etype:HikingPath ;
+    etype:has_osmId "relation/7224926" .
+
+hikingpath:sat_E556 a etype:HikingPath ;
+    etype:has_osmId "relation/7221865" .
+
+hikingpath:sat_E556B a etype:HikingPath ;
+    etype:has_osmId "relation/7221861" .
+
+hikingpath:sat_E557 a etype:HikingPath ;
+    etype:has_osmId "relation/5412043" .
+
+hikingpath:sat_E571 a etype:HikingPath ;
+    etype:has_osmId "relation/7221853" .
+
+hikingpath:sat_E572 a etype:HikingPath ;
+    etype:has_osmId "relation/7340194" .
+
+hikingpath:sat_E573 a etype:HikingPath ;
+    etype:has_osmId "relation/7208030" .
+
+hikingpath:sat_E574 a etype:HikingPath ;
+    etype:has_osmId "relation/7208037" .
+
+hikingpath:sat_E577 a etype:HikingPath ;
+    etype:has_osmId "relation/6412386" .
+
+hikingpath:sat_E578 a etype:HikingPath ;
+    etype:has_osmId "relation/7224925" .
+
+hikingpath:sat_E579 a etype:HikingPath ;
+    etype:has_osmId "relation/140470" .
+
+hikingpath:sat_E580 a etype:HikingPath ;
+    etype:has_osmId "relation/140464" .
+
+hikingpath:sat_E583 a etype:HikingPath ;
+    etype:has_osmId "relation/1198629", "way/602132981" .
+
+hikingpath:sat_E583B a etype:HikingPath ;
+    etype:has_osmId "relation/7224640" .
+
+hikingpath:sat_E584 a etype:HikingPath ;
+    etype:has_osmId "relation/1198630" .
+
+hikingpath:sat_E585 a etype:HikingPath ;
+    etype:has_osmId "relation/7224675", "way/508096413" .
+
+hikingpath:sat_E594 a etype:HikingPath ;
+    etype:has_osmId "relation/7225188" .
+
+hikingpath:sat_E601 a etype:HikingPath ;
+    etype:has_osmId "relation/7302436" .
+
+hikingpath:sat_E601A a etype:HikingPath ;
+    etype:has_osmId "relation/7302394" .
+
+hikingpath:sat_E602 a etype:HikingPath ;
+    etype:has_osmId "relation/7103863" .
+
+hikingpath:sat_E602A a etype:HikingPath ;
+    etype:has_osmId "relation/7300983" .
+
+hikingpath:sat_E603 a etype:HikingPath ;
+    etype:has_osmId "relation/1115957" .
+
+hikingpath:sat_E603A a etype:HikingPath ;
+    etype:has_osmId "relation/7289985" .
+
+hikingpath:sat_E603B a etype:HikingPath ;
+    etype:has_osmId "relation/7284621" .
+
+hikingpath:sat_E604 a etype:HikingPath ;
+    etype:has_osmId "relation/7292030" .
+
+hikingpath:sat_E604A a etype:HikingPath ;
+    etype:has_osmId "relation/7296387", "way/1549321648", "way/514994703" .
+
+hikingpath:sat_E604B a etype:HikingPath ;
+    etype:has_osmId "relation/7296354" .
+
+hikingpath:sat_E605 a etype:HikingPath ;
+    etype:has_osmId "relation/4593009" .
+
+hikingpath:sat_E606 a etype:HikingPath ;
+    etype:has_osmId "relation/7298050", "way/297965224", "way/42720165" .
+
+hikingpath:sat_E607 a etype:HikingPath ;
+    etype:has_osmId "relation/7260985" .
+
+hikingpath:sat_E608 a etype:HikingPath ;
+    etype:has_osmId "relation/7103864" .
+
+hikingpath:sat_E609 a etype:HikingPath ;
+    etype:has_osmId "relation/7297091" .
+
+hikingpath:sat_E610 a etype:HikingPath ;
+    etype:has_osmId "relation/7298055" .
+
+hikingpath:sat_E612 a etype:HikingPath ;
+    etype:has_osmId "relation/7261069" .
+
+hikingpath:sat_E612B a etype:HikingPath ;
+    etype:has_osmId "relation/7261075" .
+
+hikingpath:sat_E613 a etype:HikingPath ;
+    etype:has_osmId "relation/7298180" .
+
+hikingpath:sat_E613B a etype:HikingPath ;
+    etype:has_osmId "relation/7298189" .
+
+hikingpath:sat_E614 a etype:HikingPath ;
+    etype:has_osmId "relation/7238953" .
+
+hikingpath:sat_E615 a etype:HikingPath ;
+    etype:has_osmId "relation/1115959" .
+
+hikingpath:sat_E615B a etype:HikingPath ;
+    etype:has_osmId "relation/7289718" .
+
+hikingpath:sat_E616 a etype:HikingPath ;
+    etype:has_osmId "relation/7274587" .
+
+hikingpath:sat_E616A a etype:HikingPath ;
+    etype:has_osmId "relation/7263593", "way/128798012" .
+
+hikingpath:sat_E616B a etype:HikingPath ;
+    etype:has_osmId "relation/7263587" .
+
+hikingpath:sat_E617 a etype:HikingPath ;
+    etype:has_osmId "relation/7289756", "way/173175955", "way/496436900", "way/507624288" .
+
+hikingpath:sat_E618 a etype:HikingPath ;
+    etype:has_osmId "relation/7302240" .
+
+hikingpath:sat_E619 a etype:HikingPath ;
+    etype:has_osmId "relation/7302210" .
+
+hikingpath:sat_E620 a etype:HikingPath ;
+    etype:has_osmId "relation/7274582" .
+
+hikingpath:sat_E621 a etype:HikingPath ;
+    etype:has_osmId "relation/2179089" .
+
+hikingpath:sat_E622 a etype:HikingPath ;
+    etype:has_osmId "relation/2169862" .
+
+hikingpath:sat_E623 a etype:HikingPath ;
+    etype:has_osmId "relation/2179090" .
+
+hikingpath:sat_E624 a etype:HikingPath ;
+    etype:has_osmId "relation/1115956" .
+
+hikingpath:sat_E624B a etype:HikingPath ;
+    etype:has_osmId "relation/7274370" .
+
+hikingpath:sat_E625 a etype:HikingPath ;
+    etype:has_osmId "relation/4068558" .
+
+hikingpath:sat_E626 a etype:HikingPath ;
+    etype:has_osmId "relation/2179091" .
+
+hikingpath:sat_E627 a etype:HikingPath ;
+    etype:has_osmId "relation/7302480" .
+
+hikingpath:sat_E627A a etype:HikingPath ;
+    etype:has_osmId "relation/7302482" .
+
+hikingpath:sat_E628 a etype:HikingPath ;
+    etype:has_osmId "relation/2179092" .
+
+hikingpath:sat_E628A a etype:HikingPath ;
+    etype:has_osmId "relation/2179093" .
+
+hikingpath:sat_E629 a etype:HikingPath ;
+    etype:has_osmId "relation/2179094" .
+
+hikingpath:sat_E630 a etype:HikingPath ;
+    etype:has_osmId "relation/7289913" .
+
+hikingpath:sat_E630A a etype:HikingPath ;
+    etype:has_osmId "relation/7289753", "way/496436900", "way/507624287", "way/507624288" .
+
+hikingpath:sat_E631 a etype:HikingPath ;
+    etype:has_osmId "relation/1748554" .
+
+hikingpath:sat_E632 a etype:HikingPath ;
+    etype:has_osmId "relation/1649555" .
+
+hikingpath:sat_E633 a etype:HikingPath ;
+    etype:has_osmId "relation/1649556" .
+
+hikingpath:sat_E634 a etype:HikingPath ;
+    etype:has_osmId "relation/2179095" .
+
+hikingpath:sat_E634A a etype:HikingPath ;
+    etype:has_osmId "relation/7238994" .
+
+hikingpath:sat_E635 a etype:HikingPath ;
+    etype:has_osmId "relation/1115958" .
+
+hikingpath:sat_E636 a etype:HikingPath ;
+    etype:has_osmId "relation/7289949" .
+
+hikingpath:sat_E636A a etype:HikingPath ;
+    etype:has_osmId "relation/15519798" .
+
+hikingpath:sat_E637 a etype:HikingPath ;
+    etype:has_osmId "relation/7297059", "way/128798012", "way/1549321648", "way/514994700", "way/514994703", "way/514994709", "way/514994711", "way/706107506" .
+
+hikingpath:sat_E637B a etype:HikingPath ;
+    etype:has_osmId "relation/7297077" .
+
+hikingpath:sat_E638 a etype:HikingPath ;
+    etype:has_osmId "relation/22292073" .
+
+hikingpath:sat_E639 a etype:HikingPath ;
+    etype:has_osmId "relation/7289938" .
+
+hikingpath:sat_E640 a etype:HikingPath ;
+    etype:has_osmId "relation/6412300" .
+
+hikingpath:sat_E640A a etype:HikingPath ;
+    etype:has_osmId "relation/6454304", "way/128798012", "way/431035049" .
+
+hikingpath:sat_E641 a etype:HikingPath ;
+    etype:has_osmId "relation/5393588" .
+
+hikingpath:sat_E642 a etype:HikingPath ;
+    etype:has_osmId "relation/7289733" .
+
+hikingpath:sat_E643 a etype:HikingPath ;
+    etype:has_osmId "relation/7300916" .
+
+hikingpath:sat_E644 a etype:HikingPath ;
+    etype:has_osmId "relation/7300926" .
+
+hikingpath:sat_E644B a etype:HikingPath ;
+    etype:has_osmId "relation/7300920" .
+
+hikingpath:sat_E645 a etype:HikingPath ;
+    etype:has_osmId "relation/7300977" .
+
+hikingpath:sat_E647 a etype:HikingPath ;
+    etype:has_osmId "relation/7302531" .
+
+hikingpath:sat_E647A a etype:HikingPath ;
+    etype:has_osmId "relation/7302551" .
+
+hikingpath:sat_E648 a etype:HikingPath ;
+    etype:has_osmId "relation/6412541" .
+
+hikingpath:sat_E649 a etype:HikingPath ;
+    etype:has_osmId "relation/7302579" .
+
+hikingpath:sat_E650 a etype:HikingPath ;
+    etype:has_osmId "relation/7261080", "way/995940183" .
+
+hikingpath:sat_E655 a etype:HikingPath ;
+    etype:has_osmId "relation/7302362" .
+
+hikingpath:sat_E656 a etype:HikingPath ;
+    etype:has_osmId "relation/7302554" .
+
+hikingpath:sat_E658 a etype:HikingPath ;
+    etype:has_osmId "relation/1748124" .
+
+hikingpath:sat_E659 a etype:HikingPath ;
+    etype:has_osmId "relation/2169848" .
+
+hikingpath:sat_E660 a etype:HikingPath ;
+    etype:has_osmId "relation/7228679" .
+
+hikingpath:sat_E666 a etype:HikingPath ;
+    etype:has_osmId "relation/15976024" .
+
+hikingpath:sat_E680 a etype:HikingPath ;
+    etype:has_osmId "relation/16761569", "relation/16761572" .
+
+hikingpath:sat_E680A a etype:HikingPath ;
+    etype:has_osmId "relation/16761570" .
+
+hikingpath:sat_E695 a etype:HikingPath ;
+    etype:has_osmId "relation/7233541" .
+
+hikingpath:sat_E698 a etype:HikingPath ;
+    etype:has_osmId "relation/7302379" .
+
+hikingpath:sat_E698A a etype:HikingPath ;
+    etype:has_osmId "relation/16761571" .
+
+hikingpath:sat_E701A a etype:HikingPath ;
+    etype:has_osmId "relation/2584189" .
+
+hikingpath:sat_E703 a etype:HikingPath ;
+    etype:has_osmId "relation/2584190" .
+
+hikingpath:sat_E707 a etype:HikingPath ;
+    etype:has_osmId "relation/2579392" .
+
+hikingpath:sat_E708 a etype:HikingPath ;
+    etype:has_osmId "relation/2579409" .
+
+hikingpath:sat_E709 a etype:HikingPath ;
+    etype:has_osmId "relation/909561" .
+
+hikingpath:sat_E709A a etype:HikingPath ;
+    etype:has_osmId "relation/2580147" .
+
+hikingpath:sat_E710 a etype:HikingPath ;
+    etype:has_osmId "relation/2584188" .
+
+hikingpath:sat_E710A a etype:HikingPath ;
+    etype:has_osmId "relation/2584187" .
+
+hikingpath:sat_E711 a etype:HikingPath ;
+    etype:has_osmId "relation/1752223" .
+
+hikingpath:sat_E711A a etype:HikingPath ;
+    etype:has_osmId "relation/2801310" .
+
+hikingpath:sat_E711B a etype:HikingPath ;
+    etype:has_osmId "relation/2801311" .
+
+hikingpath:sat_E712 a etype:HikingPath ;
+    etype:has_osmId "relation/2585527" .
+
+hikingpath:sat_E713 a etype:HikingPath ;
+    etype:has_osmId "relation/2579393" .
+
+hikingpath:sat_E714 a etype:HikingPath ;
+    etype:has_osmId "relation/2379944", "way/170768641", "way/81112168" .
+
+hikingpath:sat_E715 a etype:HikingPath ;
+    etype:has_osmId "relation/2579394" .
+
+hikingpath:sat_E716 a etype:HikingPath ;
+    etype:has_osmId "relation/2585526" .
+
+hikingpath:sat_E717 a etype:HikingPath ;
+    etype:has_osmId "relation/7308544" .
+
+hikingpath:sat_E718 a etype:HikingPath ;
+    etype:has_osmId "relation/2817224" .
+
+hikingpath:sat_E719 a etype:HikingPath ;
+    etype:has_osmId "relation/2579445" .
+
+hikingpath:sat_E720 a etype:HikingPath ;
+    etype:has_osmId "relation/2818747" .
+
+hikingpath:sat_E721 a etype:HikingPath ;
+    etype:has_osmId "relation/7309081" .
+
+hikingpath:sat_E723 a etype:HikingPath ;
+    etype:has_osmId "relation/2800685" .
+
+hikingpath:sat_E725 a etype:HikingPath ;
+    etype:has_osmId "relation/2579397" .
+
+hikingpath:sat_E726 a etype:HikingPath ;
+    etype:has_osmId "relation/2812872" .
+
+hikingpath:sat_E727 a etype:HikingPath ;
+    etype:has_osmId "relation/2812873" .
+
+hikingpath:sat_E727A a etype:HikingPath ;
+    etype:has_osmId "relation/3868106" .
+
+hikingpath:sat_E728 a etype:HikingPath ;
+    etype:has_osmId "relation/2800686" .
+
+hikingpath:sat_E728A a etype:HikingPath ;
+    etype:has_osmId "relation/12818703" .
+
+hikingpath:sat_E729 a etype:HikingPath ;
+    etype:has_osmId "relation/2812874" .
+
+hikingpath:sat_E731 a etype:HikingPath ;
+    etype:has_osmId "relation/2790133" .
+
+hikingpath:sat_E732 a etype:HikingPath ;
+    etype:has_osmId "relation/7308138" .
+
+hikingpath:sat_E733 a etype:HikingPath ;
+    etype:has_osmId "relation/2812875" .
+
+hikingpath:sat_E734 a etype:HikingPath ;
+    etype:has_osmId "relation/7308142" .
+
+hikingpath:sat_E734A a etype:HikingPath ;
+    etype:has_osmId "relation/2579444" .
+
+hikingpath:sat_E735 a etype:HikingPath ;
+    etype:has_osmId "relation/3868105" .
+
+hikingpath:sat_E736 a etype:HikingPath ;
+    etype:has_osmId "relation/2800194" .
+
+hikingpath:sat_E738 a etype:HikingPath ;
+    etype:has_osmId "relation/2817223" .
+
+hikingpath:sat_E739 a etype:HikingPath ;
+    etype:has_osmId "relation/2579395", "way/73983952", "way/81112149", "way/81112168" .
+
+hikingpath:sat_E739A a etype:HikingPath ;
+    etype:has_osmId "relation/2579389", "way/81112159", "way/81112168" .
+
+hikingpath:sat_E739B a etype:HikingPath ;
+    etype:has_osmId "relation/7309086", "way/170768640" .
+
+hikingpath:sat_E742 a etype:HikingPath ;
+    etype:has_osmId "relation/2271199", "way/1146451918", "way/161976575", "way/73983952" .
+
+hikingpath:sat_E743 a etype:HikingPath ;
+    etype:has_osmId "relation/7307940" .
+
+hikingpath:sat_E744 a etype:HikingPath ;
+    etype:has_osmId "relation/2800687" .
+
+hikingpath:sat_E744A a etype:HikingPath ;
+    etype:has_osmId "relation/7307946" .
+
+hikingpath:sat_E745 a etype:HikingPath ;
+    etype:has_osmId "relation/7308476" .
+
+hikingpath:sat_E747 a etype:HikingPath ;
+    etype:has_osmId "relation/2168925", "way/1146451918", "way/161976575", "way/73983952" .
+
+hikingpath:sat_E748 a etype:HikingPath ;
+    etype:has_osmId "relation/2168928" .
+
+hikingpath:sat_E749 a etype:HikingPath ;
+    etype:has_osmId "relation/7325977" .
+
+hikingpath:sat_E801 a etype:HikingPath ;
+    etype:has_osmId "relation/2168922" .
+
+hikingpath:sat_E801A a etype:HikingPath ;
+    etype:has_osmId "relation/7326039" .
+
+hikingpath:sat_E801B a etype:HikingPath ;
+    etype:has_osmId "relation/7326029" .
+
+hikingpath:sat_O101 a etype:HikingPath ;
+    etype:has_osmId "relation/3495588" .
+
+hikingpath:sat_O102 a etype:HikingPath ;
+    etype:has_osmId "relation/6305374" .
+
+hikingpath:sat_O103 a etype:HikingPath ;
+    etype:has_osmId "relation/6305373" .
+
+hikingpath:sat_O104 a etype:HikingPath ;
+    etype:has_osmId "relation/6352444" .
+
+hikingpath:sat_O104A a etype:HikingPath ;
+    etype:has_osmId "relation/6305375" .
+
+hikingpath:sat_O105 a etype:HikingPath ;
+    etype:has_osmId "relation/6355725" .
+
+hikingpath:sat_O105A a etype:HikingPath ;
+    etype:has_osmId "relation/14990280" .
+
+hikingpath:sat_O106 a etype:HikingPath ;
+    etype:has_osmId "relation/3120062" .
+
+hikingpath:sat_O107 a etype:HikingPath ;
+    etype:has_osmId "relation/6305376" .
+
+hikingpath:sat_O108 a etype:HikingPath ;
+    etype:has_osmId "relation/6305377" .
+
+hikingpath:sat_O109 a etype:HikingPath ;
+    etype:has_osmId "relation/7389282" .
+
+hikingpath:sat_O109B a etype:HikingPath ;
+    etype:has_osmId "relation/6305378" .
+
+hikingpath:sat_O110 a etype:HikingPath ;
+    etype:has_osmId "relation/7382497" .
+
+hikingpath:sat_O110B a etype:HikingPath ;
+    etype:has_osmId "relation/6305410" .
+
+hikingpath:sat_O111 a etype:HikingPath ;
+    etype:has_osmId "relation/6305411" .
+
+hikingpath:sat_O111A a etype:HikingPath ;
+    etype:has_osmId "relation/9959013" .
+
+hikingpath:sat_O111B a etype:HikingPath ;
+    etype:has_osmId "relation/6305893" .
+
+hikingpath:sat_O112 a etype:HikingPath ;
+    etype:has_osmId "relation/6305894" .
+
+hikingpath:sat_O113 a etype:HikingPath ;
+    etype:has_osmId "relation/6305895" .
+
+hikingpath:sat_O113A a etype:HikingPath ;
+    etype:has_osmId "relation/7408507" .
+
+hikingpath:sat_O113B a etype:HikingPath ;
+    etype:has_osmId "relation/7410503" .
+
+hikingpath:sat_O114 a etype:HikingPath ;
+    etype:has_osmId "relation/7410514" .
+
+hikingpath:sat_O115 a etype:HikingPath ;
+    etype:has_osmId "relation/7397286" .
+
+hikingpath:sat_O115A a etype:HikingPath ;
+    etype:has_osmId "relation/7397280" .
+
+hikingpath:sat_O115B a etype:HikingPath ;
+    etype:has_osmId "relation/7397262" .
+
+hikingpath:sat_O116 a etype:HikingPath ;
+    etype:has_osmId "relation/7395768" .
+
+hikingpath:sat_O117 a etype:HikingPath ;
+    etype:has_osmId "relation/6305896" .
+
+hikingpath:sat_O117A a etype:HikingPath ;
+    etype:has_osmId "relation/7397183" .
+
+hikingpath:sat_O117B a etype:HikingPath ;
+    etype:has_osmId "relation/6308415" .
+
+hikingpath:sat_O118 a etype:HikingPath ;
+    etype:has_osmId "relation/6308416" .
+
+hikingpath:sat_O118A a etype:HikingPath ;
+    etype:has_osmId "relation/6308417" .
+
+hikingpath:sat_O119 a etype:HikingPath ;
+    etype:has_osmId "relation/7395889" .
+
+hikingpath:sat_O119B a etype:HikingPath ;
+    etype:has_osmId "relation/7395930" .
+
+hikingpath:sat_O120 a etype:HikingPath ;
+    etype:has_osmId "relation/7395875" .
+
+hikingpath:sat_O121 a etype:HikingPath ;
+    etype:has_osmId "relation/7394243" .
+
+hikingpath:sat_O121A a etype:HikingPath ;
+    etype:has_osmId "relation/6308418" .
+
+hikingpath:sat_O122 a etype:HikingPath ;
+    etype:has_osmId "relation/6308419" .
+
+hikingpath:sat_O122B a etype:HikingPath ;
+    etype:has_osmId "relation/6308420" .
+
+hikingpath:sat_O123 a etype:HikingPath ;
+    etype:has_osmId "relation/6352445" .
+
+hikingpath:sat_O124 a etype:HikingPath ;
+    etype:has_osmId "relation/7031083" .
+
+hikingpath:sat_O124B a etype:HikingPath ;
+    etype:has_osmId "relation/7031274" .
+
+hikingpath:sat_O125 a etype:HikingPath ;
+    etype:has_osmId "relation/7385466" .
+
+hikingpath:sat_O126 a etype:HikingPath ;
+    etype:has_osmId "relation/7384152" .
+
+hikingpath:sat_O126B a etype:HikingPath ;
+    etype:has_osmId "relation/7384108" .
+
+hikingpath:sat_O127 a etype:HikingPath ;
+    etype:has_osmId "relation/7385510" .
+
+hikingpath:sat_O128 a etype:HikingPath ;
+    etype:has_osmId "relation/3120095" .
+
+hikingpath:sat_O129 a etype:HikingPath ;
+    etype:has_osmId "relation/7031084" .
+
+hikingpath:sat_O129B a etype:HikingPath ;
+    etype:has_osmId "relation/7385403" .
+
+hikingpath:sat_O130 a etype:HikingPath ;
+    etype:has_osmId "relation/7395987" .
+
+hikingpath:sat_O131 a etype:HikingPath ;
+    etype:has_osmId "relation/7401247" .
+
+hikingpath:sat_O131B a etype:HikingPath ;
+    etype:has_osmId "relation/7401241" .
+
+hikingpath:sat_O132 a etype:HikingPath ;
+    etype:has_osmId "relation/2330989" .
+
+hikingpath:sat_O133 a etype:HikingPath ;
+    etype:has_osmId "relation/7396852" .
+
+hikingpath:sat_O133A a etype:HikingPath ;
+    etype:has_osmId "relation/7396678" .
+
+hikingpath:sat_O133B a etype:HikingPath ;
+    etype:has_osmId "relation/7397211" .
+
+hikingpath:sat_O134 a etype:HikingPath ;
+    etype:has_osmId "relation/7408441" .
+
+hikingpath:sat_O135 a etype:HikingPath ;
+    etype:has_osmId "relation/7396656" .
+
+hikingpath:sat_O136 a etype:HikingPath ;
+    etype:has_osmId "relation/7397294" .
+
+hikingpath:sat_O137 a etype:HikingPath ;
+    etype:has_osmId "relation/7380639" .
+
+hikingpath:sat_O137A a etype:HikingPath ;
+    etype:has_osmId "relation/7376917" .
+
+hikingpath:sat_O137B a etype:HikingPath ;
+    etype:has_osmId "relation/7376930" .
+
+hikingpath:sat_O138 a etype:HikingPath ;
+    etype:has_osmId "relation/6585138" .
+
+hikingpath:sat_O139 a etype:HikingPath ;
+    etype:has_osmId "relation/6356032" .
+
+hikingpath:sat_O139B a etype:HikingPath ;
+    etype:has_osmId "relation/7031025" .
+
+hikingpath:sat_O140 a etype:HikingPath ;
+    etype:has_osmId "relation/7391392" .
+
+hikingpath:sat_O140B a etype:HikingPath ;
+    etype:has_osmId "relation/7391370" .
+
+hikingpath:sat_O141 a etype:HikingPath ;
+    etype:has_osmId "relation/7031273" .
+
+hikingpath:sat_O141A a etype:HikingPath ;
+    etype:has_osmId "relation/7383522" .
+
+hikingpath:sat_O142 a etype:HikingPath ;
+    etype:has_osmId "relation/7410478" .
+
+hikingpath:sat_O144 a etype:HikingPath ;
+    etype:has_osmId "relation/7384081" .
+
+hikingpath:sat_O144A a etype:HikingPath ;
+    etype:has_osmId "relation/7380646" .
+
+hikingpath:sat_O145 a etype:HikingPath ;
+    etype:has_osmId "relation/7396332" .
+
+hikingpath:sat_O146 a etype:HikingPath ;
+    etype:has_osmId "relation/6353869" .
+
+hikingpath:sat_O147 a etype:HikingPath ;
+    etype:has_osmId "relation/7410495" .
+
+hikingpath:sat_O148 a etype:HikingPath ;
+    etype:has_osmId "relation/7401255" .
+
+hikingpath:sat_O149 a etype:HikingPath ;
+    etype:has_osmId "relation/7401253" .
+
+hikingpath:sat_O152 a etype:HikingPath ;
+    etype:has_osmId "relation/7388192" .
+
+hikingpath:sat_O157 a etype:HikingPath ;
+    etype:has_osmId "relation/3235778" .
+
+hikingpath:sat_O158 a etype:HikingPath ;
+    etype:has_osmId "relation/5389731" .
+
+hikingpath:sat_O160 a etype:HikingPath ;
+    etype:has_osmId "relation/7375251" .
+
+hikingpath:sat_O161 a etype:HikingPath ;
+    etype:has_osmId "relation/7376909" .
+
+hikingpath:sat_O171 a etype:HikingPath ;
+    etype:has_osmId "relation/7395332" .
+
+hikingpath:sat_O171A a etype:HikingPath ;
+    etype:has_osmId "relation/7395335" .
+
+hikingpath:sat_O172 a etype:HikingPath ;
+    etype:has_osmId "relation/7395287" .
+
+hikingpath:sat_O172A a etype:HikingPath ;
+    etype:has_osmId "relation/7395311" .
+
+hikingpath:sat_O201 a etype:HikingPath ;
+    etype:has_osmId "relation/7411760" .
+
+hikingpath:sat_O202 a etype:HikingPath ;
+    etype:has_osmId "relation/7411767" .
+
+hikingpath:sat_O202A a etype:HikingPath ;
+    etype:has_osmId "relation/7411772" .
+
+hikingpath:sat_O203 a etype:HikingPath ;
+    etype:has_osmId "relation/6553686" .
+
+hikingpath:sat_O204 a etype:HikingPath ;
+    etype:has_osmId "relation/7413132" .
+
+hikingpath:sat_O205 a etype:HikingPath ;
+    etype:has_osmId "relation/7413148" .
+
+hikingpath:sat_O206 a etype:HikingPath ;
+    etype:has_osmId "relation/7413149" .
+
+hikingpath:sat_O207 a etype:HikingPath ;
+    etype:has_osmId "relation/7413153" .
+
+hikingpath:sat_O209 a etype:HikingPath ;
+    etype:has_osmId "relation/7413159" .
+
+hikingpath:sat_O209A a etype:HikingPath ;
+    etype:has_osmId "relation/7413163" .
+
+hikingpath:sat_O210 a etype:HikingPath ;
+    etype:has_osmId "relation/7413645" .
+
+hikingpath:sat_O211 a etype:HikingPath ;
+    etype:has_osmId "relation/6435064" .
+
+hikingpath:sat_O211B a etype:HikingPath ;
+    etype:has_osmId "relation/6435066" .
+
+hikingpath:sat_O212 a etype:HikingPath ;
+    etype:has_osmId "relation/7413672" .
+
+hikingpath:sat_O213 a etype:HikingPath ;
+    etype:has_osmId "relation/5520422" .
+
+hikingpath:sat_O213A a etype:HikingPath ;
+    etype:has_osmId "relation/7413700" .
+
+hikingpath:sat_O214 a etype:HikingPath ;
+    etype:has_osmId "relation/7415368" .
+
+hikingpath:sat_O215 a etype:HikingPath ;
+    etype:has_osmId "relation/7415393" .
+
+hikingpath:sat_O215B a etype:HikingPath ;
+    etype:has_osmId "relation/7415401" .
+
+hikingpath:sat_O216 a etype:HikingPath ;
+    etype:has_osmId "relation/7415424" .
+
+hikingpath:sat_O216A a etype:HikingPath ;
+    etype:has_osmId "relation/7415426" .
+
+hikingpath:sat_O216B a etype:HikingPath ;
+    etype:has_osmId "relation/7415428" .
+
+hikingpath:sat_O217 a etype:HikingPath ;
+    etype:has_osmId "relation/1649188" .
+
+hikingpath:sat_O217A a etype:HikingPath ;
+    etype:has_osmId "relation/15351474" .
+
+hikingpath:sat_O218 a etype:HikingPath ;
+    etype:has_osmId "relation/7416657" .
+
+hikingpath:sat_O218A a etype:HikingPath ;
+    etype:has_osmId "relation/7416678" .
+
+hikingpath:sat_O219 a etype:HikingPath ;
+    etype:has_osmId "relation/7416793" .
+
+hikingpath:sat_O220 a etype:HikingPath ;
+    etype:has_osmId "relation/7417721" .
+
+hikingpath:sat_O221 a etype:HikingPath ;
+    etype:has_osmId "relation/7417766" .
+
+hikingpath:sat_O222 a etype:HikingPath ;
+    etype:has_osmId "relation/7417787" .
+
+hikingpath:sat_O222A a etype:HikingPath ;
+    etype:has_osmId "relation/7417791" .
+
+hikingpath:sat_O223 a etype:HikingPath ;
+    etype:has_osmId "relation/3117936" .
+
+hikingpath:sat_O223A a etype:HikingPath ;
+    etype:has_osmId "relation/7422623" .
+
+hikingpath:sat_O223B a etype:HikingPath ;
+    etype:has_osmId "relation/7422687" .
+
+hikingpath:sat_O224 a etype:HikingPath ;
+    etype:has_osmId "relation/7426027" .
+
+hikingpath:sat_O225 a etype:HikingPath ;
+    etype:has_osmId "relation/7426055", "way/1312189672", "way/972948478", "way/972948482" .
+
+hikingpath:sat_O225A a etype:HikingPath ;
+    etype:has_osmId "relation/2200654" .
+
+hikingpath:sat_O225B a etype:HikingPath ;
+    etype:has_osmId "relation/7426087" .
+
+hikingpath:sat_O225C a etype:HikingPath ;
+    etype:has_osmId "relation/7426098" .
+
+hikingpath:sat_O226 a etype:HikingPath ;
+    etype:has_osmId "relation/1649192" .
+
+hikingpath:sat_O226B a etype:HikingPath ;
+    etype:has_osmId "relation/5684521" .
+
+hikingpath:sat_O227 a etype:HikingPath ;
+    etype:has_osmId "relation/7428976" .
+
+hikingpath:sat_O228 a etype:HikingPath ;
+    etype:has_osmId "relation/7428977" .
+
+hikingpath:sat_O229 a etype:HikingPath ;
+    etype:has_osmId "relation/7428987" .
+
+hikingpath:sat_O230 a etype:HikingPath ;
+    etype:has_osmId "relation/3347042" .
+
+hikingpath:sat_O231 a etype:HikingPath ;
+    etype:has_osmId "relation/7429675" .
+
+hikingpath:sat_O232 a etype:HikingPath ;
+    etype:has_osmId "relation/1649190" .
+
+hikingpath:sat_O233 a etype:HikingPath ;
+    etype:has_osmId "relation/7429694" .
+
+hikingpath:sat_O234 a etype:HikingPath ;
+    etype:has_osmId "relation/7435477" .
+
+hikingpath:sat_O235 a etype:HikingPath ;
+    etype:has_osmId "relation/7435485" .
+
+hikingpath:sat_O235A a etype:HikingPath ;
+    etype:has_osmId "relation/7435564" .
+
+hikingpath:sat_O236 a etype:HikingPath ;
+    etype:has_osmId "relation/7439686" .
+
+hikingpath:sat_O238 a etype:HikingPath ;
+    etype:has_osmId "relation/6435067" .
+
+hikingpath:sat_O239 a etype:HikingPath ;
+    etype:has_osmId "relation/7439750" .
+
+hikingpath:sat_O239A a etype:HikingPath ;
+    etype:has_osmId "relation/7439758" .
+
+hikingpath:sat_O240 a etype:HikingPath ;
+    etype:has_osmId "relation/3091801" .
+
+hikingpath:sat_O241 a etype:HikingPath ;
+    etype:has_osmId "relation/19612476", "relation/7446682" .
+
+hikingpath:sat_O242 a etype:HikingPath ;
+    etype:has_osmId "relation/7426324" .
+
+hikingpath:sat_O243 a etype:HikingPath ;
+    etype:has_osmId "relation/3916045" .
+
+hikingpath:sat_O244 a etype:HikingPath ;
+    etype:has_osmId "relation/7446760" .
+
+hikingpath:sat_O245 a etype:HikingPath ;
+    etype:has_osmId "relation/3091802" .
+
+hikingpath:sat_O245A a etype:HikingPath ;
+    etype:has_osmId "relation/7449585" .
+
+hikingpath:sat_O246 a etype:HikingPath ;
+    etype:has_osmId "relation/3059538" .
+
+hikingpath:sat_O247 a etype:HikingPath ;
+    etype:has_osmId "relation/7451519" .
+
+hikingpath:sat_O248 a etype:HikingPath ;
+    etype:has_osmId "relation/3251434" .
+
+hikingpath:sat_O248B a etype:HikingPath ;
+    etype:has_osmId "relation/7427304" .
+
+hikingpath:sat_O249 a etype:HikingPath ;
+    etype:has_osmId "relation/7453368" .
+
+hikingpath:sat_O249B a etype:HikingPath ;
+    etype:has_osmId "relation/3059701" .
+
+hikingpath:sat_O250 a etype:HikingPath ;
+    etype:has_osmId "relation/7454458" .
+
+hikingpath:sat_O250A a etype:HikingPath ;
+    etype:has_osmId "relation/19856894" .
+
+hikingpath:sat_O250B a etype:HikingPath ;
+    etype:has_osmId "relation/7454466" .
+
+hikingpath:sat_O251 a etype:HikingPath ;
+    etype:has_osmId "relation/1113051" .
+
+hikingpath:sat_O252 a etype:HikingPath ;
+    etype:has_osmId "relation/7454612" .
+
+hikingpath:sat_O253 a etype:HikingPath ;
+    etype:has_osmId "relation/7454855" .
+
+hikingpath:sat_O253A a etype:HikingPath ;
+    etype:has_osmId "relation/7454877" .
+
+hikingpath:sat_O254 a etype:HikingPath ;
+    etype:has_osmId "relation/7454889" .
+
+hikingpath:sat_O254A a etype:HikingPath ;
+    etype:has_osmId "relation/7454894" .
+
+hikingpath:sat_O257 a etype:HikingPath ;
+    etype:has_osmId "relation/3223324" .
+
+hikingpath:sat_O257B a etype:HikingPath ;
+    etype:has_osmId "relation/7456429" .
+
+hikingpath:sat_O258 a etype:HikingPath ;
+    etype:has_osmId "relation/1113052" .
+
+hikingpath:sat_O258A a etype:HikingPath ;
+    etype:has_osmId "relation/7456445" .
+
+hikingpath:sat_O259 a etype:HikingPath ;
+    etype:has_osmId "relation/941586" .
+
+hikingpath:sat_O259B a etype:HikingPath ;
+    etype:has_osmId "relation/3074335" .
+
+hikingpath:sat_O260 a etype:HikingPath ;
+    etype:has_osmId "relation/7457555" .
+
+hikingpath:sat_O261 a etype:HikingPath ;
+    etype:has_osmId "relation/7457556" .
+
+hikingpath:sat_O261A a etype:HikingPath ;
+    etype:has_osmId "relation/7457560" .
+
+hikingpath:sat_O262 a etype:HikingPath ;
+    etype:has_osmId "relation/7457750" .
+
+hikingpath:sat_O262B a etype:HikingPath ;
+    etype:has_osmId "relation/7457757" .
+
+hikingpath:sat_O263 a etype:HikingPath ;
+    etype:has_osmId "relation/7457774" .
+
+hikingpath:sat_O264 a etype:HikingPath ;
+    etype:has_osmId "relation/7458937" .
+
+hikingpath:sat_O264A a etype:HikingPath ;
+    etype:has_osmId "relation/7458954" .
+
+hikingpath:sat_O265 a etype:HikingPath ;
+    etype:has_osmId "relation/7458964" .
+
+hikingpath:sat_O266 a etype:HikingPath ;
+    etype:has_osmId "relation/1649191" .
+
+hikingpath:sat_O266A a etype:HikingPath ;
+    etype:has_osmId "relation/7459907" .
+
+hikingpath:sat_O267 a etype:HikingPath ;
+    etype:has_osmId "relation/5684522" .
+
+hikingpath:sat_O267A a etype:HikingPath ;
+    etype:has_osmId "relation/7459949" .
+
+hikingpath:sat_O267B a etype:HikingPath ;
+    etype:has_osmId "relation/7459929" .
+
+hikingpath:sat_O268 a etype:HikingPath ;
+    etype:has_osmId "relation/7460025" .
+
+hikingpath:sat_O269 a etype:HikingPath ;
+    etype:has_osmId "relation/1649189" .
+
+hikingpath:sat_O270 a etype:HikingPath ;
+    etype:has_osmId "relation/7461421" .
+
+hikingpath:sat_O277 a etype:HikingPath ;
+    etype:has_osmId "relation/1649186" .
+
+hikingpath:sat_O278 a etype:HikingPath ;
+    etype:has_osmId "relation/7461510" .
+
+hikingpath:sat_O278B a etype:HikingPath ;
+    etype:has_osmId "relation/7461514" .
+
+hikingpath:sat_O281 a etype:HikingPath ;
+    etype:has_osmId "relation/17223023" .
+
+hikingpath:sat_O300 a etype:HikingPath ;
+    etype:has_osmId "relation/7027992" .
+
+hikingpath:sat_O300A a etype:HikingPath ;
+    etype:has_osmId "relation/17582413" .
+
+hikingpath:sat_O301 a etype:HikingPath ;
+    etype:has_osmId "relation/1119168" .
+
+hikingpath:sat_O302 a etype:HikingPath ;
+    etype:has_osmId "relation/7462826" .
+
+hikingpath:sat_O303 a etype:HikingPath ;
+    etype:has_osmId "relation/1649180", "way/1545422285", "way/1545423449", "way/389876267", "way/39687332" .
+
+hikingpath:sat_O304 a etype:HikingPath ;
+    etype:has_osmId "relation/4029238", "way/846698972" .
+
+hikingpath:sat_O305 a etype:HikingPath ;
+    etype:has_osmId "relation/6454152", "way/1545422285", "way/389876267", "way/39687332" .
+
+hikingpath:sat_O305A a etype:HikingPath ;
+    etype:has_osmId "relation/301892", "way/1421683952", "way/1545422285", "way/389876267", "way/39687332", "way/435318796" .
+
+hikingpath:sat_O305B a etype:HikingPath ;
+    etype:has_osmId "relation/1646522", "way/39687318", "way/846698976" .
+
+hikingpath:sat_O305C a etype:HikingPath ;
+    etype:has_osmId "relation/7466284", "way/1316954993", "way/43085263" .
+
+hikingpath:sat_O306 a etype:HikingPath ;
+    etype:has_osmId "relation/6431552" .
+
+hikingpath:sat_O307 a etype:HikingPath ;
+    etype:has_osmId "relation/6432166" .
+
+hikingpath:sat_O307B a etype:HikingPath ;
+    etype:has_osmId "relation/6432067" .
+
+hikingpath:sat_O308 a etype:HikingPath ;
+    etype:has_osmId "relation/4145975" .
+
+hikingpath:sat_O308B a etype:HikingPath ;
+    etype:has_osmId "relation/7466880" .
+
+hikingpath:sat_O309 a etype:HikingPath ;
+    etype:has_osmId "relation/6431573" .
+
+hikingpath:sat_O310 a etype:HikingPath ;
+    etype:has_osmId "relation/6431586" .
+
+hikingpath:sat_O311 a etype:HikingPath ;
+    etype:has_osmId "relation/7472092" .
+
+hikingpath:sat_O312 a etype:HikingPath ;
+    etype:has_osmId "relation/6431516" .
+
+hikingpath:sat_O313 a etype:HikingPath ;
+    etype:has_osmId "relation/7472724" .
+
+hikingpath:sat_O313A a etype:HikingPath ;
+    etype:has_osmId "relation/7472738" .
+
+hikingpath:sat_O313B a etype:HikingPath ;
+    etype:has_osmId "relation/7472754" .
+
+hikingpath:sat_O314 a etype:HikingPath ;
+    etype:has_osmId "relation/4026420" .
+
+hikingpath:sat_O315 a etype:HikingPath ;
+    etype:has_osmId "relation/305183", "way/389876267" .
+
+hikingpath:sat_O316 a etype:HikingPath ;
+    etype:has_osmId "relation/190778" .
+
+hikingpath:sat_O317 a etype:HikingPath ;
+    etype:has_osmId "relation/305189" .
+
+hikingpath:sat_O317B a etype:HikingPath ;
+    etype:has_osmId "relation/7477759" .
+
+hikingpath:sat_O318 a etype:HikingPath ;
+    etype:has_osmId "relation/7031562" .
+
+hikingpath:sat_O318A a etype:HikingPath ;
+    etype:has_osmId "relation/190769", "way/43085263" .
+
+hikingpath:sat_O319 a etype:HikingPath ;
+    etype:has_osmId "relation/313435" .
+
+hikingpath:sat_O320 a etype:HikingPath ;
+    etype:has_osmId "relation/190765" .
+
+hikingpath:sat_O320B a etype:HikingPath ;
+    etype:has_osmId "relation/1649179" .
+
+hikingpath:sat_O321 a etype:HikingPath ;
+    etype:has_osmId "relation/1649173", "way/300974339" .
+
+hikingpath:sat_O322 a etype:HikingPath ;
+    etype:has_osmId "relation/313437" .
+
+hikingpath:sat_O323 a etype:HikingPath ;
+    etype:has_osmId "relation/1649182" .
+
+hikingpath:sat_O324 a etype:HikingPath ;
+    etype:has_osmId "relation/1649174" .
+
+hikingpath:sat_O325 a etype:HikingPath ;
+    etype:has_osmId "relation/190764" .
+
+hikingpath:sat_O325B a etype:HikingPath ;
+    etype:has_osmId "relation/7031863" .
+
+hikingpath:sat_O326 a etype:HikingPath ;
+    etype:has_osmId "relation/6431240" .
+
+hikingpath:sat_O327 a etype:HikingPath ;
+    etype:has_osmId "relation/4029237" .
+
+hikingpath:sat_O328 a etype:HikingPath ;
+    etype:has_osmId "relation/1649171" .
+
+hikingpath:sat_O329 a etype:HikingPath ;
+    etype:has_osmId "relation/7482021" .
+
+hikingpath:sat_O329B a etype:HikingPath ;
+    etype:has_osmId "relation/7482057" .
+
+hikingpath:sat_O330 a etype:HikingPath ;
+    etype:has_osmId "relation/4026421" .
+
+hikingpath:sat_O330A a etype:HikingPath ;
+    etype:has_osmId "relation/7486982" .
+
+hikingpath:sat_O331 a etype:HikingPath ;
+    etype:has_osmId "relation/1649175" .
+
+hikingpath:sat_O332 a etype:HikingPath ;
+    etype:has_osmId "relation/1084813", "way/1508710483" .
+
+hikingpath:sat_O332A a etype:HikingPath ;
+    etype:has_osmId "relation/6431244" .
+
+hikingpath:sat_O333 a etype:HikingPath ;
+    etype:has_osmId "relation/6449921" .
+
+hikingpath:sat_O334 a etype:HikingPath ;
+    etype:has_osmId "relation/7487428" .
+
+hikingpath:sat_O335 a etype:HikingPath ;
+    etype:has_osmId "relation/4146047" .
+
+hikingpath:sat_O336 a etype:HikingPath ;
+    etype:has_osmId "relation/19557729", "relation/305176" .
+
+hikingpath:sat_O336A a etype:HikingPath ;
+    etype:has_osmId "relation/7487515" .
+
+hikingpath:sat_O337 a etype:HikingPath ;
+    etype:has_osmId "relation/7487893" .
+
+hikingpath:sat_O338 a etype:HikingPath ;
+    etype:has_osmId "relation/4026422" .
+
+hikingpath:sat_O339 a etype:HikingPath ;
+    etype:has_osmId "relation/3107286" .
+
+hikingpath:sat_O340 a etype:HikingPath ;
+    etype:has_osmId "relation/313438" .
+
+hikingpath:sat_O340B a etype:HikingPath ;
+    etype:has_osmId "relation/6431159" .
+
+hikingpath:sat_O341 a etype:HikingPath ;
+    etype:has_osmId "relation/1649172" .
+
+hikingpath:sat_O341A a etype:HikingPath ;
+    etype:has_osmId "relation/7493387" .
+
+hikingpath:sat_O341B a etype:HikingPath ;
+    etype:has_osmId "relation/6449922" .
+
+hikingpath:sat_O342 a etype:HikingPath ;
+    etype:has_osmId "relation/7065614" .
+
+hikingpath:sat_O344 a etype:HikingPath ;
+    etype:has_osmId "relation/4004370" .
+
+hikingpath:sat_O344B a etype:HikingPath ;
+    etype:has_osmId "relation/6431097" .
+
+hikingpath:sat_O345 a etype:HikingPath ;
+    etype:has_osmId "relation/7029233" .
+
+hikingpath:sat_O345A a etype:HikingPath ;
+    etype:has_osmId "relation/15260898" .
+
+hikingpath:sat_O345B a etype:HikingPath ;
+    etype:has_osmId "relation/7065618" .
+
+hikingpath:sat_O346 a etype:HikingPath ;
+    etype:has_osmId "relation/1572728" .
+
+hikingpath:sat_O346A a etype:HikingPath ;
+    etype:has_osmId "relation/7065645" .
+
+hikingpath:sat_O346B a etype:HikingPath ;
+    etype:has_osmId "relation/7497029" .
+
+hikingpath:sat_O347 a etype:HikingPath ;
+    etype:has_osmId "relation/1572729" .
+
+hikingpath:sat_O348 a etype:HikingPath ;
+    etype:has_osmId "relation/1572730" .
+
+hikingpath:sat_O349 a etype:HikingPath ;
+    etype:has_osmId "relation/7065667" .
+
+hikingpath:sat_O349B a etype:HikingPath ;
+    etype:has_osmId "relation/7065674" .
+
+hikingpath:sat_O350 a etype:HikingPath ;
+    etype:has_osmId "relation/7066114" .
+
+hikingpath:sat_O351 a etype:HikingPath ;
+    etype:has_osmId "relation/2377481" .
+
+hikingpath:sat_O351B a etype:HikingPath ;
+    etype:has_osmId "relation/7066171" .
+
+hikingpath:sat_O352 a etype:HikingPath ;
+    etype:has_osmId "relation/3891805" .
+
+hikingpath:sat_O352A a etype:HikingPath ;
+    etype:has_osmId "relation/7501556" .
+
+hikingpath:sat_O352B a etype:HikingPath ;
+    etype:has_osmId "relation/6431098" .
+
+hikingpath:sat_O353 a etype:HikingPath ;
+    etype:has_osmId "relation/1116915" .
+
+hikingpath:sat_O354 a etype:HikingPath ;
+    etype:has_osmId "relation/6449923" .
+
+hikingpath:sat_O355 a etype:HikingPath ;
+    etype:has_osmId "relation/7501777" .
+
+hikingpath:sat_O356 a etype:HikingPath ;
+    etype:has_osmId "relation/7066180" .
+
+hikingpath:sat_O356A a etype:HikingPath ;
+    etype:has_osmId "relation/7066191" .
+
+hikingpath:sat_O356B a etype:HikingPath ;
+    etype:has_osmId "relation/7508261" .
+
+hikingpath:sat_O357 a etype:HikingPath ;
+    etype:has_osmId "relation/6447282" .
+
+hikingpath:sat_O358 a etype:HikingPath ;
+    etype:has_osmId "relation/301893", "way/300974341" .
+
+hikingpath:sat_O360 a etype:HikingPath ;
+    etype:has_osmId "relation/7508328" .
+
+hikingpath:sat_O361 a etype:HikingPath ;
+    etype:has_osmId "relation/7508855" .
+
+hikingpath:sat_O361A a etype:HikingPath ;
+    etype:has_osmId "relation/7508859" .
+
+hikingpath:sat_O362 a etype:HikingPath ;
+    etype:has_osmId "relation/7508862" .
+
+hikingpath:sat_O363 a etype:HikingPath ;
+    etype:has_osmId "relation/7508877" .
+
+hikingpath:sat_O365 a etype:HikingPath ;
+    etype:has_osmId "relation/7510083" .
+
+hikingpath:sat_O365B a etype:HikingPath ;
+    etype:has_osmId "relation/7030436" .
+
+hikingpath:sat_O368 a etype:HikingPath ;
+    etype:has_osmId "relation/7510113" .
+
+hikingpath:sat_O369 a etype:HikingPath ;
+    etype:has_osmId "relation/4026423" .
+
+hikingpath:sat_O370 a etype:HikingPath ;
+    etype:has_osmId "relation/7510127" .
+
+hikingpath:sat_O371 a etype:HikingPath ;
+    etype:has_osmId "relation/4026424" .
+
+hikingpath:sat_O371B a etype:HikingPath ;
+    etype:has_osmId "relation/7510137" .
+
+hikingpath:sat_O373 a etype:HikingPath ;
+    etype:has_osmId "relation/7510145" .
+
+hikingpath:sat_O374 a etype:HikingPath ;
+    etype:has_osmId "relation/4145976" .
+
+hikingpath:sat_O380 a etype:HikingPath ;
+    etype:has_osmId "relation/19557729", "relation/6431590" .
+
+hikingpath:sat_O382 a etype:HikingPath ;
+    etype:has_osmId "relation/1649181" .
+
+hikingpath:sat_O390 a etype:HikingPath ;
+    etype:has_osmId "relation/19684006", "relation/305181" .
+
+hikingpath:sat_O391 a etype:HikingPath ;
+    etype:has_osmId "relation/1649178" .
+
+hikingpath:sat_O391A a etype:HikingPath ;
+    etype:has_osmId "relation/6432265" .
+
+hikingpath:sat_O396 a etype:HikingPath ;
+    etype:has_osmId "relation/1649177", "way/39687332", "way/435318796" .
+
+hikingpath:sat_O401 a etype:HikingPath ;
+    etype:has_osmId "relation/193515" .
+
+hikingpath:sat_O402 a etype:HikingPath ;
+    etype:has_osmId "relation/1215000" .
+
+hikingpath:sat_O403 a etype:HikingPath ;
+    etype:has_osmId "relation/1104557" .
+
+hikingpath:sat_O404 a etype:HikingPath ;
+    etype:has_osmId "relation/2119402", "way/1236030752", "way/234880418", "way/37725543" .
+
+hikingpath:sat_O404A a etype:HikingPath ;
+    etype:has_osmId "relation/2227232" .
+
+hikingpath:sat_O404B a etype:HikingPath ;
+    etype:has_osmId "relation/3178524", "way/37725543" .
+
+hikingpath:sat_O405 a etype:HikingPath ;
+    etype:has_osmId "relation/2227233", "way/591558520", "way/76618437" .
+
+hikingpath:sat_O405B a etype:HikingPath ;
+    etype:has_osmId "relation/3161019" .
+
+hikingpath:sat_O406 a etype:HikingPath ;
+    etype:has_osmId "relation/193514" .
+
+hikingpath:sat_O406A a etype:HikingPath ;
+    etype:has_osmId "relation/7066266" .
+
+hikingpath:sat_O406B a etype:HikingPath ;
+    etype:has_osmId "relation/3183193" .
+
+hikingpath:sat_O407 a etype:HikingPath ;
+    etype:has_osmId "relation/1844806" .
+
+hikingpath:sat_O407A a etype:HikingPath ;
+    etype:has_osmId "relation/7067860" .
+
+hikingpath:sat_O408 a etype:HikingPath ;
+    etype:has_osmId "relation/1840914" .
+
+hikingpath:sat_O408B a etype:HikingPath ;
+    etype:has_osmId "relation/7067883" .
+
+hikingpath:sat_O409 a etype:HikingPath ;
+    etype:has_osmId "relation/965405" .
+
+hikingpath:sat_O409B a etype:HikingPath ;
+    etype:has_osmId "relation/965407" .
+
+hikingpath:sat_O410 a etype:HikingPath ;
+    etype:has_osmId "relation/3186858" .
+
+hikingpath:sat_O411 a etype:HikingPath ;
+    etype:has_osmId "relation/1141649" .
+
+hikingpath:sat_O412 a etype:HikingPath ;
+    etype:has_osmId "relation/3148515" .
+
+hikingpath:sat_O413 a etype:HikingPath ;
+    etype:has_osmId "relation/1101173" .
+
+hikingpath:sat_O414 a etype:HikingPath ;
+    etype:has_osmId "relation/3200368" .
+
+hikingpath:sat_O414B a etype:HikingPath ;
+    etype:has_osmId "relation/3438617" .
+
+hikingpath:sat_O415 a etype:HikingPath ;
+    etype:has_osmId "relation/3203687" .
+
+hikingpath:sat_O416 a etype:HikingPath ;
+    etype:has_osmId "relation/1999609" .
+
+hikingpath:sat_O417 a etype:HikingPath ;
+    etype:has_osmId "relation/2027781" .
+
+hikingpath:sat_O417A a etype:HikingPath ;
+    etype:has_osmId "relation/12818603" .
+
+hikingpath:sat_O418 a etype:HikingPath ;
+    etype:has_osmId "relation/1991065" .
+
+hikingpath:sat_O419 a etype:HikingPath ;
+    etype:has_osmId "relation/1999610" .
+
+hikingpath:sat_O420 a etype:HikingPath ;
+    etype:has_osmId "relation/1104556" .
+
+hikingpath:sat_O420A a etype:HikingPath ;
+    etype:has_osmId "relation/15026388" .
+
+hikingpath:sat_O421 a etype:HikingPath ;
+    etype:has_osmId "relation/1639749" .
+
+hikingpath:sat_O422 a etype:HikingPath ;
+    etype:has_osmId "relation/1991331" .
+
+hikingpath:sat_O422A a etype:HikingPath ;
+    etype:has_osmId "relation/6586661" .
+
+hikingpath:sat_O422B a etype:HikingPath ;
+    etype:has_osmId "relation/1992468" .
+
+hikingpath:sat_O423 a etype:HikingPath ;
+    etype:has_osmId "relation/1104560" .
+
+hikingpath:sat_O424 a etype:HikingPath ;
+    etype:has_osmId "relation/5730957" .
+
+hikingpath:sat_O425 a etype:HikingPath ;
+    etype:has_osmId "relation/965406" .
+
+hikingpath:sat_O426 a etype:HikingPath ;
+    etype:has_osmId "relation/3274481" .
+
+hikingpath:sat_O426A a etype:HikingPath ;
+    etype:has_osmId "relation/12807519" .
+
+hikingpath:sat_O427 a etype:HikingPath ;
+    etype:has_osmId "relation/3333303" .
+
+hikingpath:sat_O427B a etype:HikingPath ;
+    etype:has_osmId "relation/3333304" .
+
+hikingpath:sat_O428 a etype:HikingPath ;
+    etype:has_osmId "relation/965408" .
+
+hikingpath:sat_O428B a etype:HikingPath ;
+    etype:has_osmId "relation/3287151" .
+
+hikingpath:sat_O429 a etype:HikingPath ;
+    etype:has_osmId "relation/1991332" .
+
+hikingpath:sat_O429A a etype:HikingPath ;
+    etype:has_osmId "relation/4089692" .
+
+hikingpath:sat_O430 a etype:HikingPath ;
+    etype:has_osmId "relation/1998072" .
+
+hikingpath:sat_O430A a etype:HikingPath ;
+    etype:has_osmId "relation/7581192" .
+
+hikingpath:sat_O430B a etype:HikingPath ;
+    etype:has_osmId "relation/7581195" .
+
+hikingpath:sat_O431 a etype:HikingPath ;
+    etype:has_osmId "relation/3333308" .
+
+hikingpath:sat_O431B a etype:HikingPath ;
+    etype:has_osmId "relation/3333312", "way/41830806" .
+
+hikingpath:sat_O432 a etype:HikingPath ;
+    etype:has_osmId "relation/3333315" .
+
+hikingpath:sat_O433 a etype:HikingPath ;
+    etype:has_osmId "relation/3333319" .
+
+hikingpath:sat_O434 a etype:HikingPath ;
+    etype:has_osmId "relation/7581732" .
+
+hikingpath:sat_O435 a etype:HikingPath ;
+    etype:has_osmId "relation/6585815" .
+
+hikingpath:sat_O436 a etype:HikingPath ;
+    etype:has_osmId "relation/16149279" .
+
+hikingpath:sat_O443 a etype:HikingPath ;
+    etype:has_osmId "relation/2970284" .
+
+hikingpath:sat_O444 a etype:HikingPath ;
+    etype:has_osmId "relation/12868824", "relation/14974270" .
+
+hikingpath:sat_O445 a etype:HikingPath ;
+    etype:has_osmId "relation/1526195" .
+
+hikingpath:sat_O448 a etype:HikingPath ;
+    etype:has_osmId "relation/1104559" .
+
+hikingpath:sat_O449 a etype:HikingPath ;
+    etype:has_osmId "relation/7583969" .
+
+hikingpath:sat_O449A a etype:HikingPath ;
+    etype:has_osmId "relation/7584026" .
+
+hikingpath:sat_O450 a etype:HikingPath ;
+    etype:has_osmId "relation/4784735" .
+
+hikingpath:sat_O451 a etype:HikingPath ;
+    etype:has_osmId "relation/1982725" .
+
+hikingpath:sat_O452 a etype:HikingPath ;
+    etype:has_osmId "relation/3438614" .
+
+hikingpath:sat_O452B a etype:HikingPath ;
+    etype:has_osmId "relation/3438621" .
+
+hikingpath:sat_O453 a etype:HikingPath ;
+    etype:has_osmId "relation/1101171" .
+
+hikingpath:sat_O454 a etype:HikingPath ;
+    etype:has_osmId "relation/1101172" .
+
+hikingpath:sat_O455 a etype:HikingPath ;
+    etype:has_osmId "relation/1104558" .
+
+hikingpath:sat_O456 a etype:HikingPath ;
+    etype:has_osmId "relation/1999611" .
+
+hikingpath:sat_O456B a etype:HikingPath ;
+    etype:has_osmId "relation/1999612" .
+
+hikingpath:sat_O457 a etype:HikingPath ;
+    etype:has_osmId "relation/1821209" .
+
+hikingpath:sat_O457B a etype:HikingPath ;
+    etype:has_osmId "relation/1821208" .
+
+hikingpath:sat_O458 a etype:HikingPath ;
+    etype:has_osmId "relation/3413542" .
+
+hikingpath:sat_O459 a etype:HikingPath ;
+    etype:has_osmId "relation/1104555" .
+
+hikingpath:sat_O459B a etype:HikingPath ;
+    etype:has_osmId "relation/3413548" .
+
+hikingpath:sat_O460 a etype:HikingPath ;
+    etype:has_osmId "relation/2225274", "way/591558520" .
+
+hikingpath:sat_O460B a etype:HikingPath ;
+    etype:has_osmId "relation/2225275" .
+
+hikingpath:sat_O461 a etype:HikingPath ;
+    etype:has_osmId "relation/3415474" .
+
+hikingpath:sat_O462 a etype:HikingPath ;
+    etype:has_osmId "relation/3427656" .
+
+hikingpath:sat_O462B a etype:HikingPath ;
+    etype:has_osmId "relation/3473170" .
+
+hikingpath:sat_O463 a etype:HikingPath ;
+    etype:has_osmId "relation/3474772" .
+
+hikingpath:sat_O464 a etype:HikingPath ;
+    etype:has_osmId "relation/3474776" .
+
+hikingpath:sat_O465 a etype:HikingPath ;
+    etype:has_osmId "relation/3476865" .
+
+hikingpath:sat_O465B a etype:HikingPath ;
+    etype:has_osmId "relation/7068646" .
+
+hikingpath:sat_O466 a etype:HikingPath ;
+    etype:has_osmId "relation/3479001" .
+
+hikingpath:sat_O467 a etype:HikingPath ;
+    etype:has_osmId "relation/6207372" .
+
+hikingpath:sat_O470 a etype:HikingPath ;
+    etype:has_osmId "relation/2224048" .
+
+hikingpath:sat_O471 a etype:HikingPath ;
+    etype:has_osmId "relation/2265659" .
+
+hikingpath:sat_O471A a etype:HikingPath ;
+    etype:has_osmId "relation/2265660" .
+
+hikingpath:sat_O472 a etype:HikingPath ;
+    etype:has_osmId "relation/2836824" .
+
+hikingpath:sat_O480 a etype:HikingPath ;
+    etype:has_osmId "relation/2222853" .
+
+hikingpath:sat_O480A a etype:HikingPath ;
+    etype:has_osmId "relation/7590934" .
+
+hikingpath:sat_O500 a etype:HikingPath ;
+    etype:has_osmId "relation/1524702", "relation/19526452", "way/1424951228" .
+
+hikingpath:sat_O501 a etype:HikingPath ;
+    etype:has_osmId "relation/3108646" .
+
+hikingpath:sat_O502 a etype:HikingPath ;
+    etype:has_osmId "relation/2261505" .
+
+hikingpath:sat_O502A a etype:HikingPath ;
+    etype:has_osmId "relation/7077997" .
+
+hikingpath:sat_O502B a etype:HikingPath ;
+    etype:has_osmId "relation/7077998" .
+
+hikingpath:sat_O503 a etype:HikingPath ;
+    etype:has_osmId "relation/2351809" .
+
+hikingpath:sat_O503A a etype:HikingPath ;
+    etype:has_osmId "relation/21454120" .
+
+hikingpath:sat_O504 a etype:HikingPath ;
+    etype:has_osmId "relation/7593417" .
+
+hikingpath:sat_O505 a etype:HikingPath ;
+    etype:has_osmId "relation/3089322", "way/219231582" .
+
+hikingpath:sat_O505A a etype:HikingPath ;
+    etype:has_osmId "relation/15413985", "way/219231582" .
+
+hikingpath:sat_O506 a etype:HikingPath ;
+    etype:has_osmId "relation/2089625" .
+
+hikingpath:sat_O507 a etype:HikingPath ;
+    etype:has_osmId "relation/2089060" .
+
+hikingpath:sat_O508 a etype:HikingPath ;
+    etype:has_osmId "relation/3106099" .
+
+hikingpath:sat_O509 a etype:HikingPath ;
+    etype:has_osmId "relation/7077845" .
+
+hikingpath:sat_O509A a etype:HikingPath ;
+    etype:has_osmId "relation/15415017" .
+
+hikingpath:sat_O509B a etype:HikingPath ;
+    etype:has_osmId "relation/15415174" .
+
+hikingpath:sat_O510 a etype:HikingPath ;
+    etype:has_osmId "relation/7602432" .
+
+hikingpath:sat_O511 a etype:HikingPath ;
+    etype:has_osmId "relation/3106264" .
+
+hikingpath:sat_O511A a etype:HikingPath ;
+    etype:has_osmId "relation/7618144" .
+
+hikingpath:sat_O511B a etype:HikingPath ;
+    etype:has_osmId "relation/7618153" .
+
+hikingpath:sat_O512 a etype:HikingPath ;
+    etype:has_osmId "relation/3106268" .
+
+hikingpath:sat_O513 a etype:HikingPath ;
+    etype:has_osmId "relation/3106302" .
+
+hikingpath:sat_O514 a etype:HikingPath ;
+    etype:has_osmId "relation/3106070" .
+
+hikingpath:sat_O515 a etype:HikingPath ;
+    etype:has_osmId "relation/3106019" .
+
+hikingpath:sat_O516 a etype:HikingPath ;
+    etype:has_osmId "relation/2063656" .
+
+hikingpath:sat_O516A a etype:HikingPath ;
+    etype:has_osmId "relation/3089298" .
+
+hikingpath:sat_O516B a etype:HikingPath ;
+    etype:has_osmId "relation/3089299" .
+
+hikingpath:sat_O517 a etype:HikingPath ;
+    etype:has_osmId "relation/3106274" .
+
+hikingpath:sat_O518 a etype:HikingPath ;
+    etype:has_osmId "relation/7619608" .
+
+hikingpath:sat_O522 a etype:HikingPath ;
+    etype:has_osmId "relation/3185705" .
+
+hikingpath:sat_O524 a etype:HikingPath ;
+    etype:has_osmId "relation/7621964" .
+
+hikingpath:sat_O525 a etype:HikingPath ;
+    etype:has_osmId "relation/2351810" .
+
+hikingpath:sat_O526 a etype:HikingPath ;
+    etype:has_osmId "relation/2351811" .
+
+hikingpath:sat_O527 a etype:HikingPath ;
+    etype:has_osmId "relation/3107255" .
+
+hikingpath:sat_O528 a etype:HikingPath ;
+    etype:has_osmId "relation/3106327" .
+
+hikingpath:sat_O528A a etype:HikingPath ;
+    etype:has_osmId "relation/3106328" .
+
+hikingpath:sat_O529 a etype:HikingPath ;
+    etype:has_osmId "relation/7622091" .
+
+hikingpath:sat_O530 a etype:HikingPath ;
+    etype:has_osmId "relation/2351812" .
+
+hikingpath:sat_O531 a etype:HikingPath ;
+    etype:has_osmId "relation/952176" .
+
+hikingpath:sat_O533 a etype:HikingPath ;
+    etype:has_osmId "relation/7077976" .
+
+hikingpath:sat_O535 a etype:HikingPath ;
+    etype:has_osmId "relation/7012448" .
+
+hikingpath:sat_O537 a etype:HikingPath ;
+    etype:has_osmId "relation/1152957" .
+
+hikingpath:sat_O539 a etype:HikingPath ;
+    etype:has_osmId "relation/7625533" .
+
+hikingpath:sat_O541 a etype:HikingPath ;
+    etype:has_osmId "relation/7625548" .
+
+hikingpath:sat_O541A a etype:HikingPath ;
+    etype:has_osmId "relation/7625575" .
+
+hikingpath:sat_O542 a etype:HikingPath ;
+    etype:has_osmId "relation/7626663" .
+
+hikingpath:sat_O543 a etype:HikingPath ;
+    etype:has_osmId "relation/7626672" .
+
+hikingpath:sat_O601 a etype:HikingPath ;
+    etype:has_osmId "relation/1066067" .
+
+hikingpath:sat_O601A a etype:HikingPath ;
+    etype:has_osmId "relation/7634007" .
+
+hikingpath:sat_O601B a etype:HikingPath ;
+    etype:has_osmId "relation/7634020" .
+
+hikingpath:sat_O601C a etype:HikingPath ;
+    etype:has_osmId "relation/7634058" .
+
+hikingpath:sat_O602 a etype:HikingPath ;
+    etype:has_osmId "relation/7069186" .
+
+hikingpath:sat_O602B a etype:HikingPath ;
+    etype:has_osmId "relation/158566" .
+
+hikingpath:sat_O602C a etype:HikingPath ;
+    etype:has_osmId "relation/3200505" .
+
+hikingpath:sat_O603 a etype:HikingPath ;
+    etype:has_osmId "relation/7045225" .
+
+hikingpath:sat_O603A a etype:HikingPath ;
+    etype:has_osmId "relation/7045224" .
+
+hikingpath:sat_O603B a etype:HikingPath ;
+    etype:has_osmId "relation/7634805" .
+
+hikingpath:sat_O604 a etype:HikingPath ;
+    etype:has_osmId "relation/7634825" .
+
+hikingpath:sat_O604A a etype:HikingPath ;
+    etype:has_osmId "relation/7634829" .
+
+hikingpath:sat_O606 a etype:HikingPath ;
+    etype:has_osmId "relation/280527" .
+
+hikingpath:sat_O607 a etype:HikingPath ;
+    etype:has_osmId "relation/2516528" .
+
+hikingpath:sat_O608 a etype:HikingPath ;
+    etype:has_osmId "relation/1205614" .
+
+hikingpath:sat_O608B a etype:HikingPath ;
+    etype:has_osmId "relation/1205615" .
+
+hikingpath:sat_O609 a etype:HikingPath ;
+    etype:has_osmId "relation/2582229" .
+
+hikingpath:sat_O610 a etype:HikingPath ;
+    etype:has_osmId "relation/7639012" .
+
+hikingpath:sat_O611 a etype:HikingPath ;
+    etype:has_osmId "relation/7639055" .
+
+hikingpath:sat_O612 a etype:HikingPath ;
+    etype:has_osmId "relation/3228957" .
+
+hikingpath:sat_O612B a etype:HikingPath ;
+    etype:has_osmId "relation/3228958" .
+
+hikingpath:sat_O613 a etype:HikingPath ;
+    etype:has_osmId "relation/7069517" .
+
+hikingpath:sat_O614 a etype:HikingPath ;
+    etype:has_osmId "relation/2417489" .
+
+hikingpath:sat_O615 a etype:HikingPath ;
+    etype:has_osmId "relation/7641394" .
+
+hikingpath:sat_O617 a etype:HikingPath ;
+    etype:has_osmId "relation/1205921" .
+
+hikingpath:sat_O617B a etype:HikingPath ;
+    etype:has_osmId "relation/7641413" .
+
+hikingpath:sat_O618 a etype:HikingPath ;
+    etype:has_osmId "relation/7641485" .
+
+hikingpath:sat_O619 a etype:HikingPath ;
+    etype:has_osmId "relation/3256317" .
+
+hikingpath:sat_O619B a etype:HikingPath ;
+    etype:has_osmId "relation/7641494" .
+
+hikingpath:sat_O621 a etype:HikingPath ;
+    etype:has_osmId "relation/7643155" .
+
+hikingpath:sat_O622 a etype:HikingPath ;
+    etype:has_osmId "relation/1066072" .
+
+hikingpath:sat_O623 a etype:HikingPath ;
+    etype:has_osmId "relation/949849" .
+
+hikingpath:sat_O623B a etype:HikingPath ;
+    etype:has_osmId "relation/2186963" .
+
+hikingpath:sat_O624 a etype:HikingPath ;
+    etype:has_osmId "relation/1066066" .
+
+hikingpath:sat_O624B a etype:HikingPath ;
+    etype:has_osmId "relation/1082886" .
+
+hikingpath:sat_O625 a etype:HikingPath ;
+    etype:has_osmId "relation/7643382" .
+
+hikingpath:sat_O626 a etype:HikingPath ;
+    etype:has_osmId "relation/2737281" .
+
+hikingpath:sat_O627 a etype:HikingPath ;
+    etype:has_osmId "relation/325907" .
+
+hikingpath:sat_O627B a etype:HikingPath ;
+    etype:has_osmId "relation/7027934" .
+
+hikingpath:sat_O628 a etype:HikingPath ;
+    etype:has_osmId "relation/7645809" .
+
+hikingpath:sat_O629 a etype:HikingPath ;
+    etype:has_osmId "relation/15056424" .
+
+hikingpath:sat_O630 a etype:HikingPath ;
+    etype:has_osmId "relation/2498220" .
+
+hikingpath:sat_O630A a etype:HikingPath ;
+    etype:has_osmId "relation/7645830" .
+
+hikingpath:sat_O630B a etype:HikingPath ;
+    etype:has_osmId "relation/7645838" .
+
+hikingpath:sat_O631 a etype:HikingPath ;
+    etype:has_osmId "relation/7649518" .
+
+hikingpath:sat_O633 a etype:HikingPath ;
+    etype:has_osmId "relation/1066069" .
+
+hikingpath:sat_O635 a etype:HikingPath ;
+    etype:has_osmId "relation/2184837" .
+
+hikingpath:sat_O636 a etype:HikingPath ;
+    etype:has_osmId "relation/1169757" .
+
+hikingpath:sat_O636A a etype:HikingPath ;
+    etype:has_osmId "relation/7649560" .
+
+hikingpath:sat_O637 a etype:HikingPath ;
+    etype:has_osmId "relation/357504" .
+
+hikingpath:sat_O638 a etype:HikingPath ;
+    etype:has_osmId "relation/1170251", "way/76778996" .
+
+hikingpath:sat_O638A a etype:HikingPath ;
+    etype:has_osmId "relation/7651154", "way/76778991", "way/76778996", "way/76779026" .
+
+hikingpath:sat_O640 a etype:HikingPath ;
+    etype:has_osmId "relation/2520556" .
+
+hikingpath:sat_O642 a etype:HikingPath ;
+    etype:has_osmId "relation/2594878" .
+
+hikingpath:sat_O643 a etype:HikingPath ;
+    etype:has_osmId "relation/7651358" .
+
+hikingpath:sat_O644 a etype:HikingPath ;
+    etype:has_osmId "relation/7651362" .
+
+hikingpath:sat_O645 a etype:HikingPath ;
+    etype:has_osmId "relation/313457" .
+
+hikingpath:sat_O648 a etype:HikingPath ;
+    etype:has_osmId "relation/313456" .
+
+hikingpath:sat_O649 a etype:HikingPath ;
+    etype:has_osmId "relation/7651403" .
+
+hikingpath:sat_O650 a etype:HikingPath ;
+    etype:has_osmId "relation/1066070" .
+
+hikingpath:sat_O651 a etype:HikingPath ;
+    etype:has_osmId "relation/7651439" .
+
+hikingpath:sat_O652 a etype:HikingPath ;
+    etype:has_osmId "relation/7651451" .
+
+hikingpath:sat_O653 a etype:HikingPath ;
+    etype:has_osmId "relation/3960631" .
+
+hikingpath:sat_O653B a etype:HikingPath ;
+    etype:has_osmId "relation/7651870" .
+
+hikingpath:sat_O654 a etype:HikingPath ;
+    etype:has_osmId "relation/7651881" .
+
+hikingpath:sat_O661 a etype:HikingPath ;
+    etype:has_osmId "relation/3772497" .
+
+hikingpath:sat_O666 a etype:HikingPath ;
+    etype:has_osmId "relation/2186964" .
+
+hikingpath:sat_O666B a etype:HikingPath ;
+    etype:has_osmId "relation/2186965" .
+
+hikingpath:sat_O667 a etype:HikingPath ;
+    etype:has_osmId "relation/1164559" .
+
+hikingpath:sat_O668 a etype:HikingPath ;
+    etype:has_osmId "relation/1959919" .
+
+hikingpath:sat_O669 a etype:HikingPath ;
+    etype:has_osmId "relation/1959366" .
+
+hikingpath:sat_O670 a etype:HikingPath ;
+    etype:has_osmId "relation/6983311" .
+
+hikingpath:sat_O671 a etype:HikingPath ;
+    etype:has_osmId "relation/1168050" .
+
+hikingpath:sat_O672 a etype:HikingPath ;
+    etype:has_osmId "relation/15022481" .
+
+hikingpath:sat_O673 a etype:HikingPath ;
+    etype:has_osmId "relation/1168037" .
+
+hikingpath:sat_O675 a etype:HikingPath ;
+    etype:has_osmId "relation/6983310", "way/1324129427", "way/160574726" .
+
+hikingpath:sat_O678 a etype:HikingPath ;
+    etype:has_osmId "relation/1168054" .
+
+hikingpath:sat_O680 a etype:HikingPath ;
+    etype:has_osmId "relation/158983" .
+
+hikingpath:sat_O680A a etype:HikingPath ;
+    etype:has_osmId "relation/3200610" .
+
+hikingpath:sat_O681 a etype:HikingPath ;
+    etype:has_osmId "relation/5481917" .
+
+hikingpath:sat_O682 a etype:HikingPath ;
+    etype:has_osmId "relation/3202310" .
+
+hikingpath:sat_O683 a etype:HikingPath ;
+    etype:has_osmId "relation/15009447" .
+
+hikingpath:sat_O684 a etype:HikingPath ;
+    etype:has_osmId "relation/15009407" .
+
+hikingpath:sat_O685 a etype:HikingPath ;
+    etype:has_osmId "relation/7654142", "way/176196031" .
+
+hikingpath:sat_O686 a etype:HikingPath ;
+    etype:has_osmId "relation/2268784" .
+
+hikingpath:sat_O687 a etype:HikingPath ;
+    etype:has_osmId "relation/3010993" .
+
+hikingpath:sat_O689 a etype:HikingPath ;
+    etype:has_osmId "relation/12740318" .
+
+hikingpath:sat_O691 a etype:HikingPath ;
+    etype:has_osmId "relation/313455" .
+
+hikingpath:sat_O692 a etype:HikingPath ;
+    etype:has_osmId "relation/2417185" .
+
+hikingpath:sat_O693 a etype:HikingPath ;
+    etype:has_osmId "relation/3228905" .
+
+hikingpath:sat_O693B a etype:HikingPath ;
+    etype:has_osmId "relation/2187048" .

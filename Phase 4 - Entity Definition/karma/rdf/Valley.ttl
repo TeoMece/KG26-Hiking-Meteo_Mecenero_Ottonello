@@ -1,0 +1,64 @@
+<http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/1590879" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comun_General_de_Fascia> <http://knowdive.disi.unitn.it/etype#has_name> "Comun General de Fascia" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità Alta Valsugana e Bersntol" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6536032" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alta_Valsugana_e_Bersntol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità Alto Garda e Ledro" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6535603" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Alto_Garda_e_Ledro> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità Rotaliana-Königsberg" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Rotaliana-Konigsberg> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/1786401" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità Valsugana e Tesino" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_Valsugana_e_Tesino> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6261382" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità della Paganella" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Paganella> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6535674" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità della Val di Non" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6525197" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Val_di_Non> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità della Vallagarina" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Vallagarina> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6536061" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_dei_Laghi> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità della Valle dei Laghi" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_dei_Laghi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_dei_Laghi> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6535942" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6535915" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Cembra> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità della Valle di Cembra" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6527375" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_della_Valle_di_Sole> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità della Valle di Sole" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità delle Giudicarie" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6535671" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_delle_Giudicarie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità di Primiero" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_di_Primiero> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/1590405" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/1590676" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Comunita_territoriale_della_Val_di_Fiemme> <http://knowdive.disi.unitn.it/etype#has_name> "Comunità territoriale della Val di Fiemme" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Magnifica_Comunita_degli_Altipiani_Cimbri> <http://knowdive.disi.unitn.it/etype#has_name> "Magnifica Comunità degli Altipiani Cimbri" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Magnifica_Comunita_degli_Altipiani_Cimbri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+<http://knowdive.disi.unitn.it/hmkg/valley/Magnifica_Comunita_degli_Altipiani_Cimbri> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6535968" .
+
+<http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> <http://knowdive.disi.unitn.it/etype#has_osmId> "relation/6536067" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> <http://knowdive.disi.unitn.it/etype#has_name> "Territorio Val d'Adige" .
+<http://knowdive.disi.unitn.it/hmkg/valley/Territorio_Val_d_Adige> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://knowdive.disi.unitn.it/etype#Valley> .
+

@@ -1,0 +1,295 @@
+@prefix etype: <http://knowdive.disi.unitn.it/etype#> .
+@prefix hikingpath: <http://knowdive.disi.unitn.it/hmkg/hikingpath/> .
+
+hikingpath:osm_relation_21422132 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E343B .
+
+hikingpath:sat_E343B a etype:Trail .
+
+hikingpath:sat_O110 a etype:Trail .
+
+hikingpath:osm_way_1212802228 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O110 .
+
+hikingpath:sat_O111 a etype:Trail .
+
+hikingpath:osm_way_1300261877 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O111 .
+
+hikingpath:sat_E109 a etype:Trail .
+
+hikingpath:osm_way_42037102 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E109 .
+
+hikingpath:sat_E634A a etype:Trail .
+
+hikingpath:osm_way_601311704 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E634A .
+
+hikingpath:sat_E122C a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E122A, hikingpath:sat_E122B .
+
+hikingpath:sat_E122A a etype:Trail .
+
+hikingpath:sat_E122B a etype:Trail .
+
+hikingpath:sat_E141 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E179 .
+
+hikingpath:sat_E179 a etype:Trail .
+
+hikingpath:sat_E170 a etype:Trail .
+
+hikingpath:sat_E176 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E170 .
+
+hikingpath:sat_E218 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E217 .
+
+hikingpath:sat_E217 a etype:Trail .
+
+hikingpath:sat_E375 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E326 .
+
+hikingpath:sat_E326 a etype:Trail .
+
+hikingpath:sat_E418 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E427 .
+
+hikingpath:sat_E427 a etype:Trail .
+
+hikingpath:sat_E490 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E489 .
+
+hikingpath:sat_E489 a etype:Trail .
+
+hikingpath:sat_E583 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E540 .
+
+hikingpath:sat_E540 a etype:Trail .
+
+hikingpath:sat_E585 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E584 .
+
+hikingpath:sat_E584 a etype:Trail .
+
+hikingpath:sat_E604 a etype:Trail .
+
+hikingpath:sat_E604A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E604 .
+
+hikingpath:sat_E606 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E602, hikingpath:sat_E608 .
+
+hikingpath:sat_E602 a etype:Trail .
+
+hikingpath:sat_E608 a etype:Trail .
+
+hikingpath:sat_E616A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E604 .
+
+hikingpath:sat_E617 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E615 .
+
+hikingpath:sat_E615 a etype:Trail .
+
+hikingpath:sat_E630A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E630, hikingpath:sat_E642 .
+
+hikingpath:sat_E630 a etype:Trail .
+
+hikingpath:sat_E642 a etype:Trail .
+
+hikingpath:sat_E637 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E604 .
+
+hikingpath:sat_E627 a etype:Trail .
+
+hikingpath:sat_E638 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E627, hikingpath:sat_E647 .
+
+hikingpath:sat_E647 a etype:Trail .
+
+hikingpath:sat_E640A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E640, hikingpath:sat_E641 .
+
+hikingpath:sat_E640 a etype:Trail .
+
+hikingpath:sat_E641 a etype:Trail .
+
+hikingpath:sat_E647A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E647 .
+
+hikingpath:sat_E612 a etype:Trail .
+
+hikingpath:sat_E650 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E612 .
+
+hikingpath:sat_E710 a etype:Trail .
+
+hikingpath:sat_E703 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E710 .
+
+hikingpath:sat_E714 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E715 .
+
+hikingpath:sat_E715 a etype:Trail .
+
+hikingpath:sat_E734A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E731 .
+
+hikingpath:sat_E731 a etype:Trail .
+
+hikingpath:sat_E739 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E713, hikingpath:sat_E742 .
+
+hikingpath:sat_E713 a etype:Trail .
+
+hikingpath:sat_E742 a etype:Trail, etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E719 .
+
+hikingpath:sat_E739A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E715 .
+
+hikingpath:sat_E739B a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E721 .
+
+hikingpath:sat_E721 a etype:Trail .
+
+hikingpath:sat_E719 a etype:Trail .
+
+hikingpath:sat_E747 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_E731 .
+
+hikingpath:sat_O242 a etype:Trail .
+
+hikingpath:sat_O240 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O242 .
+
+hikingpath:sat_O241 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O212 .
+
+hikingpath:sat_O212 a etype:Trail .
+
+hikingpath:sat_O267 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O226 .
+
+hikingpath:sat_O226 a etype:Trail .
+
+hikingpath:sat_O303 a etype:ViaFerrata, etype:Trail ;
+    etype:has_accessedBy hikingpath:sat_O319 .
+
+hikingpath:sat_O319 a etype:Trail .
+
+hikingpath:sat_O304 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O307, hikingpath:sat_O321, hikingpath:sat_O341 .
+
+hikingpath:sat_O307 a etype:Trail .
+
+hikingpath:sat_O321 a etype:Trail, etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O325 .
+
+hikingpath:sat_O341 a etype:Trail .
+
+hikingpath:sat_O305 a etype:ViaFerrata, etype:Trail ;
+    etype:has_accessedBy hikingpath:sat_O301, hikingpath:sat_O306 .
+
+hikingpath:sat_O301 a etype:Trail .
+
+hikingpath:sat_O306 a etype:Trail, etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O335, hikingpath:sat_O336 .
+
+hikingpath:sat_O305A a etype:ViaFerrata, etype:Trail ;
+    etype:has_accessedBy hikingpath:sat_O303, hikingpath:sat_O305 .
+
+hikingpath:sat_O305B a etype:ViaFerrata, etype:Trail ;
+    etype:has_accessedBy hikingpath:sat_O323 .
+
+hikingpath:sat_O323 a etype:Trail .
+
+hikingpath:sat_O305C a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O305A, hikingpath:sat_O323 .
+
+hikingpath:sat_O335 a etype:Trail .
+
+hikingpath:sat_O336 a etype:Trail, etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O313 .
+
+hikingpath:sat_O315 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O303, hikingpath:sat_O305B .
+
+hikingpath:sat_O318 a etype:Trail .
+
+hikingpath:sat_O318A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O318, hikingpath:sat_O323 .
+
+hikingpath:sat_O320B a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O320 .
+
+hikingpath:sat_O320 a etype:Trail .
+
+hikingpath:sat_O325 a etype:Trail .
+
+hikingpath:sat_O327 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O318, hikingpath:sat_O323 .
+
+hikingpath:sat_O313 a etype:Trail .
+
+hikingpath:sat_O358 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O321 .
+
+hikingpath:sat_O390 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O301, hikingpath:sat_O306 .
+
+hikingpath:sat_O396 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O323 .
+
+hikingpath:sat_O404B a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O404 .
+
+hikingpath:sat_O404 a etype:Trail .
+
+hikingpath:sat_O431 a etype:Trail .
+
+hikingpath:sat_O428 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O431 .
+
+hikingpath:sat_O456B a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O456 .
+
+hikingpath:sat_O456 a etype:Trail .
+
+hikingpath:sat_O417 a etype:Trail .
+
+hikingpath:sat_O460 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O417 .
+
+hikingpath:sat_O471 a etype:ViaFerrata, etype:Trail ;
+    etype:has_accessedBy hikingpath:sat_O470 .
+
+hikingpath:sat_O470 a etype:Trail .
+
+hikingpath:sat_O471A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O471 .
+
+hikingpath:sat_O505A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O505 .
+
+hikingpath:sat_O505 a etype:Trail .
+
+hikingpath:sat_O638A a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O636, hikingpath:sat_O638 .
+
+hikingpath:sat_O636 a etype:Trail .
+
+hikingpath:sat_O638 a etype:Trail .
+
+hikingpath:sat_O673 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O642 .
+
+hikingpath:sat_O642 a etype:Trail .
+
+hikingpath:sat_O675 a etype:ViaFerrata ;
+    etype:has_accessedBy hikingpath:sat_O670 .
+
+hikingpath:sat_O670 a etype:Trail .
